@@ -1,0 +1,45 @@
+<button
+  (click)="closeCardInfo()"
+  class="z-20 absolute top-0 right-0 p-4 material-symbols-outlined text-2xl text-slate-200 bg-slate-950 rounded-lg font-bold"
+>
+  close
+</button>
+
+<div
+  class="z-10 backdrop-blur-sm w-screen h-full absolute top-0 left-0 bg-slate-950 bg-opacity-80 p-8 text-slate-200"
+>
+  <div class="flex max-lg:items-center max-lg:flex-col gap-8 h-full w-full">
+    <!-- Image -->
+    <div class="lg:h-full w-fit overflow-hidden">
+      <img
+        [src]="imageUrl"
+        alt=""
+        class="w-full h-full object-contain rounded-3xl"
+        [style.border-radius]="'8px 8px 16px 16px'"
+      />
+    </div>
+
+    <div class="flex flex-col gap-2">
+      <!-- Name / ID -->
+      <h2 class="text-3xl font-bold">(Name of the Monster)</h2>
+      <h5 class="text-slate-400">ID: {{ cards.cardSelected }}</h5>
+
+      <!-- Divine Pride Button -->
+      <a
+        [href]="
+          'https://www.divine-pride.net/database/item/' + cards.cardSelected
+        "
+        class="flex gap-2 items-center px-4 bg-gradient w-fit"
+      >
+        <img
+          src="https://www.google.com/s2/favicons?sz=64&domain_url=https://www.divine-pride.net/"
+          alt="Divine Pride Icon"
+          class="w-4 h-4"
+        />
+        Divine Pride
+      </a>
+
+      <!--  -->
+    </div>
+  </div>
+</div>

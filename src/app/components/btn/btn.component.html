@@ -1,14 +1,12 @@
 @if (label.length > 0) {
 <button
-  class="flex px-2 items-center h-fit w-full rounded-lg anim-bg-gradient border-2 border-[rgba(255,255,255,0.75)] outline outline-1 outline-[#6D99D5] gap-3"
+  class="flex px-2 items-center h-fit w-full rounded-lg bg-gradient gap-3"
 >
   <span class="material-symbols-outlined text-xl"> {{ iconId }} </span>
   {{ label }}
 </button>
 } @else {
-<button
-  class="flex items-center rounded-lg anim-bg-gradient h-full border-2 border-[rgba(255,255,255,0.75)] outline outline-1 outline-[#6D99D5] gap-3"
->
+<button class="flex items-center rounded-lg bg-gradient h-full gap-3">
   <span class="material-symbols-outlined"> {{ iconId }} </span>
 </button>
 }

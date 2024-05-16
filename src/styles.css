@@ -6,6 +6,12 @@ html {
   overflow-x: hidden;
 }
 
+@media (min-width: 1024px) {
+  html {
+    overflow-y: hidden;
+  }
+}
+
 body {
   /* margin: 0; */
   /* width: 100vw; */
@@ -16,15 +22,22 @@ body > * {
   /* padding-right: 100px; */
 }
 
-.anim-bg-gradient {
+.bg-gradient {
   background: linear-gradient(180deg, #e3f3fd, #a4cbff, #e3f3fd);
   background-size: 100% 200%;
   background-position: 0 100%;
   transition: background-position 0.15s;
   text-shadow: 1px 1px 2px rgb(32, 122, 150, 0.5);
+  border-width: 2px;
+  border-color: rgba(255, 255, 255, 0.75);
+  outline-style: solid;
+  outline-width: 1px;
+  outline-color: #6d99d5;
+  color: rgb(2 6 23);
+  border-radius: 0.5rem;
 }
 
-.anim-bg-gradient:hover {
+.bg-gradient:hover {
   background-position: 0 0;
   text-shadow: 1px 1px 1px white;
 }

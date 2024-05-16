@@ -1,4 +1,4 @@
-import { RandomCardsService } from '@/services/random-cards.service';
+import { CardsService } from '@/services/cards.service';
 import { CommonModule } from '@angular/common';
 import {
   Component,
@@ -8,18 +8,19 @@ import {
   OnInit,
   SimpleChanges,
 } from '@angular/core';
+import { CardComponent } from '../card/card.component';
 
 @Component({
   selector: 'app-cards',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, CardComponent],
   templateUrl: './cards.component.html',
   styleUrl: './cards.component.css',
 })
 export class CardsComponent implements OnInit, OnChanges {
   @Input() zoomLevel: number = 0;
-  radius: number = 16;
-  cards = inject(RandomCardsService);
+  radius: string = '0 0 16px 16px';
+  cards = inject(CardsService);
 
   ngOnInit(): void {
     this.calcRadius();
@@ -31,6 +32,13 @@ export class CardsComponent implements OnInit, OnChanges {
   }
 
   calcRadius() {
-    this.radius = (this.zoomLevel / 0.98) * (16 / 50);
+    const bottomRadius = ((this.zoomLevel / 0.98) * (16 / 50)).toString();
+    const topRadius = (((this.zoomLevel / 0.98) * (16 / 50)) / 2).toString();
+    this.radius = `${topRadius}px ${topRadius}px ${bottomRadius}px ${bottomRadius}px`;
+  }
+
+  openCardInfo(index: number) {
+    const cardId = this.cards.cardList[index].split('.')[0];
+    this.cards.openCardInfo(cardId);
   }
 }

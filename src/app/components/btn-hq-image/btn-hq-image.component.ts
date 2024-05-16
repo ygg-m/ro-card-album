@@ -1,4 +1,4 @@
-import { RandomCardsService } from '@/services/random-cards.service';
+import { CardsService } from '@/services/cards.service';
 import { CommonModule } from '@angular/common';
 import { Component, inject } from '@angular/core';
 
@@ -9,5 +9,5 @@ import { Component, inject } from '@angular/core';
   templateUrl: './btn-hq-image.component.html',
 })
 export class BtnHqImageComponent {
-  cards = inject(RandomCardsService);
+  cards = inject(CardsService);
 }

@@ -1,0 +1,87 @@
+{
+    "4001": {
+        "aegisName": "EP17_2_Piranha_Card",
+        "name": "Boiling Piranha Card",
+        "unidName": "Boiling Piranha Card",
+        "resName": "이름없는카드",
+        "unidResName": "이름없는카드",
+        "description": "MATK +2%.\nIf equipped with Piranha Card, MATK +10 and Magic damage +15% on Water enemies.\nClass: ^777777Card^000000\nLocation: ^777777Accessory^000000\nWeight: ^7777771^000000",
+        "unidDescription": "MATK +2%.\nIf equipped with Piranha Card, MATK +10 and Magic damage +15% on Water enemies.\nClass: ^777777Card^000000\nLocation: ^777777Accessory^000000\nWeight: ^7777771^000000",
+        "compositionPos": 136,
+        "dateAdded": "2012-08-09",
+        "dropFrom": [
+            "1002",
+            "2696",
+            "2697",
+            "2698",
+            "2699",
+            "3721",
+            "3815",
+            "3384"
+        ],
+        "prefix": "Lucky"
+    },
+    "300121": {
+        "aegisName": "EP17_2_Marc_Card",
+        "name": "Boiling Marc Card",
+        "unidName": "Boiling Marc Card",
+        "resName": "이름없는카드",
+        "unidResName": "이름없는카드",
+        "description": "Holy and Water Magic damage +5%.\nAdditional Holy and Water Magic damage +1% for every 2 refine levels.\nClass: ^777777Card^000000\nLocation: ^777777Shoes^000000\nWeight: ^7777771^000000",
+        "unidDescription": "Holy and Water Magic damage +5%.\nAdditional Holy and Water Magic damage +1% for every 2 refine levels.\nClass: ^777777Card^000000\nLocation: ^777777Shoes^000000\nWeight: ^7777771^000000",
+        "compositionPos": 64,
+        "dateAdded": "2023-04-27",
+        "dropFrom": [
+            "20644"
+        ],
+        "prefix": "of Purified Water"
+    },
+    "300122": {
+        "aegisName": "Pitaya_Y_Card",
+        "name": "Yellow Pitaya Card",
+        "unidName": "Yellow Pitaya Card",
+        "resName": "이름없는카드",
+        "unidResName": "이름없는카드",
+        "description": "Neutral Resistance +15%.\nHoly Magic damage +3% for every refine level.\nIf equipped with Boiling Marc Card, additional Neutral Resistance +5%.\nClass: ^777777Card^000000\nLocation: ^777777Garment^000000\nWeight: ^7777771^000000",
+        "unidDescription": "Neutral Resistance +15%.\nHoly Magic damage +3% for every refine level.\nIf equipped with Boiling Marc Card, additional Neutral Resistance +5%.\nClass: ^777777Card^000000\nLocation: ^777777Garment^000000\nWeight: ^7777771^000000",
+        "compositionPos": 4,
+        "dateAdded": "2023-04-27",
+        "dropFrom": [
+            "20661",
+            "20650"
+        ],
+        "prefix": "Holy"
+    },
+    "300123": {
+        "aegisName": "Pitaya_V_Card",
+        "name": "Purple Pitaya Card",
+        "unidName": "Purple Pitaya Card",
+        "resName": "이름없는카드",
+        "unidResName": "이름없는카드",
+        "description": "Neutral Resistance +15%.\nNeutral Magic damage +3% for every refine level.\nIf equipped with Boiling Marc Card, additional Neutral Resistance +5%.\nClass: ^777777Card^000000\nLocation: ^777777Garment^000000\nWeight: ^7777771^000000",
+        "unidDescription": "Neutral Resistance +15%.\nNeutral Magic damage +3% for every refine level.\nIf equipped with Boiling Marc Card, additional Neutral Resistance +5%.\nClass: ^777777Card^000000\nLocation: ^777777Garment^000000\nWeight: ^7777771^000000",
+        "compositionPos": 4,
+        "dateAdded": "2023-04-27",
+        "dropFrom": [
+            "20663",
+            "20652"
+        ],
+        "prefix": "Shapeless"
+    },
+    "300124": {
+        "aegisName": "Pitaya_B_Card",
+        "name": "Blue Pitaya Card",
+        "unidName": "Blue Pitaya Card",
+        "resName": "이름없는카드",
+        "unidResName": "이름없는카드",
+        "description": "When equipping a One-handed or Two-handed Staff, Water Magic damage +10%.\nWhen refined to +10, Additional Water Magic damage +10%.\nWhen refined to +14, Additional Water Magic damage +10%.\nClass: ^777777Card^000000\nLocation: ^777777Weapon^000000\nWeight: ^7777771^000000",
+        "unidDescription": "When equipping a One-handed or Two-handed Staff, Water Magic damage +10%.\nWhen refined to +10, Additional Water Magic damage +10%.\nWhen refined to +14, Additional Water Magic damage +10%.\nClass: ^777777Card^000000\nLocation: ^777777Weapon^000000\nWeight: ^7777771^000000",
+        "compositionPos": 0,
+        "dateAdded": "2023-04-27",
+        "dropFrom": [
+            "20662",
+            "20651"
+        ],
+        "prefix": "Water Magical"
+    }
+}

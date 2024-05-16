@@ -1,16 +1,23 @@
-<div class="w-full bg-white p-4 sticky bottom-0">
+<div
+  class="flex pb-2 justify-center drop-shadow-[0px_16px_32px_rgba(0,0,0,0.8)]"
+>
   <div
-    class="w-full flex items-center justify-end bg-slate-100 border border-[#BDBDBD] rounded-lg"
+    class="max-w-md w-full flex items-center justify-end bg-white rounded-xl p-1"
   >
     <button
-      class="px-4 w-16 h-14 p-2 text-slate-500 pr-2 flex items-center justify-center"
+      class="px-4 w-16 h-14 bg-gradient rounded-lg flex items-center justify-center"
+      (click)="onSubmit()"
     >
       <span class="material-symbols-outlined text-3xl"> search </span>
     </button>
-    <input
-      type="text"
-      placeholder="Search Card"
-      class="bg-transparent h-14 w-full text-2xl pl-2"
-    />
+    <form [formGroup]="form" (ngSubmit)="onSubmit()" class="w-full">
+      <input
+        type="search"
+        formControlName="search"
+        placeholder="Search Card"
+        class="bg-transparent h-14 w-full text-2xl pl-2"
+        (keydown.enter)="onSubmit()"
+      />
+    </form>
   </div>
 </div>

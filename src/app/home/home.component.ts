@@ -1,11 +1,12 @@
 import { BtnHqImageComponent } from '@/components/btn-hq-image/btn-hq-image.component';
 import { BtnComponent } from '@/components/btn/btn.component';
 import { CardsComponent } from '@/components/cards/cards.component';
+import { FooterComponent } from '@/components/footer/footer.component';
 import { SearchComponent } from '@/components/search/search.component';
 import { TitleComponent } from '@/components/title/title.component';
 import { ZoomComponent } from '@/components/zoom/zoom.component';
+import { CardsService } from '@/services/cards.service';
 import { LocalStorageService } from '@/services/local-storage.service';
-import { RandomCardsService } from '@/services/random-cards.service';
 import { CommonModule } from '@angular/common';
 import { Component, inject } from '@angular/core';
 
@@ -21,11 +22,12 @@ import { Component, inject } from '@angular/core';
     BtnHqImageComponent,
     SearchComponent,
     BtnHqImageComponent,
+    FooterComponent,
   ],
   templateUrl: './home.component.html',
 })
 export class HomeComponent {
-  cards = inject(RandomCardsService);
+  cards = inject(CardsService);
   storage = inject(LocalStorageService);
   zoomLevel: number = 50;
 
@@ -35,12 +37,12 @@ export class HomeComponent {
   }
 
   increaseZoom() {
-    if (this.zoomLevel < 151) this.zoomLevel++;
+    if (this.zoomLevel < 151) this.zoomLevel += 5;
     this.saveZoom();
   }
 
   decreaseZoom() {
-    if (this.zoomLevel > 14) this.zoomLevel--;
+    if (this.zoomLevel > 14) this.zoomLevel -= 5;
     this.saveZoom();
   }
 
