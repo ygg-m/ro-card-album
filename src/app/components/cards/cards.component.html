@@ -1,0 +1,12 @@
+<div
+  class="p-8 pb-20 flex items-center justify-center drop-shadow-[0px_16px_32px_rgba(0,0,0,0.8)] flex-wrap gap-4"
+>
+  <ng-template ngFor let-item [ngForOf]="cards.cardList" let-i="index">
+    <img
+      [src]="cards.path + item"
+      alt=""
+      class="flip-in-diag-2-tl rounded-2xl"
+      [style.height.vh]="zoomLevel"
+    />
+  </ng-template>
+</div>

@@ -1,0 +1,13 @@
+<div class="flex gap-4 items-center">
+  <button
+    class="p-1 pl-2 pr-4 rounded-lg border-2 flex items-center justify-center gap-2 duration-200"
+    [class.text-yellow-500]="cards.hqImages"
+    [class.border-yellow-500]="cards.hqImages"
+    [class.text-slate-500]="!cards.hqImages"
+    [class.border-slate-500]="!cards.hqImages"
+    (click)="cards.toggleHQImages()"
+  >
+    <span class="material-symbols-outlined text-3xl"> high_quality </span>
+    High Quality Images
+  </button>
+</div>

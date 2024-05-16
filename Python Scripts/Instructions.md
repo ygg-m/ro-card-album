@@ -1,0 +1,10 @@
+- GRF Editor
+  - Search for the file "num2cardillustnametable.txt"
+  - Copy all the content to "name_table.txt"
+  - Navigate to the Folder "data\texture\유저인터페이스"
+  - Export the folder "cardbmp"
+- Python Scripts
+  - Run `python ./card_name_to_id.py` converts the name of the cards into their id
+  - Run `python ./bmp_to_png.py` convert from bmp to png
+  - Run `python ./remove_pink.py` remove the pink color from images (not really needed since the website round the edges)
+  - Run `python ./create_ts_filte.py` create a file exporting an array of images
