@@ -1,12 +1,23 @@
 <div
-  class="p-8 pb-20 flex items-center justify-center drop-shadow-[0px_16px_32px_rgba(0,0,0,0.8)] flex-wrap gap-4"
+  class="p-8 pb-20 flex justify-center drop-shadow-[0px_16px_32px_rgba(0,0,0,0.8)] flex-wrap gap-4 min-h-[60vh]"
 >
-  <ng-template ngFor let-item [ngForOf]="cards.cardList" let-i="index">
+  <!-- Show loading indicator -->
+  <span *ngIf="cards.loading" class="loader mt-8"></span>
+
+  <ng-template
+    *ngIf="!cards.loading"
+    ngFor
+    let-item
+    [ngForOf]="cards.cardList"
+    let-i="index"
+    #loadedContent
+  >
     <img
       [src]="cards.path + item"
       alt=""
-      class="flip-in-diag-2-tl rounded-2xl"
+      class="flip-in-diag-2-tl"
       [style.height.vh]="zoomLevel"
+      [style.border-radius.px]="radius"
     />
   </ng-template>
 </div>

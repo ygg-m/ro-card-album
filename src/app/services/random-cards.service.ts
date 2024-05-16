@@ -7,34 +7,69 @@ import { LocalStorageService } from './local-storage.service';
 })
 export class RandomCardsService {
   NumOfRandomCards: number = 6;
+  cardIds: string[] = [];
   cardList: string[] = [];
   imageFiles = imageFiles;
   path: string = '../../assets/upscale/';
   hqImages: boolean = true;
   storage = inject(LocalStorageService);
+  loading: boolean = true;
 
   constructor() {
     if (this.storage.getItem('hq-images'))
       this.hqImages =
         this.storage.getItem('hq-images') == 'true' ? true : false;
     this.updatePath();
+    this.getRandomCards();
+  }
+
+  loadCards() {
+    this.loading = true;
+    const promises: Promise<string>[] = [];
+    this.cardIds.forEach((cardId) => {
+      const imageUrl = `${this.path}${cardId}.${this.getImageExtension()}`;
+      promises.push(this.loadImage(imageUrl).then(() => imageUrl));
+    });
+
+    Promise.all(promises)
+      .then((cardIds) => {
+        this.cardList = cardIds;
+        this.loading = false;
+      })
+      .catch(() => {
+        console.error('An error occurred while loading images.');
+        this.loading = false;
+      });
+  }
+
+  loadImage(url: string): Promise<void> {
+    return new Promise((resolve, reject) => {
+      const img = new Image();
+      img.onload = () => {
+        resolve();
+      };
+      img.onerror = () => {
+        reject();
+      };
+      img.src = url;
+    });
   }
 
   toggleHQImages() {
     this.hqImages = !this.hqImages;
-    this.updateCardList();
     this.updatePath();
+    this.updateCardList();
     this.storage.setItem('hq-images', this.hqImages.toString());
   }
 
   updateCardList() {
-    this.cardList.forEach((card, index) => {
-      const randomId = card.split('.')[0];
-      this.cardList[index] = `${randomId}.${this.getImageExtension()}`;
+    this.cardIds.forEach((cardId, index) => {
+      this.cardList[index] = `${cardId}.${this.getImageExtension()}`;
     });
+    this.loadCards();
   }
 
-  updatePath() {
+  private updatePath() {
     this.path = this.hqImages
       ? '../../assets/upscale/'
       : '../../assets/cardbmp/';
@@ -44,21 +79,24 @@ export class RandomCardsService {
     return this.hqImages ? 'png' : 'bmp';
   }
 
-  increaseNumOfRandomCards() {}
+  increaseNumOfRandomCards() {
+    this.NumOfRandomCards++;
+  }
 
   decreaseNumOfRandomCards() {
     if (this.NumOfRandomCards > 1) this.NumOfRandomCards--;
   }
 
   getRandomCards() {
-    const newRandomCards = [];
+    const newRandomCardIds: string[] = [];
     for (let i = 0; i < this.NumOfRandomCards; i++) {
-      newRandomCards.push(`${this.getRandomId()}.${this.getImageExtension()}`);
+      newRandomCardIds.push(this.getRandomId());
     }
-    this.cardList = newRandomCards;
+    this.cardIds = newRandomCardIds;
+    this.updateCardList();
   }
 
-  getRandomId(): string {
+  private getRandomId(): string {
     const randomIndex = Math.floor(Math.random() * imageFiles.length);
     const randomFilename = imageFiles[randomIndex];
     return randomFilename;
