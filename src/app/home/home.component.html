@@ -1,14 +1,11 @@
 <div
-  class="w-full lg:grid grid-cols-[30rem_1fr] bg-gradient-to-tl to-slate-800 from-slate-950 text-slate-950 overflow-hidden"
+  class="w-full lg:grid grid-cols-[30rem_1fr] bg-gradient-to-tl to-slate-800 from-slate-950 text-slate-950"
 >
   <div
     class="flex flex-col gap-8 justify-between lg:h-screen p-4 min-w-[28rem]"
   >
     <div class="flex flex-col gap-8">
-      <!-- Title -->
-      <div
-        class="flex justify-center drop-shadow-[0px_16px_32px_rgba(0,0,0,0.8)]"
-      >
+      <div class="flex justify-center">
         <div class="bg-white rounded-lg w-full max-w-md overflow-hidden">
           <app-title />
 
@@ -18,14 +15,14 @@
                 class="w-full"
                 [iconId]="'grid_view'"
                 [label]="'Complete Album'"
-                (click)="cards.getAllCards()"
+                (click)="cards.loadAllCards()"
               />
               <div class="flex gap-2">
                 <app-btn
                   class="w-full"
                   [iconId]="'shuffle'"
-                  [label]="'Get ' + cards.NumOfRandomCards + ' Random Card'"
-                  (click)="cards.getRandomCards()"
+                  [label]="'Get ' + cards.num_of_random_cards + ' Random Card'"
+                  (click)="cards.loadRandomCards()"
                 />
                 <app-btn
                   [iconId]="'add'"
@@ -48,16 +45,13 @@
       </div>
 
       <div class="w-full h-fit flex items-center justify-center gap-8">
-        <!-- Views -->
         <app-btn-hq-image />
 
-        <!-- Divider -->
         <div class="w-[1px] h-14 bg-slate-600"></div>
 
-        <!-- Zoom Control -->
         <div class="flex justify-center items-center gap-2 text-slate-950">
-          <app-zoom [iconId]="'zoom_in'" (click)="increaseZoom()" />
-          <app-zoom [iconId]="'zoom_out'" (click)="decreaseZoom()" />
+          <app-btn-sqr [iconId]="'zoom_in'" (click)="increaseZoom()" />
+          <app-btn-sqr [iconId]="'zoom_out'" (click)="decreaseZoom()" />
         </div>
       </div>
       <app-search />

@@ -1,4 +1,5 @@
 import { BtnHqImageComponent } from '@/components/btn-hq-image/btn-hq-image.component';
+import { BtnSqrComponent } from '@/components/btn-sqr/btn-sqr.component';
 import { BtnComponent } from '@/components/btn/btn.component';
 import { CardsComponent } from '@/components/cards/cards.component';
 import { FooterComponent } from '@/components/footer/footer.component';
@@ -23,6 +24,7 @@ import { Component, inject } from '@angular/core';
     SearchComponent,
     BtnHqImageComponent,
     FooterComponent,
+    BtnSqrComponent,
   ],
   templateUrl: './home.component.html',
 })
@@ -34,6 +36,14 @@ export class HomeComponent {
   constructor() {
     if (this.storage.getItem('zoomLevel'))
       this.zoomLevel = Number(this.storage.getItem('zoomLevel'));
+  }
+
+  buttonPressed(event) {
+    console.log(event);
+  }
+
+  getRandomCards() {
+    this.cards.getRandomCards();
   }
 
   increaseZoom() {

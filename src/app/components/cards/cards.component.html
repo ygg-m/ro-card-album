@@ -1,5 +1,5 @@
 <div
-  class="lg:h-screen lg:overflow-y-auto overflow-x-hidden p-4 pb-20 drop-shadow-[0px_16px_32px_rgba(0,0,0,0.8)] flex-wrap gap-4 min-h-[60vh] flex justify-center items-start"
+  class="lg:h-screen lg:overflow-y-auto overflow-x-hidden p-4 pb-20 flex-wrap gap-4 min-h-[60vh] flex justify-center items-start"
 >
   <div class="flex justify-center items-center flex-wrap gap-4">
     <!-- Show loading indicator -->
@@ -9,15 +9,15 @@
       *ngIf="!cards.loading"
       ngFor
       let-item
-      [ngForOf]="cards.showCardList"
+      [ngForOf]="cards.card_list"
       let-i="index"
       #loadedContent
     >
       <img
-        (click)="openCardInfo(i)"
-        [src]="cards.path + item"
-        alt=""
-        class="flip-in-diag-2-tl cursor-pointer"
+        (click)="selectCard(i)"
+        [src]="getImageUrl(item.id)"
+        [alt]="item.name"
+        class="flip-in-diag-2-tl cursor-pointer hover:brightness-125 duration-200"
         [style.height.vh]="zoomLevel"
         [style.border-radius]="radius"
       />
@@ -25,7 +25,10 @@
   </div>
 </div>
 
-<app-card *ngIf="cards.showCardInfo" />
+<app-card
+  *ngIf="cards.showCardInfo"
+  [data]="cards.card_list[cards.current_index]"
+/>
 
 <button
   *ngIf="cards.showCardList.length < cards.cardList.length"

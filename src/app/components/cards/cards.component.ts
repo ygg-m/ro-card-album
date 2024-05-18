@@ -1,4 +1,5 @@
 import { CardsService } from '@/services/cards.service';
+import { CardDataItem } from '@/types/cardData';
 import { CommonModule } from '@angular/common';
 import {
   Component,
@@ -20,11 +21,11 @@ import { CardComponent } from '../card/card.component';
 export class CardsComponent implements OnInit, OnChanges {
   @Input() zoomLevel: number = 0;
   radius: string = '0 0 16px 16px';
+
   cards = inject(CardsService);
 
   ngOnInit(): void {
     this.calcRadius();
-    this.cards.loadCards();
   }
 
   ngOnChanges(changes: SimpleChanges): void {
@@ -37,8 +38,12 @@ export class CardsComponent implements OnInit, OnChanges {
     this.radius = `${topRadius}px ${topRadius}px ${bottomRadius}px ${bottomRadius}px`;
   }
 
-  openCardInfo(index: number) {
-    const cardId = this.cards.cardList[index].split('.')[0];
-    this.cards.openCardInfo(cardId);
+  getImageUrl(id: string) {
+    return `${this.cards.path}${id}.${this.cards.getImageExtension()}`;
+  }
+
+  selectCard(index: number) {
+    this.cards.current_index = index;
+    this.cards.openCardInfo();
   }
 }

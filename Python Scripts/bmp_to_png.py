@@ -19,8 +19,8 @@ def convert_bmp_to_png(input_folder, output_folder):
                 print(f"Converted {filename} to {png_path}")
 
 # Specify the input and output folders
-input_folder = "./cardbmp"
-output_folder = "./cardpng"
+input_folder = "../src/assets/cardSD"
+output_folder = "../src/assets/cardHD"
 
 # Convert BMP images to PNG
 convert_bmp_to_png(input_folder, output_folder)
