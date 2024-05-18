@@ -23,5 +23,6 @@ export class SearchComponent {
     const value = this.form.value.search;
     if (value)
       this.cards.card_list = this.search.search(value, this.includeDescription);
+    else this.cards.getRandomCards();
   }
 }

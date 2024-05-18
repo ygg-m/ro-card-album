@@ -1,13 +1,13 @@
 <app-btn-sqr
   [iconId]="'close'"
   (click)="closeCardInfo()"
-  class="absolute top-2 right-2 z-20"
+  class="fixed top-2 right-2 z-20"
 />
 
-<app-btn-hq-image class="absolute bottom-2 right-2 z-20" />
+<app-btn-hq-image class="fixed bottom-2 right-2 z-20" />
 
 <div
-  class="z-10 backdrop-blur-sm w-screen h-full absolute top-0 left-0 bg-slate-950 bg-opacity-80 p-4 text-slate-200"
+  class="z-10 backdrop-blur-sm w-screen h-screen fixed top-0 left-0 bg-slate-950 bg-opacity-80 p-4 text-slate-200"
 >
   <div class="flex items-center justify-center gap-8 h-full w-full">
     <app-btn-sqr
@@ -17,44 +17,23 @@
     />
 
     <!-- Image -->
-    <div
-      class="group h-full w-fit overflow-hidden relative"
-      [style.border-radius]="'8px 8px 16px 16px'"
-    >
+    <div class="group perspective w-fit h-full">
       <div
-        class="opacity-0 group-hover:opacity-100 duration-200 absolute bg-slate-950 w-full p-8 pt-4 rounded-lg bg-opacity-80 backdrop-blur-sm"
+        class="preserve-3d h-full w-fit relative group-hover:my-rotate-y-180 duration-1000"
       >
-        <div class="flex flex-col gap-2">
-          <h2 class="text-3xl font-bold">
-            {{ data.name }}
-          </h2>
-          <div class="flex gap-2 flex-wrap">
-            <h5
-              class="text-slate-400 px-4 border border-slate-400 rounded-full w-fit"
-            >
-              ID: {{ data.id }}
-            </h5>
-            <h5
-              class="text-slate-400 px-4 border border-slate-400 rounded-full w-fit"
-            >
-              {{ data.aegisName }}
-            </h5>
-            <h5
-              class="text-slate-400 px-4 border border-slate-400 rounded-full w-fit"
-            >
-              {{ data.resName }}
-            </h5>
-          </div>
-          <app-divine-pride [item]="data.id" />
+        <img
+          [src]="getImageUrl()"
+          alt=""
+          class="w-fit h-full object-contain rounded-3xl"
+          [style.border-radius]="'8px 8px 16px 16px'"
+        />
+
+        <div
+          class="absolute my-rotate-y-180 top-0 backface-hidden w-full rounded-lg h-full bg-slate-950 border-[12px] border-slate-950 bg-opacity-80 backdrop-blur-sm"
+        >
+          <app-card-info [data]="data" />
         </div>
       </div>
-
-      <img
-        [src]="getImageUrl()"
-        alt=""
-        class="w-fit h-full object-contain rounded-3xl"
-        [style.border-radius]="'8px 8px 16px 16px'"
-      />
     </div>
 
     <app-btn-sqr
@@ -64,19 +43,3 @@
     />
   </div>
 </div>
-
-@if(false) {
-<div class="flex flex-col gap-4">
-  <!-- Name / ID -->
-
-  <!-- Divine Pride Button -->
-  <app-divine-pride [item]="cards.card_selected.id" />
-
-  <!-- Monster List -->
-  <div class="flex gap-4">
-    <ng-template ngFor let-monster [ngForOf]="cards.card_selected_monsters">
-      <app-monster-info [data]="monster" />
-    </ng-template>
-  </div>
-</div>
-}

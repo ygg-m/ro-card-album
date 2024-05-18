@@ -1,0 +1,20 @@
+000000 ====ignore
+777777 = 94a3b8 --slate-400
+32CD32 = 65a30d --lime-600
+F4AD42 = ca8a04 --yellow-600
+808080 = 94a3b8 --slate-400
+800080 = 9333ea --purple-600
+008080 = 0d9488 --teal-600
+0000FF = 2563eb --blue-600
+800000 = b91c1c --red-700
+FF0000 = dc2626 --red-600
+ffffff ====ignore
+4D4DFF = 2563eb --blue-600
+ff0000 = dc2626 --red-600
+000088 = 2563eb --blue-600
+FFFFFF ====ignore
+6A5ACD = 7c3aed --biolet-600
+3CB371 = 059669 --emerald-600
+d3d3d3 = 94a3b8 --slate-400
+6996AD = 0891b2 --cyan-600
+00ff00 = 84cc16 --lime-500

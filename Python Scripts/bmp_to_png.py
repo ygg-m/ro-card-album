@@ -1,5 +1,5 @@
-from PIL import Image
 import os
+from PIL import Image
 
 def convert_bmp_to_png(input_folder, output_folder):
     # Create the output folder if it doesn't exist

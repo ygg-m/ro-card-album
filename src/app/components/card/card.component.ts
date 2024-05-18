@@ -2,11 +2,11 @@ import { CardsService } from '@/services/cards.service';
 import { CardDataItem } from '@/types/cardData';
 import { Monster } from '@/types/monsterData';
 import { CommonModule } from '@angular/common';
-import { Component, HostListener, inject, Input, OnInit } from '@angular/core';
+import { Component, HostListener, inject, Input } from '@angular/core';
 import { BtnHqImageComponent } from '../btn-hq-image/btn-hq-image.component';
 import { BtnSqrComponent } from '../btn-sqr/btn-sqr.component';
 import { DivinePrideComponent } from '../divine-pride/divine-pride.component';
-import { MonsterInfo } from './monster-info/monster-info.component';
+import { CardInfoComponent } from './card-info/card-info.component';
 
 @Component({
   selector: 'app-card',
@@ -15,8 +15,8 @@ import { MonsterInfo } from './monster-info/monster-info.component';
     BtnHqImageComponent,
     CommonModule,
     DivinePrideComponent,
-    MonsterInfo,
     BtnSqrComponent,
+    CardInfoComponent,
   ],
   templateUrl: './card.component.html',
   styleUrl: './card.component.css',
@@ -25,9 +25,11 @@ export class CardComponent {
   @Input() data: CardDataItem;
   cards = inject(CardsService);
   imageUrl = '';
-  cardInfo!: CardDataItem;
   monster_list: Monster[] = this.cards.getMonsterListInfo();
   main_monster: Monster = this.monster_list[0];
+  card_back: string = '../../assets/icons/card_back.png';
+
+  constructor() {}
 
   getImageUrl() {
     return `${this.cards.path}${
