@@ -19,6 +19,13 @@ export class CardsService {
   card_list_show: string[]; // control list of cards visible
   current_index: number = 0; // control card showcase
 
+  // ID Lists
+  all_cards: string[] = Object.values(card_data).map((e) => e.id);
+  random_cards: string[];
+  favorite_cards: string[];
+
+  getAllCards() {}
+
   cardIds: string[] = []; // Ids to Show
   cardList: string[] = []; // Full List of Cards to Show
   showCardList: string[] = []; // Cards being shown
@@ -192,8 +199,6 @@ export class CardsService {
     );
     return Object.entries(card_data)[randomIndex][0];
   }
-
-  getAllCards(): void {}
 
   getFavoriteCards() {
     return Object.entries(card_data)

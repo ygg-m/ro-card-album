@@ -1,21 +1,9 @@
-<div class="flex pb-2 justify-center">
-  <div
-    class="max-w-md w-full flex items-center justify-end bg-white rounded-xl p-1"
-  >
-    <button
-      class="px-4 w-16 h-14 bg-gradient rounded-lg flex items-center justify-center"
-      (click)="makeSearch()"
-    >
-      <span class="material-symbols-outlined text-3xl"> search </span>
-    </button>
-    <form [formGroup]="form" (ngSubmit)="makeSearch()" class="w-full">
-      <input
-        type="search"
-        formControlName="search"
-        placeholder="Search Card"
-        class="bg-transparent h-14 w-full text-2xl pl-2"
-        (keydown.enter)="makeSearch()"
-      />
-    </form>
-  </div>
-</div>
+<form [formGroup]="form" (ngSubmit)="makeSearch()" class="h-full w-full">
+  <input
+    type="search"
+    formControlName="search"
+    placeholder="Search Card..."
+    class="h-full rounded-btn bg-neutral p-2 px-4"
+    (keydown.enter)="makeSearch()"
+  />
+</form>

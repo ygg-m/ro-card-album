@@ -1,6 +1,7 @@
-import { CardsService } from '@/services/cards.service';
 import { LocalStorageService } from '@/services/local-storage.service';
+import { CardsService } from '@/services/new-cards.service';
 import { SettingsService } from '@/services/settings.service';
+import { ThemeService } from '@/services/theme.service';
 import { Component, inject, Input, signal } from '@angular/core';
 import { BtnComponent } from './btn/btn.component';
 import { ThemeSelectorComponent } from './theme-selector/theme-selector.component';
@@ -14,32 +15,9 @@ import { ThemeSelectorComponent } from './theme-selector/theme-selector.componen
 })
 export class MenuComponent {
   setting = inject(SettingsService);
-  cards = inject(CardsService);
-  storage = inject(LocalStorageService);
+  theme = inject(ThemeService);
 
   toggleMenu() {
     this.setting.toggleMenu();
-  }
-
-  completeAlbum() {
-    this.cards.getAllCards();
-  }
-
-  getFavoriteAlbum() {
-    this.cards.loadFavoriteCards();
-  }
-
-  shuffleCards() {}
-
-  getRandomCards() {
-    this.cards.loadRandomCards();
-  }
-
-  increaseNum() {
-    this.cards.increaseNumOfRandomCards();
-  }
-
-  decreaseNum() {
-    this.cards.decreaseNumOfRandomCards();
   }
 }

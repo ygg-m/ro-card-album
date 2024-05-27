@@ -3,7 +3,7 @@ import { imageFiles } from '@/data/image_files';
 import { monster_data } from '@/data/monster_data';
 import { CardDataItem } from '@/types/cardData';
 import { inject, Injectable } from '@angular/core';
-import { CardsService } from './cards.service';
+import { CardsService } from './new-cards.service';
 
 @Injectable({
   providedIn: 'root',
@@ -14,9 +14,9 @@ export class SearchService {
 
   constructor() {}
 
-  search(query: string, includeDescription: boolean): CardDataItem[] {
+  search(query: string, includeDescription: boolean): string[] {
     const lowerQuery = query.toLowerCase();
-    const result: CardDataItem[] = [];
+    const result: string[] = [];
 
     for (const cardId in card_data) {
       const card = card_data[cardId];
@@ -31,14 +31,14 @@ export class SearchService {
         card.compositionPos?.toLowerCase().includes(lowerQuery) ||
         card.dateAdded?.toLowerCase().includes(lowerQuery) ||
         card.dropFrom?.some((id) =>
-          monster_data[id]?.name?.toLowerCase().includes(lowerQuery)
+          monster_data[id]?.name?.toLowerCase().includes(lowerQuery),
         ) ||
         card.prefix?.toLowerCase().includes(lowerQuery) ||
         (includeDescription &&
           (card.description?.toLowerCase().includes(lowerQuery) ||
             card.unidDescription?.toLowerCase().includes(lowerQuery)))
       ) {
-        result.push(card);
+        result.push(card[1]?.id);
       }
     }
 

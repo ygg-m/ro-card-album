@@ -1,4 +1,4 @@
-import { CardsService } from '@/services/cards.service';
+import { CardsService } from '@/services/new-cards.service';
 import { SearchService } from '@/services/search.service';
 import { Component, inject } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
@@ -21,8 +21,8 @@ export class SearchComponent {
 
   makeSearch() {
     const value = this.form.value.search;
-    if (value)
-      this.cards.card_list = this.search.search(value, this.includeDescription);
-    else this.cards.getRandomCards();
+    this.cards.album_show$.next(
+      this.search.search(value, this.includeDescription),
+    );
   }
 }

@@ -1,21 +1,17 @@
 <nav
-  class="flex h-11 items-center justify-between gap-4 bg-neutral p-2 text-neutral-content"
+  class="h-13 flex items-center justify-between gap-4 bg-neutral p-2 px-4 text-neutral-content"
 >
   <app-logo />
 
-  <div class="flex h-full gap-2">
-    <app-search />
-
-    <!-- Menu Button -->
-    <button
-      class="flex h-7 w-7 items-center justify-center rounded-btn bg-primary text-primary-content duration-200 hover:bg-primary-light"
-      (click)="toggleMenu()"
-    >
-      <span class="material-symbols-outlined">
-        {{ setting.menu_open ? "close" : "menu" }}
-      </span>
-    </button>
-  </div>
+  <!-- Menu Button -->
+  <button
+    class="flex items-center justify-center rounded-btn bg-primary p-1 px-2 text-primary-content duration-200 hover:bg-primary-light"
+    (click)="toggleMenu()"
+  >
+    <span class="material-symbols-outlined text-lg">
+      {{ setting.menu_open ? "close" : "menu" }}
+    </span>
+  </button>
 </nav>
 
 <app-menu />

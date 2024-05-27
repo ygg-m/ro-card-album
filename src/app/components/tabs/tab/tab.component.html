@@ -1,0 +1,13 @@
+<button
+  class="flex items-center justify-center gap-2 rounded-btn p-2 px-4 duration-200 hover:text-neutral-content"
+  [class]="{
+    'bg-primary': active,
+    'text-primary-content': active,
+    'text-dim': !active
+  }"
+>
+  <span class="material-symbols-outlined text-lg">
+    {{ icon }}
+  </span>
+  {{ label }}
+</button>
