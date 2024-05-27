@@ -1,3 +1,4 @@
+import { SettingsService } from '@/services/settings.service';
 import { ThemeService } from '@/services/theme.service';
 import { CommonModule } from '@angular/common';
 import { Component, inject } from '@angular/core';
@@ -13,13 +14,13 @@ import { SearchComponent } from './search/search.component';
 })
 export class NavibarComponent {
   theme = inject(ThemeService);
-  menuOpen: boolean = true;
+  setting = inject(SettingsService);
 
   changeTheme(str: string) {
     this.theme.changeTheme(str);
   }
 
   toggleMenu() {
-    this.menuOpen = !this.menuOpen;
+    this.setting.toggleMenu();
   }
 }

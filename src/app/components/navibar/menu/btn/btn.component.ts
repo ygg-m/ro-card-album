@@ -10,5 +10,4 @@ import { Component, Input } from '@angular/core';
 export class BtnComponent {
   @Input() icon: string;
   @Input() label: string;
-  @Input() clickFunction: Function;
 }

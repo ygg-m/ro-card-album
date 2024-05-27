@@ -1,32 +1,53 @@
 <div
   [class]="{
-            'scale-up-ver-top': menuOpen,
-            'scale-down-ver-top': !menuOpen,
-
-        }"
-  class="flex flex-col gap-1 bg-neutral p-2 fixed w-full text-base-content"
+    'slide-in-right': setting.menu_open,
+    'slide-out-right': !setting.menu_open
+  }"
+  class="bg-neutral/90 absolute right-0 top-0 flex h-screen w-full max-w-sm flex-col items-end gap-4 p-2 pr-4 text-base-content backdrop-blur-md duration-200"
 >
-  <app-btn [icon]="'grid_view'" [label]="'Complete Album'" class="w-full" />
+  <!-- Menu Button -->
+  <button
+    class="flex h-7 w-7 items-center justify-center rounded-btn bg-primary text-primary-content duration-200 hover:bg-primary-light"
+    (click)="toggleMenu()"
+  >
+    <span class="material-symbols-outlined">
+      {{ setting.menu_open ? "close" : "menu" }}
+    </span>
+  </button>
 
-  <app-btn [icon]="'star'" [label]="'Favorite Cards'" class="w-full" />
+  <div class="flex w-full flex-col gap-1 p-2">
+    <app-btn [icon]="'grid_view'" [label]="'Complete Album'" class="w-full" />
 
-  <app-btn [icon]="'shuffle'" [label]="'Shuffle Cards'" class="w-full" />
+    <app-btn
+      [icon]="'star'"
+      [label]="'Favorite Album'"
+      class="w-full"
+      (click)="getFavoriteAlbum()"
+    />
 
-  <div class="flex gap-1 w-full">
-    <app-btn [icon]="'playing_cards'" [label]="'Get X Cards'" class="w-full" />
+    <div class="flex w-full gap-1">
+      <app-btn
+        [icon]="'playing_cards'"
+        [label]="'Get ' + cards.num_of_random_cards + ' Cards'"
+        class="w-full"
+        (click)="getRandomCards()"
+      />
 
-    <button
-      class="flex items-center justify-center gap-2 p-1 bg-base-300 hover:text-primary-content hover:bg-primary duration-200 rounded-btn"
-    >
-      <span class="material-symbols-outlined"> add </span>
-    </button>
+      <button
+        class="flex items-center justify-center gap-2 rounded-btn bg-base-300 p-1 duration-200 hover:bg-primary hover:text-primary-content"
+        (click)="increaseNum()"
+      >
+        <span class="material-symbols-outlined"> add </span>
+      </button>
 
-    <button
-      class="flex items-center justify-center gap-2 p-1 bg-base-300 hover:text-primary-content hover:bg-primary duration-200 rounded-btn"
-    >
-      <span class="material-symbols-outlined"> remove </span>
-    </button>
+      <button
+        class="flex items-center justify-center gap-2 rounded-btn bg-base-300 p-1 duration-200 hover:bg-primary hover:text-primary-content"
+        (click)="decreaseNum()"
+      >
+        <span class="material-symbols-outlined"> remove </span>
+      </button>
+    </div>
+
+    <app-theme-selector />
   </div>
-
-  <app-theme-selector />
 </div>

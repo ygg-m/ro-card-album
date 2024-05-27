@@ -27,35 +27,47 @@ module.exports = {
     extend: {
       colors: {
         // Primary
-        primary: "var(--color-primary)",
-        "primary-light": "var(--color-primary-light)",
-        "primary-content": "var(--color-primary-content)",
+        primary: {
+          DEFAULT: "rgb(var(--color-primary) / <alpha-value>)",
+          light: "rgb(var(--color-primary-light) / <alpha-value>)",
+          content: "rgb(var(--color-primary-content) / <alpha-value>)",
+        },
         // Secondary
-        secondary: "var(--color-secondary)",
-        "secondary-light": "var(--color-secondary-light)",
-        "secondary-content": "var(--color-secondary-content)",
+        secondary: {
+          DEFAULT: "rgb(var(--color-secondary) / <alpha-value>)",
+          light: "rgb(var(--color-secondary-light) / <alpha-value>)",
+          content: "rgb(var(--color-secondary-content) / <alpha-value>)",
+        },
         // Neutral
-        neutral: "var(--color-neutral)",
-        "neutral-content": "var(--color-neutral-content)",
+        neutral: {
+          DEFAULT: "rgb(var(--color-neutral) / <alpha-value>)",
+          content: "rgb(var(--color-neutral-content) / <alpha-value>)",
+        },
         // Dim
-        dim: "var(--color-dim)",
-        "dim-light": "var(--color-dim-light)",
-        "dim-content": "var(--color-dim-content)",
+        dim: {
+          DEFAULT: "rgb(var(--color-dim) / <alpha-value>)",
+          light: "rgb(var(--color-dim-light) / <alpha-value>)",
+          content: "rgb(var(--color-dim-content) / <alpha-value>)",
+        },
         // Accent
-        accent: "var(--color-accent)",
-        "accent-light": "var(--color-accent-light)",
-        "accent-content": "var(--color-accent-content)",
+        acc: {
+          DEFAULT: "rgb(244, 206, 20, 1)",
+          light: "rgb(var(--color-accent-light) / <alpha-value>)",
+          content: "rgb(var(--color-accent-content) / <alpha-value>)",
+        },
         // Base
-        "base-100": "var(--color-base-100)",
-        "base-200": "var(--color-base-200)",
-        "base-300": "var(--color-base-300)",
-        "base-content": "var(--color-base-content)",
+        base: {
+          100: "rgb(var(--color-base-100) / <alpha-value>)",
+          200: "rgb(var(--color-base-200) / <alpha-value>)",
+          300: "rgb(var(--color-base-300) / <alpha-value>)",
+          content: "rgb(var(--color-base-content) / <alpha-value>)",
+        },
       },
-    },
-    colors: {},
-    borderRadius: {
-      none: "0",
-      btn: "var(--rounded-btn)",
+      borderRadius: {
+        none: "0",
+        btn: "var(--rounded-btn)",
+        "card-sm": "4px 4px 8px 8px",
+      },
     },
   },
   plugins: [Myclass],

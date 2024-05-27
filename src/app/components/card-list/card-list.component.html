@@ -1,1 +1,7 @@
-<p>card-list works!</p>
+<section
+  class="flex min-h-full flex-wrap items-center justify-center gap-2 bg-base-300 p-4 text-base-content"
+>
+  <ng-template ngFor let-id let-i="index" [ngForOf]="cards.card_list_show">
+    <app-card [index]="i" />
+  </ng-template>
+</section>

@@ -1,0 +1,26 @@
+<div class="group relative">
+  <img [src]="url" [alt]="data.name" class="rounded-card-sm" />
+
+  <div class="absolute bottom-1 right-1 hidden gap-2 group-hover:flex">
+    <button
+      class="flex h-10 w-10 items-center justify-center rounded-btn bg-neutral duration-200 hover:bg-primary hover:text-primary-content"
+    >
+      <span class="material-symbols-outlined"> expand_content </span>
+    </button>
+
+    <button
+      class="flex h-10 w-10 items-center justify-center rounded-btn bg-neutral duration-200"
+      [class]="{
+        'text-acc-content': favorited,
+        'bg-acc': favorited,
+        'hover:bg-acc-light': favorited,
+        'text-acc': favorited,
+        'hover:bg-primary': !favorited,
+        'hover:text-primary-content': !favorited
+      }"
+      (click)="toggleFavorite()"
+    >
+      <span class="material-symbols-outlined"> star </span>
+    </button>
+  </div>
+</div>

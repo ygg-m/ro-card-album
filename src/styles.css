@@ -3,85 +3,85 @@
 @tailwind utilities;
 
 .theme-light {
-  --color-primary: #08d9d6;
-  --color-primary-light: #3cfffc;
-  --color-primary-content: #043837;
+  --color-primary: 8 217 214;
+  --color-primary-light: 60 255 252;
+  --color-primary-content: 4 56 55;
 
-  --color-secondary: #ff2e63;
-  --color-secondary-light: #ff7094;
-  --color-secondary-content: #460616;
+  --color-secondary: 255 46 99;
+  --color-secondary-light: 255 112 148;
+  --color-secondary-content: 70 6 22;
 
-  --color-accent: #f4ce14;
-  --color-accent-light: #ffe355;
-  --color-accent-content: #362f0b;
+  --color-accent: 244 206 20;
+  --color-accent-light: 255 227 85;
+  --color-accent-content: 54 47 11;
 
-  --color-dim: #666;
-  --color-dim-light: #999;
-  --color-dim-content: #333;
+  --color-dim: 102 102 102;
+  --color-dim-light: 153 153 153;
+  --color-dim-content: 51 51 51;
 
-  --color-neutral: #111;
-  --color-neutral-content: #eaeaea;
+  --color-neutral: 17 17 17;
+  --color-neutral-content: 234 234 234;
 
-  --color-base-100: #ccc;
-  --color-base-200: #666;
-  --color-base-300: #252a34;
-  --color-base-content: #ddd;
+  --color-base-100: 204 204 204;
+  --color-base-200: 102 102 102;
+  --color-base-300: 37 42 52;
+  --color-base-content: 221 221 221;
 
   --rounded-btn: 0.25rem;
 }
 
 .theme-dark {
-  --color-primary: #08d9d6;
-  --color-primary-light: #3cfffc;
-  --color-primary-content: #043837;
+  --color-primary: 8 217 214;
+  --color-primary-light: 60 255 252;
+  --color-primary-content: 4 56 55;
 
-  --color-secondary: #ff2e63;
-  --color-secondary-light: #ff7094;
-  --color-secondary-content: #460616;
+  --color-secondary: 255 46 99;
+  --color-secondary-light: 255 112 148;
+  --color-secondary-content: 70 6 22;
 
-  --color-accent: #f4ce14;
-  --color-accent-light: #ffe355;
-  --color-accent-content: #362f0b;
+  --color-accent: 244 206 20;
+  --color-accent-light: 255 227 85;
+  --color-accent-content: 54 47 11;
 
-  --color-dim: #666;
-  --color-dim-light: #999;
-  --color-dim-content: #333;
+  --color-dim: 102 102 102;
+  --color-dim-light: 153 153 153;
+  --color-dim-content: 51 51 51;
 
-  --color-neutral: #252a34;
-  --color-neutral-content: #eaeaea;
+  --color-neutral: 17 17 17;
+  --color-neutral-content: 234 234 234;
 
-  --color-base-100: #ccc;
-  --color-base-200: #666;
-  --color-base-300: #111;
-  --color-base-content: #ddd;
+  --color-base-100: 204 204 204;
+  --color-base-200: 102 102 102;
+  --color-base-300: 37 42 52;
+  --color-base-content: 221 221 221;
 
   --rounded-btn: 0.25rem;
 }
 
 .theme-ro {
-  --color-primary: #08d9d6;
-  --color-primary-light: #3cfffc;
-  --color-primary-content: #043837;
+  --color-primary: 8 217 214;
+  --color-primary-light: 60 255 252;
+  --color-primary-content: 4 56 55;
 
-  --color-secondary: #ff2e63;
-  --color-secondary-light: #ff7094;
-  --color-secondary-content: #460616;
+  --color-secondary: 255 46 99;
+  --color-secondary-light: 255 112 148;
+  --color-secondary-content: 70 6 22;
 
-  --color-accent: #f4ce14;
-  --color-accent-light: #ffe355;
-  --color-accent-content: #362f0b;
+  --color-accent: 244 206 20;
+  --color-accent-light: 255 227 85;
+  --color-accent-content: 54 47 11;
 
-  --color-dim: #666;
-  --color-dim-light: #999;
-  --color-dim-content: #333;
+  --color-dim: 102 102 102;
+  --color-dim-light: 153 153 153;
+  --color-dim-content: 51 51 51;
 
-  --color-neutral: #252a34;
-  --color-neutral-content: #eaeaea;
+  --color-neutral: 17 17 17;
+  --color-neutral-content: 234 234 234;
 
-  --color-base-100: #ccc;
-  --color-base-200: #666;
-  --color-base-300: #111;
-  --color-base-content: #ddd;
+  --color-base-100: 204 204 204;
+  --color-base-200: 102 102 102;
+  --color-base-300: 37 42 52;
+  --color-base-content: 221 221 221;
 
   --rounded-btn: 0;
 }
@@ -90,15 +90,10 @@ html {
   overflow-x: hidden;
 }
 
-@media (min-width: 1024px) {
-  html {
-    overflow-y: hidden;
-  }
-}
-
 body {
-  /* margin: 0; */
-  /* width: 100vw; */
+  @apply bg-neutral;
+  margin: 0;
+  width: 100vw;
 }
 
 body > * {
@@ -109,6 +104,27 @@ body > * {
 textarea:focus,
 input:focus {
   outline: none;
+}
+
+/* Scrollbar */
+/* width */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  @apply bg-neutral;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  @apply bg-base-200;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-primary;
 }
 
 .gradient {

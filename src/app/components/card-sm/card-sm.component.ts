@@ -2,17 +2,14 @@ import { CardsService } from '@/services/cards.service';
 import { CardDataItem } from '@/types/cardData';
 import { CommonModule, NgOptimizedImage } from '@angular/common';
 import {
-  AfterViewInit,
   Component,
   ElementRef,
-  HostListener,
   inject,
   Input,
   NgZone,
   OnDestroy,
   OnInit,
   SimpleChanges,
-  ViewChild,
 } from '@angular/core';
 import { BehaviorSubject } from 'rxjs';
 

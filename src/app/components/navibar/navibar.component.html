@@ -1,41 +1,21 @@
-<!-- <div class="flex gap-4">
-  <button
-    class="rounded-btn bg-primary hover:bg-primary-light duration-200 text-primary-content p-1 px-2"
-    (click)="changeTheme('light')"
-  >
-    Theme Light
-  </button>
-  <button
-    class="rounded-btn bg-primary hover:bg-primary-light duration-200 text-primary-content p-1 px-2"
-    (click)="changeTheme('dark')"
-  >
-    Theme Dark
-  </button>
-  <button
-    class="rounded-btn bg-primary hover:bg-primary-light duration-200 text-primary-content p-1 px-2"
-    (click)="changeTheme('ro')"
-  >
-    Theme RO
-  </button>
-</div> -->
 <nav
-  class="bg-neutral text-neutral-content p-2 flex gap-4 h-11 items-center justify-between sticky border-b border-base-300"
+  class="flex h-11 items-center justify-between gap-4 bg-neutral p-2 text-neutral-content"
 >
   <app-logo />
 
-  <div class="h-full flex gap-2">
+  <div class="flex h-full gap-2">
     <app-search />
 
     <!-- Menu Button -->
     <button
-      class="flex items-center justify-center h-7 w-7 bg-primary text-primary-content rounded-btn hover:bg-primary-light duration-200"
+      class="flex h-7 w-7 items-center justify-center rounded-btn bg-primary text-primary-content duration-200 hover:bg-primary-light"
       (click)="toggleMenu()"
     >
       <span class="material-symbols-outlined">
-        {{ menuOpen ? "close" : "menu" }}
+        {{ setting.menu_open ? "close" : "menu" }}
       </span>
     </button>
   </div>
 </nav>
 
-<app-menu [menuOpen]="menuOpen" />
+<app-menu />

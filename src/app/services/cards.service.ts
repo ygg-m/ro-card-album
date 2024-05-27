@@ -24,6 +24,8 @@ export class CardsService {
   showCardList: string[] = []; // Cards being shown
 
   // Config
+  favorites: string[] = [];
+  menu_open: boolean = false;
   loading = false; // loading images flag
   path = this.getImagePath(); // decides path to HD or SD images
   original_scale = true; // original card scale flag
@@ -53,8 +55,11 @@ export class CardsService {
     const hqImagesSetting = this.storage.getItem('hq-images');
     if (hqImagesSetting !== null) this.hqImages = hqImagesSetting === 'true';
 
+    const favoriteSetting = this.storage.getItem('favorites');
+    if (favoriteSetting !== null) this.favorites = JSON.parse(favoriteSetting);
+
     const num_of_random_cardsSetting = this.storage.getItem(
-      'num_of_random_cards'
+      'num_of_random_cards',
     );
     if (num_of_random_cardsSetting !== null) {
       this.num_of_random_cards = Number(num_of_random_cardsSetting);
@@ -68,7 +73,7 @@ export class CardsService {
     const startIndex = this.card_list_show.length;
     const endIndex = Math.min(
       startIndex + this.MAX_INITIAL_IMAGES,
-      this.card_list.length
+      this.card_list.length,
     );
 
     const imageUrls = this.card_list.slice(startIndex, endIndex).map((card) => {
@@ -91,6 +96,16 @@ export class CardsService {
 
   loadRandomCards() {
     this.card_list = this.getRandomCards();
+    this.card_list_show = this.card_list
+      .slice(0, Math.min(this.MAX_INITIAL_IMAGES, this.card_list.length))
+      .map((card) => {
+        const imageUrl = this.getImageUrl(card.id);
+        return imageUrl;
+      });
+  }
+
+  loadFavoriteCards() {
+    this.card_list = this.getFavoriteCards();
     this.card_list_show = this.card_list
       .slice(0, Math.min(this.MAX_INITIAL_IMAGES, this.card_list.length))
       .map((card) => {
@@ -147,6 +162,15 @@ export class CardsService {
     return `../../assets/card_upscale_${num}/${id}.png`;
   }
 
+  shuffleCardList() {
+    const length = this.card_list.length;
+    const shuffledList = [];
+
+    for (let i = 0; i < length; i++) {
+      shuffledList.push();
+    }
+  }
+
   getRandomCards(): CardDataItem[] {
     const random_cards = [];
 
@@ -164,12 +188,18 @@ export class CardsService {
 
   getRandomId(): string {
     const randomIndex = Math.floor(
-      Math.random() * Object.entries(card_data).length
+      Math.random() * Object.entries(card_data).length,
     );
     return Object.entries(card_data)[randomIndex][0];
   }
 
   getAllCards(): void {}
+
+  getFavoriteCards() {
+    return Object.entries(card_data)
+      .map((e) => e[1])
+      .filter((e) => this.favorites.includes(e.id));
+  }
 
   getImageExtension(): string {
     return this.hqImages ? 'png' : 'bmp';
@@ -204,19 +234,37 @@ export class CardsService {
   // Config
   increaseNumOfRandomCards(): void {
     this.num_of_random_cards++;
+
     this.storage.setItem(
       'num_of_random_cards',
-      this.num_of_random_cards.toString()
+      this.num_of_random_cards.toString(),
     );
   }
 
   decreaseNumOfRandomCards(): void {
     if (this.num_of_random_cards > 1) {
       this.num_of_random_cards--;
+
       this.storage.setItem(
         'num_of_random_cards',
-        this.num_of_random_cards.toString()
+        this.num_of_random_cards.toString(),
       );
     }
+  }
+
+  toggleFavorite(id: string) {
+    const index = this.favorites.indexOf(id);
+
+    if (index === -1) {
+      this.favorites.push(id);
+    } else {
+      this.favorites.splice(index, 1);
+    }
+
+    this.storage.setItem('favorites', JSON.stringify(this.favorites));
+  }
+
+  isfavorite(id: string) {
+    return this.favorites.includes(id);
   }
 }
