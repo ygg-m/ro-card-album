@@ -1,0 +1,32 @@
+<div
+  [class]="{
+            'scale-up-ver-top': menuOpen,
+            'scale-down-ver-top': !menuOpen,
+
+        }"
+  class="flex flex-col gap-1 bg-neutral p-2 fixed w-full text-base-content"
+>
+  <app-btn [icon]="'grid_view'" [label]="'Complete Album'" class="w-full" />
+
+  <app-btn [icon]="'star'" [label]="'Favorite Cards'" class="w-full" />
+
+  <app-btn [icon]="'shuffle'" [label]="'Shuffle Cards'" class="w-full" />
+
+  <div class="flex gap-1 w-full">
+    <app-btn [icon]="'playing_cards'" [label]="'Get X Cards'" class="w-full" />
+
+    <button
+      class="flex items-center justify-center gap-2 p-1 bg-base-300 hover:text-primary-content hover:bg-primary duration-200 rounded-btn"
+    >
+      <span class="material-symbols-outlined"> add </span>
+    </button>
+
+    <button
+      class="flex items-center justify-center gap-2 p-1 bg-base-300 hover:text-primary-content hover:bg-primary duration-200 rounded-btn"
+    >
+      <span class="material-symbols-outlined"> remove </span>
+    </button>
+  </div>
+
+  <app-theme-selector />
+</div>

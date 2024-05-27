@@ -1,4 +1,8 @@
 import { Routes } from '@angular/router';
-import { HomeComponent } from './home/home.component';
+import { MainComponent } from './main/main.component';
+import { OldComponent } from './main/old/old.component';
 
-export const routes: Routes = [{ path: '', component: HomeComponent }];
+export const routes: Routes = [
+  { path: '', component: MainComponent },
+  { path: 'old', component: OldComponent },
+];

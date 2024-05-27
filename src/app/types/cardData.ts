@@ -11,8 +11,6 @@ export interface CardDataItem {
   dateAdded?: string | null;
   dropFrom?: string[];
   prefix?: string;
-  card_image_HD: string;
-  card_image_SD: string;
 }
 
 export type CardData = {

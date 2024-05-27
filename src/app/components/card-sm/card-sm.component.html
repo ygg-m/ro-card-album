@@ -1,0 +1,33 @@
+<div
+  #CardElement
+  class="cursor-pointer aspect-[300/400] group perspective w-fit h-full"
+  [style.height.px]="zoomLevel"
+  [style.border-radius]="radius"
+>
+  <div
+    class="preserve-3d h-full w-fit relative group-hover:my-rotate-y-180 duration-500"
+    [style.transition-delay.ms]="100 * index"
+    [class.my-rotate-y-180]="!loading"
+    [class.my-rotate-y-0]="loading"
+  >
+    <img
+      class="w-fit h-full object-contain rounded-3xl my-rotate-y-0 backface-hidden"
+      [ngSrc]="'../../../assets/icons/card_back.png'"
+      width="300"
+      height="400"
+      priority
+      alt=""
+      [style.border-radius]="radius"
+    />
+
+    <img
+      *ngIf="!cards.hqImages"
+      [ngSrc]="url"
+      width="300"
+      height="400"
+      [alt]="name"
+      class="absolute h-full w-full top-0 backface-hidden my-rotate-y-180"
+      [style.border-radius]="radius"
+    />
+  </div>
+</div>

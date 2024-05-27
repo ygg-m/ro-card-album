@@ -1,39 +1,37 @@
 <div
-  class="lg:h-screen lg:overflow-y-auto overflow-x-hidden p-4 pb-20 flex-wrap gap-4 min-h-[60vh] flex justify-center items-start"
+  class="lg:h-screen lg:overflow-y-auto overflow-x-hidden p-4 pb-20 gap-4 min-h-[60vh] flex items-center flex-col justify-between h-full"
 >
   <div class="flex justify-center items-center flex-wrap gap-4">
     <!-- Show loading indicator -->
-    <span *ngIf="cards.loading" class="loader mt-8"></span>
+    <!-- <span *ngIf="cards.loading" class="loader mt-8"></span> -->
 
     <ng-template
-      *ngIf="!cards.loading"
       ngFor
       let-item
-      [ngForOf]="cards.card_list"
+      [ngForOf]="cards.card_list_show"
       let-i="index"
       #loadedContent
     >
-      <img
+      <app-card-sm
+        [data]="cards.card_list[i]"
+        [zoomLevel]="zoomLevel"
+        [index]="loadIndex"
         (click)="selectCard(i)"
-        [src]="getImageUrl(item.id)"
-        [alt]="item.name"
-        class="flip-in-diag-2-tl cursor-pointer hover:brightness-125 duration-200"
-        [style.height.vh]="zoomLevel"
-        [style.border-radius]="radius"
       />
     </ng-template>
   </div>
+
+  <button
+    (click)="loadMoreImages()"
+    *ngIf="cards.card_list_show.length < cards.card_list.length"
+    class="bg-gradient rounded-lg px-4 p-1 flex items-center justify-center gap-2 mt-8"
+  >
+    <span class="material-symbols-outlined text-2xl"> sync </span>
+    Load More
+  </button>
 </div>
 
 <app-card
-  *ngIf="cards.showCardInfo"
+  *ngIf="cards.card_showcase"
   [data]="cards.card_list[cards.current_index]"
 />
-
-<button
-  *ngIf="cards.showCardList.length < cards.cardList.length"
-  class="bg-gradient rounded-lg px-4 p-1 absolute right-6 bottom-1"
-  (click)="cards.loadMoreImages()"
->
-  Load More
-</button>

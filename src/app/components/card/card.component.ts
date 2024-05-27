@@ -28,6 +28,7 @@ export class CardComponent {
   monster_list: Monster[] = this.cards.getMonsterListInfo();
   main_monster: Monster = this.monster_list[0];
   card_back: string = '../../assets/icons/card_back.png';
+  cardIsFlipped: boolean = false;
 
   constructor() {}
 
@@ -42,22 +43,28 @@ export class CardComponent {
   }
 
   closeCardInfo() {
-    this.cards.closeCardInfo();
+    this.cards.card_showcase = false;
   }
 
   increaseIndex() {
     this.cards.increaseIndex();
     this.updateMonster();
+    if (this.cardIsFlipped) this.flipCard();
   }
 
   decreaseIndex() {
     this.cards.decreaseIndex();
     this.updateMonster();
+    if (this.cardIsFlipped) this.flipCard();
   }
 
   updateMonster() {
     this.monster_list = this.cards.getMonsterListInfo();
     this.main_monster = this.monster_list[0];
+  }
+
+  flipCard() {
+    this.cardIsFlipped = !this.cardIsFlipped;
   }
 
   @HostListener('document:keydown', ['$event'])

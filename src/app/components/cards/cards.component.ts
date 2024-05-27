@@ -1,5 +1,4 @@
 import { CardsService } from '@/services/cards.service';
-import { CardDataItem } from '@/types/cardData';
 import { CommonModule } from '@angular/common';
 import {
   Component,
@@ -9,18 +8,20 @@ import {
   OnInit,
   SimpleChanges,
 } from '@angular/core';
+import { CardSmComponent } from '../card-sm/card-sm.component';
 import { CardComponent } from '../card/card.component';
 
 @Component({
   selector: 'app-cards',
   standalone: true,
-  imports: [CommonModule, CardComponent],
+  imports: [CommonModule, CardComponent, CardSmComponent],
   templateUrl: './cards.component.html',
   styleUrl: './cards.component.css',
 })
 export class CardsComponent implements OnInit, OnChanges {
   @Input() zoomLevel: number = 0;
   radius: string = '0 0 16px 16px';
+  loadIndex = 0;
 
   cards = inject(CardsService);
 
@@ -33,17 +34,18 @@ export class CardsComponent implements OnInit, OnChanges {
   }
 
   calcRadius() {
-    const bottomRadius = ((this.zoomLevel / 0.98) * (16 / 50)).toString();
-    const topRadius = (((this.zoomLevel / 0.98) * (16 / 50)) / 2).toString();
+    const bottomRadius = ((this.zoomLevel / 0.85) * (16 / 50)).toString();
+    const topRadius = (((this.zoomLevel / 0.85) * (16 / 50)) / 2).toString();
     this.radius = `${topRadius}px ${topRadius}px ${bottomRadius}px ${bottomRadius}px`;
   }
 
-  getImageUrl(id: string) {
-    return `${this.cards.path}${id}.${this.cards.getImageExtension()}`;
+  loadMoreImages() {
+    this.cards.loadMoreImages();
+    this.loadIndex = 0;
   }
 
   selectCard(index: number) {
     this.cards.current_index = index;
-    this.cards.openCardInfo();
+    this.cards.card_showcase = true;
   }
 }

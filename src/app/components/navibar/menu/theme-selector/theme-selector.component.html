@@ -1,0 +1,47 @@
+<div class="flex flex-col gap-1 pt-2 w-full">
+  <p class="text-dim">Select Theme</p>
+  <div class="flex gap-1 w-full">
+    <button
+      [class]="{
+        'bg-primary': theme.theme() == 'dark',
+        'text-primary-content': theme.theme() == 'dark',
+        'hover:bg-primary-light': theme.theme() == 'dark'
+      }"
+      (click)="theme.changeTheme('dark')"
+      class="flex items-center gap-2 p-1 px-2 hover:text-primary-content hover:bg-primary duration-200 rounded-btn bg-base-300"
+    >
+      <span class="material-symbols-outlined text-lg"> dark_mode </span>
+      Dark
+    </button>
+
+    <button
+      [class]="{
+        'bg-primary': theme.theme() == 'light',
+        'text-primary-content': theme.theme() == 'light',
+        'hover:bg-primary-light': theme.theme() == 'light'
+      }"
+      (click)="theme.changeTheme('light')"
+      class="flex items-center gap-2 p-1 px-2 hover:text-primary-content hover:bg-primary duration-200 rounded-btn bg-base-300"
+    >
+      <span class="material-symbols-outlined text-lg"> light_mode </span>
+      Light
+    </button>
+
+    <button
+      [class]="{
+        'bg-primary': theme.theme() == 'ro',
+        'text-primary-content': theme.theme() == 'ro',
+        'hover:bg-primary-light': theme.theme() == 'ro'
+      }"
+      (click)="theme.changeTheme('ro')"
+      class="flex items-center gap-2 p-1 px-2 hover:text-primary-content hover:bg-primary duration-200 rounded-btn bg-base-300"
+    >
+      <img
+        src="../../../../../assets/icons/ro-icon.jpg"
+        class="w-[18px]"
+        alt="Ragnarök Online Icon"
+      />
+      Ragnarök
+    </button>
+  </div>
+</div>

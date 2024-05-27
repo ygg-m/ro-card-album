@@ -1,32 +1,23 @@
 import json
 
-def transform_data(input_data):
-    transformed_data = {}
-    for key, value in input_data.items():
-        transformed_item = {
-            "id": value["id"],
-            "dbname": value["dbname"],
-            "name": value["name"],
-            "sprite": value["sprite"],
-            "mvp": value["stats"]["mvp"]
-        }
-        transformed_data[key] = transformed_item
-    return transformed_data
+# Function to remove specific keys from the dictionary
+def remove_image_keys(card_data):
+    for card_id, card_info in card_data.items():
+        if 'card_image_HD' in card_info:
+            del card_info['card_image_HD']
+        if 'card_image_SD' in card_info:
+            del card_info['card_image_SD']
+    return card_data
 
-def main():
-    input_file_path = "../src/app/data/monster_data.json"
-    output_file_path = "../src/app/data/monster_data_transformed.json"
+# Load JSON data from file
+with open('./card_data.json', 'r', encoding='utf-8') as json_file:
+    card_data = json.load(json_file)
 
-    # Read the input JSON file
-    with open(input_file_path, "r") as input_file:
-        data = json.load(input_file)
+# Remove the 'card_image_HD' and 'card_image_SD' keys
+modified_card_data = remove_image_keys(card_data)
 
-    # Transform the data
-    transformed_data = transform_data(data)
+# Save the modified JSON data back to the same file
+with open('cards.json', 'w', encoding='utf-8') as json_file:
+    json.dump(modified_card_data, json_file, indent=2)
 
-    # Write the transformed data to a new JSON file
-    with open(output_file_path, "w") as output_file:
-        json.dump(transformed_data, output_file, indent=4)
-
-if __name__ == "__main__":
-    main()
+print("Successfully removed 'card_image_HD' and 'card_image_SD' keys and updated the JSON file.")

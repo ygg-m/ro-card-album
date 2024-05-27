@@ -17,9 +17,10 @@
     />
 
     <!-- Image -->
-    <div class="group perspective w-fit h-full">
+    <div class="group perspective w-fit h-full" (click)="flipCard()">
       <div
-        class="preserve-3d h-full w-fit relative group-hover:my-rotate-y-180 duration-1000"
+        class="preserve-3d h-full w-fit relative duration-1000"
+        [class.my-rotate-y-180]="cardIsFlipped"
       >
         <img
           [src]="getImageUrl()"
@@ -29,7 +30,7 @@
         />
 
         <div
-          class="absolute my-rotate-y-180 top-0 backface-hidden w-full rounded-lg h-full bg-slate-950 border-[12px] border-slate-950 bg-opacity-80 backdrop-blur-sm"
+          class="absolute my-rotate-y-180 top-0 backface-hidden w-full rounded-lg h-full bg-slate-950 border-[12px] border-slate-950 bg-opacity-90 backdrop-blur-sm"
         >
           <app-card-info [data]="data" />
         </div>
