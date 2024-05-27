@@ -1,7 +1,8 @@
-<div class="group relative">
-  <img [src]="url" [alt]="data.name" class="rounded-card-sm" />
-
-  <div class="absolute bottom-1 right-1 hidden gap-2 group-hover:flex">
+<div class="group z-0 h-[400px] w-[300px] select-none perspective">
+  <div
+    class="absolute bottom-1 right-1 z-20 hidden gap-2 my-rotate-y-180 group-hover:flex"
+    *ngIf="flip"
+  >
     <button
       class="flex h-10 w-10 items-center justify-center rounded-btn bg-neutral duration-200 hover:bg-primary hover:text-primary-content"
     >
@@ -9,18 +10,82 @@
     </button>
 
     <button
-      class="flex h-10 w-10 items-center justify-center rounded-btn bg-neutral duration-200"
+      class="flex h-10 w-10 items-center justify-center rounded-btn duration-200"
       [class]="{
-        'text-acc-content': cards.isfavorite(data.id),
-        'bg-acc': cards.isfavorite(data.id),
-        'hover:bg-acc-light': cards.isfavorite(data.id),
-        'text-acc': cards.isfavorite(data.id),
-        'hover:bg-primary': !favorited,
-        'hover:text-primary-content': !favorited
+        'text-hover-content': cards.isfavorite(data.id),
+        'bg-hover': cards.isfavorite(data.id),
+        'hover:bg-hover-light': cards.isfavorite(data.id),
+        'text-hover': cards.isfavorite(data.id),
+        'hover:bg-primary': !cards.isfavorite(data.id),
+        'hover:text-primary-content': !cards.isfavorite(data.id),
+        'bg-base-300': !cards.isfavorite(data.id)
       }"
       (click)="toggleFavorite()"
     >
       <span class="material-symbols-outlined"> star </span>
     </button>
+  </div>
+
+  <div
+    class="relative h-full w-full cursor-pointer duration-200 preserve-3d"
+    [class.my-rotate-y-180]="flip"
+  >
+    <!-- Back Card -->
+    <div
+      class="absolute h-full w-full text-neutral-content backface-hidden"
+      (click)="toggleFlip()"
+    >
+      <!-- Card Info -->
+      <div
+        *ngIf="cardInfo"
+        class="absolute z-10 h-[400px] w-[300px] rounded-card-sm border-8 border-neutral bg-neutral/75 backdrop-blur-md"
+      >
+        <!-- Header -->
+        <div class="bg-neutral px-1 pb-2">
+          <h4 class="text-xl font-bold">
+            {{ data.name }}
+          </h4>
+        </div>
+
+        <!-- Description -->
+        <div
+          class="text-shadow h-[347px] overflow-y-auto p-2"
+          [innerHTML]="data.description | cardDescriptionParser"
+        ></div>
+      </div>
+
+      <!-- Card Back Image -->
+      <img
+        *ngIf="!setting.no_back_card && cardInfo"
+        ngSrc="../../../../assets/icons/card_back.png"
+        alt="Card Back"
+        class="rounded-card-sm"
+        priority
+        width="300"
+        height="400"
+      />
+    </div>
+
+    <!-- Front Card -->
+
+    <div
+      class="absolute -z-10 h-full w-full duration-200 my-rotate-y-180"
+      [class.backface-hidden]="!setting.no_back_card"
+    >
+      <div
+        *ngIf="setting.no_back_card && cardInfo && !flip"
+        class="absolute h-full w-full rounded-card-sm backdrop-blur-md"
+      ></div>
+      <img
+        ngSrc="{{ url }}"
+        width="300"
+        height="400"
+        priority
+        [alt]="data.name"
+        class="rounded-card-sm"
+        (load)="imgLoad()"
+        (click)="toggleFlip()"
+      />
+    </div>
   </div>
 </div>

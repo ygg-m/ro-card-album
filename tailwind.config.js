@@ -50,10 +50,10 @@ module.exports = {
           content: "rgb(var(--color-dim-content) / <alpha-value>)",
         },
         // Accent
-        acc: {
-          DEFAULT: "rgb(244, 206, 20, 1)",
-          light: "rgb(var(--color-accent-light) / <alpha-value>)",
-          content: "rgb(var(--color-accent-content) / <alpha-value>)",
+        hover: {
+          DEFAULT: "rgb(var(--color-hover) / <alpha-value>)",
+          light: "rgb(var(--color-hover-light) / <alpha-value>)",
+          content: "rgb(var(--color-hover-content) / <alpha-value>)",
         },
         // Base
         base: {

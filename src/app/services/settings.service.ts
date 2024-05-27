@@ -14,6 +14,8 @@ export class SettingsService {
   items_per_page: number = 50;
   items_per_page_variance: number = 5;
 
+  no_back_card: boolean = false;
+
   image_scale: string = 'original';
   upscale_model: string = 'nomos';
 
@@ -54,11 +56,17 @@ export class SettingsService {
         if (numOfRandomCardsSetting !== null)
           this.num_of_random_cards = Number(numOfRandomCardsSetting);
         break;
+      case 'no_back_card':
+        const noBackCardSett = this.storage.getItem('no_back_card');
+        if (noBackCardSett !== null)
+          this.no_back_card = noBackCardSett === 'true';
+        break;
       default:
         this.init('menu');
         this.init('items_per_page');
         this.init('items_per_page_variance');
         this.init('num_of_random_cards');
+        this.init('no_back_card');
     }
   }
 
