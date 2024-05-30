@@ -1,4 +1,4 @@
-import { CardsService } from '@/services/new-cards.service';
+import { CardsService } from '@/services/cards.service';
 import { SearchService } from '@/services/search.service';
 import { Component, inject } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';

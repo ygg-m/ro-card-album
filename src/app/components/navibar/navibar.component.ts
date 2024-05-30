@@ -1,4 +1,4 @@
-import { CardsService } from '@/services/new-cards.service';
+import { CardsService } from '@/services/cards.service';
 import { SettingsService } from '@/services/settings.service';
 import { CommonModule } from '@angular/common';
 import { Component, inject } from '@angular/core';

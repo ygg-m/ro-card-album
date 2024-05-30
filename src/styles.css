@@ -125,7 +125,7 @@ input:focus {
   @apply bg-base-200;
 }
 ::-webkit-scrollbar-thumb:hover {
-  @apply bg-primary;
+  @apply bg-secondary;
 }
 
 .gradient {

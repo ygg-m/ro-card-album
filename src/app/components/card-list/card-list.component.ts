@@ -1,5 +1,5 @@
+import { CardsService } from '@/services/cards.service';
 import { LocalStorageService } from '@/services/local-storage.service';
-import { CardsService } from '@/services/new-cards.service';
 import { SettingsService } from '@/services/settings.service';
 import { CommonModule } from '@angular/common';
 import { Component, inject, OnDestroy, OnInit } from '@angular/core';

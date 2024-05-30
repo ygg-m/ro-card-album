@@ -3,7 +3,7 @@ import { imageFiles } from '@/data/image_files';
 import { monster_data } from '@/data/monster_data';
 import { CardDataItem } from '@/types/cardData';
 import { inject, Injectable } from '@angular/core';
-import { CardsService } from './new-cards.service';
+import { CardsService } from './cards.service';
 
 @Injectable({
   providedIn: 'root',

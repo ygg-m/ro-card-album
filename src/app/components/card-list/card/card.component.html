@@ -27,12 +27,12 @@
   </div>
 
   <div
-    class="relative h-full w-full cursor-pointer duration-200 preserve-3d"
+    class="relative h-[400ox] w-[300px] cursor-pointer duration-200 preserve-3d"
     [class.my-rotate-y-180]="flip"
   >
     <!-- Back Card -->
     <div
-      class="absolute h-full w-full text-neutral-content backface-hidden"
+      class="absolute h-[400px] w-[300px] text-neutral-content backface-hidden"
       (click)="toggleFlip()"
     >
       <!-- Card Info -->
@@ -42,21 +42,21 @@
       >
         <!-- Header -->
         <div class="bg-neutral px-1 pb-2">
-          <h4 class="text-xl font-bold">
+          <h4 class="font-medium">
             {{ data.name }}
           </h4>
         </div>
 
         <!-- Description -->
         <div
-          class="text-shadow h-[347px] overflow-y-auto p-2"
+          class="text-shadow h-[352px] overflow-y-auto p-2"
           [innerHTML]="data.description | cardDescriptionParser"
         ></div>
       </div>
 
       <!-- Card Back Image -->
       <img
-        *ngIf="!setting.no_back_card && cardInfo"
+        *ngIf="!setting.no_back_card || (!setting.no_back_card && cardInfo)"
         ngSrc="../../../../assets/icons/card_back.png"
         alt="Card Back"
         class="rounded-card-sm"
