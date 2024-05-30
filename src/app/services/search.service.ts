@@ -16,15 +16,16 @@ export class SearchService {
 
   constructor() {}
 
-  search(query: string): string[] {
+  search(query: string, album: string[]): string[] {
     const lowerQuery = query.toLowerCase();
     const result: string[] = [];
 
-    for (const cardId in card_data) {
-      const card = card_data[cardId];
+    for (let i = 0; i < album.length; i++) {
+      const card_id = album[i];
+      const card = card_data[card_id];
 
       if (
-        cardId.includes(lowerQuery) ||
+        card_id.includes(lowerQuery) ||
         card.aegisName?.toLowerCase().includes(lowerQuery) ||
         card.name?.toLowerCase().includes(lowerQuery) ||
         card.unidName?.toLowerCase().includes(lowerQuery) ||
@@ -42,8 +43,9 @@ export class SearchService {
     }
 
     if (lowerQuery === 'mvp') {
-      for (const cardId in card_data) {
-        const card = card_data[cardId];
+      for (let i = 0; i < album.length; i++) {
+        const card_id = album[i];
+        const card = card_data[card_id];
 
         if (card.dropFrom?.some((id) => monster_data[id]?.mvp === 1)) {
           result.push(card.id);

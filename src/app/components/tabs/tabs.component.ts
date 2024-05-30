@@ -41,5 +41,6 @@ export class TabsComponent {
 
   setTab(index: number) {
     this.activeTabIndex = index;
+    console.log(this.activeTabIndex);
   }
 }
