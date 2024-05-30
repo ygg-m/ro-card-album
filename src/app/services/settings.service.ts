@@ -7,14 +7,14 @@ import { LocalStorageService } from './local-storage.service';
 export class SettingsService {
   storage = inject(LocalStorageService);
 
-  num_of_random_cards = 6;
-
   menu_open: boolean;
-
+  num_of_random_cards = 6;
   items_per_page: number = 50;
   items_per_page_variance: number = 5;
 
   no_back_card: boolean = false;
+
+  search_include_description: boolean = false;
 
   image_scale: string = 'original';
   upscale_model: string = 'nomos';

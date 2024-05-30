@@ -4,17 +4,19 @@ import { monster_data } from '@/data/monster_data';
 import { CardDataItem } from '@/types/cardData';
 import { inject, Injectable } from '@angular/core';
 import { CardsService } from './cards.service';
+import { SettingsService } from './settings.service';
 
 @Injectable({
   providedIn: 'root',
 })
 export class SearchService {
   cards = inject(CardsService);
+  setting = inject(SettingsService);
   imageFiles = imageFiles;
 
   constructor() {}
 
-  search(query: string, includeDescription: boolean): string[] {
+  search(query: string): string[] {
     const lowerQuery = query.toLowerCase();
     const result: string[] = [];
 
@@ -30,23 +32,21 @@ export class SearchService {
         card.unidResName?.toLowerCase().includes(lowerQuery) ||
         card.compositionPos?.toLowerCase().includes(lowerQuery) ||
         card.dateAdded?.toLowerCase().includes(lowerQuery) ||
-        card.dropFrom?.some((id) =>
-          monster_data[id]?.name?.toLowerCase().includes(lowerQuery),
-        ) ||
         card.prefix?.toLowerCase().includes(lowerQuery) ||
-        (includeDescription &&
+        (this.setting.search_include_description &&
           (card.description?.toLowerCase().includes(lowerQuery) ||
             card.unidDescription?.toLowerCase().includes(lowerQuery)))
       ) {
-        result.push(card[1]?.id);
+        result.push(card.id);
       }
     }
 
     if (lowerQuery === 'mvp') {
-      for (const cardId in this.cards) {
-        const card = this.cards[cardId];
-        if (card.dropFrom.some((id) => monster_data[id]?.mvp === 1)) {
-          result.push(card);
+      for (const cardId in card_data) {
+        const card = card_data[cardId];
+
+        if (card.dropFrom?.some((id) => monster_data[id]?.mvp === 1)) {
+          result.push(card.id);
         }
       }
     }

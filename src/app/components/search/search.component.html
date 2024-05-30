@@ -1,4 +1,8 @@
-<form [formGroup]="form" (ngSubmit)="makeSearch()" class="h-full w-full">
+<form
+  [formGroup]="form"
+  (ngSubmit)="makeSearch()"
+  class="h-full w-full text-lg text-neutral-content"
+>
   <input
     type="search"
     formControlName="search"

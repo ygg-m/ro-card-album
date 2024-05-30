@@ -21,8 +21,7 @@ export class SearchComponent {
 
   makeSearch() {
     const value = this.form.value.search;
-    this.cards.album_show$.next(
-      this.search.search(value, this.includeDescription),
-    );
+
+    this.cards.album_show$.next(this.search.search(value));
   }
 }

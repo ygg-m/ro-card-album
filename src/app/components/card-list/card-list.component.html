@@ -96,6 +96,7 @@
   </section>
 } @else {
   <section
+    *ngIf="pages_array.length < 1"
     class="flex w-full items-center justify-start gap-4 bg-base-300 p-14 text-base-content"
   >
     <img src="../../../assets/icons/whisp.gif" alt="Whisp Emote" />

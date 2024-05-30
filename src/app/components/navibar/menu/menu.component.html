@@ -3,61 +3,7 @@
     'slide-in-right': setting.menu_open,
     'slide-out-right': !setting.menu_open
   }"
-  class="bg-neutral/90 absolute right-0 top-0 flex h-screen w-full max-w-xs flex-col items-end gap-4 p-2 pr-4 text-base-content backdrop-blur-md duration-200"
+  class="absolute right-0 top-[52px] flex h-screen w-full max-w-xs flex-col items-end gap-4 bg-neutral/90 p-2 pr-4 text-base-content backdrop-blur-md duration-200"
 >
-  <!-- Menu Button -->
-  <button
-    class="flex items-center justify-center rounded-btn bg-primary p-1 px-2 text-primary-content duration-200 hover:bg-primary-light"
-    (click)="toggleMenu()"
-  >
-    <span class="material-symbols-outlined text-lg">
-      {{ setting.menu_open ? "close" : "menu" }}
-    </span>
-  </button>
-
-  <div class="flex w-full flex-col gap-1 p-2">
-    <p class="text-center text-dim">Select Theme</p>
-    <button
-      [class]="{
-        'bg-primary': theme.theme() == 'dark',
-        'text-primary-content': theme.theme() == 'dark',
-        'hover:bg-primary-light': theme.theme() == 'dark'
-      }"
-      (click)="theme.changeTheme('dark')"
-      class="flex w-full items-center gap-2 rounded-btn bg-base-300 p-1 px-2 duration-200 hover:bg-primary hover:text-primary-content"
-    >
-      <span class="material-symbols-outlined text-lg"> dark_mode </span>
-      Dark
-    </button>
-
-    <button
-      [class]="{
-        'bg-primary': theme.theme() == 'light',
-        'text-primary-content': theme.theme() == 'light',
-        'hover:bg-primary-light': theme.theme() == 'light'
-      }"
-      (click)="theme.changeTheme('light')"
-      class="flex w-full items-center gap-2 rounded-btn bg-base-300 p-1 px-2 duration-200 hover:bg-primary hover:text-primary-content"
-    >
-      <span class="material-symbols-outlined text-lg"> light_mode </span>
-      Light
-    </button>
-
-    <button
-      [class]="{
-        'bg-primary': theme.theme() == 'ro',
-        'text-primary-content': theme.theme() == 'ro',
-        'hover:bg-primary-light': theme.theme() == 'ro'
-      }"
-      (click)="theme.changeTheme('ro')"
-      class="flex w-full items-center gap-2 rounded-btn bg-base-300 p-1 px-2 duration-200 hover:bg-primary hover:text-primary-content"
-    >
-      <img
-        src="../../../../../assets/icons/ro-icon.jpg"
-        class="w-[18px]"
-        alt="Ragnarök Online Icon"
-      />
-      Ragnarök
-    </button>
-  </div>
+  <app-theme-selector class="w-full" />
 </div>

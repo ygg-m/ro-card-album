@@ -50,8 +50,8 @@
   --color-neutral: 17 17 17;
   --color-neutral-content: 234 234 234;
 
-  --color-base-100: 204 204 204;
-  --color-base-200: 102 102 102;
+  --color-base-100: 130 140 150;
+  --color-base-200: 68 78 88;
   --color-base-300: 37 42 52;
   --color-base-content: 221 221 221;
 
@@ -89,7 +89,6 @@
 html {
   overflow-x: hidden;
   overflow-y: scroll;
-  padding-left: 1rem;
   width: 100vw;
 }
 
