@@ -1,0 +1,91 @@
+@use "@angular/material" as mat;
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@include mat.core();
+
+.theme-light {
+  --color-primary: 8 217 214;
+  --color-primary-light: 60 255 252;
+  --color-primary-content: 4 56 55;
+
+  --color-secondary: 255 46 99;
+  --color-secondary-light: 255 112 148;
+  --color-secondary-content: 70 6 22;
+
+  --color-hover: 244 206 20;
+  --color-hover-light: 255 227 85;
+  --color-hover-content: 54 47 11;
+
+  --color-dim: 102 102 102;
+  --color-dim-light: 153 153 153;
+  --color-dim-content: 51 51 51;
+
+  --color-neutral: 17 17 17;
+  --color-neutral-content: 234 234 234;
+
+  --color-base-100: 204 204 204;
+  --color-base-200: 102 102 102;
+  --color-base-300: 37 42 52;
+  --color-base-content: 221 221 221;
+
+  --rounded-btn: 0.25rem;
+}
+
+.theme-dark {
+  --color-primary: 8 217 214;
+  --color-primary-light: 60 255 252;
+  --color-primary-content: 4 56 55;
+
+  --color-secondary: 255 46 99;
+  --color-secondary-light: 255 112 148;
+  --color-secondary-content: 70 6 22;
+
+  --color-hover: 244 206 20;
+  --color-hover-light: 255 227 85;
+  --color-hover-content: 54 47 11;
+
+  --color-dim: 102 102 102;
+  --color-dim-light: 153 153 153;
+  --color-dim-content: 51 51 51;
+
+  --color-neutral: 17 17 17;
+  --color-neutral-content: 234 234 234;
+
+  --color-base-100: 68 78 88;
+  --color-base-200: 38 48 58;
+  --color-base-300: 17 22 32;
+  --color-base-content: 221 221 221;
+
+  --rounded-btn: 0.25rem;
+}
+
+.theme-ro {
+  --color-primary: 8 217 214;
+  --color-primary-light: 60 255 252;
+  --color-primary-content: 4 56 55;
+
+  --color-secondary: 255 46 99;
+  --color-secondary-light: 255 112 148;
+  --color-secondary-content: 70 6 22;
+
+  --color-hover: 244 206 20;
+  --color-hover-light: 255 227 85;
+  --color-hover-content: 54 47 11;
+
+  --color-dim: 102 102 102;
+  --color-dim-light: 153 153 153;
+  --color-dim-content: 51 51 51;
+
+  --color-neutral: 17 17 17;
+  --color-neutral-content: 234 234 234;
+
+  --color-base-100: 204 204 204;
+  --color-base-200: 102 102 102;
+  --color-base-300: 37 42 52;
+  --color-base-content: 221 221 221;
+
+  --rounded-btn: 0;
+}
