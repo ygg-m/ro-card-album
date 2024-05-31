@@ -1124,7 +1124,7 @@ html {
   --mdc-switch-disabled-label-text-color: rgba(255, 255, 255, 0.5);
 }
 html .mat-mdc-slide-toggle {
-  --mdc-form-field-label-text-color: white;
+  --mat-checkbox-label-text-color: white;
 }
 html .mat-mdc-slide-toggle.mat-accent {
   --mdc-switch-selected-focus-state-layer-color: #90a4ae;
@@ -1156,11 +1156,11 @@ html {
   --mdc-switch-state-layer-size: 40px;
 }
 html .mat-mdc-slide-toggle {
-  --mdc-form-field-label-text-font: Roboto, sans-serif;
-  --mdc-form-field-label-text-line-height: 20px;
-  --mdc-form-field-label-text-size: 14px;
-  --mdc-form-field-label-text-tracking: 0.0178571429em;
-  --mdc-form-field-label-text-weight: 400;
+  --mat-checkbox-label-text-font: Roboto, sans-serif;
+  --mat-checkbox-label-text-line-height: 20px;
+  --mat-checkbox-label-text-size: 14px;
+  --mat-checkbox-label-text-tracking: 0.0178571429em;
+  --mat-checkbox-label-text-weight: 400;
 }
 html {
   --mdc-radio-disabled-selected-icon-opacity: 0.38;
@@ -1168,7 +1168,7 @@ html {
   --mdc-radio-state-layer-size: 40px;
 }
 .mat-mdc-radio-button {
-  --mdc-form-field-label-text-color: white;
+  --mat-checkbox-label-text-color: white;
 }
 .mat-mdc-radio-button.mat-primary {
   --mdc-radio-disabled-selected-icon-color: white;
@@ -1217,11 +1217,11 @@ html {
   --mat-radio-touch-target-display: block;
 }
 .mat-mdc-radio-button {
-  --mdc-form-field-label-text-font: Roboto, sans-serif;
-  --mdc-form-field-label-text-line-height: 20px;
-  --mdc-form-field-label-text-size: 14px;
-  --mdc-form-field-label-text-tracking: 0.0178571429em;
-  --mdc-form-field-label-text-weight: 400;
+  --mat-checkbox-label-text-font: Roboto, sans-serif;
+  --mat-checkbox-label-text-line-height: 20px;
+  --mat-checkbox-label-text-size: 14px;
+  --mat-checkbox-label-text-tracking: 0.0178571429em;
+  --mat-checkbox-label-text-weight: 400;
 }
 html {
   --mat-slider-value-indicator-width: auto;
@@ -1646,7 +1646,7 @@ html {
   --mat-checkbox-disabled-label-color: rgba(255, 255, 255, 0.5);
 }
 .mat-mdc-checkbox {
-  --mdc-form-field-label-text-color: white;
+  --mat-checkbox-label-text-color: white;
 }
 .mat-mdc-checkbox.mat-primary {
   --mdc-checkbox-disabled-selected-icon-color: rgba(255, 255, 255, 0.38);
@@ -1691,11 +1691,11 @@ html {
   --mat-checkbox-touch-target-display: block;
 }
 .mat-mdc-checkbox {
-  --mdc-form-field-label-text-font: Roboto, sans-serif;
-  --mdc-form-field-label-text-line-height: 20px;
-  --mdc-form-field-label-text-size: 14px;
-  --mdc-form-field-label-text-tracking: 0.0178571429em;
-  --mdc-form-field-label-text-weight: 400;
+  --mat-checkbox-label-text-font: Roboto, sans-serif;
+  --mat-checkbox-label-text-line-height: 20px;
+  --mat-checkbox-label-text-size: 14px;
+  --mat-checkbox-label-text-tracking: 0.0178571429em;
+  --mat-checkbox-label-text-weight: 400;
 }
 html {
   --mdc-text-button-container-shape: 4px;
