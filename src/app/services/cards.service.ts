@@ -127,6 +127,8 @@ export class CardsService {
       this.album_favorite.splice(index, 1);
     }
 
+    this.showAlbum('favorite');
+
     this.storage.setItem('favorites', JSON.stringify(this.album_favorite));
   }
 

@@ -28,21 +28,17 @@ export class SearchService {
         card_id.includes(lowerQuery) ||
         card.aegisName?.toLowerCase().includes(lowerQuery) ||
         card.name?.toLowerCase().includes(lowerQuery) ||
-        card.unidName?.toLowerCase().includes(lowerQuery) ||
         card.resName?.toLowerCase().includes(lowerQuery) ||
-        card.unidResName?.toLowerCase().includes(lowerQuery) ||
         card.compositionPos?.toLowerCase().includes(lowerQuery) ||
         card.dateAdded?.toLowerCase().includes(lowerQuery) ||
-        card.prefix?.toLowerCase().includes(lowerQuery) ||
         (this.setting.search_include_description &&
-          (card.description?.toLowerCase().includes(lowerQuery) ||
-            card.unidDescription?.toLowerCase().includes(lowerQuery)))
+          card.description?.toLowerCase().includes(lowerQuery))
       ) {
         result.push(card.id);
       }
     }
 
-    if (lowerQuery === 'mvp') {
+    if (lowerQuery === 'mvp' || lowerQuery === 'boss') {
       for (let i = 0; i < album.length; i++) {
         const card_id = album[i];
         const card = card_data[card_id];

@@ -1,0 +1,22 @@
+<section
+  class="flex w-full items-center justify-center text-base-content"
+  *ngIf="pages_array.length > 1 || album_show.length > 500"
+>
+  <div class="flex gap-2 rounded-btn bg-base-300 p-2">
+    <button
+      class="flex h-6 w-6 items-center justify-center rounded-btn bg-base-200 text-base-content duration-200 hover:bg-primary hover:text-primary-content"
+      (click)="changeNumPerPage('down')"
+    >
+      <span class="material-symbols-outlined text-base"> remove </span>
+    </button>
+    <p>
+      Showing up to <b>{{ setting.items_per_page }}</b> cards per page.
+    </p>
+    <button
+      class="flex h-6 w-6 items-center justify-center rounded-btn bg-base-200 text-base-content duration-200 hover:bg-primary hover:text-primary-content"
+      (click)="changeNumPerPage('up')"
+    >
+      <span class="material-symbols-outlined text-base"> add </span>
+    </button>
+  </div>
+</section>

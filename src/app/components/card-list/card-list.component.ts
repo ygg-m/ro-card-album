@@ -5,11 +5,20 @@ import { CommonModule } from '@angular/common';
 import { Component, inject, OnDestroy, OnInit } from '@angular/core';
 import { Subscription } from 'rxjs';
 import { CardComponent } from './card/card.component';
+import { CardsFoundComponent } from './cards-found/cards-found.component';
+import { CardsPerPageComponent } from './cards-per-page/cards-per-page.component';
+import { PaginationComponent } from './pagination/pagination.component';
 
 @Component({
   selector: 'app-card-list',
   standalone: true,
-  imports: [CommonModule, CardComponent],
+  imports: [
+    CommonModule,
+    CardComponent,
+    CardsFoundComponent,
+    CardsPerPageComponent,
+    PaginationComponent,
+  ],
   templateUrl: './card-list.component.html',
 })
 export class CardListComponent implements OnInit, OnDestroy {

@@ -7,23 +7,10 @@ import { CommonModule, NgOptimizedImage } from '@angular/common';
 import { Component, inject, Input, OnInit } from '@angular/core';
 
 @Component({
-  selector: 'card-front',
-  standalone: true,
-  template: ``,
-})
-export class CardFront {}
-
-@Component({
   selector: 'app-card',
   standalone: true,
-  imports: [
-    NgOptimizedImage,
-    CommonModule,
-    CardFront,
-    CardDescriptionParserPipe,
-  ],
+  imports: [NgOptimizedImage, CommonModule, CardDescriptionParserPipe],
   templateUrl: './card.component.html',
-  styleUrl: './card.component.css',
 })
 export class CardComponent implements OnInit {
   @Input() id: string;
@@ -34,6 +21,7 @@ export class CardComponent implements OnInit {
   favorited: boolean;
   flip: boolean = false;
   cardInfo: boolean = false;
+  divine_pride_url: string = 'https://www.divine-pride.net/database/item/';
 
   async ngOnInit(): Promise<void> {
     this.data = card_data[this.id];

@@ -24,8 +24,6 @@ export class SearchComponent {
     const value = this.form.value.search;
     const album = this.getCurrentAlbum();
 
-    console.log(album);
-
     this.cards.album_show$.next(this.search.search(value, album));
   }
 

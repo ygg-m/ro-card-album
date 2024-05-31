@@ -2,16 +2,20 @@ export interface CardDataItem {
   id: string;
   aegisName: string;
   name: string;
-  unidName: string;
   resName: string;
-  unidResName: string;
   description: string;
-  unidDescription: string;
   compositionPos?: string | null;
   dateAdded?: string | null;
   dropFrom?: string[];
-  prefix?: string;
+  cardPrefix?: string;
+  dropsFromItem: dropFrom[];
 }
+
+type dropFrom = {
+  sourceId: number;
+  sourceName: string;
+  chance: number;
+};
 
 export type CardData = {
   [id: string]: CardDataItem;

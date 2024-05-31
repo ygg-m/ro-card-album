@@ -1,6 +1,6 @@
 <div class="group z-0 h-[400px] w-[300px] select-none perspective">
   <div
-    class="absolute bottom-1 right-1 z-20 hidden gap-2 my-rotate-y-180 group-hover:flex"
+    class="absolute bottom-2 right-2 z-20 hidden gap-1 my-rotate-y-180 group-hover:flex"
     *ngIf="flip"
   >
     <button
@@ -18,7 +18,7 @@
         'text-hover': cards.isfavorite(data.id),
         'hover:bg-primary': !cards.isfavorite(data.id),
         'hover:text-primary-content': !cards.isfavorite(data.id),
-        'bg-base-300': !cards.isfavorite(data.id)
+        'bg-neutral': !cards.isfavorite(data.id)
       }"
       (click)="toggleFavorite()"
     >
@@ -38,19 +38,52 @@
       <!-- Card Info -->
       <div
         *ngIf="cardInfo"
-        class="absolute z-10 h-[400px] w-[300px] rounded-card-sm border-8 border-neutral bg-neutral/75 backdrop-blur-md"
+        class="absolute z-10 h-[400px] w-[300px] rounded-card-sm border-x-[6px] border-b-[6px] border-neutral bg-neutral/75 backdrop-blur-md"
       >
         <!-- Header -->
-        <div class="bg-neutral px-1 pb-2">
-          <h4 class="font-medium">
-            {{ data.name }}
-          </h4>
-        </div>
-
         <!-- Description -->
-        <div class="text-shadow h-[352px] overflow-y-auto p-2">
+        <div class="h-full">
+          <!-- Bottom Borders -->
           <div
-            class="h-full w-full"
+            class="absolute bottom-0 right-0 border-b-[10px] border-l-[10px] border-r-0 border-neutral border-l-transparent border-r-transparent"
+          ></div>
+
+          <div
+            class="absolute bottom-0 left-0 border-b-[10px] border-l-0 border-r-[10px] border-neutral border-l-transparent border-r-transparent"
+          ></div>
+
+          <div
+            class="absolute left-0 top-[36px] border-l-0 border-r-[10px] border-t-[10px] border-neutral border-l-transparent border-r-transparent"
+          ></div>
+
+          <div
+            class="absolute right-0 top-[36px] border-l-[10px] border-r-0 border-t-[10px] border-neutral border-l-transparent border-r-transparent"
+          ></div>
+
+          <div
+            class="flex justify-between bg-neutral p-2 text-sm text-neutral-content"
+          >
+            <div class="flex gap-1">
+              <div class="rounded bg-neutral px-1 text-dim">
+                {{ data.resName }}
+              </div>
+              <div class="rounded bg-neutral px-1 text-dim">
+                {{ data.cardPrefix }}
+              </div>
+            </div>
+            <a
+              class="flex items-center gap-1 rounded bg-neutral px-1 text-neutral-content duration-200 hover:bg-primary hover:text-base-content"
+              [href]="divine_pride_url + data.id"
+            >
+              <img
+                src="https://www.google.com/s2/favicons?sz=64&domain_url=https://www.divine-pride.net/"
+                alt="Divine Pride Icon"
+                class="h-4 w-4"
+              />
+            </a>
+          </div>
+          <div
+            class="text-shadow h-[360px] w-full overflow-y-auto overflow-x-hidden p-2"
             [innerHTML]="data.description | cardDescriptionParser"
           ></div>
         </div>
@@ -74,10 +107,47 @@
       class="absolute -z-10 h-full w-full rounded-card-sm duration-200 my-rotate-y-180"
       [class.backface-hidden]="!setting.no_back_card"
     >
+      <!-- Custom Card Design -->
+      <div
+        *ngIf="setting.custom_card_design"
+        id="Custom Card"
+        class="absolute z-50 h-[400px] w-[300px] rounded-card-sm border-x-[6px] border-b-[6px] border-neutral"
+      >
+        <!-- Borders Triangle -->
+        <div
+          class="absolute bottom-0 right-0 border-b-[10px] border-l-[10px] border-r-0 border-neutral border-l-transparent border-r-transparent"
+        ></div>
+
+        <div
+          class="absolute bottom-0 left-0 border-b-[10px] border-l-0 border-r-[10px] border-neutral border-l-transparent border-r-transparent"
+        ></div>
+
+        <div
+          class="absolute left-0 top-[36px] border-l-0 border-r-[10px] border-t-[10px] border-neutral border-l-transparent border-r-transparent"
+        ></div>
+
+        <div
+          class="absolute right-0 top-[36px] border-l-[10px] border-r-0 border-t-[10px] border-neutral border-l-transparent border-r-transparent"
+        ></div>
+
+        <!-- Card Name -->
+        <div
+          class="flex justify-between bg-neutral p-2 text-sm text-neutral-content"
+        >
+          <span class="font-bold tracking-wide">{{
+            data.name.replace("Card", "")
+          }}</span>
+          <span class="text-dim">#{{ data.id }}</span>
+        </div>
+      </div>
+
+      <!-- Blur effect -->
       <div
         *ngIf="setting.no_back_card && cardInfo && !flip"
-        class="absolute h-full w-full rounded-card-sm backdrop-blur-md"
+        class="absolute h-[400px] w-[300px] rounded-card-sm backdrop-blur-md"
       ></div>
+
+      <!-- Card Image -->
       <img
         ngSrc="{{ url }}"
         width="300"
@@ -86,7 +156,6 @@
         [alt]="data.name"
         class="rounded-card-sm"
         (load)="imgLoad()"
-        (click)="toggleFlip()"
       />
     </div>
   </div>

@@ -11,6 +11,7 @@ export class SettingsService {
   num_of_random_cards = 6;
   items_per_page: number = 50;
   items_per_page_variance: number = 5;
+  custom_card_design: boolean = true;
 
   no_back_card: boolean = false;
 
@@ -34,32 +35,30 @@ export class SettingsService {
   init(option?: string) {
     switch (option) {
       case 'menu':
-        const menuSetting = this.storage.getItem('menu_open');
-        if (menuSetting !== null) this.menu_open = menuSetting === 'true';
+        const sMenu = this.storage.getItem('menu_open');
+        if (sMenu !== null) this.menu_open = sMenu === 'true';
         break;
       case 'items_per_page':
-        const itemsPerPageSetting = this.storage.getItem('items_per_page');
-        if (itemsPerPageSetting !== null)
-          this.items_per_page = Number(itemsPerPageSetting);
+        const sItemPerPage = this.storage.getItem('items_per_page');
+        if (sItemPerPage !== null) this.items_per_page = Number(sItemPerPage);
         break;
       case 'items_per_page_variance':
-        const itemsPerPageVarianceSetting = this.storage.getItem(
-          'items_per_page_variance',
-        );
-        if (itemsPerPageVarianceSetting !== null)
-          this.items_per_page_variance = Number(itemsPerPageVarianceSetting);
+        const sItemPerPageVar = this.storage.getItem('items_per_page_variance');
+        if (sItemPerPageVar !== null)
+          this.items_per_page_variance = Number(sItemPerPageVar);
         break;
       case 'num_of_random_cards':
-        const numOfRandomCardsSetting = this.storage.getItem(
-          'num_of_random_cards',
-        );
-        if (numOfRandomCardsSetting !== null)
-          this.num_of_random_cards = Number(numOfRandomCardsSetting);
+        const sNumRandomCard = this.storage.getItem('num_of_random_cards');
+        if (sNumRandomCard !== null)
+          this.num_of_random_cards = Number(sNumRandomCard);
         break;
       case 'no_back_card':
-        const noBackCardSett = this.storage.getItem('no_back_card');
-        if (noBackCardSett !== null)
-          this.no_back_card = noBackCardSett === 'true';
+        const sBackCard = this.storage.getItem('no_back_card');
+        if (sBackCard !== null) this.no_back_card = sBackCard === 'true';
+        break;
+      case 'custom_card_design':
+        const sCustomCard = this.storage.getItem('custom_card_design');
+        if (sCustomCard !== null) this.no_back_card = sCustomCard === 'true';
         break;
       default:
         this.init('menu');
@@ -67,6 +66,23 @@ export class SettingsService {
         this.init('items_per_page_variance');
         this.init('num_of_random_cards');
         this.init('no_back_card');
+        this.init('custom_card_design');
+    }
+  }
+
+  toggle(opt: string) {
+    switch (opt) {
+      case 'menu':
+        this.menu_open = !this.menu_open;
+        this.save('menu_open');
+        break;
+      case 'custom_card_design':
+        this.custom_card_design = !this.custom_card_design;
+        this.save('custom_card_design');
+        break;
+      case 'no_back_card':
+        this.no_back_card = !this.no_back_card;
+        this.save('no_back_card');
     }
   }
 
@@ -153,12 +169,21 @@ export class SettingsService {
           this.num_of_random_cards.toString(),
         );
         break;
+      case 'custom_card_design':
+        this.storage.setItem(
+          'custom_card_design',
+          this.custom_card_design.toString(),
+        );
+        break;
+      case 'no_back_card':
+        this.storage.setItem('no_back_card', this.no_back_card.toString());
+        break;
       default:
         this.save('menu');
         this.save('items_per_page');
         this.save('items_per_page_variance');
         this.save('num_of_random_cards');
-        this.save('num_of_random_cards');
+        this.save('custom_card_design');
     }
   }
 }
