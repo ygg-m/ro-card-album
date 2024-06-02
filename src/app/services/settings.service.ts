@@ -8,92 +8,80 @@ export class SettingsService {
   storage = inject(LocalStorageService);
 
   menu_open: boolean;
+  custom_card_design: boolean = true;
+  no_back_card: boolean = false;
+  disable_flip: boolean = false;
+  search_include_description: boolean = false;
+
   num_of_random_cards = 6;
   items_per_page: number = 50;
   items_per_page_variance: number = 5;
-  custom_card_design: boolean = true;
 
-  no_back_card: boolean = false;
-
-  search_include_description: boolean = false;
-
-  image_scale: string = 'original';
-  upscale_model: string = 'nomos';
-
-  original_scale = true; // original card scale flag
-  HQ_2x = false; // upscale flag
-  HQ_3x = false; // upscale flag
-  HQ_4x = false; // upscale flag
-  Model_Nomos = false; // Model by Phhofm
-  Model_LSDIRplus = false; // Model by Phhofm
-  Model_Anime = false; // Default Digital Art Model
+  upscale_model: string = 'realesrgan';
+  scale: string = 'original';
 
   constructor() {
     this.init();
   }
 
-  init(option?: string) {
-    switch (option) {
-      case 'menu':
-        const sMenu = this.storage.getItem('menu_open');
-        if (sMenu !== null) this.menu_open = sMenu === 'true';
-        break;
-      case 'items_per_page':
-        const sItemPerPage = this.storage.getItem('items_per_page');
-        if (sItemPerPage !== null) this.items_per_page = Number(sItemPerPage);
-        break;
-      case 'items_per_page_variance':
-        const sItemPerPageVar = this.storage.getItem('items_per_page_variance');
-        if (sItemPerPageVar !== null)
-          this.items_per_page_variance = Number(sItemPerPageVar);
-        break;
-      case 'num_of_random_cards':
-        const sNumRandomCard = this.storage.getItem('num_of_random_cards');
-        if (sNumRandomCard !== null)
-          this.num_of_random_cards = Number(sNumRandomCard);
-        break;
-      case 'no_back_card':
-        const sBackCard = this.storage.getItem('no_back_card');
-        if (sBackCard !== null) this.no_back_card = sBackCard === 'true';
-        break;
-      case 'custom_card_design':
-        const sCustomCard = this.storage.getItem('custom_card_design');
-        if (sCustomCard !== null) this.no_back_card = sCustomCard === 'true';
-        break;
-      default:
-        this.init('menu');
-        this.init('items_per_page');
-        this.init('items_per_page_variance');
-        this.init('num_of_random_cards');
-        this.init('no_back_card');
-        this.init('custom_card_design');
+  private init(option?: string) {
+    const settingsMap: { [key: string]: (value: string | null) => void } = {
+      menu_open: (value) => (this.menu_open = value === 'true'),
+      items_per_page: (value) => (this.items_per_page = Number(value)),
+      items_per_page_variance: (value) =>
+        (this.items_per_page_variance = Number(value)),
+      num_of_random_cards: (value) =>
+        (this.num_of_random_cards = Number(value)),
+      no_back_card: (value) => (this.no_back_card = value === 'true'),
+      custom_card_design: (value) =>
+        (this.custom_card_design = value === 'true'),
+      disable_flip: (value) => (this.disable_flip = value === 'true'),
+      scale: (value) => (this.scale = value),
+    };
+
+    if (option && settingsMap[option]) {
+      const value = this.storage.getItem(option);
+      if (value !== null) settingsMap[option](value);
+    } else {
+      Object.keys(settingsMap).forEach((key) => this.init(key));
     }
+  }
+
+  changeScale(opt: string) {
+    this.scale = opt;
+    this.save('scale');
   }
 
   toggle(opt: string) {
-    switch (opt) {
-      case 'menu':
-        this.menu_open = !this.menu_open;
-        this.save('menu_open');
-        break;
-      case 'custom_card_design':
-        this.custom_card_design = !this.custom_card_design;
-        this.save('custom_card_design');
-        break;
-      case 'no_back_card':
-        this.no_back_card = !this.no_back_card;
-        this.save('no_back_card');
+    const toggles: { [key: string]: () => void } = {
+      menu_open: () => (this.menu_open = !this.menu_open),
+      custom_card_design: () =>
+        (this.custom_card_design = !this.custom_card_design),
+      no_back_card: () => (this.no_back_card = !this.no_back_card),
+      disable_flip: () => (this.disable_flip = !this.disable_flip),
+      search_include_description: () =>
+        (this.search_include_description = !this.search_include_description),
+    };
+
+    if (toggles[opt]) {
+      toggles[opt]();
+      this.save(opt);
     }
   }
 
-  toggleMenu() {
-    this.menu_open = !this.menu_open;
+  getValue(opt: string): boolean {
+    const values: { [key: string]: boolean } = {
+      menu_open: this.menu_open,
+      custom_card_design: this.custom_card_design,
+      no_back_card: this.no_back_card,
+      disable_flip: this.disable_flip,
+      search_include_description: this.search_include_description,
+    };
 
-    this.save('menu_open');
+    return values[opt] ?? false;
   }
 
   // PAGINATION
-
   changeNumPerPage(opt: string | number) {
     const isNumber = typeof opt === 'number';
 
@@ -130,7 +118,6 @@ export class SettingsService {
     this.save('items_per_page_variance');
   }
 
-  // Random Card
   setNumOfRandomCards(num: string | number) {
     switch (num) {
       case 'up':
@@ -149,41 +136,20 @@ export class SettingsService {
     );
   }
 
-  save(item: string) {
-    switch (item) {
-      case 'menu':
-        this.storage.setItem('menu_open', this.menu_open.toString());
-        break;
-      case 'items_per_page':
-        this.storage.setItem('items_per_page', this.items_per_page.toString());
-        break;
-      case 'items_per_page_variance':
-        this.storage.setItem(
-          'items_per_page_variance',
-          this.items_per_page_variance.toString(),
-        );
-        break;
-      case 'num_of_random_cards':
-        this.storage.setItem(
-          'num_of_random_cards',
-          this.num_of_random_cards.toString(),
-        );
-        break;
-      case 'custom_card_design':
-        this.storage.setItem(
-          'custom_card_design',
-          this.custom_card_design.toString(),
-        );
-        break;
-      case 'no_back_card':
-        this.storage.setItem('no_back_card', this.no_back_card.toString());
-        break;
-      default:
-        this.save('menu');
-        this.save('items_per_page');
-        this.save('items_per_page_variance');
-        this.save('num_of_random_cards');
-        this.save('custom_card_design');
+  private save(item: string) {
+    const values: { [key: string]: string } = {
+      menu_open: this.menu_open.toString(),
+      items_per_page: this.items_per_page.toString(),
+      items_per_page_variance: this.items_per_page_variance.toString(),
+      num_of_random_cards: this.num_of_random_cards.toString(),
+      custom_card_design: this.custom_card_design.toString(),
+      no_back_card: this.no_back_card.toString(),
+      disable_flip: this.disable_flip.toString(),
+      scale: this.scale.toString(),
+    };
+
+    if (values[item]) {
+      this.storage.setItem(item, values[item]);
     }
   }
 }

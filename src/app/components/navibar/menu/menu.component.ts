@@ -17,6 +17,6 @@ export class MenuComponent {
   theme = inject(ThemeService);
 
   toggleMenu() {
-    this.setting.toggleMenu();
+    this.setting.toggle('menu');
   }
 }

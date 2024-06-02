@@ -1,0 +1,24 @@
+<div class="container" (click)="toggle()">
+  <span
+    class="label"
+    [class.txt-primary-500]="themeName ? getTheme() : getScale()"
+  >
+    <img
+      *ngIf="imgUrl"
+      [src]="imgUrl"
+      [class.grayscale]="!getTheme()"
+      alt="Ragnarök Online icon"
+      width="24"
+      height="24"
+    />
+    <span *ngIf="iconName" class="material-symbols-outlined">
+      {{ iconName }}
+    </span>
+    {{ label }}
+  </span>
+
+  <input *ngIf="themeName" type="radio" [checked]="getTheme()" name="theme" />
+  <input *ngIf="value" type="radio" [checked]="getScale()" name="upscale" />
+
+  <span class="checkmark"></span>
+</div>

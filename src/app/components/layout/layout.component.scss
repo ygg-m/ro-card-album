@@ -1,0 +1,17 @@
+@use "../../../styles/variables" as v;
+
+nav.navibar {
+  display: flex;
+}
+
+.scroll-wrapper {
+  height: calc(100dvh - 64px - 16px);
+  overflow: auto;
+  padding: 0 16px;
+
+  div.content {
+    height: 100%;
+    width: 100%;
+    border-radius: 16px;
+  }
+}

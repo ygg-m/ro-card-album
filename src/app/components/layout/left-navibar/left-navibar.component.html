@@ -1,0 +1,76 @@
+<section class="sidenav-container" [@sidebar]="menuOpen ? 'open' : 'closed'">
+  <div class="sidenav">
+    <h2 class="title">Settings</h2>
+
+    <section>
+      <h3 class="title">
+        <span class="material-symbols-outlined"> visibility </span>
+        Visibility
+      </h3>
+
+      <div>
+        <app-toggle [value]="'custom_card_design'">
+          Custom Card Design
+        </app-toggle>
+        <app-toggle [value]="'no_back_card'">No Back Card</app-toggle>
+        <app-toggle [value]="'disable_flip'">Disable Flip</app-toggle>
+      </div>
+    </section>
+
+    <section>
+      <h3 class="title">
+        <span class="material-symbols-outlined"> search </span>
+
+        Search
+      </h3>
+
+      <div>
+        <app-toggle [value]="'search_include_description'">
+          Include Description
+        </app-toggle>
+      </div>
+    </section>
+
+    <section>
+      <h3 class="title">
+        <span class="material-symbols-outlined"> fullscreen </span>
+        Upscale
+      </h3>
+
+      <div>
+        <app-radius [label]="'Original Scale'" [value]="'original_scale'" />
+        <app-radius [label]="'Upscale 2x'" [value]="'upscale_2x'" />
+        <app-radius [label]="'Upscale 3x'" [value]="'upscale_3x'" />
+        <app-radius [label]="'Upscale 4x'" [value]="'upscale_4x'" />
+      </div>
+    </section>
+
+    <section>
+      <h3 class="title">
+        <span class="material-symbols-outlined"> palette </span>
+        Theme
+      </h3>
+
+      <div>
+        <app-radius
+          [iconName]="'light_mode'"
+          [label]="'Light'"
+          [themeName]="'light'"
+        />
+
+        <app-radius
+          [iconName]="'dark_mode'"
+          [label]="'Dark'"
+          [themeName]="'dark'"
+        />
+
+        <app-radius
+          [imgUrl]="'../../../../assets/icons/ro-icon.jpg'"
+          [label]="'Ragnarök UI'"
+          [themeName]="'ro'"
+        />
+      </div>
+    </section>
+  </div>
+  <app-footer />
+</section>

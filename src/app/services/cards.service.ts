@@ -79,43 +79,18 @@ export class CardsService {
   // Gets
   getImagePath(): string {
     const base_path: string = '../../assets';
-    let scale_path: string;
-    let full_path: string;
-
-    switch (this.setting.image_scale) {
-      case 'original':
-        return `${base_path}/card_original`;
-      case '2x':
-        scale_path = `${base_path}/card_upscale_2x`;
-        break;
-      case '3x':
-        scale_path = `${base_path}/card_upscale_3x`;
-        break;
-      case '4x':
-        scale_path = `${base_path}/card_upscale_4x`;
-        break;
-    }
-
-    switch (this.setting.upscale_model) {
-      case 'nomos':
-        full_path = `${scale_path}/Nomos`;
-        break;
-      case 'lsdirplus':
-        full_path = `${scale_path}/LSDIRplus`;
-        break;
-      case 'anime':
-        full_path = `${scale_path}/Anime`;
-        break;
-    }
+    const scale: string = this.setting.scale;
+    const model: string = this.setting.upscale_model;
+    const full_path: string = `${base_path}/${scale}/${model}`;
 
     return full_path;
   }
 
   getImageUrl(id: string): string {
     const path = this.getImagePath();
-    const ex = this.setting.image_scale === 'original' ? 'bmp' : 'jpg';
+    const ext = this.setting.scale === 'original' ? 'bmp' : 'jpg';
 
-    return `${path}/${id}.${ex}`;
+    return `${path}/${id}.${ext}`;
   }
 
   toggleFavorite(id: string) {

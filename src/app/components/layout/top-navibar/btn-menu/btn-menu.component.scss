@@ -1,0 +1,24 @@
+@use "../../../../../styles/mixin" as mix;
+@use "../../../../../styles/variables" as v;
+@use "sass:map";
+
+.btn {
+  @include mix.btn-base;
+  padding: 2px;
+  background-color: map.get(v.$primary, 500);
+  color: map.get(v.$primary, 100);
+
+  &:hover {
+    background-color: map.get(v.$primary, 400);
+  }
+}
+
+.rotate180 {
+  transform: rotate(180deg);
+  transition-duration: 200ms;
+}
+
+.rotate0 {
+  transform: rotate(0deg);
+  transition-duration: 300ms;
+}

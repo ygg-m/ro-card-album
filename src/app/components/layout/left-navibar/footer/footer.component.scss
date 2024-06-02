@@ -1,0 +1,23 @@
+@use "../../../../../styles/variables" as v;
+@use "sass:map";
+
+:host {
+  padding: 16px 0 16px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  font-size: 0.75rem;
+
+  color: map.get(v.$base, 500);
+
+  a {
+    color: map.get(v.$primary, 500);
+    transition-duration: 200ms;
+    text-decoration: none;
+
+    &:hover {
+      color: map.get(v.$secondary, 400);
+    }
+  }
+}

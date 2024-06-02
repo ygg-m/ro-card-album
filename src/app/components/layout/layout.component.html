@@ -1,0 +1,11 @@
+<nav class="navibar">
+  <app-left-navibar [menuOpen]="menuOpen" />
+  <app-top-navibar [menuOpen]="menuOpen" (toggleMenuEvent)="toggle('menu')" />
+</nav>
+
+<!-- Content -->
+<div class="scroll-wrapper" [@sidebar]="menuOpen ? 'open' : 'closed'">
+  <div class="content bg-base-300">
+    <ng-content></ng-content>
+  </div>
+</div>

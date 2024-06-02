@@ -1,0 +1,12 @@
+<button class="btn" (click)="toggleMenu('menu')">
+  <span
+    [class]="{ rotate180: !menuOpen, rotate0: menuOpen }"
+    class="material-symbols-outlined"
+  >
+    @if (menuOpen) {
+      close
+    } @else {
+      menu
+    }
+  </span>
+</button>

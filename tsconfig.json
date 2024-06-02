@@ -21,7 +21,8 @@
     "lib": ["ES2022", "dom"],
     "paths": {
       "@/*": ["./src/app/*"],
-      "@assets/*": ["./src/assets/*"]
+      "@assets/*": ["./src/assets/*"],
+      "@/styles/*": ["./src/app/styles/*"]
     }
   },
   "angularCompilerOptions": {

@@ -1,0 +1,9 @@
+<section class="top" [@sidebar]="menuOpen ? 'open' : 'closed'">
+  <div class="left">
+    <app-btn-menu
+      [menuOpen]="menuOpen"
+      (toggleMenuEvent)="toggleMenu('menu')"
+    />
+    <app-title />
+  </div>
+</section>

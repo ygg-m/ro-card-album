@@ -18,12 +18,13 @@ import { SearchComponent } from './search/search.component';
     BtnComponent,
   ],
   templateUrl: './navibar.component.html',
+  styleUrl: './navibar.component.scss',
 })
 export class NavibarComponent {
   setting = inject(SettingsService);
   cards = inject(CardsService);
 
   toggleMenu() {
-    this.setting.toggleMenu();
+    this.setting.toggle('menu');
   }
 }

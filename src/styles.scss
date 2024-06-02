@@ -1,10 +1,109 @@
+// Custom Theming for Angular Material
+// For more information: https://material.angular.io/guide/theming
 @use "@angular/material" as mat;
+// Plus imports for other components in your app.
+@use "./app/components/layout/layout-component.theme";
+@use "./app/custom-theme";
+@use "./styles/variables" as v;
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@use "./styles/mixin" as mix;
+// @tailwind base;
+// @tailwind components;
+// @tailwind utilities;
 
+// Reset CSS
+@include mix.reset-all;
+
+// Mixins
+@include mix.colors;
+@include mix.flex;
+@include mix.btn;
+// -------------------------------------------------------------------------------------
+// -------------------------------------------------------------------------------------
+// -------------------------------------------------------------------------------------
+// -------------------------------------------------------------------------------------
+// Include the common styles for Angular Material. We include this here so that you only
+// have to load a single css file for Angular Material in your app.
+// Be sure that you only ever include this mixin once!
 @include mat.core();
+
+// Define the theme object.
+$theme: mat.define-theme(
+  (
+    color: (
+      theme-type: light,
+      primary: mat.$azure-palette,
+    ),
+    density: (
+      scale: 0,
+    ),
+  )
+);
+
+// Include theme styles for core and each component used in your app.
+// Alternatively, you can import and @include the theme mixins for each component
+// that you are using.
+:root {
+  @include mat.all-component-themes($theme);
+  @include layout-component.theme($theme);
+}
+
+.mdc-form-field {
+  width: 100%;
+  gap: 4px;
+
+  & label {
+    width: 100%;
+    height: 32px;
+    display: flex;
+    gap: 4px;
+    justify-items: center;
+    align-items: center;
+  }
+}
+
+.mdc-form-field {
+  cursor: pointer;
+}
+
+.mdc-label {
+  cursor: pointer;
+}
+
+.mat-mdc-radio-checked {
+  & .mdc-label {
+    color: mat.get-theme-color($theme, primary);
+  }
+}
+
+.mat-mdc-slide-toggle-checked {
+  & .mdc-label {
+    color: mat.get-theme-color($theme, primary);
+  }
+}
+
+.mat-drawer-inner-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+// Comment out the line below if you want to use the pre-defined typography utility classes.
+// For more information: https://material.angular.io/guide/typography#using-typography-styles-in-your-application.
+// @include mat.typography-hierarchy($theme);
+
+// Comment out the line below if you want to use the deprecated `color` inputs.
+// @include mat.color-variants-backwards-compatibility($theme);
+/* You can add global styles to this file, and also import other style files */
+
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+}
 
 .theme-light {
   --color-primary: 8 217 214;
@@ -88,4 +187,46 @@
   --color-base-content: 221 221 221;
 
   --rounded-btn: 0;
+}
+
+/* Scrollbar */
+// ::-webkit-scrollbar {
+//   width: 8px;
+
+//   ::-webkit-scrollbar-track {
+//     @apply bg-neutral;
+//   }
+
+//   ::-webkit-scrollbar-thumb {
+//     @apply bg-base-200;
+//   }
+
+//   ::-webkit-scrollbar-thumb:hover {
+//     @apply bg-secondary;
+//   }
+// }
+
+.gradient {
+  background: linear-gradient(180deg, #e3f3fd, #a4cbff, #e3f3fd);
+  background-size: 100% 200%;
+  background-position: 0 100%;
+  transition: background-position 0.15s;
+  text-shadow: 1px 1px 2px rgb(32, 122, 150, 0.5);
+  border-width: 2px;
+  border-color: rgba(255, 255, 255, 0.75);
+  outline-style: solid;
+  outline-width: 1px;
+  outline-color: #6d99d5;
+  color: rgb(2 6 23);
+  border-radius: 0.5rem;
+  box-shadow: 0 0 0 rgb(0, 0, 0, 0);
+  translate: 0 0px;
+  translate: 200ms;
+
+  &:hover {
+    background-position: 0 0;
+    text-shadow: 1px 1px 1px white;
+    box-shadow: 0 2px 6px rgb(0, 0, 0, 0.2);
+    translate: 0 -2px;
+  }
 }

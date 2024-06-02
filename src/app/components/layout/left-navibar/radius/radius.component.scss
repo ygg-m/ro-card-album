@@ -1,0 +1,85 @@
+@use "../../../../../styles/variables" as v;
+@use "sass:map";
+
+/* The container */
+.container {
+  position: relative;
+  padding: 4px 0 4px 32px;
+  cursor: pointer;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  color: map.get(v.$base, 500);
+  transition-duration: 200ms;
+
+  &:hover {
+    color: map.get(v.$base, 600);
+  }
+
+  & input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+
+    &:checked ~ .checkmark:after {
+      display: block;
+
+      width: 12px;
+      height: 12px;
+    }
+  }
+
+  &:hover input ~ .checkmark {
+    background-color: map.get(v.$base, 500);
+  }
+
+  & input:checked ~ .checkmark {
+    background-color: map.get(v.$primary, 500);
+  }
+
+  & .label {
+    min-height: 24px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition-duration: 200ms;
+
+    & img {
+      border-radius: v.$radius;
+      border: 1px solid map.get(v.$base, 600);
+
+      &.grayscale {
+        filter: grayscale(100);
+      }
+    }
+  }
+
+  & .checkmark {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    margin: auto;
+    height: 24px;
+    width: 24px;
+    background-color: map.get(v.$base, 400);
+    border-radius: v.$radius;
+    transition-duration: 200ms;
+
+    &:after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      margin: auto;
+      width: 0px;
+      height: 0px;
+      transition-duration: 200ms;
+      border-radius: calc(v.$radius * 0.75);
+      background: map.get(v.$primary, 50);
+    }
+  }
+}

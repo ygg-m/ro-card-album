@@ -1,0 +1,93 @@
+@use "../../../../../styles/variables" as v;
+@use "sass:map";
+
+:host {
+  width: 100%;
+  padding: 4px 0;
+}
+
+div.container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition-duration: 200ms;
+
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+
+  & > label.switch > input:checked {
+    color: map.get(v.$primary, 500);
+  }
+
+  &:hover {
+    color: map.get(v.$base, 500);
+  }
+
+  &:hover > label:checked {
+    color: map.get(v.$primary, 600);
+  }
+
+  &:hover > label > .slider {
+    background-color: map.get(v.$base, 500);
+  }
+
+  &:hover > label:checked > .slider {
+    background-color: map.get(v.$primary, 600);
+  }
+}
+
+label.switch {
+  position: relative;
+  display: inline-block;
+  width: 45px;
+  height: 24px;
+
+  input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+
+    &:checked + .slider {
+      background-color: map.get(v.$primary, 500);
+    }
+
+    &:focus + .slider {
+      box-shadow: 0 0 1px map.get(v.$primary, 500);
+    }
+
+    &:checked + .slider:before {
+      translate: 20px;
+      background-color: map.get(v.$primary, 50);
+    }
+  }
+
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: map.get(v.$base, 400);
+    -webkit-transition: 0.2s;
+    transition: 0.2s;
+    border-radius: v.$radius;
+
+    &:before {
+      position: absolute;
+      content: "";
+      height: 16px;
+      width: 16px;
+      left: 4px;
+      bottom: 4px;
+      background-color: map.get(v.$base, 50);
+      -webkit-transition: 0.2s;
+      transition: 0.2s;
+      border-radius: calc(v.$radius * 0.75);
+    }
+  }
+}

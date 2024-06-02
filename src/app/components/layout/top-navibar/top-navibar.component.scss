@@ -1,0 +1,13 @@
+section.top {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-left: 16px;
+
+  div.left {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+}
