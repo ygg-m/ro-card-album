@@ -1,4 +1,4 @@
-<div class="container" (click)="toggle()">
+<div class="container" (click)="toggle()" [class.disabled]="disabled">
   <span
     class="label"
     [class.txt-primary-500]="themeName ? getTheme() : getScale()"

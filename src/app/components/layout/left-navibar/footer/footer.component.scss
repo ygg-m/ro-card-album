@@ -9,15 +9,16 @@
 
   font-size: 0.75rem;
 
-  color: map.get(v.$base, 500);
+  color: var(--txt-base);
+  transition-duration: 200ms;
 
   a {
-    color: map.get(v.$primary, 500);
+    color: var(--txt-primary);
     transition-duration: 200ms;
     text-decoration: none;
 
     &:hover {
-      color: map.get(v.$secondary, 400);
+      color: var(--txt-secondary-light);
     }
   }
 }

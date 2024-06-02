@@ -16,18 +16,22 @@ export class RadiusComponent {
   @Input() label: string;
   @Input() themeName: string;
   @Input() value: string;
+  @Input() disabled: boolean;
 
   theme = inject(ThemeService);
   setting = inject(SettingsService);
 
   toggle() {
+    if (this.disabled) return;
+
     if (this.themeName) {
       this.theme.changeTheme(this.themeName);
     } else if (this.value) {
       this.setting.changeScale(this.value);
     }
   }
-  toggleTheme() {
+  toggleTheme(): void {
+    this.theme.getThemeURL(this.themeName);
     this.theme.changeTheme(this.themeName);
   }
 

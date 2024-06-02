@@ -1,192 +1,35 @@
-// Custom Theming for Angular Material
-// For more information: https://material.angular.io/guide/theming
-@use "@angular/material" as mat;
-// Plus imports for other components in your app.
-@use "./app/components/layout/layout-component.theme";
-@use "./app/custom-theme";
+@use "./styles/themes/light.scss" as tl;
+@use "./styles/themes/dark.scss" as td;
+@use "./styles/themes/ro.scss" as tr;
 @use "./styles/variables" as v;
-
 @use "./styles/mixin" as mix;
-// @tailwind base;
-// @tailwind components;
-// @tailwind utilities;
 
 // Reset CSS
 @include mix.reset-all;
 
-// Mixins
+// Base Mixins
 @include mix.colors;
 @include mix.flex;
 @include mix.btn;
-// -------------------------------------------------------------------------------------
-// -------------------------------------------------------------------------------------
-// -------------------------------------------------------------------------------------
-// -------------------------------------------------------------------------------------
-// Include the common styles for Angular Material. We include this here so that you only
-// have to load a single css file for Angular Material in your app.
-// Be sure that you only ever include this mixin once!
-@include mat.core();
 
-// Define the theme object.
-$theme: mat.define-theme(
-  (
-    color: (
-      theme-type: light,
-      primary: mat.$azure-palette,
-    ),
-    density: (
-      scale: 0,
-    ),
-  )
-);
-
-// Include theme styles for core and each component used in your app.
-// Alternatively, you can import and @include the theme mixins for each component
-// that you are using.
-:root {
-  @include mat.all-component-themes($theme);
-  @include layout-component.theme($theme);
-}
-
-.mdc-form-field {
-  width: 100%;
-  gap: 4px;
-
-  & label {
-    width: 100%;
-    height: 32px;
-    display: flex;
-    gap: 4px;
-    justify-items: center;
-    align-items: center;
-  }
-}
-
-.mdc-form-field {
-  cursor: pointer;
-}
-
-.mdc-label {
-  cursor: pointer;
-}
-
-.mat-mdc-radio-checked {
-  & .mdc-label {
-    color: mat.get-theme-color($theme, primary);
-  }
-}
-
-.mat-mdc-slide-toggle-checked {
-  & .mdc-label {
-    color: mat.get-theme-color($theme, primary);
-  }
-}
-
-.mat-drawer-inner-container {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-// Comment out the line below if you want to use the pre-defined typography utility classes.
-// For more information: https://material.angular.io/guide/typography#using-typography-styles-in-your-application.
-// @include mat.typography-hierarchy($theme);
-
-// Comment out the line below if you want to use the deprecated `color` inputs.
-// @include mat.color-variants-backwards-compatibility($theme);
-/* You can add global styles to this file, and also import other style files */
-
-html,
-body {
-  height: 100%;
-}
+// Base Styles
 body {
   margin: 0;
   font-family: Roboto, "Helvetica Neue", sans-serif;
+  background-color: var(--bg-base-white);
+  transition-duration: 200ms;
 }
 
 .theme-light {
-  --color-primary: 8 217 214;
-  --color-primary-light: 60 255 252;
-  --color-primary-content: 4 56 55;
-
-  --color-secondary: 255 46 99;
-  --color-secondary-light: 255 112 148;
-  --color-secondary-content: 70 6 22;
-
-  --color-hover: 244 206 20;
-  --color-hover-light: 255 227 85;
-  --color-hover-content: 54 47 11;
-
-  --color-dim: 102 102 102;
-  --color-dim-light: 153 153 153;
-  --color-dim-content: 51 51 51;
-
-  --color-neutral: 17 17 17;
-  --color-neutral-content: 234 234 234;
-
-  --color-base-100: 204 204 204;
-  --color-base-200: 102 102 102;
-  --color-base-300: 37 42 52;
-  --color-base-content: 221 221 221;
-
-  --rounded-btn: 0.25rem;
+  @include mix.generate-custom-properties(tl.$light-theme);
 }
 
 .theme-dark {
-  --color-primary: 8 217 214;
-  --color-primary-light: 60 255 252;
-  --color-primary-content: 4 56 55;
-
-  --color-secondary: 255 46 99;
-  --color-secondary-light: 255 112 148;
-  --color-secondary-content: 70 6 22;
-
-  --color-hover: 244 206 20;
-  --color-hover-light: 255 227 85;
-  --color-hover-content: 54 47 11;
-
-  --color-dim: 102 102 102;
-  --color-dim-light: 153 153 153;
-  --color-dim-content: 51 51 51;
-
-  --color-neutral: 17 17 17;
-  --color-neutral-content: 234 234 234;
-
-  --color-base-100: 68 78 88;
-  --color-base-200: 38 48 58;
-  --color-base-300: 17 22 32;
-  --color-base-content: 221 221 221;
-
-  --rounded-btn: 0.25rem;
+  @include mix.generate-custom-properties(td.$dark-theme);
 }
 
 .theme-ro {
-  --color-primary: 8 217 214;
-  --color-primary-light: 60 255 252;
-  --color-primary-content: 4 56 55;
-
-  --color-secondary: 255 46 99;
-  --color-secondary-light: 255 112 148;
-  --color-secondary-content: 70 6 22;
-
-  --color-hover: 244 206 20;
-  --color-hover-light: 255 227 85;
-  --color-hover-content: 54 47 11;
-
-  --color-dim: 102 102 102;
-  --color-dim-light: 153 153 153;
-  --color-dim-content: 51 51 51;
-
-  --color-neutral: 17 17 17;
-  --color-neutral-content: 234 234 234;
-
-  --color-base-100: 204 204 204;
-  --color-base-200: 102 102 102;
-  --color-base-300: 37 42 52;
-  --color-base-content: 221 221 221;
-
-  --rounded-btn: 0;
+  @include mix.generate-custom-properties(tr.$ro-theme);
 }
 
 /* Scrollbar */

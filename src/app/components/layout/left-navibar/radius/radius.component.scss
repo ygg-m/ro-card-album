@@ -1,7 +1,6 @@
 @use "../../../../../styles/variables" as v;
 @use "sass:map";
 
-/* The container */
 .container {
   position: relative;
   padding: 4px 0 4px 32px;
@@ -10,11 +9,16 @@
   -moz-user-select: none;
   -ms-user-select: none;
   user-select: none;
-  color: map.get(v.$base, 500);
+  color: var(--txt-base);
   transition-duration: 200ms;
 
-  &:hover {
-    color: map.get(v.$base, 600);
+  &.disabled {
+    opacity: 50%;
+    cursor: default;
+
+    &:hover input ~ .checkmark {
+      background-color: var(--bg-base-light);
+    }
   }
 
   & input {
@@ -31,11 +35,13 @@
   }
 
   &:hover input ~ .checkmark {
-    background-color: map.get(v.$base, 500);
+    background-color: var(--bg-base);
+    transition-duration: 200ms;
   }
 
   & input:checked ~ .checkmark {
-    background-color: map.get(v.$primary, 500);
+    background-color: var(--bg-primary);
+    transition-duration: 200ms;
   }
 
   & .label {
@@ -47,7 +53,8 @@
 
     & img {
       border-radius: v.$radius;
-      border: 1px solid map.get(v.$base, 600);
+      border: 1px solid var(--bg-neutral-dark);
+      transition-duration: 200ms;
 
       &.grayscale {
         filter: grayscale(100);
@@ -63,7 +70,7 @@
     margin: auto;
     height: 24px;
     width: 24px;
-    background-color: map.get(v.$base, 400);
+    background-color: var(--bg-base-light);
     border-radius: v.$radius;
     transition-duration: 200ms;
 
@@ -79,7 +86,7 @@
       height: 0px;
       transition-duration: 200ms;
       border-radius: calc(v.$radius * 0.75);
-      background: map.get(v.$primary, 50);
+      background: var(--bg-primary-white);
     }
   }
 }

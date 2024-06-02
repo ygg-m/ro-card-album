@@ -20,23 +20,19 @@ div.container {
   user-select: none;
 
   & > label.switch > input:checked {
-    color: map.get(v.$primary, 500);
-  }
-
-  &:hover {
-    color: map.get(v.$base, 500);
+    color: var(--txt-primary);
   }
 
   &:hover > label:checked {
-    color: map.get(v.$primary, 600);
+    color: var(--txt-primary-dark);
   }
 
   &:hover > label > .slider {
-    background-color: map.get(v.$base, 500);
+    background-color: var(--bg-base);
   }
 
   &:hover > label:checked > .slider {
-    background-color: map.get(v.$primary, 600);
+    background-color: var(--bg-primary-dark);
   }
 }
 
@@ -52,16 +48,13 @@ label.switch {
     height: 0;
 
     &:checked + .slider {
-      background-color: map.get(v.$primary, 500);
-    }
-
-    &:focus + .slider {
-      box-shadow: 0 0 1px map.get(v.$primary, 500);
+      background-color: var(--bg-primary);
     }
 
     &:checked + .slider:before {
       translate: 20px;
-      background-color: map.get(v.$primary, 50);
+      opacity: 100%;
+      background-color: var(--bg-primary-white);
     }
   }
 
@@ -72,10 +65,9 @@ label.switch {
     left: 0;
     right: 0;
     bottom: 0;
-    background-color: map.get(v.$base, 400);
-    -webkit-transition: 0.2s;
-    transition: 0.2s;
+    background-color: var(--bg-base-light);
     border-radius: v.$radius;
+    transition-duration: 200ms;
 
     &:before {
       position: absolute;
@@ -84,10 +76,10 @@ label.switch {
       width: 16px;
       left: 4px;
       bottom: 4px;
-      background-color: map.get(v.$base, 50);
-      -webkit-transition: 0.2s;
-      transition: 0.2s;
+      background-color: var(--bg-base-white);
+      opacity: 50%;
       border-radius: calc(v.$radius * 0.75);
+      transition-duration: 200ms;
     }
   }
 }
