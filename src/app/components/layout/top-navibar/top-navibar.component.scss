@@ -1,9 +1,14 @@
+:host {
+  width: 100%;
+}
+
 section.top {
   height: 64px;
   display: flex;
   align-items: center;
+  justify-content: space-between;
   gap: 1rem;
-  padding-left: 16px;
+  padding: 0 16px;
 
   div.left {
     display: flex;

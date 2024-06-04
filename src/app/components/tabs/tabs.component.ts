@@ -37,6 +37,11 @@ export class TabsComponent {
       icon: 'playing_cards',
       album: 'random',
     },
+    {
+      label: 'Memory Game',
+      icon: 'toys_and_games',
+      album: 'random',
+    },
   ];
 
   setTab(index: number) {

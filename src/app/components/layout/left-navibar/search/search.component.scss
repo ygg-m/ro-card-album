@@ -1,0 +1,21 @@
+form {
+  input {
+    width: 100%;
+    padding: 8px 16px;
+    border-radius: var(--radius);
+    font-size: 1rem;
+    border: none;
+    background-color: var(--base-200);
+    color: var(--txt-neutral-black);
+    transition-duration: 200ms;
+
+    &:focus {
+      outline: none;
+      background-color: var(--base-300);
+    }
+
+    &:hover {
+      background-color: var(--base-300);
+    }
+  }
+}

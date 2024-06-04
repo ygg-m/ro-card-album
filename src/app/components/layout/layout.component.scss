@@ -12,6 +12,8 @@ nav.navibar {
   div.content {
     height: 100%;
     width: 100%;
-    border-radius: 16px;
+    border-radius: calc(var(--radius) * 2);
+    background-color: var(--base-200);
+    transition: background-color 200ms;
   }
 }

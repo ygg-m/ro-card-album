@@ -11,6 +11,7 @@ import { Component, inject, Input, OnInit } from '@angular/core';
   standalone: true,
   imports: [NgOptimizedImage, CommonModule, CardDescriptionParserPipe],
   templateUrl: './card.component.html',
+  styleUrl: './card.component.scss',
 })
 export class CardComponent implements OnInit {
   @Input() id: string;
@@ -19,7 +20,7 @@ export class CardComponent implements OnInit {
   setting = inject(SettingsService);
   url: string;
   favorited: boolean;
-  flip: boolean = false;
+  showFront: boolean = false;
   cardInfo: boolean = false;
   divine_pride_url: string = 'https://www.divine-pride.net/database/item/';
 
@@ -35,13 +36,13 @@ export class CardComponent implements OnInit {
   }
 
   toggleFlip() {
-    this.flip = !this.flip;
+    this.showFront = !this.showFront;
   }
 
   imgLoad() {
     setTimeout(() => {
       this.cardInfo = true;
-    }, 200);
+    }, 600);
     this.toggleFlip();
   }
 }

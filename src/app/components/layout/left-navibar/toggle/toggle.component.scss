@@ -20,19 +20,19 @@ div.container {
   user-select: none;
 
   & > label.switch > input:checked {
-    color: var(--txt-primary);
+    color: var(--primary);
   }
 
   &:hover > label:checked {
-    color: var(--txt-primary-dark);
+    color: var(--primary-dark);
   }
 
   &:hover > label > .slider {
-    background-color: var(--bg-base);
+    background-color: var(--base);
   }
 
   &:hover > label:checked > .slider {
-    background-color: var(--bg-primary-dark);
+    background-color: var(--primary-dark);
   }
 }
 
@@ -48,13 +48,13 @@ label.switch {
     height: 0;
 
     &:checked + .slider {
-      background-color: var(--bg-primary);
+      background-color: var(--primary);
     }
 
     &:checked + .slider:before {
       translate: 20px;
       opacity: 100%;
-      background-color: var(--bg-primary-white);
+      background-color: var(--primary-white);
     }
   }
 
@@ -65,7 +65,7 @@ label.switch {
     left: 0;
     right: 0;
     bottom: 0;
-    background-color: var(--bg-base-light);
+    background-color: var(--base-light);
     border-radius: v.$radius;
     transition-duration: 200ms;
 
@@ -76,7 +76,7 @@ label.switch {
       width: 16px;
       left: 4px;
       bottom: 4px;
-      background-color: var(--bg-base-white);
+      background-color: var(--base-white);
       opacity: 50%;
       border-radius: calc(v.$radius * 0.75);
       transition-duration: 200ms;

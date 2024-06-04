@@ -18,70 +18,112 @@ def process_descriptions(data):
                 r"Type :\^\d+Card(?: )?\^\d+",
                 r"Type : \^\d+Card(?: )?\^\d+",
 
+                r"Type:\^\d+Miscellaneous\^\d+",
+                r"Type: \^\d+Miscellaneous\^\d+",
+                r"Type :\^\d+Miscellaneous\^\d+",
+                r"Type : \^\d+Miscellaneous\^\d+",
+
+                r"Type:Card",
+                r"Type: Card",
+                r"Type :Card",
+                r"Type : Card",
+
                 r"Series:\^\d+Card(?: )?\^\d+",
                 r"Series: \^\d+Card(?: )?\^\d+",
                 r"Series :\^\d+Card(?: )?\^\d+",
                 r"Series : \^\d+Card(?: )?\^\d+",
 
-                r"계열:\^\d+카드(?: )?\^\d+"
-                r"계열: \^\d+카드(?: )?\^\d+"
-                r"계열 :\^\d+카드(?: )?\^\d+"
-                r"계열 : \^\d+카드(?: )?\^\d+"
+                r"계열:\^\d+카드(?: )?\^\d+",
+                r"계열: \^\d+카드(?: )?\^\d+",
+                r"계열 :\^\d+카드(?: )?\^\d+",
+                r"계열 : \^\d+카드(?: )?\^\d+",
+
+                r"系列:\^\d+カード(?: )?\^\d+",
+                r"系列: \^\d+カード(?: )?\^\d+",
+                r"系列 :\^\d+カード(?: )?\^\d+",
+                r"系列 : \^\d+カード(?: )?\^\d+",
             ]
             for pattern in patterns_type:
                 description = remove_pattern(description, pattern)
 
             # Get Compound on Info
             patterns_compound = [
-                r"Class:\^\d+(?!Card)(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Class: \^\d+(?!Card)(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Class :\^\d+(?!Card)(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Class : \^\d+(?!Card)(\w+(?:\s+\(\w+\))*)\^\d+",
+                r"Class:\^\d+(?!Card)(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Class: \^\d+(?!Card)(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Class :\^\d+(?!Card)(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Class : \^\d+(?!Card)(\w+(?:\s*\(\w+\))*)\^\d+",
+
+                r"Class:\^\d+(?!Card)(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Class: \^\d+(?!Card)(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Class :\^\d+(?!Card)(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Class : \^\d+(?!Card)(\w+(?:\s*\(\w+\))*)\^\d+",
+
+                r"Class:(?!Card)(\w+(?:\s*\(\w+\))*)",
+                r"Class: (?!Card)(\w+(?:\s*\(\w+\))*)",
+                r"Class :(?!Card)(\w+(?:\s*\(\w+\))*)",
+                r"Class : (?!Card)(\w+(?:\s*\(\w+\))*)",
                 
-                r"Compound on:\^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Compound on: \^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Compound on :\^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Compound on : \^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
+                r"Compound on:\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Compound on: \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Compound on :\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Compound on : \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
 
-                r"Compound On:\^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Compound On: \^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Compound On :\^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Compound On : \^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
+                r"Compound On:\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Compound On: \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Compound On :\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Compound On : \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
 
-                r"Compounds On:\^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Compounds On: \^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Compounds On :\^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Compounds On : \^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
+                r"Compounds On:\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Compounds On: \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Compounds On :\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Compounds On : \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
 
-                r"Compounds On:(\w+(?:\s+\(\w+\))*)",
-                r"Compounds On: (\w+(?:\s+\(\w+\))*)",
-                r"Compounds On :(\w+(?:\s+\(\w+\))*)",
-                r"Compounds On : (\w+(?:\s+\(\w+\))*)",
+                r"Compounds On:(\w+(?:\s*\(\w+\))*)",
+                r"Compounds On: (\w+(?:\s*\(\w+\))*)",
+                r"Compounds On :(\w+(?:\s*\(\w+\))*)",
+                r"Compounds On : (\w+(?:\s*\(\w+\))*)",
 
-                r"Compounds:\^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Compounds: \^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Compounds :\^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Compounds : \^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
+                r"Compounds:\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Compounds: \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Compounds :\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Compounds : \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
 
-                r"Compound:\^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Compound: \^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Compound :\^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Compound : \^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
+                r"Compound:\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Compound: \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Compound :\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Compound : \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
 
-                r"Location:\^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Location: \^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Location :\^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Location : \^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
+                r"Location:\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Location: \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Location :\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Location : \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
 
-                r"Jobs:\^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Jobs: \^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Jobs :\^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
-                r"Jobs : \^\d+(\w+(?:\s+\(\w+\))*)\^\d+",
+                r"Device:\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Device: \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Device :\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Device : \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
 
-                r"장착:\^\d+(\w+(?:\s+\(\w+\))*)\^\d+"
-                r"장착: \^\d+(\w+(?:\s+\(\w+\))*)\^\d+"
-                r"장착 :\^\d+(\w+(?:\s+\(\w+\))*)\^\d+"
-                r"장착 : \^\d+(\w+(?:\s+\(\w+\))*)\^\d+"
+                r"Jobs:\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Jobs: \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Jobs :\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"Jobs : \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+
+                r"Slot Into:(\w+(?:\s*\(\w+\))*)",
+                r"Slot Into: (\w+(?:\s*\(\w+\))*)",
+                r"Slot Into :(\w+(?:\s*\(\w+\))*)",
+                r"Slot Into : (\w+(?:\s*\(\w+\))*)",
+
+                r"장착:\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"장착: \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"장착 :\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"장착 : \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+
+                r"装備:\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"装備: \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"装備 :\^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+                r"装備 : \^\d+(\w+(?:\s*\(\w+\))*)\^\d+",
+
+
             ]
             for pattern in patterns_compound:
                 description = remove_pattern(description, pattern, data=value, key="compositionPos")
@@ -108,10 +150,15 @@ def process_descriptions(data):
                 r"weight :\d",
                 r"weight : \d",
 
-                r"무게:\^\d+\^\d+"
-                r"무게: \^\d+\^\d+"
-                r"무게 :\^\d+\^\d+"
-                r"무게 : \^\d+\^\d+"
+                r"무게:\^\d+\^\d+",
+                r"무게: \^\d+\^\d+",
+                r"무게 :\^\d+\^\d+",
+                r"무게 : \^\d+\^\d+",
+
+                r"重量:\^\d+\^\d+",
+                r"重量: \^\d+\^\d+",
+                r"重量 :\^\d+\^\d+",
+                r"重量 : \^\d+\^\d+",
             ]
             for pattern in patterns_weight:
                 description = remove_pattern(description, pattern)
@@ -138,11 +185,14 @@ def process_descriptions(data):
                 r"Property :\w+",
                 r"Property : \w+",
 
-                r"\^ffffff_\^000000"
+                r"\^ffffff_\^000000\n",
+                r"\^FFFFFF_\^000000",
 
-                r"\n\^000000\n/A\n"
+                r"\n\^000000\n/A\n",
 
-                r"Weapon Level: \d"
+                r"^\n",
+
+                r"Weapon Level: \d",
             ]
             for pattern in patterns_nonsense:
                 description = remove_pattern(description, pattern)

@@ -2,12 +2,15 @@ import { CardsService } from '@/services/cards.service';
 import { LocalStorageService } from '@/services/local-storage.service';
 import { SettingsService } from '@/services/settings.service';
 import { CommonModule } from '@angular/common';
-import { Component, inject, OnDestroy, OnInit } from '@angular/core';
+import { Component, inject, Input, OnDestroy, OnInit } from '@angular/core';
+import { RouterOutlet } from '@angular/router';
 import { Subscription } from 'rxjs';
 import { CardComponent } from './card/card.component';
 import { CardsFoundComponent } from './cards-found/cards-found.component';
 import { CardsPerPageComponent } from './cards-per-page/cards-per-page.component';
 import { PaginationComponent } from './pagination/pagination.component';
+import { SearchComponent } from './search/search.component';
+import { TabsComponent } from './tabs/tabs.component';
 
 @Component({
   selector: 'app-card-list',
@@ -18,45 +21,33 @@ import { PaginationComponent } from './pagination/pagination.component';
     CardsFoundComponent,
     CardsPerPageComponent,
     PaginationComponent,
+    SearchComponent,
+    TabsComponent,
+    RouterOutlet,
   ],
   templateUrl: './card-list.component.html',
+  styleUrl: './card-list.component.scss',
 })
-export class CardListComponent implements OnInit, OnDestroy {
-  cards = inject(CardsService);
-  storage = inject(LocalStorageService);
+export class CardListComponent implements OnInit {
   setting = inject(SettingsService);
-
-  albumSubscription: Subscription;
-  album_show: string[] = [];
+  @Input() card_id_list: string[];
 
   currentPage: number = 0;
   pages_array: number[];
-
   cards_showing: string[];
 
   ngOnInit(): void {
-    this.albumSubscription = this.cards.album_show$.subscribe((items) => {
-      this.album_show = items;
-      this.update();
-    });
-
     this.update();
   }
 
-  ngOnDestroy(): void {
-    if (this.albumSubscription) {
-      this.albumSubscription.unsubscribe();
-    }
-  }
-
   totalPages(): number {
-    return Math.ceil(this.album_show.length / this.setting.items_per_page);
+    return Math.ceil(this.card_id_list.length / this.setting.items_per_page);
   }
 
   itemsToShow(): any[] {
     const startIndex = this.currentPage * this.setting.items_per_page;
     const endIndex = startIndex + this.setting.items_per_page;
-    return this.album_show.slice(startIndex, endIndex);
+    return this.card_id_list.slice(startIndex, endIndex);
   }
 
   changePage(num: string | number) {
@@ -114,7 +105,6 @@ export class CardListComponent implements OnInit, OnDestroy {
         this.cards_showing = this.itemsToShow();
         break;
       default:
-        this.album_show = this.cards.album_show$.getValue();
         this.update('pages_array');
         this.update('cards_showing');
     }

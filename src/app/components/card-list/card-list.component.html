@@ -1,10 +1,10 @@
 <section class="flex flex-col gap-4 bg-base-200 p-4">
   <div class="flex flex-col gap-1">
-    <app-cards-found [album_show]="album_show" />
+    <app-cards-found [album_show]="card_id_list" />
 
     <app-cards-per-page
       [pages_array]="pages_array"
-      [album_show]="album_show"
+      [album_show]="card_id_list"
       (changeNumPerPageEvent)="changeNumPerPage($event)"
     />
 
@@ -15,9 +15,7 @@
     />
   </div>
   <!-- Card List -->
-  <section
-    class="flex min-h-full flex-wrap items-center justify-center gap-2 p-4 text-base-content"
-  >
+  <section class="card-list">
     <ng-template ngFor let-id let-i="index" [ngForOf]="cards_showing">
       <app-card [id]="id" />
     </ng-template>

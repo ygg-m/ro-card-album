@@ -1,8 +1,40 @@
 import { Routes } from '@angular/router';
-import { CardListComponent } from './components/card-list/card-list.component';
-import { MainComponent } from './main/main.component';
 
 export const routes: Routes = [
-  { path: '', component: MainComponent },
-  { path: '**', component: MainComponent },
+  {
+    path: '',
+    pathMatch: 'full',
+    redirectTo: 'complete',
+  },
+  {
+    path: 'complete',
+    loadComponent: () =>
+      import('./pages/complete/complete.component').then(
+        (c) => c.CompleteComponent,
+      ),
+    title: 'RO Card Album - Complete',
+  },
+  {
+    path: 'favorites',
+    loadComponent: () =>
+      import('./pages/favorites/favorites.component').then(
+        (c) => c.FavoritesComponent,
+      ),
+    title: 'RO Card Album - Favorites',
+  },
+  {
+    path: 'random',
+    loadComponent: () =>
+      import('./pages/random/random.component').then((c) => c.RandomComponent),
+    title: 'RO Card Album - Random',
+  },
+  {
+    path: 'memory-game',
+    loadComponent: () =>
+      import('./pages/memory-game/memory-game.component').then(
+        (c) => c.MemoryGameComponent,
+      ),
+    title: 'RO Card Album - Memory Game',
+  },
+  { path: '**', pathMatch: 'full', redirectTo: 'complete' },
 ];

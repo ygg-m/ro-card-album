@@ -1,0 +1,14 @@
+<button
+  [class]="{
+    'bg-primary': active,
+    'text-primary-content': active,
+    'hover:bg-primary-light': active,
+    'hover:text-primary-content': active,
+    'text-dim': !active
+  }"
+>
+  <span class="material-symbols-outlined text-lg">
+    {{ icon }}
+  </span>
+  {{ label }}
+</button>

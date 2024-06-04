@@ -5,12 +5,12 @@
 .btn {
   @include mix.btn-base;
   padding: 2px;
-  background-color: var(--bg-primary);
-  color: var(--txt-primary-white);
+  background-color: var(--primary);
+  color: var(--primary-white);
   transition-duration: 200ms;
 
   &:hover {
-    background-color: var(--bg-primary-light);
+    background-color: var(--primary-light);
     transition-duration: 200ms;
   }
 }

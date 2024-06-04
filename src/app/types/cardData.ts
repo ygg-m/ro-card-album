@@ -9,6 +9,7 @@ export interface CardDataItem {
   dropFrom?: string[];
   cardPrefix?: string;
   dropsFromItem: dropFrom[];
+  type?: string;
 }
 
 type dropFrom = {

@@ -19,7 +19,9 @@ export class CardsService {
   // ID Lists
   album_show$ = new BehaviorSubject<string[]>([]);
   album_items$ = this.album_show$.asObservable();
-  album_complete: string[] = Object.values(card_data).map((e) => e.id);
+  album_complete: string[] = Object.values(card_data)
+    .map((e) => e.id)
+    .filter((e) => card_data[e].name !== null);
   album_random: string[] = this.util.getRandomItems(
     this.album_complete,
     this.setting.num_of_random_cards,
@@ -81,6 +83,9 @@ export class CardsService {
     const base_path: string = '../../assets';
     const scale: string = this.setting.scale;
     const model: string = this.setting.upscale_model;
+    if (this.setting.scale == 'original_scale')
+      return `${base_path}/card_original`;
+
     const full_path: string = `${base_path}/${scale}/${model}`;
 
     return full_path;
@@ -88,7 +93,7 @@ export class CardsService {
 
   getImageUrl(id: string): string {
     const path = this.getImagePath();
-    const ext = this.setting.scale === 'original' ? 'bmp' : 'jpg';
+    const ext = this.setting.scale === 'original_scale' ? 'bmp' : 'jpg';
 
     return `${path}/${id}.${ext}`;
   }

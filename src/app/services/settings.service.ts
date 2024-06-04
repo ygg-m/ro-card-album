@@ -8,6 +8,7 @@ export class SettingsService {
   storage = inject(LocalStorageService);
 
   menu_open: boolean;
+  sett_open: boolean;
   custom_card_design: boolean = true;
   no_back_card: boolean = false;
   disable_flip: boolean = false;
@@ -36,6 +37,7 @@ export class SettingsService {
       custom_card_design: (value) =>
         (this.custom_card_design = value === 'true'),
       disable_flip: (value) => (this.disable_flip = value === 'true'),
+      sett_open: (value) => (this.sett_open = value === 'true'),
       scale: (value) => (this.scale = value),
     };
 
@@ -59,6 +61,7 @@ export class SettingsService {
         (this.custom_card_design = !this.custom_card_design),
       no_back_card: () => (this.no_back_card = !this.no_back_card),
       disable_flip: () => (this.disable_flip = !this.disable_flip),
+      sett_open: () => (this.sett_open = !this.sett_open),
       search_include_description: () =>
         (this.search_include_description = !this.search_include_description),
     };
@@ -75,6 +78,7 @@ export class SettingsService {
       custom_card_design: this.custom_card_design,
       no_back_card: this.no_back_card,
       disable_flip: this.disable_flip,
+      sett_open: this.disable_flip,
       search_include_description: this.search_include_description,
     };
 
@@ -145,6 +149,7 @@ export class SettingsService {
       custom_card_design: this.custom_card_design.toString(),
       no_back_card: this.no_back_card.toString(),
       disable_flip: this.disable_flip.toString(),
+      sett_open: this.sett_open.toString(),
       scale: this.scale.toString(),
     };
 

@@ -7,9 +7,6 @@ import { Component, Input, OnInit } from '@angular/core';
   imports: [CommonModule],
   templateUrl: './cards-found.component.html',
 })
-export class CardsFoundComponent implements OnInit {
-  ngOnInit(): void {
-    console.log(this.album_show);
-  }
+export class CardsFoundComponent {
   @Input() album_show: string[];
 }

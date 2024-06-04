@@ -7,18 +7,18 @@
   flex-direction: column;
   gap: 16px;
 
-  font-size: 0.75rem;
+  font-size: 0.85rem;
 
-  color: var(--txt-base);
+  color: var(--base);
   transition-duration: 200ms;
 
   a {
-    color: var(--txt-primary);
+    color: var(--primary);
     transition-duration: 200ms;
     text-decoration: none;
 
     &:hover {
-      color: var(--txt-secondary-light);
+      color: var(--secondary-light);
     }
   }
 }

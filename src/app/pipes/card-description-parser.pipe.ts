@@ -23,6 +23,7 @@ export class CardDescriptionParserPipe implements PipeTransform {
     const colorPattern = /\^([0-9A-Fa-f]{6})/g;
     const ignoreColorPattern = /\^000000/g;
     const hrPattern = /^-{2,}$/;
+    const jpHrPattern = /^―{2,}$/;
 
     // Iterate over each line
     lines.forEach((line) => {
@@ -49,7 +50,13 @@ export class CardDescriptionParserPipe implements PipeTransform {
 
       // Replace groups of '-' with <hr> tags
       if (hrPattern.test(line)) {
-        htmlParts.push('<hr class="border-slate-500 mt-4 pb-4" />');
+        htmlParts.push(
+          '<hr style="border-top: 1px solid rgb(0, 0, 0, 0.25); border-bottom: none;" />',
+        );
+      } else if (jpHrPattern.test(line)) {
+        htmlParts.push(
+          '<hr style="border-top: 1px solid rgb(0, 0, 0, 0.25); border-bottom: none;" />',
+        );
       } else {
         htmlParts.push(`<p>${line}</p>`);
       }

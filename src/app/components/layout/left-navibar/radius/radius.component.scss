@@ -9,7 +9,7 @@
   -moz-user-select: none;
   -ms-user-select: none;
   user-select: none;
-  color: var(--txt-base);
+  color: var(--base);
   transition-duration: 200ms;
 
   &.disabled {
@@ -17,7 +17,7 @@
     cursor: default;
 
     &:hover input ~ .checkmark {
-      background-color: var(--bg-base-light);
+      background-color: var(--base-light);
     }
   }
 
@@ -35,12 +35,12 @@
   }
 
   &:hover input ~ .checkmark {
-    background-color: var(--bg-base);
+    background-color: var(--base);
     transition-duration: 200ms;
   }
 
   & input:checked ~ .checkmark {
-    background-color: var(--bg-primary);
+    background-color: var(--primary);
     transition-duration: 200ms;
   }
 
@@ -70,7 +70,7 @@
     margin: auto;
     height: 24px;
     width: 24px;
-    background-color: var(--bg-base-light);
+    background-color: var(--base-light);
     border-radius: v.$radius;
     transition-duration: 200ms;
 
@@ -86,7 +86,7 @@
       height: 0px;
       transition-duration: 200ms;
       border-radius: calc(v.$radius * 0.75);
-      background: var(--bg-primary-white);
+      background: var(--primary-white);
     }
   }
 }
