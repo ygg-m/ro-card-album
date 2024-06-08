@@ -1,15 +1,24 @@
-import { CardsService } from '@/services/cards.service';
-import { LocalStorageService } from '@/services/local-storage.service';
+import { TooltipDirective } from '@/directives/tooltip.directive';
+import { SearchService } from '@/services/search.service';
 import { SettingsService } from '@/services/settings.service';
 import { CommonModule } from '@angular/common';
-import { Component, inject, Input, OnDestroy, OnInit } from '@angular/core';
+import {
+  AfterViewInit,
+  Component,
+  ElementRef,
+  inject,
+  Input,
+  OnChanges,
+  OnInit,
+  Renderer2,
+  SimpleChanges,
+  ViewChild,
+} from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import { Subscription } from 'rxjs';
 import { CardComponent } from './card/card.component';
 import { CardsFoundComponent } from './cards-found/cards-found.component';
 import { CardsPerPageComponent } from './cards-per-page/cards-per-page.component';
 import { PaginationComponent } from './pagination/pagination.component';
-import { SearchComponent } from './search/search.component';
 import { TabsComponent } from './tabs/tabs.component';
 
 @Component({
@@ -21,20 +30,26 @@ import { TabsComponent } from './tabs/tabs.component';
     CardsFoundComponent,
     CardsPerPageComponent,
     PaginationComponent,
-    SearchComponent,
     TabsComponent,
+    TooltipDirective,
     RouterOutlet,
   ],
   templateUrl: './card-list.component.html',
   styleUrl: './card-list.component.scss',
 })
-export class CardListComponent implements OnInit {
+export class CardListComponent implements OnInit, OnChanges {
   setting = inject(SettingsService);
+  search = inject(SearchService);
+
   @Input() card_id_list: string[];
 
   currentPage: number = 0;
   pages_array: number[];
   cards_showing: string[];
+
+  ngOnChanges(changes: SimpleChanges): void {
+    if ('card_id_list' in changes) this.update();
+  }
 
   ngOnInit(): void {
     this.update();
@@ -92,7 +107,6 @@ export class CardListComponent implements OnInit {
 
   changeNumPerPage(opt: string | number) {
     this.setting.changeNumPerPage(opt);
-
     this.update();
   }
 
@@ -108,5 +122,10 @@ export class CardListComponent implements OnInit {
         this.update('pages_array');
         this.update('cards_showing');
     }
+  }
+
+  onSelectedValueChange(value: string) {
+    this.setting.changeNumPerPage(Number(value));
+    this.update();
   }
 }

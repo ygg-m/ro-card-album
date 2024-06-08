@@ -1,13 +1,63 @@
-<form
-  [formGroup]="form"
-  (ngSubmit)="makeSearch()"
-  class="h-full w-full text-lg text-neutral-content"
->
+<form [formGroup]="form" (ngSubmit)="makeSearch()">
   <input
     type="search"
     formControlName="search"
     placeholder="Search Card..."
-    class="h-full rounded-btn bg-neutral p-2 px-4"
     (keydown.enter)="makeSearch()"
   />
+  <button (click)="makeSearch()">
+    <span class="material-symbols-outlined"> search </span>
+  </button>
 </form>
+
+<div class="parameters">
+  <span>Include:</span>
+  <app-tag [label]="'Name'" [var]="'name'" [value]="search.include['name']" />
+  <app-tag
+    [label]="'ID Name'"
+    [var]="'idName'"
+    [value]="search.include['idName']"
+  />
+  <app-tag
+    [label]="'ID Number'"
+    [var]="'idNumber'"
+    [value]="search.include['idNumber']"
+  />
+  <app-tag
+    [label]="'Description'"
+    [var]="'description'"
+    [value]="search.include['description']"
+  />
+  <app-tag
+    [label]="'Equip'"
+    [var]="'composition'"
+    [value]="search.include['composition']"
+  />
+  <app-tag [label]="'Type'" [var]="'type'" [value]="search.include['type']" />
+  <app-tag
+    [label]="'Prefix'"
+    [var]="'prefix'"
+    [value]="search.include['prefix']"
+  />
+  <app-tag
+    [label]="'Suffix'"
+    [var]="'suffix'"
+    [value]="search.include['suffix']"
+  />
+  <app-tag
+    [label]="'Date Added'"
+    [var]="'dateAdded'"
+    [value]="search.include['dateAdded']"
+  />
+  <app-tag
+    [label]="'Item Spawner'"
+    [var]="'itemSpawn'"
+    [value]="search.include['itemSpawn']"
+  />
+  <app-tag
+    [label]="'Who Drops'"
+    [var]="'whoDrops'"
+    [value]="search.include['whoDrops']"
+  />
+  <app-tag [label]="'All'" [var]="'all'" [value]="search.include['all']" />
+</div>

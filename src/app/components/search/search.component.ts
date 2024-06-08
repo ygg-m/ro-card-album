@@ -1,16 +1,20 @@
 import { CardsService } from '@/services/cards.service';
 import { SearchService } from '@/services/search.service';
-import { Component, inject, Input } from '@angular/core';
+import { Component, EventEmitter, inject, Input, Output } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
+import { TagComponent } from './tag/tag.component';
 
 @Component({
   selector: 'app-search',
   standalone: true,
-  imports: [ReactiveFormsModule],
+  imports: [ReactiveFormsModule, TagComponent],
   templateUrl: './search.component.html',
+  styleUrl: './search.component.scss',
 })
 export class SearchComponent {
-  @Input() currentTab: number = 0;
+  @Input() album: string[];
+  @Output() searchEmitter = new EventEmitter<string[]>();
+
   cards = inject(CardsService);
   search = inject(SearchService);
   private fb = inject(FormBuilder);
@@ -22,21 +26,8 @@ export class SearchComponent {
 
   makeSearch() {
     const value = this.form.value.search;
-    const album = this.getCurrentAlbum();
+    const result = this.search.search(value, this.album);
 
-    this.cards.album_show$.next(this.search.search(value, album));
-  }
-
-  getCurrentAlbum() {
-    switch (this.currentTab) {
-      case 0:
-        return this.cards.album_complete;
-      case 1:
-        return this.cards.album_favorite;
-      case 2:
-        return this.cards.album_random;
-      default:
-        return this.cards.album_complete;
-    }
+    this.searchEmitter.emit(result);
   }
 }

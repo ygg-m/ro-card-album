@@ -1,6 +1,10 @@
 <div class="card" [class]="data.type">
-  <div class="buttons" *ngIf="!showFront">
-    <a class="divine-pride" [href]="divine_pride_url + data.id">
+  <div class="buttons" *ngIf="!showFront && cardInfo">
+    <a
+      class="divine-pride"
+      appTooltip="Divine Pride"
+      [href]="divine_pride_url + data.id"
+    >
       <img
         src="https://www.google.com/s2/favicons?sz=64&domain_url=https://www.divine-pride.net/"
         alt="Divine Pride Icon"
@@ -10,11 +14,24 @@
 
   <!-- Action Buttons -->
   <div class="buttons" *ngIf="showFront">
-    <button>
+    <button appTooltip="Expand Card">
       <span class="material-symbols-outlined"> expand_content </span>
     </button>
 
-    <button [class.favorited]="favorited" (click)="toggleFavorite()">
+    <button
+      class="favorited"
+      appTooltip="Remove from Favorites"
+      *ngIf="favorited"
+      (click)="toggleFavorite()"
+    >
+      <span class="material-symbols-outlined"> star </span>
+    </button>
+
+    <button
+      *ngIf="!favorited"
+      appTooltip="Add to Favorites"
+      (click)="toggleFavorite()"
+    >
       <span class="material-symbols-outlined"> star </span>
     </button>
   </div>
@@ -29,9 +46,30 @@
     <!-- Back Card -->
     <div class="back">
       <div *ngIf="cardInfo" class="data">
-        <div class="item" *ngIf="data.compositionPos">
-          <span class="title">Compound on</span>
-          <span class="item-content">{{ data.compositionPos }}</span>
+        <div class="title">
+          <span class="name">{{
+            data.name
+              .replace("Card", "")
+              .replace("カード", "")
+              .replace("카드", "")
+          }}</span>
+          <span class="id" appTooltip="Card ID">#{{ data.id }}</span>
+        </div>
+
+        <div class="equip-prefix">
+          <span class="item" appTooltip="Card Suffix" *ngIf="data.cardSuffix">
+            {{ data.cardSuffix }}
+          </span>
+
+          <span *ngIf="data.cardSuffix">-</span>
+
+          <span class="item" appTooltip="Equip">{{ data.compositionPos }}</span>
+
+          <span *ngIf="data.cardPrefix">-</span>
+
+          <span class="item" appTooltip="Card Prefix">
+            {{ data.cardPrefix }}
+          </span>
         </div>
 
         <div class="description-container">
@@ -40,34 +78,50 @@
             [innerHTML]="data.description | cardDescriptionParser"
           ></div>
         </div>
-
-        <div class="item" *ngIf="data.cardPrefix">
-          <span class="title">Prefix</span>
-          <span class="item-content">{{ data.cardPrefix }}</span>
-        </div>
       </div>
 
       <!-- Card Back Image -->
       <img
-        *ngIf="!setting.no_back_card || !cardInfo"
-        ngSrc="../../../../assets/icons/card_back.png"
+        *ngIf="!cardInfo"
+        src="../../../../assets/icons/card_back.png"
         alt="Card Back"
         class="card-back"
         priority
         width="300"
         height="400"
       />
+
+      <!-- Card Back Image -->
+      <!-- <img
+        *ngIf="setting.no_back_card || cardInfo"
+        ngSrc="{{ url }}"
+        alt="Card Back"
+        class="card-back"
+        priority
+        width="300"
+        height="400"
+      /> -->
     </div>
 
     <!-- Front Card -->
 
-    <div class="front" [class.backface-hidden]="!setting.no_back_card">
+    <div class="front">
       <div *ngIf="setting.custom_card_design" class="data">
         <div class="top">
           <span class="name">
-            {{ data.name.replace("Card", "") }}
+            {{
+              data.name
+                .replace("Card", "")
+                .replace("カード", "")
+                .replace("카드", "")
+            }}
             <span class="stroke">
-              {{ data.name.replace("Card", "") }}
+              {{
+                data.name
+                  .replace("Card", "")
+                  .replace("カード", "")
+                  .replace("카드", "")
+              }}
             </span>
           </span>
           <span class="id"

@@ -1,19 +1,18 @@
-<section class="flex flex-col gap-4 bg-base-200 p-4">
-  <div class="flex flex-col gap-1">
-    <app-cards-found [album_show]="card_id_list" />
-
-    <app-cards-per-page
-      [pages_array]="pages_array"
-      [album_show]="card_id_list"
-      (changeNumPerPageEvent)="changeNumPerPage($event)"
-    />
+<section>
+  <!-- Pagination -->
+  <div class="pagination">
+    <span class="select-label"> Cards per page:</span>
+    <app-cards-per-page (selectedValueChange)="onSelectedValueChange($event)" />
 
     <app-pagination
-      [pages_array]="pages_array"
-      (changePageEvent)="changePage($event)"
       [currentPage]="currentPage"
+      [itemsPerPage]="setting.items_per_page"
+      [totalItems]="card_id_list.length"
+      [cardsShowing]="cards_showing.length"
+      (pageChange)="changePage($event)"
     />
   </div>
+
   <!-- Card List -->
   <section class="card-list">
     <ng-template ngFor let-id let-i="index" [ngForOf]="cards_showing">
@@ -21,18 +20,26 @@
     </ng-template>
   </section>
 
-  <section
-    *ngIf="pages_array.length < 1"
-    class="flex w-full items-center justify-start gap-4 bg-base-200 p-14 text-base-content"
-  >
+  <!-- Empty List -->
+  <section class="empty" *ngIf="pages_array.length < 1">
     <img src="../../../assets/icons/whisp.gif" alt="Whisp Emote" />
     <p class="text-2xl italic text-dim">Oops, the list is empty.</p>
   </section>
 
   <!-- Pagination -->
-  <app-pagination
-    [pages_array]="pages_array"
-    (changePageEvent)="changePage($event)"
-    [currentPage]="currentPage"
-  />
+  <div class="pagination bottom">
+    <span class="select-label"> Cards per page:</span>
+    <app-cards-per-page
+      [invert]="true"
+      (selectedValueChange)="onSelectedValueChange($event)"
+    />
+
+    <app-pagination
+      [currentPage]="currentPage"
+      [itemsPerPage]="setting.items_per_page"
+      [totalItems]="card_id_list.length"
+      [cardsShowing]="cards_showing.length"
+      (pageChange)="changePage($event)"
+    />
+  </div>
 </section>

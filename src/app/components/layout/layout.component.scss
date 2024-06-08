@@ -15,5 +15,6 @@ nav.navibar {
     border-radius: calc(var(--radius) * 2);
     background-color: var(--base-200);
     transition: background-color 200ms;
+    overflow: auto;
   }
 }

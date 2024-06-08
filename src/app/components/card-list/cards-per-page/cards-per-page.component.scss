@@ -1,0 +1,137 @@
+section {
+  position: relative;
+  color: var(--base-black);
+  user-select: none;
+  cursor: pointer;
+
+  span.box {
+    padding: 8px 8px 8px 16px;
+    border: 1px solid var(--base-light);
+    border-radius: var(--radius);
+    transition-duration: 200ms;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    .text {
+      width: 20px;
+    }
+
+    .icon {
+      transition-duration: 200ms;
+      transform: rotate(-90deg);
+      color: var(--base-light);
+    }
+
+    &.open {
+      border-color: var(--base-black);
+
+      .icon {
+        transform: rotate(90deg);
+        color: var(--base-black);
+      }
+    }
+  }
+
+  .options {
+    position: absolute;
+    z-index: 1000;
+    transition-duration: 200ms;
+
+    border-radius: var(--radius);
+    overflow: hidden;
+
+    box-shadow: 0 4px 16px rgb(0, 0, 0, 0.25);
+
+    &.invert {
+      top: none;
+      bottom: 42px;
+    }
+    li {
+      list-style-type: none;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      cursor: pointer;
+      padding: 8px 32px;
+      background-color: var(--base-100);
+
+      transition-duration: 200ms;
+
+      &:hover {
+        background-color: var(--base-200);
+      }
+
+      &.active {
+        background-color: var(--base-300);
+      }
+    }
+  }
+}
+
+.custom-select {
+  position: relative;
+
+  select {
+    display: none;
+  }
+
+  .select-selected {
+    border: 1px solid var(--base);
+    border-radius: var(--radius);
+    transition-duration: 200ms;
+
+    &:hover {
+      border: 1px solid var(--base-dark);
+    }
+
+    /*style the arrow inside the select element:*/
+    &:after {
+      position: absolute;
+      content: "";
+      top: 14px;
+      right: 10px;
+      width: 0;
+      height: 0;
+      border: 6px solid transparent;
+      border-color: var(--base) transparent transparent transparent;
+    }
+
+    &.select-arrow-active:after {
+      border-color: transparent transparent var(--base) transparent;
+      top: 7px;
+    }
+  }
+
+  /*style the items (options), including the selected item:*/
+  .select-items div,
+  .select-selected {
+    color: var(--base-black);
+    padding: 8px 16px;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  /*style items (options):*/
+  .select-items {
+    position: absolute;
+    background-color: var(--base);
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 99;
+  }
+
+  /*hide the items when the select box is closed:*/
+  .select-hide {
+    display: none;
+  }
+
+  .select-items div:hover,
+  .same-as-selected {
+    background-color: var(--base-light);
+  }
+}

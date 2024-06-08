@@ -1,19 +1,60 @@
+import { TooltipDirective } from '@/directives/tooltip.directive';
 import { CommonModule } from '@angular/common';
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import {
+  Component,
+  EventEmitter,
+  Input,
+  OnChanges,
+  OnInit,
+  Output,
+} from '@angular/core';
+import { FormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-pagination',
   standalone: true,
-  imports: [CommonModule],
+  imports: [CommonModule, FormsModule, TooltipDirective],
   templateUrl: './pagination.component.html',
+  styleUrl: './pagination.component.scss',
 })
-export class PaginationComponent {
-  @Input() pages_array: number[];
+export class PaginationComponent implements OnChanges {
   @Input() currentPage: number;
+  @Input() itemsPerPage: number;
+  @Input() totalItems: number;
+  @Input() cardsShowing: number;
 
-  @Output() changePageEvent = new EventEmitter<string | number>();
+  @Output() pageChange = new EventEmitter<string | number>();
 
-  changePage(opt: string | number) {
-    this.changePageEvent.emit(opt);
+  pageInput: number;
+
+  ngOnChanges(): void {
+    this.pageInput = this.currentPage + 1;
+  }
+
+  get startItem(): number {
+    return this.currentPage * this.itemsPerPage + 1;
+  }
+
+  get endItem(): number {
+    return this.currentPage * this.itemsPerPage + this.cardsShowing;
+  }
+
+  changePage(action: string | number) {
+    this.pageChange.emit(action);
+  }
+
+  onPageInputChange() {
+    let page = this.pageInput - 1;
+    if (page < 0) {
+      page = 0;
+    } else if (page > this.totalPages() - 1) {
+      page = this.totalPages() - 1;
+    }
+
+    this.pageChange.emit(page);
+  }
+
+  totalPages(): number {
+    return Math.ceil(this.totalItems / this.itemsPerPage);
   }
 }

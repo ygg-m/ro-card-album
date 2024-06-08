@@ -1,44 +1,33 @@
 import json
 import os
 
-def clean_drops_from_item(drops_from_item):
-    """
-    Clean each object in the dropsFromItem list to retain only 'sourceId', 'sourceName', and 'chance'.
-    """
-    cleaned_items = []
-    for item in drops_from_item:
-        cleaned_item = {
-            'sourceId': item.get('sourceId'),
-            'sourceName': item.get('sourceName'),
-            'chance': item.get('chance')
-        }
-        cleaned_items.append(cleaned_item)
-    return cleaned_items
-
-def main():
-    json_file_path = './card_data.json'
-    
+def update_card_prefix_to_suffix(json_file_path):
     # Read the existing JSON file
-    if os.path.exists(json_file_path):
-        with open(json_file_path, 'r', encoding='utf-8') as json_file:
-            existing_data = json.load(json_file)
-    else:
-        raise FileNotFoundError(f"The file {json_file_path} does not exist.")
+    if not os.path.exists(json_file_path):
+        raise FileNotFoundError(f"JSON file not found at {json_file_path}")
 
-    # Iterate through each item in the existing data
-    for id, item_data in existing_data.items():
-        # Add the 'id' key
-        item_data['id'] = id
+    with open(json_file_path, 'r', encoding='utf-8') as json_file:
+        data = json.load(json_file)
 
-        # Clean the 'dropsFromItem' field if it exists
-        if 'dropsFromItem' in item_data:
-            item_data['dropsFromItem'] = clean_drops_from_item(item_data['dropsFromItem'])
+    # Process each entry
+    for item in data.values():
+        card_prefix = item.get('cardPrefix')
+        if card_prefix:
+            if 'of' in card_prefix:
+                # If "of" is in cardPrefix, keep it as cardPrefix
+                item['cardPrefix'] = card_prefix
+            else:
+                # If "of" is not in cardPrefix, move it to cardSuffix and remove cardPrefix
+                item['cardSuffix'] = card_prefix
+                del item['cardPrefix']
 
     # Write the updated data back to the JSON file
     with open(json_file_path, 'w', encoding='utf-8') as json_file:
-        json.dump(existing_data, json_file, ensure_ascii=False, indent=4)
-    
-    print(f"JSON file cleaned and updated successfully at {json_file_path}")
+        json.dump(data, json_file, ensure_ascii=False, indent=4)
 
+    print(f"JSON file updated successfully at {json_file_path}")
+
+# Example usage
 if __name__ == '__main__':
-    main()
+    json_file_path = './card_data.json'
+    update_card_prefix_to_suffix(json_file_path)

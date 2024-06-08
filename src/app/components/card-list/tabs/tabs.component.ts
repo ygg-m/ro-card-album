@@ -1,7 +1,6 @@
 import { CardsService } from '@/services/cards.service';
 import { CommonModule } from '@angular/common';
 import { Component, inject } from '@angular/core';
-import { SearchComponent } from '../search/search.component';
 import { TabComponent } from './tab/tab.component';
 
 interface Tab {
@@ -13,7 +12,7 @@ interface Tab {
 @Component({
   selector: 'app-tabs',
   standalone: true,
-  imports: [TabComponent, CommonModule, SearchComponent],
+  imports: [TabComponent, CommonModule],
   templateUrl: './tabs.component.html',
   styleUrl: './tabs.component.scss',
 })

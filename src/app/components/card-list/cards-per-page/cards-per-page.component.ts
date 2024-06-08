@@ -1,21 +1,43 @@
 import { SettingsService } from '@/services/settings.service';
 import { CommonModule } from '@angular/common';
-import { Component, EventEmitter, inject, Input, Output } from '@angular/core';
+import {
+  Component,
+  ElementRef,
+  EventEmitter,
+  HostListener,
+  inject,
+  Input,
+  Output,
+} from '@angular/core';
 
 @Component({
   selector: 'app-cards-per-page',
   standalone: true,
   imports: [CommonModule],
   templateUrl: './cards-per-page.component.html',
+  styleUrl: './cards-per-page.component.scss',
 })
 export class CardsPerPageComponent {
-  @Input() pages_array: number[];
-  @Input() album_show: string[];
+  @Output() selectedValueChange = new EventEmitter<string>();
+  @Input() invert: boolean;
   setting = inject(SettingsService);
+  open: boolean = false;
 
-  @Output() changeNumPerPageEvent = new EventEmitter<string | number>();
+  elementRef = inject(ElementRef);
 
-  changeNumPerPage(opt: string | number) {
-    this.changeNumPerPageEvent.emit(opt);
+  select(opt: string) {
+    this.selectedValueChange.emit(opt);
+    this.open = false;
+  }
+
+  toggleMenu() {
+    this.open = !this.open;
+  }
+
+  @HostListener('document:click', ['$event'])
+  onClickOutside(event: MouseEvent) {
+    if (!this.elementRef.nativeElement.contains(event.target)) {
+      this.open = false;
+    }
   }
 }

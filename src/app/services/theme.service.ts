@@ -12,7 +12,8 @@ export class ThemeService {
   theme = signal<string>(this.storage.getItem('theme') ?? 'light');
 
   constructor() {
-    this.changeTheme(this.storage.getItem('theme'));
+    this.changeTheme(this.storage.getItem('theme') ?? 'light');
+
     effect(() => {
       this.storage.setItem('theme', this.theme());
     });

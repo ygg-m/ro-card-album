@@ -1,4 +1,5 @@
 import { card_data } from '@/data/card_data';
+import { TooltipDirective } from '@/directives/tooltip.directive';
 import { CardDescriptionParserPipe } from '@/pipes/card-description-parser.pipe';
 import { CardsService } from '@/services/cards.service';
 import { SettingsService } from '@/services/settings.service';
@@ -9,7 +10,12 @@ import { Component, inject, Input, OnInit } from '@angular/core';
 @Component({
   selector: 'app-card',
   standalone: true,
-  imports: [NgOptimizedImage, CommonModule, CardDescriptionParserPipe],
+  imports: [
+    NgOptimizedImage,
+    CommonModule,
+    CardDescriptionParserPipe,
+    TooltipDirective,
+  ],
   templateUrl: './card.component.html',
   styleUrl: './card.component.scss',
 })

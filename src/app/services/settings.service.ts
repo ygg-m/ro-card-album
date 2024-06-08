@@ -7,19 +7,19 @@ import { LocalStorageService } from './local-storage.service';
 export class SettingsService {
   storage = inject(LocalStorageService);
 
-  menu_open: boolean;
-  sett_open: boolean;
+  menu_open: boolean = false;
+  sett_open: boolean = false;
   custom_card_design: boolean = true;
   no_back_card: boolean = false;
   disable_flip: boolean = false;
   search_include_description: boolean = false;
 
-  num_of_random_cards = 6;
-  items_per_page: number = 50;
+  num_of_random_cards: number = 6;
+  items_per_page: number = 25;
   items_per_page_variance: number = 5;
 
   upscale_model: string = 'realesrgan';
-  scale: string = 'original';
+  scale: string = 'original_scale';
 
   constructor() {
     this.init();

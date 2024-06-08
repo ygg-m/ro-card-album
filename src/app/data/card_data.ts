@@ -6,7 +6,6 @@ export const card_data: CardData = {
     name: 'Poring Card',
     resName: '이름없는카드',
     description: 'Luk +2\nPerfect Dodge +1\n',
-    cardPrefix: 'Lucky',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -39,13 +38,13 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4001',
     type: 'normal',
+    cardSuffix: 'Lucky',
   },
   '4002': {
     aegisName: 'Fabre_Card',
     name: 'Fabre Card',
     resName: '이름없는카드',
     description: 'Vit + 1\nMax HP + 100',
-    cardPrefix: 'Vital',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -78,13 +77,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4002',
     type: 'normal',
+    cardSuffix: 'Vital',
   },
   '4003': {
     aegisName: 'Pupa_Card',
     name: 'Pupa Card',
     resName: '이름없는카드',
     description: 'Max HP + 700',
-    cardPrefix: 'Hard',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -152,13 +151,13 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4003',
     type: 'normal',
+    cardSuffix: 'Hard',
   },
   '4004': {
     aegisName: 'Drops_Card',
     name: 'Drops Card',
     resName: '이름없는카드',
     description: 'Dex +1\nHit +3\n',
-    cardPrefix: 'Dexterous',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -191,6 +190,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4004',
     type: 'normal',
+    cardSuffix: 'Dexterous',
   },
   '4005': {
     aegisName: 'Poring__Card',
@@ -198,7 +198,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase damage\nof attacks inflicted on Shadow property by 20%.\n',
-    cardPrefix: 'Hallowed',
     dropsFromItem: [
       {
         sourceId: 644,
@@ -256,13 +255,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4005',
     type: 'normal',
+    cardSuffix: 'Hallowed',
   },
   '4006': {
     aegisName: 'Lunatic_Card',
     name: 'Lunatic Card',
     resName: '이름없는카드',
     description: 'Luk +1\nCritical Rate +1\nPerfect Dodge +1\n',
-    cardPrefix: 'Lucky',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -295,13 +294,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4006',
     type: 'normal',
+    cardSuffix: 'Lucky',
   },
   '4007': {
     aegisName: 'Pecopeco_Egg_Card',
     name: 'Pecopeco Egg Card',
     resName: '이름없는카드',
     description: 'Increases physical damage on Formless race targets by 20%.',
-    cardPrefix: 'Beholder',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -339,13 +338,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4007',
     type: 'normal',
+    cardSuffix: 'Beholder',
   },
   '4008': {
     aegisName: 'Picky_Card',
     name: 'Picky Card',
     resName: '이름없는카드',
     description: 'Str + 1\nAtk + 10',
-    cardPrefix: 'Extra',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -378,6 +377,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4008',
     type: 'normal',
+    cardSuffix: 'Extra',
   },
   '4009': {
     aegisName: 'Chonchon_Card',
@@ -385,7 +385,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Agi + 1\nFlee + 2\n^800080Set Bonus^000000\n^008080Chonchon Card^000000\n^008080Dragon Fly Card^000000\nFlee + 18\n^800080Set Bonus^000000\n^008080Old Pink Poo Hat [1]^000000\n^008080Sandals [1]^000000\n^008080Chonchon Card^000000\nMax HP + 4%\nMax SP + 4%.\nAdditional Max HP + 2% and Max SP + 2% per upgrade level of ^008080Sandals [1]^000000.',
-    cardPrefix: 'Light',
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -413,13 +412,13 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4009',
     type: 'normal',
+    cardSuffix: 'Light',
   },
   '4010': {
     aegisName: 'Wilow_Card',
     name: 'Willow Card',
     resName: '이름없는카드',
     description: 'Max SP + 80',
-    cardPrefix: 'Wise',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -447,13 +446,13 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4010',
     type: 'normal',
+    cardSuffix: 'Wise',
   },
   '4011': {
     aegisName: 'Picky__Card',
     name: 'Picky Egg Card',
     resName: '이름없는카드',
     description: 'Vit +1\nMax HP + 100',
-    cardPrefix: 'Dynamic',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -481,13 +480,13 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4011',
     type: 'normal',
+    cardSuffix: 'Dynamic',
   },
   '4012': {
     aegisName: 'Thief_Bug_Egg_Card',
     name: 'Thief Bug Egg Card',
     resName: '이름없는카드',
     description: 'Max HP + 400',
-    cardPrefix: 'Rigid',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -515,13 +514,13 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4012',
     type: 'normal',
+    cardSuffix: 'Rigid',
   },
   '4013': {
     aegisName: 'Andre_Egg_Card',
     name: 'Andre Egg Card',
     resName: '이름없는카드',
     description: 'Max HP + 5%',
-    cardPrefix: 'Excellent',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -549,6 +548,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4013',
     type: 'normal',
+    cardSuffix: 'Excellent',
   },
   '4014': {
     aegisName: 'Roda_Frog_Card',
@@ -594,7 +594,6 @@ export const card_data: CardData = {
     name: 'Condor Card',
     resName: '이름없는카드',
     description: 'Flee + 10',
-    cardPrefix: 'Quick',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -627,13 +626,13 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4015',
     type: 'normal',
+    cardSuffix: 'Quick',
   },
   '4016': {
     aegisName: 'Thief_Bug_Card',
     name: 'Thief Bug Card',
     resName: '이름없는카드',
     description: 'Agi + 1',
-    cardPrefix: 'Speedy',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -661,6 +660,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4016',
     type: 'normal',
+    cardSuffix: 'Speedy',
   },
   '4017': {
     aegisName: 'Savage_Babe_Card',
@@ -668,7 +668,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a 5% chance of inflicting ^800000Stun^000000 on the target when performing a physical attack.',
-    cardPrefix: 'Stun',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -701,13 +700,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4017',
     type: 'normal',
+    cardSuffix: 'Stun',
   },
   '4018': {
     aegisName: 'Andre_Larva_Card',
     name: 'Andre Larva Card',
     resName: '이름없는카드',
     description: 'Int + 1\nMax SP + 10',
-    cardPrefix: 'Smart',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -724,13 +723,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4018',
     type: 'old',
+    cardSuffix: 'Smart',
   },
   '4019': {
     aegisName: 'Hornet_Card',
     name: 'Hornet Card',
     resName: '이름없는카드',
     description: 'Str + 1\nAtk + 3',
-    cardPrefix: 'Martyr',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -758,6 +757,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4019',
     type: 'normal',
+    cardSuffix: 'Martyr',
   },
   '4020': {
     aegisName: 'Farmiliar_Card',
@@ -765,7 +765,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 5\nAdds a 5% chance of inflicting ^800000Blind^000000 on the target when performing a physical attack.',
-    cardPrefix: 'Blink',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -793,13 +792,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4020',
     type: 'normal',
+    cardSuffix: 'Blink',
   },
   '4021': {
     aegisName: 'Rocker_Card',
     name: 'Rocker Card',
     resName: '이름없는카드',
     description: 'Dex +1\nATK +5\n',
-    cardPrefix: 'Skillful',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -832,6 +831,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4021',
     type: 'normal',
+    cardSuffix: 'Skillful',
   },
   '4022': {
     aegisName: 'Spore_Card',
@@ -917,7 +917,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 5\nAdds a 5% chance of inflicting ^800000Sleep^000000 on the target when performing a physical attack.',
-    cardPrefix: 'Drowsy',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -945,6 +944,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4024',
     type: 'normal',
+    cardSuffix: 'Drowsy',
   },
   '4025': {
     aegisName: 'Skeleton_Card',
@@ -952,7 +952,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 10\nAdds a 2% chance of inflicting ^800000Stun^000000 on the target when performing a physical attack.\n^800080Set Bonus^000000\n^008080Skel Prisoner Card^000000\n^008080Skeleton Card^000000\nAdds a 3% chance of inflicting ^800000Sleep^000000 on the attacker when receiving a physical attack.',
-    cardPrefix: 'Keen',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -980,13 +979,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4025',
     type: 'normal',
+    cardSuffix: 'Keen',
   },
   '4026': {
     aegisName: 'Thief_Bug_Female_Card',
     name: 'Female Thief Bug Card',
     resName: '이름없는카드',
     description: 'Agi + 1\nFlee + 1',
-    cardPrefix: 'Shrewd',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -1014,13 +1013,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4026',
     type: 'normal',
+    cardSuffix: 'Shrewd',
   },
   '4027': {
     aegisName: 'Kukre_Card',
     name: 'Kukre Card',
     resName: '이름없는카드',
     description: 'Agi + 2',
-    cardPrefix: 'Athletic',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -1048,13 +1047,13 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4027',
     type: 'normal',
+    cardSuffix: 'Athletic',
   },
   '4028': {
     aegisName: 'Tarou_Card',
     name: 'Tarou Card',
     resName: '이름없는카드',
     description: 'Str +2\n',
-    cardPrefix: 'Double-Forced',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -1082,13 +1081,13 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4028',
     type: 'normal',
+    cardSuffix: 'Double-Forced',
   },
   '4029': {
     aegisName: 'Wolf_Card',
     name: 'Wolf Card',
     resName: '이름없는카드',
     description: 'ATK +15\nCritical Rate +1\n',
-    cardPrefix: 'Wolverine',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -1116,13 +1115,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4029',
     type: 'normal',
+    cardSuffix: 'Wolverine',
   },
   '4030': {
     aegisName: 'Mandragora_Card',
     name: 'Mandragora Card',
     resName: '이름없는카드',
     description: 'Increases physical damage on Wind property targets by 20%.',
-    cardPrefix: 'Windy',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -1160,6 +1159,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4030',
     type: 'normal',
+    cardSuffix: 'Windy',
   },
   '4031': {
     aegisName: 'Pecopeco_Card',
@@ -1244,7 +1244,6 @@ export const card_data: CardData = {
     name: 'Poporing Card',
     resName: '이름없는카드',
     description: 'Enables ^0000FFLevel 1 Detoxify^000000.',
-    cardPrefix: 'Detoxication',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -1277,13 +1276,13 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4033',
     type: 'normal',
+    cardSuffix: 'Detoxication',
   },
   '4034': {
     aegisName: 'Worm_Tail_Card',
     name: 'Wormtail Card',
     resName: '이름없는카드',
     description: 'Dex + 2',
-    cardPrefix: 'Clever',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -1316,6 +1315,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4034',
     type: 'normal',
+    cardSuffix: 'Clever',
   },
   '4035': {
     aegisName: 'Hydra_Card',
@@ -1323,7 +1323,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage on Demi-Human race targets by 20%.\nIncreases physical damage on Human Player race targets by 20%.',
-    cardPrefix: 'Bloody',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -1361,6 +1360,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4035',
     type: 'normal',
+    cardSuffix: 'Bloody',
   },
   '4036': {
     aegisName: 'Muka_Card',
@@ -1368,7 +1368,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'HP Recovery +10%\n^6A5ACDAlchemist Card Set^000000\n^3CB371Zipper Bear Card^000000\n^3CB371Baby Leopard Card^000000\n^3CB371Raggler Card^000000\n^3CB371Muka Card^000000\n^3CB371Holden Card^000000\nStr +4\n+20% Mammonite Damage\n+1 SP per attack.\n+7% Max HP/SP\nAlchemist Class Bonus:\nA chance of auto casting \nlevel 1 Adrenaline Rush \nwhen attacking physically.\nA low chance of obtaining \nGlistening Coat and/or \nStem when defeating \nmonsters.\n',
-    cardPrefix: 'Robust',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -1406,6 +1405,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4036',
     type: 'normal',
+    cardSuffix: 'Robust',
   },
   '4037': {
     aegisName: 'Snake_Card',
@@ -1413,7 +1413,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 5\nAdds a 5% chance of inflicting ^800000Poison^000000 on the target when performing a physical attack.',
-    cardPrefix: 'Untouchable',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -1446,6 +1445,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4037',
     type: 'normal',
+    cardSuffix: 'Untouchable',
   },
   '4038': {
     aegisName: 'Zombie_Card',
@@ -1546,7 +1546,6 @@ export const card_data: CardData = {
     name: 'Creamy Card',
     resName: '이름없는카드',
     description: 'Enables ^0000FFLevel 1 Teleport^000000.',
-    cardPrefix: 'Teleport',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -1574,6 +1573,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4040',
     type: 'normal',
+    cardSuffix: 'Teleport',
   },
   '4041': {
     aegisName: 'Coco_Card',
@@ -1649,7 +1649,6 @@ export const card_data: CardData = {
     name: 'Andre Card',
     resName: '이름없는카드',
     description: 'Atk + 20',
-    cardPrefix: 'Hurricane',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -1687,13 +1686,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4043',
     type: 'normal',
+    cardSuffix: 'Hurricane',
   },
   '4044': {
     aegisName: 'Smokie_Card',
     name: 'Smokie Card',
     resName: '이름없는카드',
     description: 'Enables ^0000FFLevel 1 Hiding^000000.',
-    cardPrefix: 'Hiding',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -1731,6 +1730,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4044',
     type: 'normal',
+    cardSuffix: 'Hiding',
   },
   '4045': {
     aegisName: 'Horn_Card',
@@ -1738,7 +1738,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from long-ranged attacks by 35%.\n^800080Set Malus^000000\n^008080Horn Card^000000\n^008080Imuke Upper Shield [1]^000000\nDisables the following effects of ^008080Horn Card^000000, Reduces damage taken from long-ranged attacks by 35%.',
-    cardPrefix: 'Heavy',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -1766,6 +1765,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4045',
     type: 'normal',
+    cardSuffix: 'Heavy',
   },
   '4046': {
     aegisName: 'Martin_Card',
@@ -1807,7 +1807,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nHP Recovery - 25%\nThe users property becomes Level 1 Ghost.',
-    cardPrefix: 'Ghost',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -1850,13 +1849,13 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4047',
     type: 'normal',
+    cardSuffix: 'Ghost',
   },
   '4048': {
     aegisName: 'Poison_Spore_Card',
     name: 'Poison Spore Card',
     resName: '이름없는카드',
     description: 'Enables ^0000FFLevel 3 Envenom^000000.',
-    cardPrefix: 'Poison',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -1884,13 +1883,13 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4048',
     type: 'normal',
+    cardSuffix: 'Poison',
   },
   '4049': {
     aegisName: 'Vadon_Card',
     name: 'Vadon Card',
     resName: '이름없는카드',
     description: 'Increases physical damage on Fire property targets by 20%.',
-    cardPrefix: 'Flammable',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -1928,6 +1927,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4049',
     type: 'normal',
+    cardSuffix: 'Flammable',
   },
   '4050': {
     aegisName: 'Thief_Bug_Male_Card',
@@ -2012,7 +2012,6 @@ export const card_data: CardData = {
     name: 'Elder Willow Card',
     resName: '이름없는카드',
     description: 'Int + 2',
-    cardPrefix: 'Erudite',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -2050,6 +2049,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4052',
     type: 'normal',
+    cardSuffix: 'Erudite',
   },
   '4053': {
     aegisName: 'Vitata_Card',
@@ -2057,7 +2057,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Enables ^0000FFLevel 1 Heal^000000.\nIncreases the SP cost of skills by 25%.',
-    cardPrefix: 'Healing',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -2095,13 +2094,13 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4053',
     type: 'normal',
+    cardSuffix: 'Healing',
   },
   '4054': {
     aegisName: 'Angeling_Card',
     name: 'Angeling Card',
     resName: '이름없는카드',
     description: 'The users property becomes Level 1 Holy.',
-    cardPrefix: 'Holy',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -2144,6 +2143,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4054',
     type: 'normal',
+    cardSuffix: 'Holy',
   },
   '4055': {
     aegisName: 'Marina_Card',
@@ -2151,7 +2151,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 5\nAdds a 5% chance of inflicting ^800000Frozen^000000 on the target when performing a physical attack.',
-    cardPrefix: 'Ice',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -2189,6 +2188,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4055',
     type: 'normal',
+    cardSuffix: 'Ice',
   },
   '4056': {
     aegisName: 'Dustiness_Card',
@@ -2231,7 +2231,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 5\nAdds a 5% chance of inflicting ^800000Silence^000000 on the target when performing a physical attack.',
-    cardPrefix: 'Silence',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -2259,6 +2258,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4057',
     type: 'normal',
+    cardSuffix: 'Silence',
   },
   '4058': {
     aegisName: 'Thara_Frog_Card',
@@ -2266,7 +2266,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from Demi-Human race enemies by 30%.\nReduces damage taken from Human Player race enemies by 30%.',
-    cardPrefix: 'Cranial',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -2299,6 +2298,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4058',
     type: 'normal',
+    cardSuffix: 'Cranial',
   },
   '4059': {
     aegisName: 'Soldier_Andre_Card',
@@ -2319,7 +2319,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage on Brute race targets by 20%.\nIncreases physical damage on Doram race targets by 20%.',
-    cardPrefix: 'Clamorous',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -2357,13 +2356,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4060',
     type: 'normal',
+    cardSuffix: 'Clamorous',
   },
   '4061': {
     aegisName: 'Cornutus_Card',
     name: 'Cornutus Card',
     resName: '이름없는카드',
     description: 'Def + 1\nThe compounded item is indestructible in battle.',
-    cardPrefix: 'Immortal',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -2391,13 +2390,13 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4061',
     type: 'normal',
+    cardSuffix: 'Immortal',
   },
   '4062': {
     aegisName: 'Anacondaq_Card',
     name: 'Anacondaq Card',
     resName: '이름없는카드',
     description: 'Increases physical damage on Poison property targets by 20%.',
-    cardPrefix: 'Envenom',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -2425,13 +2424,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4062',
     type: 'normal',
+    cardSuffix: 'Envenom',
   },
   '4063': {
     aegisName: 'Caramel_Card',
     name: 'Caramel Card',
     resName: '이름없는카드',
     description: 'Increases physical damage on Insect race targets by 20%.',
-    cardPrefix: 'Insecticide',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -2469,13 +2468,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4063',
     type: 'normal',
+    cardSuffix: 'Insecticide',
   },
   '4064': {
     aegisName: 'Zerom_Card',
     name: 'Zerom Card',
     resName: '이름없는카드',
     description: 'Dex + 3',
-    cardPrefix: 'Nimble',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -2518,13 +2517,13 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4064',
     type: 'normal',
+    cardSuffix: 'Nimble',
   },
   '4065': {
     aegisName: 'Kaho_Card',
     name: 'Kaho Card',
     resName: '이름없는카드',
     description: 'Increases physical damage on Earth property targets by 20%.',
-    cardPrefix: 'Underneath',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -2552,6 +2551,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4065',
     type: 'normal',
+    cardSuffix: 'Underneath',
   },
   '4066': {
     aegisName: 'Orc_Warrior_Card',
@@ -2559,7 +2559,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from Brute race enemies by 30%.\nReduces damage taken from Doram race enemies by 30%.',
-    cardPrefix: 'Brutal',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -2587,6 +2586,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4066',
     type: 'normal',
+    cardSuffix: 'Brutal',
   },
   '4067': {
     aegisName: 'Megalodon_Card',
@@ -2594,7 +2594,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Def + 1\nIncreases resistance to ^800000Frozen^000000 by 20%.',
-    cardPrefix: 'Atomic',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -2622,13 +2621,13 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4067',
     type: 'normal',
+    cardSuffix: 'Atomic',
   },
   '4068': {
     aegisName: 'Scorpion_Card',
     name: 'Scorpion Card',
     resName: '이름없는카드',
     description: 'Increases physical damage on Plant race targets by 20%.',
-    cardPrefix: 'Chemical',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -2666,13 +2665,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4068',
     type: 'normal',
+    cardSuffix: 'Chemical',
   },
   '4069': {
     aegisName: 'Drainliar_Card',
     name: 'Drainliar Card',
     resName: '이름없는카드',
     description: 'Increases physical damage on Water property targets by 20%.',
-    cardPrefix: 'Saharic',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -2710,6 +2709,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4069',
     type: 'normal',
+    cardSuffix: 'Saharic',
   },
   '4070': {
     aegisName: 'Eggyra_Card',
@@ -2751,7 +2751,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Flee + 5\nReduces damage taken from Undead property attacks by 30%.',
-    cardPrefix: 'Angelic',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -2779,13 +2778,13 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4071',
     type: 'normal',
+    cardSuffix: 'Angelic',
   },
   '4072': {
     aegisName: 'Golem_Card',
     name: 'Golem Card',
     resName: '이름없는카드',
     description: 'Atk + 5\nThe compounded item is indestructible in battle.',
-    cardPrefix: 'Solid',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -2813,13 +2812,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4072',
     type: 'normal',
+    cardSuffix: 'Solid',
   },
   '4073': {
     aegisName: 'Pirate_Skel_Card',
     name: 'Pirate Skeleton Card',
     resName: '이름없는카드',
     description: 'Enables ^0000FFLevel 5 Discount^000000.',
-    cardPrefix: 'Discount',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -2847,6 +2846,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4073',
     type: 'normal',
+    cardSuffix: 'Discount',
   },
   '4074': {
     aegisName: 'BigFoot_Card',
@@ -2889,7 +2889,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Def + 1\nIncreases resistance to ^800000Stone Curse^000000 by 20%.',
-    cardPrefix: 'Hypnotic',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -2917,6 +2916,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4075',
     type: 'normal',
+    cardSuffix: 'Hypnotic',
   },
   '4076': {
     aegisName: 'Magnolia_Card',
@@ -2924,7 +2924,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 5\nAdds a 5% chance of inflicting ^800000Curse^000000 on the target when performing a physical attack.',
-    cardPrefix: 'Cursing',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -2962,6 +2961,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4076',
     type: 'normal',
+    cardSuffix: 'Cursing',
   },
   '4077': {
     aegisName: 'Phen_Card',
@@ -2969,7 +2969,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the variable casting time of skills by 25%.\nThe users casting cannot be interrupted outside of WoE.',
-    cardPrefix: 'Under a Cast',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -3012,6 +3011,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4077',
     type: 'normal',
+    cardSuffix: 'Under a Cast',
   },
   '4078': {
     aegisName: 'Savage_Card',
@@ -3096,7 +3096,6 @@ export const card_data: CardData = {
     name: 'Flora Card',
     resName: '이름없는카드',
     description: 'Increases physical damage on Fish race targets by 20%.',
-    cardPrefix: 'Fisher',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -3134,6 +3133,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4080',
     type: 'normal',
+    cardSuffix: 'Fisher',
   },
   '4081': {
     aegisName: 'Hode_Card',
@@ -3141,7 +3141,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Flee + 5\nReduces damage taken from Earth property attacks by 30%.',
-    cardPrefix: 'Glorious',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -3169,6 +3168,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4081',
     type: 'normal',
+    cardSuffix: 'Glorious',
   },
   '4082': {
     aegisName: 'Desert_Wolf_Card',
@@ -3176,7 +3176,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 5\nIncreases physical damage on Small size targets by 15%.',
-    cardPrefix: 'Gigantic',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -3214,13 +3213,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4082',
     type: 'normal',
+    cardSuffix: 'Gigantic',
   },
   '4083': {
     aegisName: 'Rafflesia_Card',
     name: 'Rafflesia Card',
     resName: '이름없는카드',
     description: 'Reduces damage taken from Fish race enemies by 30%.',
-    cardPrefix: "Homer's",
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -3248,13 +3247,13 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4083',
     type: 'normal',
+    cardSuffix: "Homer's",
   },
   '4084': {
     aegisName: 'Marine_Sphere_Card',
     name: 'Marine Sphere Card',
     resName: '이름없는카드',
     description: 'Enables ^0000FFLevel 3 Magnum Break^000000.',
-    cardPrefix: 'Blast',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -3282,13 +3281,13 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4084',
     type: 'normal',
+    cardSuffix: 'Blast',
   },
   '4085': {
     aegisName: 'Orc_Skeleton_Card',
     name: 'Orc Skeleton Card',
     resName: '이름없는카드',
     description: 'Increases physical damage on Holy property targets by 20%.',
-    cardPrefix: 'Damned',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -3321,13 +3320,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4085',
     type: 'normal',
+    cardSuffix: 'Damned',
   },
   '4086': {
     aegisName: 'Soldier_Skeleton_Card',
     name: 'Soldier Skeleton Card',
     resName: '이름없는카드',
     description: 'Crit + 9',
-    cardPrefix: 'Critical',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -3365,6 +3364,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4086',
     type: 'normal',
+    cardSuffix: 'Critical',
   },
   '4087': {
     aegisName: 'Giearth_Card',
@@ -3372,7 +3372,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from Earth property attacks by 15%.\nImmune to ^800000Chaos^000000.',
-    cardPrefix: 'Order',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -3400,13 +3399,13 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4087',
     type: 'normal',
+    cardSuffix: 'Order',
   },
   '4088': {
     aegisName: 'Frilldora_Card',
     name: 'Frilldora Card',
     resName: '이름없는카드',
     description: 'Enables ^0000FFLevel 1 Cloaking^000000.',
-    cardPrefix: 'Guard',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -3444,13 +3443,13 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4088',
     type: 'normal',
+    cardSuffix: 'Guard',
   },
   '4089': {
     aegisName: 'Sword_Fish_Card',
     name: 'Swordfish Card',
     resName: '이름없는카드',
     description: 'Def + 1\nThe users property becomes Level 1 Water.',
-    cardPrefix: 'Aqua',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -3478,6 +3477,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4089',
     type: 'normal',
+    cardSuffix: 'Aqua',
   },
   '4090': {
     aegisName: 'Munak_Card',
@@ -3485,7 +3485,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from Earth property attacks by 5%.\nIncreases resistance to ^800000Stone Curse^000000 by 15%.\n^800080Set Bonus^000000\n^008080Bongun Card^000000\n^008080Munak Card^000000\n^008080Yao Jun Card^000000\nAll Stats + 1',
-    cardPrefix: 'Amulet',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -3513,6 +3512,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4090',
     type: 'normal',
+    cardSuffix: 'Amulet',
   },
   '4091': {
     aegisName: 'Kobold_Card',
@@ -3564,7 +3564,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 5\nIncreases physical damage on Medium size targets by 15%.',
-    cardPrefix: 'Boned',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -3602,13 +3601,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4092',
     type: 'normal',
+    cardSuffix: 'Boned',
   },
   '4093': {
     aegisName: 'Obeaune_Card',
     name: 'Obeaune Card',
     resName: '이름없는카드',
     description: 'Enables ^0000FFLevel 1 Cure^000000.',
-    cardPrefix: 'Cure',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -3636,13 +3635,13 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4093',
     type: 'normal',
+    cardSuffix: 'Cure',
   },
   '4094': {
     aegisName: 'Archer_Skeleton_Card',
     name: 'Archer Skeleton Card',
     resName: '이름없는카드',
     description: 'Increases long-ranged damage on targets by 10%.',
-    cardPrefix: 'Kingbird',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -3670,6 +3669,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4094',
     type: 'normal',
+    cardSuffix: 'Kingbird',
   },
   '4095': {
     aegisName: 'Marse_Card',
@@ -3677,7 +3677,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Flee + 5\nReduces damage taken from Water property attacks by 30%.',
-    cardPrefix: "Genie's",
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -3705,6 +3704,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4095',
     type: 'normal',
+    cardSuffix: "Genie's",
   },
   '4096': {
     aegisName: 'Zenorc_Card',
@@ -3712,7 +3712,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 10\nAdds a 4% chance of inflicting ^800000Poison^000000 on the target when performing a physical attack.',
-    cardPrefix: "Venomer's",
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -3740,13 +3739,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4096',
     type: 'normal',
+    cardSuffix: "Venomer's",
   },
   '4097': {
     aegisName: 'Matyr_Card',
     name: 'Matyr Card',
     resName: '이름없는카드',
     description: 'Agi + 1\nMax HP + 10%',
-    cardPrefix: 'Green',
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -3789,6 +3788,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4097',
     type: 'normal',
+    cardSuffix: 'Green',
   },
   '4098': {
     aegisName: 'Dokebi_Card',
@@ -3863,7 +3863,6 @@ export const card_data: CardData = {
     name: 'Sohee Card',
     resName: '이름없는카드',
     description: 'Max SP + 15%\nSP Recovery + 3%',
-    cardPrefix: 'Soul-Enchanted',
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -3906,6 +3905,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4100',
     type: 'normal',
+    cardSuffix: 'Soul-Enchanted',
   },
   '4101': {
     aegisName: 'Sand_Man_Card',
@@ -3947,7 +3947,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Flee + 20\nIncreases damage taken from Ghost property attacks by 50%.',
-    cardPrefix: 'Mocking',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -3995,13 +3994,13 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4102',
     type: 'normal',
+    cardSuffix: 'Mocking',
   },
   '4103': {
     aegisName: 'Horong_Card',
     name: 'Horong Card',
     resName: '이름없는카드',
     description: 'Enables ^0000FFLevel 1 Sight^000000.',
-    cardPrefix: 'Clairvoyant',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -4029,6 +4028,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4103',
     type: 'normal',
+    cardSuffix: 'Clairvoyant',
   },
   '4104': {
     aegisName: 'Requiem_Card',
@@ -4036,7 +4036,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a 5% chance of inflicting ^800000Chaos^000000 on the target when performing a physical attack.',
-    cardPrefix: 'Chaos',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -4064,6 +4063,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4104',
     type: 'normal',
+    cardSuffix: 'Chaos',
   },
   '4105': {
     aegisName: 'Marc_Card',
@@ -4071,7 +4071,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from Water property attacks by 5%.\nImmune to ^800000Frozen^000000.',
-    cardPrefix: 'Unfrozen',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -4114,6 +4113,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4105',
     type: 'normal',
+    cardSuffix: 'Unfrozen',
   },
   '4106': {
     aegisName: 'Mummy_Card',
@@ -4121,7 +4121,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Hit + 20\n^800080Set Bonus^000000\n^008080Ancient Mummy Card^000000\n^008080Mummy Card^000000\nPerfect Hit + 20',
-    cardPrefix: 'Ancient',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -4159,13 +4158,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4106',
     type: 'normal',
+    cardSuffix: 'Ancient',
   },
   '4107': {
     aegisName: 'Verit_Card',
     name: 'Verit Card',
     resName: '이름없는카드',
     description: 'Max HP + 8%\nMax SP + 8%',
-    cardPrefix: 'Fledged',
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -4203,6 +4202,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4107',
     type: 'normal',
+    cardSuffix: 'Fledged',
   },
   '4108': {
     aegisName: 'Myst_Card',
@@ -4210,7 +4210,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Flee + 5\nReduces damage taken from Poison property attacks by 30%.',
-    cardPrefix: 'Innoxious',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -4238,6 +4237,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4108',
     type: 'normal',
+    cardSuffix: 'Innoxious',
   },
   '4109': {
     aegisName: 'Jakk_Card',
@@ -4245,7 +4245,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Flee + 5\nReduces damage taken from Fire property attacks by 30%.',
-    cardPrefix: 'Flameguard',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -4273,13 +4272,13 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4109',
     type: 'normal',
+    cardSuffix: 'Flameguard',
   },
   '4110': {
     aegisName: 'Ghoul_Card',
     name: 'Ghoul Card',
     resName: '이름없는카드',
     description: 'Increases resistance to ^800000Poison^000000 by 20%.',
-    cardPrefix: "Viper's",
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -4307,13 +4306,13 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4110',
     type: 'normal',
+    cardSuffix: "Viper's",
   },
   '4111': {
     aegisName: 'Strouf_Card',
     name: 'Strouf Card',
     resName: '이름없는카드',
     description: 'Increases physical damage on Demon race targets by 20%.',
-    cardPrefix: 'Decussate',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -4341,13 +4340,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4111',
     type: 'normal',
+    cardSuffix: 'Decussate',
   },
   '4112': {
     aegisName: 'Marduk_Card',
     name: 'Marduk Card',
     resName: '이름없는카드',
     description: 'Immune to ^800000Silence^000000.',
-    cardPrefix: 'Peerless',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -4385,6 +4384,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4112',
     type: 'normal',
+    cardSuffix: 'Peerless',
   },
   '4113': {
     aegisName: 'Marionette_Card',
@@ -4426,7 +4426,6 @@ export const card_data: CardData = {
     name: 'Argiope Card',
     resName: '이름없는카드',
     description: 'Def + 1\nThe users property becomes Level 1 Poison.',
-    cardPrefix: 'Poisoning',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -4454,6 +4453,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4114',
     type: 'normal',
+    cardSuffix: 'Poisoning',
   },
   '4115': {
     aegisName: 'Hunter_Fly_Card',
@@ -4461,7 +4461,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a 3% chance of restoring 15% of damage as HP when performing a physical attack.',
-    cardPrefix: 'Malicious',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -4499,6 +4498,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4115',
     type: 'normal',
+    cardSuffix: 'Malicious',
   },
   '4116': {
     aegisName: 'Isis_Card',
@@ -4506,7 +4506,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Flee + 5\nReduces damage taken from Shadow property attacks by 30%.',
-    cardPrefix: 'Divine',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -4534,13 +4533,13 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4116',
     type: 'normal',
+    cardSuffix: 'Divine',
   },
   '4117': {
     aegisName: 'Side_Winder_Card',
     name: 'Sidewinder Card',
     resName: '이름없는카드',
     description: 'Enables ^0000FFLevel 1 Double Attack^000000.',
-    cardPrefix: 'Hybrid',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -4568,13 +4567,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4117',
     type: 'normal',
+    cardSuffix: 'Hybrid',
   },
   '4118': {
     aegisName: 'Petit_Card',
     name: 'Ground Petite Card',
     resName: '이름없는카드',
     description: 'Increases physical damage on Dragon race targets by 20%.',
-    cardPrefix: 'Dragoon',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -4602,13 +4601,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4118',
     type: 'normal',
+    cardSuffix: 'Dragoon',
   },
   '4119': {
     aegisName: 'Bathory_Card',
     name: 'Bathory Card',
     resName: '이름없는카드',
     description: 'The users property becomes Level 1 Shadow.',
-    cardPrefix: 'Evil',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -4636,6 +4635,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4119',
     type: 'normal',
+    cardSuffix: 'Evil',
   },
   '4120': {
     aegisName: 'Petit__Card',
@@ -4677,7 +4677,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nHit + 100\n^800080Set Bonus^000000\n^008080Phreeoni Card^000000\n^008080Phreeoni Wings^000000\nPerfect Hit + 50\nImmune to ^800000Stone^000000.',
-    cardPrefix: 'Perfect',
     dropsFromItem: [
       {
         sourceId: 13620,
@@ -4705,13 +4704,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4121',
     type: 'mvp',
+    cardSuffix: 'Perfect',
   },
   '4122': {
     aegisName: 'Deviruchi_Card',
     name: 'Deviruchi Card',
     resName: '이름없는카드',
     description: 'Str + 1\nImmune to ^800000Blind^000000.',
-    cardPrefix: 'Adurate',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -4749,6 +4748,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4122',
     type: 'normal',
+    cardSuffix: 'Adurate',
   },
   '4123': {
     aegisName: 'Eddga_Card',
@@ -4756,7 +4756,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Max HP - 25%\nAdds a permanent ^0000FFLevel 1 Endure^000000 effect to the compounded item.',
-    cardPrefix: "Bearer's",
     dropsFromItem: [
       {
         sourceId: 22654,
@@ -4774,6 +4773,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4123',
     type: 'mvp',
+    cardSuffix: "Bearer's",
   },
   '4124': {
     aegisName: 'Medusa_Card',
@@ -4781,7 +4781,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from Demon race enemies by 15%.\nImmune to ^800000Stone Curse^000000.',
-    cardPrefix: "Plasterer's",
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -4809,6 +4808,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4124',
     type: 'normal',
+    cardSuffix: "Plasterer's",
   },
   '4125': {
     aegisName: 'Deviace_Card',
@@ -4816,7 +4816,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage on Demi-Human race targets by 7%.\nIncreases physical damage on Brute race targets by 7%.\nIncreases physical damage on Plant race targets by 7%.\nIncreases physical damage on Insect race targets by 7%.\nIncreases physical damage on Human Player race targets by 7%.\nIncreases physical damage on Doram race targets by 7%.',
-    cardPrefix: 'Aqua',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -4844,6 +4843,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4125',
     type: 'normal',
+    cardSuffix: 'Aqua',
   },
   '4126': {
     aegisName: 'Minorous_Card',
@@ -4851,7 +4851,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 5\nIncreases physical damage on Large size targets by 15%.',
-    cardPrefix: 'Titan',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -4889,6 +4888,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4126',
     type: 'normal',
+    cardSuffix: 'Titan',
   },
   '4127': {
     aegisName: 'Nightmare_Card',
@@ -4896,7 +4896,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Agi + 1\nImmune to ^800000Sleep^000000.\n^800080Set Bonus^000000\n^008080Nightmare Card^000000\n^008080Nightmare Terror Card^000000\nAdds a 3% chance of inflicting ^800000Curse^000000 on the attacker when receiving a physical attack.',
-    cardPrefix: 'Insomniac',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -4929,6 +4928,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4127',
     type: 'normal',
+    cardSuffix: 'Insomniac',
   },
   '4128': {
     aegisName: 'Golden_Bug_Card',
@@ -4999,7 +4999,6 @@ export const card_data: CardData = {
     name: 'Scorpion King Card',
     resName: '이름없는카드',
     description: 'Increases physical damage on Undead race targets by 20%.',
-    cardPrefix: 'Divine',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -5027,13 +5026,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4130',
     type: 'mvp',
+    cardSuffix: 'Divine',
   },
   '4131': {
     aegisName: 'Moonlight_Flower_Card',
     name: 'Moonlight Flower Card',
     resName: '이름없는카드',
     description: '^FF0000Account Bound^000000\nIncreased Movement Speed.',
-    cardPrefix: 'Hasty',
     dropsFromItem: [
       {
         sourceId: 13633,
@@ -5066,6 +5065,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4131',
     type: 'mvp',
+    cardSuffix: 'Hasty',
   },
   '4132': {
     aegisName: 'Mistress_Card',
@@ -5112,7 +5112,6 @@ export const card_data: CardData = {
     name: 'Raydric Card',
     resName: '이름없는카드',
     description: 'Reduces damage taken from Neutral property attacks by 20%.',
-    cardPrefix: 'Immune',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -5170,6 +5169,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4133',
     type: 'normal',
+    cardSuffix: 'Immune',
   },
   '4134': {
     aegisName: 'Dracula_Card',
@@ -5177,7 +5177,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nAdds a 10% chance of restoring 5% of damage as SP when performing a physical attack.',
-    cardPrefix: 'Spiritual',
     dropsFromItem: [
       {
         sourceId: 22569,
@@ -5200,6 +5199,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4134',
     type: 'mvp',
+    cardSuffix: 'Spiritual',
   },
   '4135': {
     aegisName: 'Orc_Load_Card',
@@ -5207,7 +5207,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nReflects 30% of the received short-ranged damage back to the attacker.',
-    cardPrefix: 'Mirror',
     dropsFromItem: [
       {
         sourceId: 13631,
@@ -5235,13 +5234,13 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4135',
     type: 'mvp',
+    cardSuffix: 'Mirror',
   },
   '4136': {
     aegisName: 'Khalitzburg_Card',
     name: 'Khalitzburg Card',
     resName: '이름없는카드',
     description: 'Reduces damage taken from Demon race enemies by 30%.',
-    cardPrefix: 'from Hell',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -5274,6 +5273,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4136',
     type: 'normal',
+    cardSuffix: 'from Hell',
   },
   '4137': {
     aegisName: 'Drake_Card',
@@ -5325,7 +5325,6 @@ export const card_data: CardData = {
     name: 'Anubis Card',
     resName: '이름없는카드',
     description: 'Reduces damage taken from Angel race enemies by 30%.',
-    cardPrefix: 'Satanic',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -5353,6 +5352,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4138',
     type: 'normal',
+    cardSuffix: 'Satanic',
   },
   '4139': {
     aegisName: 'Joker_Card',
@@ -5394,7 +5394,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage on Boss targets by 25%.\n^800080Set Bonus^000000\n^008080Abysmal Knight Card^000000\n^008080Lord of the Dead Helm^000000\nIncreases physical damage on Boss targets by 5%.\nIf ^008080Lord of the Dead Helm^000000 upgrade level is +11 or higher,\nDisables ^008080Lord of the Dead Helm^000000 effect, Increases damage taken from Normal and Player enemies by 5%.',
-    cardPrefix: 'Liberation',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -5432,13 +5431,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4140',
     type: 'normal',
+    cardSuffix: 'Liberation',
   },
   '4141': {
     aegisName: 'Evil_Druid_Card',
     name: 'Evil Druid Card',
     resName: '이름없는카드',
     description: 'Int + 1\nDef + 1\nThe users property becomes Level 1 Undead.',
-    cardPrefix: 'Deadly',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -5466,6 +5465,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4141',
     type: 'normal',
+    cardSuffix: 'Deadly',
   },
   '4142': {
     aegisName: 'Doppelganger_Card',
@@ -5512,7 +5512,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nVit + 3\nImmune to ^800000Stun^000000.',
-    cardPrefix: 'Neutral',
     dropsFromItem: [
       {
         sourceId: 12654,
@@ -5535,6 +5534,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4143',
     type: 'mvp',
+    cardSuffix: 'Neutral',
   },
   '4144': {
     aegisName: 'Osiris_Card',
@@ -5627,7 +5627,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nAdds a 50% chance to reflect magical attacks that do not target the ground back to the attacker.',
-    cardPrefix: 'Reflect',
     dropsFromItem: [
       {
         sourceId: 13619,
@@ -5655,6 +5654,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4146',
     type: 'mvp',
+    cardSuffix: 'Reflect',
   },
   '4147': {
     aegisName: 'Baphomet_Card',
@@ -5662,7 +5662,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nHit - 10\nPhysical attacks deal splash damage in a 3-3 area around the target.',
-    cardPrefix: 'Scythelike',
     dropsFromItem: [
       {
         sourceId: 13630,
@@ -5685,6 +5684,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4147',
     type: 'mvp',
+    cardSuffix: 'Scythelike',
   },
   '4148': {
     aegisName: 'Pharaoh_Card',
@@ -5811,7 +5811,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases damage taken from Plant race enemies by 20%.\nIncreases the experience given from Plant race monsters by 10%.',
-    cardPrefix: "Havoc Bringer's",
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -5839,6 +5838,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4151',
     type: 'normal',
+    cardSuffix: "Havoc Bringer's",
   },
   '4152': {
     aegisName: 'Galapago_Card',
@@ -5846,7 +5846,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the recovery rate of ^008080Apple Juice^000000, ^008080Banana Juice^000000 and ^008080Carrot Juice^000000 consumables by 50%.\nAdds a chance of gaining ^008080Apple Juice^000000, ^008080Banana Juice^000000 or ^008080Carrot Juice^000000 when a Insect race monster is killed.',
-    cardPrefix: 'Sprightly',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -5874,6 +5873,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4152',
     type: 'normal',
+    cardSuffix: 'Sprightly',
   },
   '4153': {
     aegisName: 'Crab_Card',
@@ -5916,7 +5916,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the recovery rate of ^008080Candy^000000 and ^008080Candy Cane^000000 consumables by 50%.\nAdds a chance of gaining ^008080Candy^000000 or ^008080Candy Cane^000000 when a Demi-Human race monster is killed.',
-    cardPrefix: 'Sweet Scented',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -5944,13 +5943,13 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4154',
     type: 'normal',
+    cardSuffix: 'Sweet Scented',
   },
   '4155': {
     aegisName: 'Goblin_Leader_Card',
     name: 'Goblin Leader Card',
     resName: '이름없는카드',
     description: 'Increases physical damage on Goblins by 30%.',
-    cardPrefix: "Deadly Goblin's",
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -5978,6 +5977,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4155',
     type: 'normal',
+    cardSuffix: "Deadly Goblin's",
   },
   '4156': {
     aegisName: 'Steam_Goblin_Card',
@@ -6020,7 +6020,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Crit + 7 on Undead race targets.\nIncreases critical damage on targets by 10%.',
-    cardPrefix: 'Piercing',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -6048,6 +6047,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4157',
     type: 'normal',
+    cardSuffix: 'Piercing',
   },
   '4158': {
     aegisName: 'Flying_Deleter_Card',
@@ -6055,7 +6055,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'HP Recovery - 100%\nRestores 100 HP to the user when a monster is killed by a short-ranged attack.',
-    cardPrefix: 'Slaughter',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -6093,13 +6092,13 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4158',
     type: 'normal',
+    cardSuffix: 'Slaughter',
   },
   '4159': {
     aegisName: 'Nine_Tail_Card',
     name: 'Nine Tail Card',
     resName: '이름없는카드',
     description: 'Agi + 2\nIf upgrade level is +9 or higher,\nFlee + 20',
-    cardPrefix: 'De Luxe',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -6147,6 +6146,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4159',
     type: 'normal',
+    cardSuffix: 'De Luxe',
   },
   '4160': {
     aegisName: 'Antique_Firelock_Card',
@@ -6154,7 +6154,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Str + 2\nIf upgrade level is +9 or higher,\nMax HP + 10%\nMax SP + 10%',
-    cardPrefix: 'Superior',
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -6197,6 +6196,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4160',
     type: 'normal',
+    cardSuffix: 'Superior',
   },
   '4161': {
     aegisName: 'Grand_Peco_Card',
@@ -6204,7 +6204,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a 15% chance of casting ^0000FFLevel 1 Gloria^000000 on the user when receiving a physical attack.\n^800080Set Bonus^000000\n^008080Grand Peco Card^000000\n^008080Pecopeco Card^000000\nVit + 3\nDef + 3',
-    cardPrefix: 'Anti-Magic',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -6232,6 +6231,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4161',
     type: 'normal',
+    cardSuffix: 'Anti-Magic',
   },
   '4162': {
     aegisName: 'Grizzly_Card',
@@ -6239,7 +6239,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a 3% chance of inflicting ^800000Blind^000000 on the attacker when receiving a physical attack.\n^800080Set Bonus^000000\n^008080Bigfoot Card^000000\n^008080Grizzly Card^000000\nAdds a 3% chance of inflicting ^800000Blind^000000 on the attacker when receiving a physical attack.',
-    cardPrefix: 'Sightless',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -6267,6 +6266,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4162',
     type: 'normal',
+    cardSuffix: 'Sightless',
   },
   '4163': {
     aegisName: 'Gryphon_Card',
@@ -6274,7 +6274,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Flee + 2\nCrit + 7\nIf used by Swordman,\nAdds a 1% chance of casting ^0000FFLevel 5 Bowling Bash^000000 on the target when performing a physical attack.',
-    cardPrefix: 'Wild',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -6297,6 +6296,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4163',
     type: 'normal',
+    cardSuffix: 'Wild',
   },
   '4164': {
     aegisName: 'Gullinbursti_Card',
@@ -6304,7 +6304,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases damage taken from Fish race enemies by 20%.\nIncreases the experience given from Fish race monsters by 10%.',
-    cardPrefix: "Fisherman's",
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -6332,6 +6331,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4164',
     type: 'normal',
+    cardSuffix: "Fisherman's",
   },
   '4165': {
     aegisName: 'Gig_Card',
@@ -6509,7 +6509,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nMax HP - 10%\nMax SP - 10%\nReduces the variable casting time of skills by 10%.\n^800080Set Bonus^000000\n^008080Dark Illusion Card^000000\n^008080Dark Lord Card^000000\nMax HP + 20%\nMax SP + 20%\nReduces the variable casting time of skills by 10%.',
-    cardPrefix: "Spell Master's",
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -6557,6 +6556,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4169',
     type: 'normal',
+    cardSuffix: "Spell Master's",
   },
   '4170': {
     aegisName: 'Dark_Frame_Card',
@@ -6564,7 +6564,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a 6% chance of inflicting ^800000Stone Curse^000000 on the attacker when receiving a physical attack.',
-    cardPrefix: 'Solidifying',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -6602,6 +6601,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4170',
     type: 'normal',
+    cardSuffix: 'Solidifying',
   },
   '4171': {
     aegisName: 'Dark_Priest_Card',
@@ -6609,7 +6609,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a 0.5% chance to drain 10% SP from the target when performing a physical attack.\nIf used by Sage,\nRestores 1 SP to the user when performing a physical attack.',
-    cardPrefix: 'Soul Draining',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -6637,6 +6636,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4171',
     type: 'normal',
+    cardSuffix: 'Soul Draining',
   },
   '4172': {
     aegisName: 'The_Paper_Card',
@@ -6644,7 +6644,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases critical damage on targets by 20%.\nDrains 1 SP from the user when performing a physical attack.\n^800080Set Bonus^000000\n^008080Shinobi Card^000000\n^008080The Paper Card^000000\n^008080Wanderer Card^000000\n^008080Wild Rose Card^000000\n^008080Zhu Po Long Card^000000\nStr + 5\nAgi + 5\nAspd + 5%\nIncreased Movement Speed.\nDisables the following effects of ^008080The Paper Card^000000, Drains 1 SP from the user when performing a physical attack.\n^d3d3d3Disables the following effects of Wanderer Card, Adds a 2% chance of casting Level 1 Snatch on the target when performing a physical attack.^000000\n^F4AD42Thief Bonus^000000\nReduces the number of gems required for skills by 1.',
-    cardPrefix: 'Slicing',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -6682,6 +6681,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4172',
     type: 'normal',
+    cardSuffix: 'Slicing',
   },
   '4173': {
     aegisName: 'Demon_Pungus_Card',
@@ -6689,7 +6689,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Demon Fungus Card.\nAdd the chance of casting 'Sleep' on an enemy when the user receives Physical Damage.\n",
-    cardPrefix: 'Mesmerizing',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -6717,6 +6716,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4173',
     type: 'normal',
+    cardSuffix: 'Mesmerizing',
   },
   '4174': {
     aegisName: 'Deviling_Card',
@@ -6724,7 +6724,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "^FF0000Account Bound^000000\nReduces damage taken from Neutral property attacks by 50%.\nIncreases damage taken from Water, Earth, Fire, Wind, Poison, Holy, Shadow, Ghost and Undead property attacks by 50%.\n^800080Set Malus^000000\n^008080Deviling Card^000000\n^008080Hero Manteau [1]^000000\nDisables the following effects of ^008080Deviling Card^000000, Reduces damage taken from Neutral property attacks by 50%.\n^800080Set Bonus^000000\n^008080Etran's Undershirt [1]^000000\n^008080Deviling Card^000000\nDisables the following effects of ^008080Deviling Card^000000, Increases damage taken from Water, Earth, Fire, Wind, Poison, Holy, Shadow, Ghost and Undead property attacks by 50%.\n^800080Set Malus^000000\n^008080Survivor's Manteau [1]^000000\n^008080Deviling Card^000000\nIncreases damage taken from Neutral property attacks by 30%.",
-    cardPrefix: 'Deviant',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -6777,6 +6776,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4174',
     type: 'normal',
+    cardSuffix: 'Deviant',
   },
   '4175': {
     aegisName: 'Poison_Toad_Card',
@@ -6784,7 +6784,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Poisonous Toad Card.\nAdd the chance of auto casting level 1 Envenom on an enemy when the user inflicts Physical Damage.\n',
-    cardPrefix: 'Shoving',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -6812,6 +6811,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4175',
     type: 'normal',
+    cardSuffix: 'Shoving',
   },
   '4176': {
     aegisName: 'Dullahan_Card',
@@ -6819,7 +6819,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Crit + 7 on Dragon race targets.\nIncreases critical damage on targets by 10%.',
-    cardPrefix: 'Fatal Serpentine',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -6847,6 +6846,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4176',
     type: 'normal',
+    cardSuffix: 'Fatal Serpentine',
   },
   '4177': {
     aegisName: 'Dryad_Card',
@@ -6854,7 +6854,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from Earth property attacks by 10%.\nAdds a chance of gaining ^008080Green Live^000000 when a Plant race monster is killed.',
-    cardPrefix: 'Green Stone',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -6882,6 +6881,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4177',
     type: 'normal',
+    cardSuffix: 'Green Stone',
   },
   '4178': {
     aegisName: 'Dragon_Tail_Card',
@@ -6889,7 +6889,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Dragon Tail Card.\nAgi +1, Flee +10.\nInflict 5% more damage \nwith Double Strafe and \nArrow Shower skill.\n^6A5ACDHunter Card Set^000000\n^3CB371Cruiser Card^000000\n^3CB371Anolian Card^000000\n^3CB371Alligator Card^000000\n^3CB371Dragon Tail Card^000000\n^3CB371Merman Card^000000\n+20% Ranged Attack Damage\nAgi +5\nDex +3\n+20% Seeking Attack \n(which never miss its target)\nArcher Class Bonus:\nA low chance of \nauto casting Coma on \nBrute class monsters \nwhen attacking.\n+5% EXP from \nBrute class monsters.\n^6A5ACDBard/Dancer Card Set^000000\n^3CB371Cruiser Card^000000\n^3CB371Anolian Card^000000\n^3CB371Alligator Card^000000\n^3CB371Dragon Tail Card^000000\n^3CB371Green Ferus Card^000000\nDex +5\n+5% Arrow Vulcan Damage\n+10% Melody Strike Damage \n+10% Slinging Arrow Damage\nBard or Dancer Class Bonus:\nA low chance of \nauto casting\nlevel 2 Tarot Card of Fate \nwhen hit by a melee attack.\n',
-    cardPrefix: "Bow-Master's",
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -6947,6 +6946,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4178',
     type: 'normal',
+    cardSuffix: "Bow-Master's",
   },
   '4179': {
     aegisName: 'Dragon_Fly_Card',
@@ -7019,7 +7019,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a 3% chance of inflicting ^800000Silence^000000 on the attacker when receiving a physical attack.\nIf the users base Vit is 77 or higher,\nAdds an additional 3% chance of inflicting ^800000Silence^000000 on the attacker when receiving a physical attack.',
-    cardPrefix: 'Soundless',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -7057,6 +7056,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4181',
     type: 'normal',
+    cardSuffix: 'Soundless',
   },
   '4182': {
     aegisName: 'Diabolic_Card',
@@ -7099,7 +7099,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Vagabond Wolf Card.\nStr +1. \nAdd Flee +18 if the user is equipped with an item compounded to the Wolf Card.\n',
-    cardPrefix: 'Werewolf',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -7122,13 +7121,13 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4183',
     type: 'normal',
+    cardSuffix: 'Werewolf',
   },
   '4184': {
     aegisName: 'Lava_Golem_Card',
     name: 'Lava Golem Card',
     resName: '이름없는카드',
     description: 'Increases physical damage on Golems by 30%.',
-    cardPrefix: 'Crushing',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -7156,6 +7155,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4184',
     type: 'normal',
+    cardSuffix: 'Crushing',
   },
   '4185': {
     aegisName: 'Rideword_Card',
@@ -7218,7 +7218,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Raggler Card.\nStr +1, Vit +1.\n^6A5ACDMerchant Card Set^000000\n^3CB371Zipper Bear Card^000000\n^3CB371Baby Leopard Card^000000\n^3CB371Raggler Card^000000\n^3CB371Myst Case Card^000000\n^3CB371Heirozoist Card^000000\nLuk +10\n+20% Mammonite Damage\n+ 2 SP per attack.\nMerchant Class Bonus:\n20% chance of reflecting \nMagic spells.\nA chance of gaining \n'Old Purple Box' each time \na monster is killed.\n^6A5ACDAlchemist Card Set^000000\n^3CB371Zipper Bear Card^000000\n^3CB371Baby Leopard Card^000000\n^3CB371Raggler Card^000000\n^3CB371Muka Card^000000\n^3CB371Holden Card^000000\nStr +4\n+20% Mammonite Damage\n+1 SP per attack.\n+7% Max HP/SP\nAlchemist Class Bonus:\nA chance of auto casting \nlevel 1 Adrenaline Rush \nwhen attacking physically.\nA low chance of obtaining \nGlistening Coat and/or \nStem when defeating \nmonsters.\n",
-    cardPrefix: 'Strenuous',
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -7266,6 +7265,7 @@ export const card_data: CardData = {
     compositionPos: 'Footwear',
     id: '4186',
     type: 'normal',
+    cardSuffix: 'Strenuous',
   },
   '4187': {
     aegisName: 'Raydric_Archer_Card',
@@ -7308,7 +7308,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Leib Olmai Card.\nAdd the chance of gaining 'Red Blood' item each time a Brute monster is killed.\nAdd 10% more tolerance against Fire Property Attack.\n",
-    cardPrefix: 'Red Stone',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -7336,6 +7335,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4188',
     type: 'normal',
+    cardSuffix: 'Red Stone',
   },
   '4189': {
     aegisName: 'Wraith_Dead_Card',
@@ -7543,7 +7543,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Rybio Card.\nAdd the chance of auto casting 'Stun' on an enemy when the user receives Physical Damage.\nThe chance of casting 'Stun' is increased if the user has 77 or more DEX points.\n",
-    cardPrefix: 'Overpowering',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -7581,6 +7580,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4194',
     type: 'normal',
+    cardSuffix: 'Overpowering',
   },
   '4195': {
     aegisName: 'Leaf_Cat_Card',
@@ -7588,7 +7588,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Leaf Cat Card.\nAdd the chance of gaining 'Crystal Blue' item each time a Fish or Shellfish monster is killed.\nAdd 10% more tolerance against ^6996ADWater^000000 Property Attack.\n",
-    cardPrefix: 'Blue Stone',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -7616,6 +7615,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4195',
     type: 'normal',
+    cardSuffix: 'Blue Stone',
   },
   '4196': {
     aegisName: 'Marin_Card',
@@ -7663,7 +7663,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Mastering Card.\nLuk +1.\nAdd Flee +18 if the user is equipped with an item compounded to the Poring card.\n',
-    cardPrefix: 'Lucky Streak',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -7686,6 +7685,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4197',
     type: 'normal',
+    cardSuffix: 'Lucky Streak',
   },
   '4198': {
     aegisName: 'Maya_Puple_Card',
@@ -7733,7 +7733,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Merman Card.\nIncrease HP/SP Recovery by 10%.\n^6A5ACDHunter Card Set^000000\n^3CB371Cruiser Card^000000\n^3CB371Anolian Card^000000\n^3CB371Alligator Card^000000\n^3CB371Dragon Tail Card^000000\n^3CB371Merman Card^000000\n+20% Ranged Attack Damage\nAgi +5\nDex +3\n+20% Seeking Attack \n(which never miss its target)\nArcher Class Bonus:\nA low chance of \nauto casting Coma on \nBrute class monsters \nwhen attacking.\n+5% EXP from \nBrute class monsters.\n',
-    cardPrefix: 'Dashing',
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -7776,6 +7775,7 @@ export const card_data: CardData = {
     compositionPos: 'Footwear',
     id: '4199',
     type: 'normal',
+    cardSuffix: 'Dashing',
   },
   '4200': {
     aegisName: 'Megalith_Card',
@@ -7818,7 +7818,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Majoruros Card.\nAdd the chance of auto casting 'Stun' on an enemy when the user receives Physical Attack.\n",
-    cardPrefix: 'Crippling',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -7856,6 +7855,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4201',
     type: 'normal',
+    cardSuffix: 'Crippling',
   },
   '4202': {
     aegisName: 'Civil_Servant_Card',
@@ -7897,7 +7897,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Mutant Dragonoid Card.\nATK +15.\nAdd the chance of auto casting level 3 Fire Ball on an enemy while doing Physical Attack.\nIf the user has mastered the skill at levl 10, it will cast level 10 Fire Ball.\n',
-    cardPrefix: 'Blazing',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -7920,6 +7919,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4203',
     type: 'normal',
+    cardSuffix: 'Blazing',
   },
   '4204': {
     aegisName: 'Mini_Demon_Card',
@@ -7927,7 +7927,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases damage taken from Brute race enemies by 20%.\nIncreases damage taken from Doram race enemies by 20%.\nIncreases the experience given from Brute race monsters by 10%.',
-    cardPrefix: "Poacher's",
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -7955,6 +7954,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4204',
     type: 'normal',
+    cardSuffix: "Poacher's",
   },
   '4205': {
     aegisName: 'Mimic_Card',
@@ -7962,7 +7962,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of gaining ^008080Old Blue Box^000000 when a monster is killed.',
-    cardPrefix: 'Blue Cubic',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -8000,6 +7999,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4205',
     type: 'normal',
+    cardSuffix: 'Blue Cubic',
   },
   '4206': {
     aegisName: 'Mystcase_Card',
@@ -8007,7 +8007,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Myst Case Card.\nAdd the chance of gaining \n'Gift Box' each time \na monster is killed.\n^6A5ACDMerchant Card Set^000000\n^3CB371Zipper Bear Card^000000\n^3CB371Baby Leopard Card^000000\n^3CB371Raggler Card^000000\n^3CB371Myst Case Card^000000\n^3CB371Heirozoist Card^000000\nLuk +10\n+20% Mammonite Damage\n+ 2 SP per attack.\nMerchant Class Bonus:\n20% chance of reflecting \nMagic spells.\nA chance of gaining \n'Old Purple Box' each time \na monster is killed.\n",
-    cardPrefix: 'Cubic',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -8050,6 +8049,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4206',
     type: 'normal',
+    cardSuffix: 'Cubic',
   },
   '4207': {
     aegisName: 'Mysteltainn_Card',
@@ -8057,7 +8057,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Mysteltainn Card.\nReceive 25% less damage from small size monsters.\nDEF +1.\n',
-    cardPrefix: 'Anti-Small',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -8080,6 +8079,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4207',
     type: 'normal',
+    cardSuffix: 'Anti-Small',
   },
   '4208': {
     aegisName: 'Miyabi_Ningyo_Card',
@@ -8087,7 +8087,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Max SP + 10%.\nIncreases the damage of ^0000FFFrost Diver^000000 by 5%.\n^800080Set Bonus^000000\n^008080Loli Ruri Card^000000\n^008080Parasite Card^000000\n^008080Miyabi Doll Card^000000\n^008080Evil Nymph^000000\n^008080Harpy Card^000000\n^008080Bloody Butterfly Card^000000\nMax HP + 500\nDef + 5\nMdef + 5\nIncreases the damage of\n^0000FFCold Bolt^000000,\n^0000FFFire Bolt^000000, and\n^0000FFLightning Bolt^000000 by 10%.\n^F4AD42Mage Bonus^000000\nMatk + 3%\nReduces the variable casting time of skills by 15%.\n^800080Set Bonus^000000\n^008080Yellow Novus Card^000000\n^008080Evil Nymph Card^000000\n^008080Miyabi Doll Card^000000\n^008080Bloody Butterfly Card^000000\n^008080Harpy Card^000000\nInt + 3\nIncreases the damage of ^0000FFThunder Storm^000000 and ^0000FFHeaven's Drive^000000 by 10%.\n^F4AD42Sage Bonus^000000\nAdds a 20% chance to reflect magical attacks that do not target the ground back to the attacker.\nReduces the variable casting time of skills by 20%.\nAdds a chance of gaining ^008080Red Gemstone^000000 or ^008080Yellow Gemstone^000000 when a monster is killed.",
-    cardPrefix: 'Energetic',
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -8135,6 +8134,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4208',
     type: 'normal',
+    cardSuffix: 'Energetic',
   },
   '4209': {
     aegisName: 'Violy_Card',
@@ -8142,7 +8142,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Violy Card.\nAdd the chance of auto casting level 1 Unbarring Octave on an enemy when doing Physical Attack.\nIf the user has mastered the skill at level 5, it will cast level 5 Unbarring Octave.\n',
-    cardPrefix: "Fiddler's",
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -8170,6 +8169,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4209',
     type: 'normal',
+    cardSuffix: "Fiddler's",
   },
   '4210': {
     aegisName: 'Wander_Man_Card',
@@ -8177,7 +8177,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a 2% chance of casting ^0000FFLevel 1 Snatch^000000 on the target when performing a physical attack.\n^F4AD42Thief Bonus^000000\nFlee + 20\n^800080Set Bonus^000000\n^008080Shinobi Card^000000\n^008080The Paper Card^000000\n^008080Wanderer Card^000000\n^008080Wild Rose Card^000000\n^008080Zhu Po Long Card^000000\nStr + 5\nAgi + 5\nAspd + 5%\nIncreased Movement Speed.\nDisables the following effects of ^008080The Paper Card^000000, Drains 1 SP from the user when performing a physical attack.\n^d3d3d3Disables the following effects of Wanderer Card, Adds a 2% chance of casting Level 1 Snatch on the target when performing a physical attack.^000000\n^F4AD42Thief Bonus^000000\nReduces the number of gems required for skills by 1.\n^800080Set Bonus^000000\n^008080Shinobi Card^000000\n^008080Stainer Card^000000\n^008080Wanderer Card^000000\n^008080Wickebine Tres^000000\n^008080Wild Rose Card^000000\nStr + 6\nAgi + 4\nIncreases the damage of ^0000FFBack Stab^000000 by 10%.\nIf ^0000FFDivest Armor^000000 is at maximum level,\nAdds a 5% chance of casting ^0000FFLevel 5 Divest Armor^000000 on the target when performing a physical attack.\n^F4AD42Rogue Bonus^000000\nReduces the SP cost of skills by 20%.\n^d3d3d3Disables the following effects of Wanderer Card, Adds a 2% chance of casting Level 1 Snatch on the target when performing a physical attack.^000000',
-    cardPrefix: 'Pressure',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -8225,6 +8224,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4210',
     type: 'normal',
+    cardSuffix: 'Pressure',
   },
   '4211': {
     aegisName: 'Vocal_Card',
@@ -8232,7 +8232,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Vocal Card.\nMDEF +3.\nIf the user is equipped with an item compounded to the Rocker card,\nit adds Flee +18.\n',
-    cardPrefix: "Virtuoso's",
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -8260,6 +8259,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4211',
     type: 'normal',
+    cardSuffix: "Virtuoso's",
   },
   '4212': {
     aegisName: 'Bon_Gun_Card',
@@ -8337,7 +8337,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Bloody Murderer Card.\nInflict 10% more damage with Critical Attack.\nCritical +7 on Insect monsters.\n',
-    cardPrefix: "Man-Eater's",
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -8365,6 +8364,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4214',
     type: 'normal',
+    cardSuffix: "Man-Eater's",
   },
   '4215': {
     aegisName: 'Blazzer_Card',
@@ -8372,7 +8372,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Blazzer Card.\nAdd the chance of gaining a Food item each time a monster is killed.\n',
-    cardPrefix: 'Rationing',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -8400,6 +8399,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4215',
     type: 'normal',
+    cardSuffix: 'Rationing',
   },
   '4216': {
     aegisName: 'Sasquatch_Card',
@@ -8407,7 +8407,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Sasquatch Card.\nAdd the chance of freezing an enemy when the user receives Physical Damage.\n',
-    cardPrefix: 'Freezing',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -8435,6 +8434,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4216',
     type: 'normal',
+    cardSuffix: 'Freezing',
   },
   '4217': {
     aegisName: 'Live_Peach_Tree_Card',
@@ -8442,7 +8442,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Enchanted Peach Tree Card.\nAdd the chance of \nauto casting level 1 \nHeal on the user when \ndoing Physical Attack.\nIf the user has mastered \nthe skill at level 10, \nit will cast \nlevel 10 Heal.\n^6A5ACDAcolyte Card Set^000000\n^3CB371Rideword Card^000000\n^3CB371Cookie Card^000000\n^3CB371Fur Seal Card^000000\n^3CB371Geographer Card^000000\n^3CB371Enchanted Peach Tree Card^000000\nVit +10\n-10% Cast Time\n-10% SP Consumption\nAcolyte Class Bonus:\n-30% damage from Undead \nand Demon monsters.\n+5% EXP from Demon and \nUndead monsters.\n',
-    cardPrefix: 'Rejuvenating',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -8485,6 +8484,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4217',
     type: 'normal',
+    cardSuffix: 'Rejuvenating',
   },
   '4218': {
     aegisName: 'Succubus_Card',
@@ -8492,7 +8492,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Succubus Card.\nVIT -3, Max HP +1000 and HP natural recovery -20%.\nIf the user is equipped with an item compounded to the Inccubus card,\nit adds Vit +4 and HP natural recovery +30%.\n',
-    cardPrefix: 'Nightmarish',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -8535,6 +8534,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4218',
     type: 'normal',
+    cardSuffix: 'Nightmarish',
   },
   '4219': {
     aegisName: 'Sageworm_Card',
@@ -8542,7 +8542,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Sage Worm Card.\nAdd the chance of gaining a Gemstone item each time a monster is killed.\n',
-    cardPrefix: 'Magic Stone',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -8570,6 +8569,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4219',
     type: 'normal',
+    cardSuffix: 'Magic Stone',
   },
   '4220': {
     aegisName: 'Solider_Card',
@@ -8577,7 +8577,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Solider Card.\nDEF +2, MDEF +2.\n^6A5ACDSwordman Card Set^000000\n^3CB371Assaulter Card^000000\n^3CB371Permeter Card^000000\n^3CB371Solider Card^000000\n^3CB371Freezer Card^000000\n^3CB371Heater Card^000000\nSet Bonus: A chance to cast \nlevel 1 Weapon Perfection \nwhen attacking.\nHP Regen +50%\nA chance of gaining \n'Red Potion' \neach time a monster is killed.\nMax HP +20%\nStr +10\nSwordman Class :\n+50% HP Restoration \nwhen using Red, Yellow, \nand White Potions.\n",
-    cardPrefix: 'Faithful',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -8620,6 +8619,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4220',
     type: 'normal',
+    cardSuffix: 'Faithful',
   },
   '4221': {
     aegisName: 'Skeleton_General_Card',
@@ -8627,7 +8627,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases damage taken from Insect race enemies by 20%.\nIncreases the experience given from Insect race monsters by 10%.',
-    cardPrefix: "Insect Collector's",
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -8655,6 +8654,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4221',
     type: 'normal',
+    cardSuffix: "Insect Collector's",
   },
   '4222': {
     aegisName: 'Skel_Prisoner_Card',
@@ -8731,7 +8731,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of gaining ^008080Box of Storms^000000 when a Brute race monster is killed.',
-    cardPrefix: 'Monsoon',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -8759,13 +8758,13 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4224',
     type: 'normal',
+    cardSuffix: 'Monsoon',
   },
   '4225': {
     aegisName: 'Stone_Shooter_Card',
     name: 'Stone Shooter Card',
     resName: '이름없는카드',
     description: 'Stone Shooter Card.\nHit +10, ATK +10.\n',
-    cardPrefix: 'Slingshot',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -8793,6 +8792,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4225',
     type: 'normal',
+    cardSuffix: 'Slingshot',
   },
   '4226': {
     aegisName: 'Sting_Card',
@@ -8800,7 +8800,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Sting Card.\nDEF +2, MDEF +5 if the shield is upgraded up to +9 or higher.\n',
-    cardPrefix: 'Supreme',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -8828,6 +8827,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4226',
     type: 'normal',
+    cardSuffix: 'Supreme',
   },
   '4227': {
     aegisName: 'Spring_Rabbit_Card',
@@ -8835,7 +8835,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Spring Rabbit Card.\nAdd the chance of gaining 'Meat or Monster's Feed' item each time a Brute monster is killed.\nMeat and Monster's Feed restore 50% more HP.\n",
-    cardPrefix: 'Roast Scented',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -8863,6 +8862,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4227',
     type: 'normal',
+    cardSuffix: 'Roast Scented',
   },
   '4228': {
     aegisName: 'Sleeper_Card',
@@ -8945,7 +8945,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Agi + 1\nAdds a chance of casting ^0000FFLevel 1 Cloaking^000000 on the user when receiving a physical attack, if a higher level of this skill is known, it will be cast instead.\n^800080Set Bonus^000000\n^008080Shinobi Card^000000\n^008080The Paper Card^000000\n^008080Wanderer Card^000000\n^008080Wild Rose Card^000000\n^008080Zhu Po Long Card^000000\nStr + 5\nAgi + 5\nAspd + 5%\nIncreased Movement Speed.\nDisables the following effects of ^008080The Paper Card^000000, Drains 1 SP from the user when performing a physical attack.\n^d3d3d3Disables the following effects of Wanderer Card, Adds a 2% chance of casting Level 1 Snatch on the target when performing a physical attack.^000000\n^F4AD42Thief Bonus^000000\nReduces the number of gems required for skills by 1.\n^800080Set Bonus^000000\n^008080Shinobi Card^000000\n^008080Stainer Card^000000\n^008080Wanderer Card^000000\n^008080Wickebine Tres^000000\n^008080Wild Rose Card^000000\nStr + 6\nAgi + 4\nIncreases the damage of ^0000FFBack Stab^000000 by 10%.\nIf ^0000FFDivest Armor^000000 is at maximum level,\nAdds a 5% chance of casting ^0000FFLevel 5 Divest Armor^000000 on the target when performing a physical attack.\n^F4AD42Rogue Bonus^000000\nReduces the SP cost of skills by 20%.\n^d3d3d3Disables the following effects of Wanderer Card, Adds a 2% chance of casting Level 1 Snatch on the target when performing a physical attack.^000000',
-    cardPrefix: "Coward's",
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -8988,6 +8987,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4230',
     type: 'normal',
+    cardSuffix: "Coward's",
   },
   '4231': {
     aegisName: 'Increase_Soil_Card',
@@ -8995,7 +8995,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Mi Gao Card.\nReceive 50% less damage from Guardians during War of Emperium(Guild Siege) hours.\n',
-    cardPrefix: 'Charging',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -9023,6 +9022,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4231',
     type: 'normal',
+    cardSuffix: 'Charging',
   },
   '4232': {
     aegisName: 'Wild_Ginseng_Card',
@@ -9030,7 +9030,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Hermit Plant Card.\nAdd the chance of gaining 'Red/Yellow/White Herb' item each time a Plant monster is killed.\nHerb items restore 50% more HP.\n",
-    cardPrefix: 'Refreshing',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -9058,6 +9057,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4232',
     type: 'normal',
+    cardSuffix: 'Refreshing',
   },
   '4233': {
     aegisName: 'Baby_Leopard_Card',
@@ -9065,7 +9065,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Baby Leopard Card.\nLuk +3.\nIf worn by Merchant Class \ncharacters, their armors \ncannot be damaged.\n^6A5ACDMerchant Card Set^000000\n^3CB371Zipper Bear Card^000000\n^3CB371Baby Leopard Card^000000\n^3CB371Raggler Card^000000\n^3CB371Myst Case Card^000000\n^3CB371Heirozoist Card^000000\nLuk +10\n+20% Mammonite Damage\n+ 2 SP per attack.\nMerchant Class Bonus:\n20% chance of reflecting \nMagic spells.\nA chance of gaining \n'Old Purple Box' each time \na monster is killed.\n^6A5ACDAlchemist Card Set^000000\n^3CB371Zipper Bear Card^000000\n^3CB371Baby Leopard Card^000000\n^3CB371Raggler Card^000000\n^3CB371Muka Card^000000\n^3CB371Holden Card^000000\nStr +4\n+20% Mammonite Damage\n+1 SP per attack.\n+7% Max HP/SP\nAlchemist Class Bonus:\nA chance of auto casting \nlevel 1 Adrenaline Rush \nwhen attacking physically.\nA low chance of obtaining \nGlistening Coat and/or \nStem when defeating \nmonsters.\n",
-    cardPrefix: 'Lucky Fluke',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -9113,6 +9112,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4233',
     type: 'normal',
+    cardSuffix: 'Lucky Fluke',
   },
   '4234': {
     aegisName: 'Anolian_Card',
@@ -9175,7 +9175,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Christmas Cookie Card.\nReceive 10% more Experience Points from Angel monsters.\nReceive 20% more damage from Angel monsters.\n',
-    cardPrefix: "Fallen Angel's",
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -9208,6 +9207,7 @@ export const card_data: CardData = {
     compositionPos: 'Footwear',
     id: '4235',
     type: 'old',
+    cardSuffix: "Fallen Angel's",
   },
   '4236': {
     aegisName: 'Amon_Ra_Card',
@@ -9215,7 +9215,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Amon Ra Card.\nAll Stats +1.\nAdd the chance of casting level 10 Kyrie Eleison around the user when reciving Physical Damage.\nThe chance of casting the skill is increased if the user has 99 INT points.\n',
-    cardPrefix: 'Protective',
     dropsFromItem: [
       {
         sourceId: 22654,
@@ -9233,6 +9232,7 @@ export const card_data: CardData = {
     compositionPos: 'Footwear',
     id: '4236',
     type: 'mvp',
+    cardSuffix: 'Protective',
   },
   '4237': {
     aegisName: 'Owl_Duke_Card',
@@ -9325,7 +9325,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Iron Fist Card.\nReceive 10% more Experience Points from Formless monsters.\nReceive 20% more damge from Formless monsters.\n',
-    cardPrefix: "Veteran Hunter's",
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -9353,6 +9352,7 @@ export const card_data: CardData = {
     compositionPos: 'Footwear',
     id: '4239',
     type: 'normal',
+    cardSuffix: "Veteran Hunter's",
   },
   '4240': {
     aegisName: 'Arclouse_Card',
@@ -9395,7 +9395,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Arc Angeling Card.\nMax HP +300.\nIncrease HP/SP Recovery by 100%, if the user has 77 or more LUK points.\n',
-    cardPrefix: 'Miraculous',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -9443,6 +9442,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4241',
     type: 'normal',
+    cardSuffix: 'Miraculous',
   },
   '4242': {
     aegisName: 'Apocalips_Card',
@@ -9450,7 +9450,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Apocalipse Card.\nVit +2.\nMax HP +800 if the armor is upgraded up to +9 or higher.\n',
-    cardPrefix: 'Prime',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -9478,6 +9477,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4242',
     type: 'normal',
+    cardSuffix: 'Prime',
   },
   '4243': {
     aegisName: 'Antonio_Card',
@@ -9525,7 +9525,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Alarm Card.\nAdd the chance of auto \ncasting level 1 Sight \naround the user when \nreceiving Physical Damage.\nMax HP +300, Vit +1.\n^6A5ACDClocktower Card Set^000000\n^3CB371Tower Keeper Card^000000\n^3CB371Punk Card^000000\n^3CB371Alarm Card^000000\n^3CB371Clock Card^000000\nDEF +3\nMDEF +3\n',
-    cardPrefix: "Seeker's",
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -9558,6 +9557,7 @@ export const card_data: CardData = {
     compositionPos: 'Footwear',
     id: '4244',
     type: 'normal',
+    cardSuffix: "Seeker's",
   },
   '4245': {
     aegisName: 'Am_Mut_Card',
@@ -9565,7 +9565,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Receive 10% more Experience Points from Demi Human monsters.\nReceive 20% more damage from Demi Human monsters.\nReceive 20% more damage from Human Player monsters.',
-    cardPrefix: "Assassinator's",
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -9593,6 +9592,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4245',
     type: 'normal',
+    cardSuffix: "Assassinator's",
   },
   '4246': {
     aegisName: 'Assulter_Card',
@@ -9600,7 +9600,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Inflict 10% more damage with Critical Attack.\nCritical +7 on Demi Human monsters.\nCritical +7 on Human Player monsters.\n^6A5ACDSwordman Card Set^000000\n^3CB371Assaulter Card^000000\n^3CB371Permeter Card^000000\n^3CB371Solider Card^000000\n^3CB371Freezer Card^000000\n^3CB371Heater Card^000000\nSet Bonus:\nA chance to cast level 1 Weapon Perfection when attacking.\nHP Regen +50%\nA chance of gaining 'Red Potion' each time a monster is killed.\nMax HP +20%\nStr +10\nSwordman Class :+50% HP Restoration when using Red, Yellow, and White Potions.",
-    cardPrefix: 'Killing',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -9638,6 +9637,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4246',
     type: 'normal',
+    cardSuffix: 'Killing',
   },
   '4247': {
     aegisName: 'Aster_Card',
@@ -9645,7 +9645,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Aster Card.\nInflict 30% more damage on Shell Fishes.\nATK +5.\n^6A5ACDBeach Card Set^000000\n^3CB371Shell Fish Card^000000\n^3CB371Crab Card^000000\n^3CB371Aster Card^000000\n+30% damage on ^6996ADWater^000000 \nProperty monsters\n30% chance of Gaining \n'Raw Fish'each time \na Fish Monster is killed.\n",
-    cardPrefix: "Starfish's",
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -9673,6 +9672,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4247',
     type: 'normal',
+    cardSuffix: "Starfish's",
   },
   '4248': {
     aegisName: 'Ancient_Mummy_Card',
@@ -9680,7 +9680,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a 5% chance of casting ^0000FFLevel 5 Signum Crucis^000000 on the attacker when receiving a physical attack.\n^800080Set Bonus^000000\n^008080Ancient Mummy Card^000000\n^008080Mummy Card^000000\nPerfect Hit + 20',
-    cardPrefix: 'Shining Cross',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -9708,6 +9707,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4248',
     type: 'normal',
+    cardSuffix: 'Shining Cross',
   },
   '4249': {
     aegisName: 'Ancient_Worm_Card',
@@ -9715,7 +9715,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Ancient Worm Card.\nReceive 10% more Experience Points from Devil monsters.\nReceive 20% more damage from Devil monsters.\n',
-    cardPrefix: "Witch Doctor's",
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -9743,6 +9742,7 @@ export const card_data: CardData = {
     compositionPos: 'Footwear',
     id: '4249',
     type: 'normal',
+    cardSuffix: "Witch Doctor's",
   },
   '4250': {
     aegisName: 'Executioner_Card',
@@ -9750,7 +9750,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Executioner Card.\nReceive 25% less damage from large size monsters.\nDEF +1.\n',
-    cardPrefix: 'Anti-Large',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -9778,6 +9777,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4250',
     type: 'normal',
+    cardSuffix: 'Anti-Large',
   },
   '4251': {
     aegisName: 'Elder_Card',
@@ -9785,7 +9785,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Elder Card.\nInflict 40% more damage on Guardians during World of Emperium hours.\n',
-    cardPrefix: 'Invasion',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -9813,6 +9812,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4251',
     type: 'normal',
+    cardSuffix: 'Invasion',
   },
   '4252': {
     aegisName: 'Alligator_Card',
@@ -9820,7 +9820,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Alligator Card.\nReceive 5% less damage \nfrom Long Ranged \nPhysical Attack.\n^6A5ACDHunter Card Set^000000\n^3CB371Cruiser Card^000000\n^3CB371Anolian Card^000000\n^3CB371Alligator Card^000000\n^3CB371Dragon Tail Card^000000\n^3CB371Merman Card^000000\n+20% Ranged Attack Damage\nAgi +5\nDex +3\n+20% Seeking Attack \n(which never miss its target)\nArcher Class Bonus:\nA low chance of \nauto casting Coma on \nBrute class monsters \nwhen attacking.\n+5% EXP from \nBrute class monsters.\n^6A5ACDBard/Dancer Card Set^000000\n^3CB371Cruiser Card^000000\n^3CB371Anolian Card^000000\n^3CB371Alligator Card^000000\n^3CB371Dragon Tail Card^000000\n^3CB371Green Ferus Card^000000\nDex +5\n+5% Arrow Vulcan Damage\n+10% Melody Strike Damage \n+10% Slinging Arrow Damage\nBard or Dancer Class Bonus:\nA low chance of \nauto casting\nlevel 2 Tarot Card of Fate \nwhen hit by a melee attack.\n',
-    cardPrefix: 'Four Leaf Clover',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -9863,6 +9862,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4252',
     type: 'normal',
+    cardSuffix: 'Four Leaf Clover',
   },
   '4253': {
     aegisName: 'Alice_Card',
@@ -9910,7 +9910,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Ogretooth Card.\nReceive 25% less damage from medium size monsters.\nDEF +1.\n',
-    cardPrefix: 'Anti-Medium',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -9943,6 +9942,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4254',
     type: 'normal',
+    cardSuffix: 'Anti-Medium',
   },
   '4255': {
     aegisName: 'Orc_Lady_Card',
@@ -9950,7 +9950,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Orc Lady Card.\nInflict 30% more damage on Every Orc except Orc Lord and Orc Hero.\n',
-    cardPrefix: 'Smashing',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -9988,6 +9987,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4255',
     type: 'normal',
+    cardSuffix: 'Smashing',
   },
   '4256': {
     aegisName: 'Orc_Archer_Card',
@@ -9995,7 +9995,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Orc Archer Card.\nAdd the chance of gaining 'Orc's Breath' item each time a Demi Human monster is killed.\n",
-    cardPrefix: 'Desirable',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -10023,6 +10022,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4256',
     type: 'normal',
+    cardSuffix: 'Desirable',
   },
   '4257': {
     aegisName: 'Wild_Rose_Card',
@@ -10030,7 +10030,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Agi + 1\n^F4AD42Thief Bonus^000000\nPerfect Dodge + 5\n^800080Set Bonus^000000\n^008080Shinobi Card^000000\n^008080The Paper Card^000000\n^008080Wanderer Card^000000\n^008080Wild Rose Card^000000\n^008080Zhu Po Long Card^000000\nStr + 5\nAgi + 5\nAspd + 5%\nIncreased Movement Speed.\nDisables the following effects of ^008080The Paper Card^000000, Drains 1 SP from the user when performing a physical attack.\n^d3d3d3Disables the following effects of Wanderer Card, Adds a 2% chance of casting Level 1 Snatch on the target when performing a physical attack.^000000\n^F4AD42Thief Bonus^000000\nReduces the number of gems required for skills by 1.\n^800080Set Bonus^000000\n^008080Shinobi Card^000000\n^008080Stainer Card^000000\n^008080Wanderer Card^000000\n^008080Wickebine Tres^000000\n^008080Wild Rose Card^000000\nStr + 6\nAgi + 4\nIncreases the damage of ^0000FFBack Stab^000000 by 10%.\nIf ^0000FFDivest Armor^000000 is at maximum level,\nAdds a 5% chance of casting ^0000FFLevel 5 Divest Armor^000000 on the target when performing a physical attack.\n^F4AD42Rogue Bonus^000000\nReduces the SP cost of skills by 20%.\n^d3d3d3Disables the following effects of Wanderer Card, Adds a 2% chance of casting Level 1 Snatch on the target when performing a physical attack.^000000',
-    cardPrefix: 'Wing',
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -10078,6 +10077,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4257',
     type: 'normal',
+    cardSuffix: 'Wing',
   },
   '4258': {
     aegisName: 'Wicked_Nymph_Card',
@@ -10085,7 +10085,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Int + 1\nMax SP + 50\n^800080Set Bonus^000000\n^008080Loli Ruri Card^000000\n^008080Parasite Card^000000\n^008080Miyabi Doll Card^000000\n^008080Evil Nymph^000000\n^008080Harpy Card^000000\n^008080Bloody Butterfly Card^000000\nMax HP + 500\nDef + 5\nMdef + 5\nIncreases the damage of\n^0000FFCold Bolt^000000,\n^0000FFFire Bolt^000000, and\n^0000FFLightning Bolt^000000 by 10%.\n^F4AD42Mage Bonus^000000\nMatk + 3%\nReduces the variable casting time of skills by 15%.\n^800080Set Bonus^000000\n^008080Yellow Novus Card^000000\n^008080Evil Nymph Card^000000\n^008080Miyabi Doll Card^000000\n^008080Bloody Butterfly Card^000000\n^008080Harpy Card^000000\nInt + 3\nIncreases the damage of ^0000FFThunder Storm^000000 and ^0000FFHeaven's Drive^000000 by 10%.\n^F4AD42Sage Bonus^000000\nAdds a 20% chance to reflect magical attacks that do not target the ground back to the attacker.\nReduces the variable casting time of skills by 20%.\nAdds a chance of gaining ^008080Red Gemstone^000000 or ^008080Yellow Gemstone^000000 when a monster is killed.",
-    cardPrefix: 'Prodigy',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -10128,6 +10127,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4258',
     type: 'normal',
+    cardSuffix: 'Prodigy',
   },
   '4259': {
     aegisName: 'Wooden_Golem_Card',
@@ -10169,7 +10169,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Wootan Shooter Card.\nAdd 20% more tolerance against Chaos.\nDEF +1.\n',
-    cardPrefix: 'Confusion Resistant',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -10197,6 +10196,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4260',
     type: 'normal',
+    cardSuffix: 'Confusion Resistant',
   },
   '4261': {
     aegisName: 'Wootan_Fighter_Card',
@@ -10204,7 +10204,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Wootan Fighter Card.\nAdd 20% more tolerance against Bleeding.\nDEF +1.\n',
-    cardPrefix: 'Bleed Resistant',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -10232,6 +10231,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4261',
     type: 'normal',
+    cardSuffix: 'Bleed Resistant',
   },
   '4262': {
     aegisName: 'Evil_Cloud_Hermit_Card',
@@ -10239,7 +10239,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Cloud Hermit Card.\nAdd the chance of gaining 'Black Cloud' item each time a Plant monster is killed.\n",
-    cardPrefix: 'Dark Sky',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -10267,6 +10266,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4262',
     type: 'normal',
+    cardSuffix: 'Dark Sky',
   },
   '4263': {
     aegisName: 'Incant_Samurai_Card',
@@ -10274,7 +10274,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nBypass 100% of hard defense of normal monsters and players when performing a physical attack.\nHP Recovery - 100%\nDrains 666 HP from the user every 10 seconds.\nDrains 666 HP from the user when the compounded item is unequipped.',
-    cardPrefix: 'Bloodlust',
     dropsFromItem: [
       {
         sourceId: 12851,
@@ -10312,6 +10311,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4263',
     type: 'mvp',
+    cardSuffix: 'Bloodlust',
   },
   '4264': {
     aegisName: 'Wind_Ghost_Card',
@@ -10319,7 +10319,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Wind Ghost Card.\nAdd the chance of casting level 3 Jupitel Thunder on an enemy when doing Physical Attack.\nIf the user has mastered the skill at level 10, it will cast level 10 Jupitel Thunder.\n',
-    cardPrefix: 'Thunderbolt',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -10347,6 +10346,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4264',
     type: 'normal',
+    cardSuffix: 'Thunderbolt',
   },
   '4265': {
     aegisName: 'Li_Me_Mang_Ryang_Card',
@@ -10389,7 +10389,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Eclipse Card.\nVit +1.\nAdd Flee +18 if the user is equipped with an item compounded to the Lunatic card.\n',
-    cardPrefix: 'Magic Resistant',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -10412,6 +10411,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4266',
     type: 'normal',
+    cardSuffix: 'Magic Resistant',
   },
   '4267': {
     aegisName: 'Explosion_Card',
@@ -10419,7 +10419,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Explosion Card.\nRecieve 10% more Experience Points from Dragon monsters.\nReceive 20% more damage from Dragon monsters.\n',
-    cardPrefix: "Dragon Slayer's",
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -10447,6 +10446,7 @@ export const card_data: CardData = {
     compositionPos: 'Footwear',
     id: '4267',
     type: 'normal',
+    cardSuffix: "Dragon Slayer's",
   },
   '4268': {
     aegisName: 'Injustice_Card',
@@ -10454,7 +10454,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Injustice Card.\nAdd the chance of auto casting level 1 Sonic Blow on an enemy when doing Physical Attack.\nIf the user is equipped with an item compounded to the Zealotus card,\nit adds ATK +20 and Luk +3.\n',
-    cardPrefix: 'Extending',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -10487,6 +10486,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4268',
     type: 'normal',
+    cardSuffix: 'Extending',
   },
   '4269': {
     aegisName: 'Incubus_Card',
@@ -10494,7 +10494,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Incubus Card.\nINT -3, Max SP +150 and SP natural recovery -20%.\nIf the user is equipped with an item compounded to the Succubus card,\nit adds Int +4 and SP natural recovery +30%.\n',
-    cardPrefix: 'Fatasm',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -10537,6 +10536,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4269',
     type: 'normal',
+    cardSuffix: 'Fatasm',
   },
   '4270': {
     aegisName: 'Giant_Spider_Card',
@@ -10579,7 +10579,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Giant Hornet Card.\nAdd the chance of gaining 'Wind of Verdure' item each time an Insect monster is killed.\nAdd 10% more tolerance against Wind Property Attack.\n",
-    cardPrefix: 'Yellow Stone',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -10607,6 +10606,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4271',
     type: 'normal',
+    cardSuffix: 'Yellow Stone',
   },
   '4272': {
     aegisName: 'Dancing_Dragon_Card',
@@ -10614,7 +10614,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Agi + 1\nCrit + 3\n^800080Set Bonus^000000\n^008080Shinobi Card^000000\n^008080The Paper Card^000000\n^008080Wanderer Card^000000\n^008080Wild Rose Card^000000\n^008080Zhu Po Long Card^000000\nStr + 5\nAgi + 5\nAspd + 5%\nIncreased Movement Speed.\nDisables the following effects of ^008080The Paper Card^000000, Drains 1 SP from the user when performing a physical attack.\n^d3d3d3Disables the following effects of Wanderer Card, Adds a 2% chance of casting Level 1 Snatch on the target when performing a physical attack.^000000\n^F4AD42Thief Bonus^000000\nReduces the number of gems required for skills by 1.',
-    cardPrefix: 'Swift',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -10662,6 +10661,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4272',
     type: 'normal',
+    cardSuffix: 'Swift',
   },
   '4273': {
     aegisName: 'Shellfish_Card',
@@ -10669,7 +10669,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Shell Fish Card.\nInflict 30% more damage on Crabs.\nATK +5.\n^6A5ACDBeach Card Set^000000\n^3CB371Shell Fish Card^000000\n^3CB371Crab Card^000000\n^3CB371Aster Card^000000\n+30% damage on ^6996ADWater^000000 \nProperty monsters\n30% chance of Gaining \n'Raw Fish'each time \na Fish Monster is killed.\n",
-    cardPrefix: 'Shell',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -10697,6 +10696,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4273',
     type: 'normal',
+    cardSuffix: 'Shell',
   },
   '4274': {
     aegisName: 'Zombie_Master_Card',
@@ -10739,7 +10739,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Zombie Prisoner Card.\nReceive 10% more Experience Points from Undead monsters.\nReceive 20% more damage from Undead monsters.\n',
-    cardPrefix: "Undead Killer's",
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -10767,6 +10766,7 @@ export const card_data: CardData = {
     compositionPos: 'Footwear',
     id: '4275',
     type: 'normal',
+    cardSuffix: "Undead Killer's",
   },
   '4276': {
     aegisName: 'Lord_Of_Death_Card',
@@ -10774,7 +10774,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nAdds a chance of inflicting ^800000Coma^000000 on the target when performing a physical attack.\nAdds a chance of inflicting the following status on the target when performing a short-ranged attack;\n^800000Bleed^000000\n^800000Curse^000000\n^800000Poison^000000\n^800000Silence^000000\n^800000Stun^000000',
-    cardPrefix: 'Crucial',
     dropsFromItem: [
       {
         sourceId: 14709,
@@ -10802,6 +10801,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4276',
     type: 'mvp',
+    cardSuffix: 'Crucial',
   },
   '4277': {
     aegisName: 'Zherlthsh_Card',
@@ -10809,7 +10809,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Zealotus Card.\nLuk +2.\nInflict 10% more damage with Slinging Arrow and Melody Strike skill.\n',
-    cardPrefix: 'Dominatrix',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -10842,6 +10841,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4277',
     type: 'normal',
+    cardSuffix: 'Dominatrix',
   },
   '4278': {
     aegisName: 'Gibbet_Card',
@@ -10884,7 +10884,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Earth Deleter Card.\nDiable SP natural recovery.\nGain 10 SP each time a monster is killed by Physical Melee Attack.\nDrain 100 SP as the armor is unequipped.\n',
-    cardPrefix: "Soul Collector's",
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -10922,6 +10921,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4279',
     type: 'normal',
+    cardSuffix: "Soul Collector's",
   },
   '4280': {
     aegisName: 'Geographer_Card',
@@ -10929,7 +10929,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Geographer Card.\nAdd the chance of \nauto casting level 2 \nBlessing on the user when \nreceiving Physical Damage.\nAuto cast level 10\nBlessing instead of \nlevel 2, if level 10 \nBlessing is learned.\n^6A5ACDAcolyte Card Set^000000\n^3CB371Rideword Card^000000\n^3CB371Cookie Card^000000\n^3CB371Fur Seal Card^000000\n^3CB371Enchanted Peach Tree Card^000000\nVit +10\n-10% Variable Cast Time\n-10% SP Consumption\nAcolyte Class Bonus:\n-30% damage from Undead \nand Demon monsters.\n+5% EXP from Demon and \nUndead monsters.\n',
-    cardPrefix: 'Blessed',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -10972,6 +10971,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4280',
     type: 'normal',
+    cardSuffix: 'Blessed',
   },
   '4281': {
     aegisName: 'Zipper_Bear_Card',
@@ -10979,7 +10979,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Zipper Bear Card.\nATK +30. \nDrain 1 SP each time \nthe user is attacking.\nIf worn by Merchant Class \ncharacters, their weapons \ncannot be damaged.\n^6A5ACDMerchant Card Set^000000\n^3CB371Zipper Bear Card^000000\n^3CB371Baby Leopard Card^000000\n^3CB371Raggler Card^000000\n^3CB371Myst Case Card^000000\n^3CB371Heirozoist Card^000000\nLuk +10\n+20% Mammonite Damage\n+ 2 SP per attack.\nMerchant Class Bonus:\n20% chance of reflecting \nMagic spells.\nA chance of gaining \n'Old Purple Box' each time \na monster is killed.\n^6A5ACDAlchemist Card Set^000000\n^3CB371Zipper Bear Card^000000\n^3CB371Baby Leopard Card^000000\n^3CB371Raggler Card^000000\n^3CB371Muka Card^000000\n^3CB371Holden Card^000000\nStr +4\n+20% Mammonite Damage\n+1 SP per attack.\n+7% Max HP/SP\nAlchemist Class Bonus:\nA chance of auto casting \nlevel 1 Adrenaline Rush \nwhen attacking physically.\nA low chance of obtaining \nGlistening Coat and/or \nStem when defeating \nmonsters.\n",
-    cardPrefix: 'Diligent',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -11027,6 +11026,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4281',
     type: 'normal',
+    cardSuffix: 'Diligent',
   },
   '4282': {
     aegisName: 'Tengu_Card',
@@ -11069,7 +11069,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Greatest General Card.\nAdd the chance of gaining Spirit Sphere or Coin when doing Physical Attack.\nIf worn by Acolyte Class characters, the chance is increased.\n',
-    cardPrefix: 'Mana Sphere',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -11097,6 +11096,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4283',
     type: 'normal',
+    cardSuffix: 'Mana Sphere',
   },
   '4284': {
     aegisName: 'Chepet_Card',
@@ -11143,7 +11143,6 @@ export const card_data: CardData = {
     name: 'Choco Card',
     resName: '이름없는카드',
     description: 'Choco Card.\nPerfect Dodge +5, Flee +10.\n',
-    cardPrefix: 'Elven-Enchanted',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -11186,6 +11185,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4285',
     type: 'normal',
+    cardSuffix: 'Elven-Enchanted',
   },
   '4286': {
     aegisName: 'Karakasa_Card',
@@ -11193,7 +11193,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Karakasa Card.\nAdd the chance of auto casting Chaos on an enemy when the user receives Physical Damage.\nThe chance is increased if the user has 77 or more STR points.\n',
-    cardPrefix: 'Terrorizing',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -11221,6 +11220,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4286',
     type: 'normal',
+    cardSuffix: 'Terrorizing',
   },
   '4287': {
     aegisName: 'Kapha_Card',
@@ -11228,7 +11228,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Kapha Card.\nMDEF +8 if the garment is upgraded no higher than +5.\n',
-    cardPrefix: 'Magically Shielded',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -11256,6 +11255,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4287',
     type: 'normal',
+    cardSuffix: 'Magically Shielded',
   },
   '4288': {
     aegisName: 'Carat_Card',
@@ -11263,7 +11263,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Carat Card.\nInt +2.\nThis card also adds\nan additional +150\nMax SP bonus if the\nheadgear to which\nthe Carat Card is\ncompounded has been\nupgraded to Upgrade\nLevel +9 or higher.\n',
-    cardPrefix: 'Maestro',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -11311,6 +11310,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4288',
     type: 'normal',
+    cardSuffix: 'Maestro',
   },
   '4289': {
     aegisName: 'Caterpillar_Card',
@@ -11353,7 +11353,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Cat O' Nine Tails Card.\nAdd 5% chance of reflecting magic damage.\nMDEF +3.\n",
-    cardPrefix: 'Mirror',
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -11376,13 +11375,13 @@ export const card_data: CardData = {
     compositionPos: 'Footwear',
     id: '4290',
     type: 'normal',
+    cardSuffix: 'Mirror',
   },
   '4291': {
     aegisName: 'Kobold_Leader_Card',
     name: 'Kobold Leader Card',
     resName: '이름없는카드',
     description: 'Kobold Leader Card.\nInflict 30% more damage on Kobolds.\n',
-    cardPrefix: "Deadly Kobold's",
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -11415,6 +11414,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4291',
     type: 'normal',
+    cardSuffix: "Deadly Kobold's",
   },
   '4292': {
     aegisName: 'Kobold_Archer_Card',
@@ -11422,7 +11422,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Kobold Archer Card.\nInflict 10% more damage with Critical Attack.\nCritical +7 on Plant monsters.\n',
-    cardPrefix: "Deadly Plant's",
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -11450,6 +11449,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4292',
     type: 'normal',
+    cardSuffix: "Deadly Plant's",
   },
   '4293': {
     aegisName: 'Cookie_Card',
@@ -11507,7 +11507,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Quve Card.\nAdd the chance of auto\ncasting Level 1 Increase AGI on Novice or Super\nNovice when Physical\nDamage is received.\nIf the user is equipped with an item which is\ncompounded to the Lude\ncard, it adds +60 Max SP. \n',
-    cardPrefix: 'Sneaky',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -11540,6 +11539,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4294',
     type: 'normal',
+    cardSuffix: 'Sneaky',
   },
   '4295': {
     aegisName: 'Kraben_Card',
@@ -11582,7 +11582,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Cramp Card.\nAdd the chance of gaining a certain amount of Zeny each time a monster is killed.\nIf the user is equipped with an item compounded to the Tarou card, it adds Str +3.\n',
-    cardPrefix: 'Greedy',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -11610,6 +11609,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4296',
     type: 'normal',
+    cardSuffix: 'Greedy',
   },
   '4297': {
     aegisName: 'Cruiser_Card',
@@ -11617,7 +11617,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Inflict 10% more damage \\with Critical Attack.\nCritical +7 on Brute monsters.\nCritical +7 on Doram monsters.\n^6A5ACDHunter Card Set^000000\n^3CB371Cruiser Card^000000\n^3CB371Anolian Card^000000\n^3CB371Alligator Card^000000\n^3CB371Dragon Tail Card^000000\n^3CB371Merman Card^000000\n+20% Ranged Attack Damage\nAgi +5\nDex +3\n+20% Seeking Attack\nArcher Class Bonus:A low chance of auto casting Coma on Brute class monsters when attacking.\nArcher Class Bonus:A low chance of auto casting Coma on Doram class monsters when attacking.\n+5% EXP from Brute class monsters.\n^6A5ACDBard/Dancer Card Set^000000\n^3CB371Cruiser Card^000000\n^3CB371Anolian Card^000000\n^3CB371Alligator Card^000000\n^3CB371Dragon Tail Card^000000\n^3CB371Green Ferus Card^000000\nDex +5\n+5% Arrow Vulcan Damage\n+10% Melody Strike Damage\n+10% Slinging Arrow Damage\nBard or Dancer Class Bonus:A low chance of auto casting level 2 Tarot Card of Fate when hit by a melee attack',
-    cardPrefix: 'Poaching',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -11660,6 +11659,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4297',
     type: 'normal',
+    cardSuffix: 'Poaching',
   },
   '4298': {
     aegisName: 'Cremy_Fear_Card',
@@ -11702,7 +11702,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Clock Card.\nAutomatically cast level 3 \nGuard on the user when \nreceiving Damage.\nIf the user has mastered \nthe skill at level 10, it \nwill cast level 10 Guard.\n^6A5ACDClocktower Card Set^000000\n^3CB371Tower Keeper Card^000000\n^3CB371Punk Card^000000\n^3CB371Alarm Card^000000\n^3CB371Clock Card^000000\nDEF +3\nMDEF +3\n',
-    cardPrefix: "Guardian's",
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -11735,6 +11734,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4299',
     type: 'normal',
+    cardSuffix: "Guardian's",
   },
   '4300': {
     aegisName: 'Chimera_Card',
@@ -11742,7 +11742,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Chimera Card.\nAdd the chance of poisoning an enemy when the user receives Physical Damage.\nThe chance is increased if worn by Assassin or Assassin Cross characters.\n',
-    cardPrefix: 'Venomous Charge',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -11765,6 +11764,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4300',
     type: 'normal',
+    cardSuffix: 'Venomous Charge',
   },
   '4301': {
     aegisName: 'Killer_Mantis_Card',
@@ -11772,7 +11772,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Killer Mantis Card.\nAdd the chance of auto casting Bleeding on an enemy when the user receives Physical Damage.\n',
-    cardPrefix: 'Traumatic',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -11800,13 +11799,13 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4301',
     type: 'normal',
+    cardSuffix: 'Traumatic',
   },
   '4302': {
     aegisName: 'Tao_Gunka_Card',
     name: 'Tao Gunka Card',
     resName: '이름없는카드',
     description: 'Tao Gunka Card.\nMax HP +100%, DEF - 50% and MDEF - 50%.\n',
-    cardPrefix: 'High Risk',
     dropsFromItem: [
       {
         sourceId: 14712,
@@ -11844,6 +11843,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4302',
     type: 'mvp',
+    cardSuffix: 'High Risk',
   },
   '4303': {
     aegisName: 'Whisper_Boss_Card',
@@ -11851,7 +11851,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Giant Whisper Card.\nFlee+10.\nATK +20 if the user has 80 or more STR points.\nMax HP +3% if the user has 80 or more VIT points.\nCritical +3 if the user has 80 or more LUK points.\n',
-    cardPrefix: 'Mystic',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -11894,6 +11893,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4303',
     type: 'normal',
+    cardSuffix: 'Mystic',
   },
   '4304': {
     aegisName: 'Tamruan_Card',
@@ -11901,7 +11901,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Tamruan Card.\nInflict 10% more damage with Smite and Shield Boomerang skills.\nDEF +2.\n',
-    cardPrefix: "Shield Master's",
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -11929,6 +11928,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4304',
     type: 'normal',
+    cardSuffix: "Shield Master's",
   },
   '4305': {
     aegisName: 'Turtle_General_Card',
@@ -11936,7 +11936,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Turtle General Card.\nATK +20%.\nAdd the chance of auto casting level 10 Magnum Break on enemy when doing Physical Attack.\n',
-    cardPrefix: 'Explosive',
     dropsFromItem: [
       {
         sourceId: 16245,
@@ -11959,6 +11958,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4305',
     type: 'mvp',
+    cardSuffix: 'Explosive',
   },
   '4306': {
     aegisName: 'Toad_Card',
@@ -11966,7 +11966,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Toad Card.\nPerfect Dodge +1.\nIf the user is equipped with an item compounded to the Roda Frog card,\nit adds Flee +18.\n',
-    cardPrefix: "King's",
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -11989,6 +11988,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4306',
     type: 'normal',
+    cardSuffix: "King's",
   },
   '4307': {
     aegisName: 'Kind_Of_Beetle_Card',
@@ -12031,7 +12031,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Tri Joint Card.\nGain 5 SP each time a Formless monster is killed by Physical Melee Attack.\nDrain 5 SP as the weapon is unequipped.\n',
-    cardPrefix: 'Power Draining',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -12059,6 +12058,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4308',
     type: 'normal',
+    cardSuffix: 'Power Draining',
   },
   '4309': {
     aegisName: 'Parasite_Card',
@@ -12066,7 +12066,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Def + 1\nReduces damage taken from Neutral property attacks by 5%.\n^800080Set Bonus^000000\n^008080Loli Ruri Card^000000\n^008080Parasite Card^000000\n^008080Miyabi Doll Card^000000\n^008080Evil Nymph^000000\n^008080Harpy Card^000000\n^008080Bloody Butterfly Card^000000\nMax HP + 500\nDef + 5\nMdef + 5\nIncreases the damage of\n^0000FFCold Bolt^000000,\n^0000FFFire Bolt^000000, and\n^0000FFLightning Bolt^000000 by 10%.\n^F4AD42Mage Bonus^000000\nMatk + 3%\nReduces the variable casting time of skills by 15%.',
-    cardPrefix: 'Reinforced',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -12109,6 +12108,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4309',
     type: 'normal',
+    cardSuffix: 'Reinforced',
   },
   '4310': {
     aegisName: 'Panzer_Goblin_Card',
@@ -12116,7 +12116,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Panzer Goblin Card.\nInflict 10% more damage with Critical Attack.\nCritical +7 on Devil monsters.\n',
-    cardPrefix: 'Fatally Evil',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -12144,6 +12143,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4310',
     type: 'normal',
+    cardSuffix: 'Fatally Evil',
   },
   '4311': {
     aegisName: 'Permeter_Card',
@@ -12151,7 +12151,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Permeter Card.\nAdd 15% more tolerance against Shadow Property Attack.\nAdd 15% more tolerance against Undead Property Attack.\n^6A5ACDSwordman Card Set^000000\n^3CB371Assaulter Card^000000\n^3CB371Permeter Card^000000\n^3CB371Solider Card^000000\n^3CB371Freezer Card^000000\n^3CB371Heater Card^000000\nSet Bonus: A chance to cast \nlevel 1 Weapon Perfection \nwhen attacking.\nHP Regen +50%\nA chance of gaining \n'Red Potion' \neach time a monster is killed.\nMax HP +20%\nStr +10\nSwordman Class :\n+50% HP Restoration \nwhen using Red, Yellow, \nand White Potions.\n^6A5ACDCrusader Card Set^000000\n^3CB371Archdam Card^000000\n^3CB371Permeter Card^000000\n^3CB371Freezer Card^000000\n^3CB371Heater Card^000000\nCrusader Card set bonus is\nInt +1 \nStr +1\nDEF +2\nSP Recovery +10%\n+10% Rapid Smiting and \nMartyr's Reckoning Damage \nCast Speed +10%\nCrusader/Paladin Only Bonus:\nArmor becomes Holy Property.\n",
-    cardPrefix: 'Anti-Evil',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -12199,6 +12198,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4311',
     type: 'normal',
+    cardSuffix: 'Anti-Evil',
   },
   '4312': {
     aegisName: 'Fur_Seal_Card',
@@ -12256,7 +12256,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Punk Card.\nAutomatically cast level 1 \nQuagmire around the user \nwhen receiving Physical \nDamage. If the user has \nmastered the skill at \nlevel 5, it will cast \nlevel 5 Quagmire.\n^6A5ACDClocktower Card Set^000000\n^3CB371Tower Keeper Card^000000\n^3CB371Punk Card^000000\n^3CB371Alarm Card^000000\n^3CB371Clock Card^000000\nDEF +3\nMDEF +3\n',
-    cardPrefix: 'Bogie',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -12289,6 +12288,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4313',
     type: 'normal',
+    cardSuffix: 'Bogie',
   },
   '4314': {
     aegisName: 'Penomena_Card',
@@ -12416,7 +12416,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Mobster Card.\nInflict 15% more damage with Critical Attack.\nIf worn by Thief Class characters, it adds Critical +4.\n',
-    cardPrefix: 'Aural',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -12444,6 +12443,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4317',
     type: 'normal',
+    cardSuffix: 'Aural',
   },
   '4318': {
     aegisName: 'Knight_Windstorm_Card',
@@ -12451,7 +12451,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nAdds a chance of casting ^0000FFLevel 1 Storm Gust^000000 on the target when performing a short-ranged attack.\nAdds a 20% chance of inflicting ^800000Frozen^000000 on the target when performing a physical attack.',
-    cardPrefix: "Storm-Bringer's",
     dropsFromItem: [
       {
         sourceId: 22654,
@@ -12469,6 +12468,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4318',
     type: 'mvp',
+    cardSuffix: "Storm-Bringer's",
   },
   '4319': {
     aegisName: 'Freezer_Card',
@@ -12476,7 +12476,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Freezer Card.\nMax HP +300.\nInflict 10% more damage \nwith Bash skill \nif the shoes is upgraded \nup to +9 or higher.\n^6A5ACDSwordman Card Set^000000\n^3CB371Assaulter Card^000000\n^3CB371Permeter Card^000000\n^3CB371Solider Card^000000\n^3CB371Freezer Card^000000\n^3CB371Heater Card^000000\nSet Bonus: A chance to cast \nlevel 1 Weapon Perfection \nwhen attacking.\nHP Regen +50%\nA chance of gaining \n'Red Potion' \neach time a monster is killed.\nMax HP +20%\nStr +10\nSwordman Class :\n+50% HP Restoration \nwhen using Red, Yellow, \nand White Potions.\n^6A5ACDCrusader Card Set^000000\n^3CB371Archdam Card^000000\n^3CB371Permeter Card^000000\n^3CB371Freezer Card^000000\n^3CB371Heater Card^000000\nCrusader Card set bonus is\nInt +1 \nStr +1\nDEF +2\nSP Recovery +10%\n+10% Rapid Smiting and \nMartyr's Reckoning Damage \nCast Speed +10%\nCrusader/Paladin Only Bonus:\nArmor becomes Holy Property.\n",
-    cardPrefix: "Sword-Master's",
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -12524,6 +12523,7 @@ export const card_data: CardData = {
     compositionPos: 'Footwear',
     id: '4319',
     type: 'normal',
+    cardSuffix: "Sword-Master's",
   },
   '4320': {
     aegisName: 'Bloody_Knight_Card',
@@ -12531,7 +12531,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Bloody Knight Card.\nAdd the chance of casting level 1 Meteor Storm on an enemy when doing Physical Attack.\n',
-    cardPrefix: 'Meteoric',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -12564,6 +12563,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4320',
     type: 'normal',
+    cardSuffix: 'Meteoric',
   },
   '4321': {
     aegisName: 'Hylozoist_Card',
@@ -12571,7 +12571,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Hylozoist Card.\nAdd the chance of \ntransmogrifying a monster \nwhile fighting.\n^6A5ACDMerchant Card Set^000000\n^3CB371Zipper Bear Card^000000\n^3CB371Baby Leopard Card^000000\n^3CB371Raggler Card^000000\n^3CB371Myst Case Card^000000\n^3CB371Heirozoist Card^000000\nLuk +10\n+20% Mammonite Damage\n+ 2 SP per attack.\nMerchant Class Bonus:\n20% chance of reflecting \nMagic spells.\nA chance of gaining \n'Old Purple Box' each time \na monster is killed.\n",
-    cardPrefix: 'Polymorphic',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -12609,6 +12608,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4321',
     type: 'normal',
+    cardSuffix: 'Polymorphic',
   },
   '4322': {
     aegisName: 'High_Orc_Card',
@@ -12691,7 +12691,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Hatii Card.\nHas 50% chance of Freezing an enemy when the user receives Physical Damage.\n',
-    cardPrefix: 'Arctic',
     dropsFromItem: [
       {
         sourceId: 12826,
@@ -12719,6 +12718,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4324',
     type: 'mvp',
+    cardSuffix: 'Arctic',
   },
   '4325': {
     aegisName: 'Harpy_Card',
@@ -12726,7 +12726,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Reduces damage taken from Neutral property attacks by 15%.\nIncreases the damage of ^0000FFNapalm Beat^000000 by 5%.\n^800080Set Bonus^000000\n^008080Loli Ruri Card^000000\n^008080Parasite Card^000000\n^008080Miyabi Doll Card^000000\n^008080Evil Nymph^000000\n^008080Harpy Card^000000\n^008080Bloody Butterfly Card^000000\nMax HP + 500\nDef + 5\nMdef + 5\nIncreases the damage of\n^0000FFCold Bolt^000000,\n^0000FFFire Bolt^000000, and\n^0000FFLightning Bolt^000000 by 10%.\n^F4AD42Mage Bonus^000000\nMatk + 3%\nReduces the variable casting time of skills by 15%.\n^800080Set Bonus^000000\n^008080Yellow Novus Card^000000\n^008080Evil Nymph Card^000000\n^008080Miyabi Doll Card^000000\n^008080Bloody Butterfly Card^000000\n^008080Harpy Card^000000\nInt + 3\nIncreases the damage of ^0000FFThunder Storm^000000 and ^0000FFHeaven's Drive^000000 by 10%.\n^F4AD42Sage Bonus^000000\nAdds a 20% chance to reflect magical attacks that do not target the ground back to the attacker.\nReduces the variable casting time of skills by 20%.\nAdds a chance of gaining ^008080Red Gemstone^000000 or ^008080Yellow Gemstone^000000 when a monster is killed.",
-    cardPrefix: 'Vicious',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -12784,6 +12783,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4325',
     type: 'normal',
+    cardSuffix: 'Vicious',
   },
   '4326': {
     aegisName: 'See_Otter_Card',
@@ -12791,7 +12791,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Sea-Otter Card.\nAdd the chance of gaining 'Sushi or Raw Fish' item each time a Fish monster is killed.\nSushi and Raw Fish items restore 50% more HP.\n",
-    cardPrefix: 'Ocean Scented',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -12819,6 +12818,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4326',
     type: 'normal',
+    cardSuffix: 'Ocean Scented',
   },
   '4327': {
     aegisName: 'Blood_Butterfly_Card',
@@ -12826,7 +12826,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "The users casting cannot be interrupted outside of WoE.\nIncreases the variable casting time of skills by 30%.\nIncreases the damage of ^0000FFFire Wall^000000 by 5%.\n^800080Set Bonus^000000\n^008080Loli Ruri Card^000000\n^008080Parasite Card^000000\n^008080Miyabi Doll Card^000000\n^008080Evil Nymph^000000\n^008080Harpy Card^000000\n^008080Bloody Butterfly Card^000000\nMax HP + 500\nDef + 5\nMdef + 5\nIncreases the damage of\n^0000FFCold Bolt^000000,\n^0000FFFire Bolt^000000, and\n^0000FFLightning Bolt^000000 by 10%.\n^F4AD42Mage Bonus^000000\nMatk + 3%\nReduces the variable casting time of skills by 15%.\n^800080Set Bonus^000000\n^008080Yellow Novus Card^000000\n^008080Evil Nymph Card^000000\n^008080Miyabi Doll Card^000000\n^008080Bloody Butterfly Card^000000\n^008080Harpy Card^000000\nInt + 3\nIncreases the damage of ^0000FFThunder Storm^000000 and ^0000FFHeaven's Drive^000000 by 10%.\n^F4AD42Sage Bonus^000000\nAdds a 20% chance to reflect magical attacks that do not target the ground back to the attacker.\nReduces the variable casting time of skills by 20%.\nAdds a chance of gaining ^008080Red Gemstone^000000 or ^008080Yellow Gemstone^000000 when a monster is killed.\n^800080Set Bonus^000000\n^008080New Year Hairpin [1]^000000\n^008080Blood Butterfly Card^000000\nReduces the variable casting time of skills by 2%, increases the damage of ^0000FFFire Wall^000000 by 5% per upgrade level of ^008080New Year Hairpin^000000.",
-    cardPrefix: 'Spell Flow',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -12879,6 +12878,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4327',
     type: 'normal',
+    cardSuffix: 'Spell Flow',
   },
   '4328': {
     aegisName: 'Hyegun_Card',
@@ -12886,7 +12886,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Yao Jun Card.\nFlee +15, Critical +1.\n^6A5ACDTragic Trio Card Set^000000\n^3CB371Munak Card^000000\n^3CB371Bongun Card^000000\n^3CB371Yao Jun Card^000000\nAll Stats +1\n',
-    cardPrefix: 'Hyper',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -12919,6 +12918,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4328',
     type: 'normal',
+    cardSuffix: 'Hyper',
   },
   '4329': {
     aegisName: 'Phendark_Card',
@@ -12926,7 +12926,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Gain 5 SP each time a Demi Human monster is killed by Physical Melee Attack.\nGain 5 SP each time a Human Player monster is killed by Physical Melee Attack.\nDrain 5 SP as the weapon is unequipped.',
-    cardPrefix: 'Soul Gain',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -12954,6 +12953,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4329',
     type: 'normal',
+    cardSuffix: 'Soul Gain',
   },
   '4330': {
     aegisName: 'Dark_Snake_Lord_Card',
@@ -12961,7 +12961,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nInt + 3\nImmune to ^800000Blind^000000 and ^800000Curse^000000.',
-    cardPrefix: 'Curse Lift',
     dropsFromItem: [
       {
         sourceId: 17107,
@@ -12984,6 +12983,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4330',
     type: 'mvp',
+    cardSuffix: 'Curse Lift',
   },
   '4331': {
     aegisName: 'Heater_Card',
@@ -12991,7 +12991,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Heater Card.\nCritical +3.\nIf worn by Swordman Class characters, Perfect Dodge +3.\n^6A5ACDSwordman Card Set^000000\n^3CB371Assaulter Card^000000\n^3CB371Permeter Card^000000\n^3CB371Solider Card^000000\n^3CB371Freezer Card^000000\n^3CB371Heater Card^000000\nSet Bonus: A chance to cast \nlevel 1 Weapon Perfection \nwhen attacking.\nHP Regen +50%\nA chance of gaining \n'Red Potion' \neach time a monster is killed.\nMax HP +20%\nStr +10\nSwordman Class :\n+50% HP Restoration \nwhen using Red, Yellow, \nand White Potions.\n^6A5ACDCrusader Card Set^000000\n^3CB371Archdam Card^000000\n^3CB371Permeter Card^000000\n^3CB371Freezer Card^000000\n^3CB371Heater Card^000000\nCrusader Card set bonus is\nInt +1 \nStr +1\nDEF +2\nSP Recovery +10%\n+10% Rapid Smiting and \nMartyr's Reckoning Damage \nCast Speed +10%\nCrusader/Paladin Only Bonus:\nArmor becomes Holy Property.\n",
-    cardPrefix: 'Evasion',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -13034,6 +13033,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4331',
     type: 'normal',
+    cardSuffix: 'Evasion',
   },
   '4332': {
     aegisName: 'Waste_Stove_Card',
@@ -13121,7 +13121,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds 10% resistance\nagainst long ranged\nattacks, and reduces\nNeutral Property\ndamage by 10%.\n',
-    cardPrefix: 'Anti-Sniping',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -13149,6 +13148,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4334',
     type: 'normal',
+    cardSuffix: 'Anti-Sniping',
   },
   '4335': {
     aegisName: 'Pitman_Card',
@@ -13156,7 +13156,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Increases the damage of ^0000FFEarth Spike^000000 and ^0000FFHeaven's Drive^000000 by 5%.\nDrains 50 SP from the user when the compounded item is unequipped.\n^800080Set Bonus^000000\n^008080Lunar Rainbow [1]^000000\n^008080Pitman Card^000000\nAdds a 4% chance of casting ^0000FFLevel 4 Earth Spike^000000 or ^0000FFLevel 4 Heaven's Drive^000000 on the target when performing a physical attack, where the level of the skill is equal to and where the chance to cast is increased by 1% per upgrade level of the item past the upgrade level of 4 to a maximum upgrade level of 10.",
-    cardPrefix: 'Gnome',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -13184,6 +13183,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4335',
     type: 'normal',
+    cardSuffix: 'Gnome',
   },
   '4336': {
     aegisName: 'Ungoliant_Card',
@@ -13387,7 +13387,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance\nof autocasting\nLv.1 Divest Weapon\neach time the wearer\nphysically attacks.\n',
-    cardPrefix: 'Disarm',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -13415,6 +13414,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4341',
     type: 'normal',
+    cardSuffix: 'Disarm',
   },
   '4342': {
     aegisName: 'Rsx_0806_Card',
@@ -13422,7 +13422,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Vit +3\nAdds immunity to\nthe Knockback effect.\nCompounded armor\nis indestructible,\nbut it can still be\ndestroyed by failed\nupgrade attempts.\n',
-    cardPrefix: 'Mammoth',
     dropsFromItem: [
       {
         sourceId: 14643,
@@ -13445,6 +13444,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4342',
     type: 'mvp',
+    cardSuffix: 'Mammoth',
   },
   '4343': {
     aegisName: 'Mole_Card',
@@ -13532,7 +13532,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of\n^0000FFThunderstorm^000000,\n^0000FFJupitel Thunder^000000, and\n^0000FFLord of Vermilion^000000 by 5%.\nDrains 50 SP from the user when the compounded item is unequipped.\n^800080Set Bonus^000000\n^008080Lunar Rainbow [1]^000000\n^008080Hill Wind Card^000000\nAdds a 4% chance of casting ^0000FFLevel 4 Lightning Bolt^000000 or ^0000FFLevel 4 Thunderstorm^000000 on the target when performing a physical attack, where the level of the skill is equal to and where the chance to cast is increased by 1% per upgrade level of the item past the upgrade level of 4 to a maximum upgrade level of 10.',
-    cardPrefix: 'Sylph',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -13560,6 +13559,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4345',
     type: 'normal',
+    cardSuffix: 'Sylph',
   },
   '4346': {
     aegisName: 'Ygnizem_Card',
@@ -13606,7 +13606,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of\ndropping Clam Soup\nwhen defeating Fish\ntype monsters.\n',
-    cardPrefix: 'Stamina',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -13634,6 +13633,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4347',
     type: 'normal',
+    cardSuffix: 'Stamina',
   },
   '4348': {
     aegisName: 'Whikebain_Card',
@@ -13641,7 +13641,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of casting ^0000FFLevel 1 Divest Armor^000000 on the target when performing a physical attack.\n^800080Set Bonus^000000\n^008080Shinobi Card^000000\n^008080Stainer Card^000000\n^008080Wanderer Card^000000\n^008080Wickebine Tres^000000\n^008080Wild Rose Card^000000\nStr + 6\nAgi + 4\nIncreases the damage of ^0000FFBack Stab^000000 by 10%.\nIf ^0000FFDivest Armor^000000 is at maximum level,\nAdds a 5% chance of casting ^0000FFLevel 5 Divest Armor^000000 on the target when performing a physical attack.\n^F4AD42Rogue Bonus^000000\nReduces the SP cost of skills by 20%.\n^d3d3d3Disables the following effects of Wanderer Card, Adds a 2% chance of casting Level 1 Snatch on the target when performing a physical attack.^000000',
-    cardPrefix: 'Gangster',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -13679,6 +13678,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4348',
     type: 'normal',
+    cardSuffix: 'Gangster',
   },
   '4349': {
     aegisName: 'Erend_Card',
@@ -13686,7 +13686,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance\nof autocasting\nLv.1 Pneuma each\ntime the wearer is\nphysically attacked.\n',
-    cardPrefix: 'Anti Arrow',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -13714,6 +13713,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4349',
     type: 'normal',
+    cardSuffix: 'Anti Arrow',
   },
   '4350': {
     aegisName: 'Rawrel_Card',
@@ -13721,7 +13721,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFFrost Nova^000000 and ^0000FFStorm Gust^000000 by 3%.\nDrains 50 SP from the user when the compounded item is unequipped.\n^800080Set Bonus^000000\n^008080Lunar Rainbow [1]^000000\n^008080Laurell Weinder Card^000000\nAdds a 4% chance of casting ^0000FFLevel 4 Cold Bolt^000000 or ^0000FFLevel 4 Frost Nova^000000 on the target when performing a physical attack, where the level of the skill is equal to and where the chance to cast is increased by 1% per upgrade level of the item past the upgrade level of 4 to a maximum upgrade level of 10.',
-    cardPrefix: 'Undine',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -13749,6 +13748,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4350',
     type: 'normal',
+    cardSuffix: 'Undine',
   },
   '4351': {
     aegisName: 'Kavac_Card',
@@ -13756,7 +13756,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Flee +10\nWhen the compounded\ngarmet's upgrade level\nis lower than 5, this\nthis card adds Perfect\nDodge +1 and an\nadditional Flee +10.\n",
-    cardPrefix: 'Low Level',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -13784,6 +13783,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4351',
     type: 'normal',
+    cardSuffix: 'Low Level',
   },
   '4352': {
     aegisName: 'B_Ygnizem_Card',
@@ -13896,7 +13896,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of\ndropping Bomber\nSteak when defeating\nAnimal type monsters.\n',
-    cardPrefix: 'Healthy',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -13924,13 +13923,13 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4355',
     type: 'normal',
+    cardSuffix: 'Healthy',
   },
   '4356': {
     aegisName: 'Beholder_Card',
     name: 'Beholder Card',
     resName: '이름없는카드',
     description: 'Enables use of\nLv.1 Cast Cancel.\n',
-    cardPrefix: 'Magic Cancel',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -13958,6 +13957,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4356',
     type: 'normal',
+    cardSuffix: 'Magic Cancel',
   },
   '4357': {
     aegisName: 'B_Seyren_Card',
@@ -13984,7 +13984,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "STR -6. Adds an\namount of STR equal\nto the compounded^FFFFFF^000000 helmet's upgrade level.\n",
-    cardPrefix: 'Listless',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -14012,6 +14011,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4358',
     type: 'normal',
+    cardSuffix: 'Listless',
   },
   '4359': {
     aegisName: 'B_Eremes_Card',
@@ -14083,7 +14083,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Critical +10 against Demihuman enemies.\nCritical +10 against Human Player enemies.',
-    cardPrefix: 'Assassin',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -14111,6 +14110,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4360',
     type: 'normal',
+    cardSuffix: 'Assassin',
   },
   '4361': {
     aegisName: 'B_Harword_Card',
@@ -14142,7 +14142,6 @@ export const card_data: CardData = {
     name: 'Howard Alt-Eisen Card',
     resName: '이름없는카드',
     description: 'Reduces Attack\nSpeed by 5%, but\nadds Hit +30.\n',
-    cardPrefix: 'Hit',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -14170,6 +14169,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4362',
     type: 'normal',
+    cardSuffix: 'Hit',
   },
   '4363': {
     aegisName: 'B_Magaleta_Card',
@@ -14177,7 +14177,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nAdds a chance of casting ^0000FFLevel 5 Assumptio^000000 on the user when receiving a physical or a magical attack.',
-    cardPrefix: 'Protection',
     dropsFromItem: [
       {
         sourceId: 17127,
@@ -14200,6 +14199,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4363',
     type: 'mvp',
+    cardSuffix: 'Protection',
   },
   '4364': {
     aegisName: 'Magaleta_Card',
@@ -14342,7 +14342,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases Attack\nSpeed by 5%, but\nalso decreases\nAccuracy by 30.\n',
-    cardPrefix: 'Rapid',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -14370,6 +14369,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4368',
     type: 'normal',
+    cardSuffix: 'Rapid',
   },
   '4369': {
     aegisName: 'Venatu_Card',
@@ -14411,7 +14411,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "VIT -5.\nThe compounded armor's\nupgrade level affects\nthis card's VIT bonus.\n",
-    cardPrefix: 'Weaken',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -14439,6 +14438,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4370',
     type: 'normal',
+    cardSuffix: 'Weaken',
   },
   '4371': {
     aegisName: 'Archdam_Card',
@@ -14491,7 +14491,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the effect\nof the Heal, Sanctuary,^FFFFFF^000000 and Potion Pitcher skills\nby 30% when they are\ncast by the wearer,\nbut also increases SP\nConsumption by 15%.\n',
-    cardPrefix: 'Life Stream',
     dropsFromItem: [
       {
         sourceId: 22654,
@@ -14504,6 +14503,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4372',
     type: 'mvp',
+    cardSuffix: 'Life Stream',
   },
   '4373': {
     aegisName: 'Chung_E_Card',
@@ -14511,7 +14511,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "LUK -5. Adds an\namount of LUK and CRIT\nequal to the coumpounded\ngarment's upgrade level. (However, the critical level is increased up to the upgrade +10\n",
-    cardPrefix: 'Cursed',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -14539,6 +14538,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4373',
     type: 'normal',
+    cardSuffix: 'Cursed',
   },
   '4374': {
     aegisName: 'Apocalips_H_Card',
@@ -14571,7 +14571,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Flee + 10\nReduces damage taken from Neutral property attacks by 10%.\nIf upgrade level is +9 or higher, additional Flee + 5 and reduces damage taken from Neutral property attacks by an additional 5%.',
-    cardPrefix: 'Extra High Level',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -14599,6 +14598,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4375',
     type: 'normal',
+    cardSuffix: 'Extra High Level',
   },
   '4376': {
     aegisName: 'Lady_Tanee_Card',
@@ -14606,7 +14606,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases Max SP\nby 50%, but reduces\nMax HP by 40%.\nAdds a low chance of\ndropping Bananas when\ndefeating monsters.\nIncreases effect of\nBananas by 100%.\n',
-    cardPrefix: 'Manaful',
     dropsFromItem: [
       {
         sourceId: 17236,
@@ -14629,6 +14628,7 @@ export const card_data: CardData = {
     compositionPos: 'Footwear',
     id: '4376',
     type: 'mvp',
+    cardSuffix: 'Manaful',
   },
   '4377': {
     aegisName: 'Green_Iguana_Card',
@@ -14636,7 +14636,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of\ndropping Fruit Mix\nwhen defeating\nFormless monsters.\n',
-    cardPrefix: 'Sweety',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -14664,6 +14663,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4377',
     type: 'normal',
+    cardSuffix: 'Sweety',
   },
   '4378': {
     aegisName: 'Acidus_Card',
@@ -14671,7 +14671,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Increases Max HP\nand Max SP by 4%.\nWhen the compounded\nshoes's upgrade level\nis no greater than 4,\nthese bonuses are\nincreased to Max HP\n+8% and Max SP +8%,\nand adds SP and\nHP Recovery +5%.\n",
-    cardPrefix: 'Low Level',
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -14704,6 +14703,7 @@ export const card_data: CardData = {
     compositionPos: 'Footwear',
     id: '4378',
     type: 'normal',
+    cardSuffix: 'Low Level',
   },
   '4379': {
     aegisName: 'Acidus__Card',
@@ -14711,7 +14711,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "SP +40. When the\ncompounded Helmet's\nupgrade level is no\ngreater than 4, the\nbonus is increased\nto SP +80, and adds\nSP Recovery +5%.\n",
-    cardPrefix: 'Low Level',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -14739,6 +14738,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4379',
     type: 'normal',
+    cardSuffix: 'Low Level',
   },
   '4380': {
     aegisName: 'Ferus_Card',
@@ -14746,7 +14746,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFFire Pillar^000000 and ^0000FFMeteor Storm^000000 by 5%.\nDrains 50 SP from the user when the compounded item is unequipped.\n^800080Set Bonus^000000\n^008080Lunar Rainbow [1]^000000\n^008080Red Ferus Card^000000\nAdds a 4% chance of casting ^0000FFLevel 4 Fire Bolt^000000 or ^0000FFLevel 4 Fire Ball^000000 on the target when performing a physical attack, where the level of the skill is equal to and where the chance to cast is increased by 1% per upgrade level of the item past the upgrade level of 4 to a maximum upgrade level of 10.',
-    cardPrefix: 'Salamander',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -14774,6 +14773,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4380',
     type: 'normal',
+    cardSuffix: 'Salamander',
   },
   '4381': {
     aegisName: 'Ferus__Card',
@@ -14871,7 +14871,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of inflicting ^800000Chaos^000000 on the attacker and the user when receiving a physical attack.',
-    cardPrefix: 'Chaotic',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -14899,6 +14898,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4383',
     type: 'normal',
+    cardSuffix: 'Chaotic',
   },
   '4384': {
     aegisName: 'Hydro_Card',
@@ -14906,7 +14906,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a high chance\nof autocasting Lv. 1\nSpell Breaker each\ntime the wearer\nphysically attacks.\n',
-    cardPrefix: 'Magic Eater',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -14929,6 +14928,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4384',
     type: 'normal',
+    cardSuffix: 'Magic Eater',
   },
   '4385': {
     aegisName: 'Dragon_Egg_Card',
@@ -14936,7 +14936,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of\ndropping Honey Herbal\nTea when defeating\nDragon type monsters.\n',
-    cardPrefix: 'Drink',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -14964,6 +14963,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4385',
     type: 'normal',
+    cardSuffix: 'Drink',
   },
   '4386': {
     aegisName: 'Detale_Card',
@@ -15035,7 +15035,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases damage\nof the Napalm Beat,\nSoul Strike, and\nNapalm Vulcan skills\nby 5%. Drains 50 SP\nwhen the compounded\nweapon is unequipped.\n',
-    cardPrefix: 'Soul',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -15063,6 +15062,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4388',
     type: 'normal',
+    cardSuffix: 'Soul',
   },
   '4389': {
     aegisName: 'Plasma_Card',
@@ -15070,7 +15070,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of\ndropping Fireproof,\nColdproof, Earthproof,\nand Thunderproof\nPotions when\ndefeating monsters.\n',
-    cardPrefix: 'Elemental',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -15098,6 +15097,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4389',
     type: 'normal',
+    cardSuffix: 'Elemental',
   },
   '4390': {
     aegisName: 'Breeze_Card',
@@ -15105,7 +15105,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'ATK +5. Adds a 5%\nchance of inflicting\nthe Bleeding status\neach time the wearer\nphysically attacks.\n',
-    cardPrefix: 'Blooding',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -15133,6 +15132,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4390',
     type: 'normal',
+    cardSuffix: 'Blooding',
   },
   '4391': {
     aegisName: 'Retribution_Card',
@@ -15140,7 +15140,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of gaining ^008080Fried Sweet Potato^000000 when Angel race monster is killed.\n^800080Set Bonus^000000\n^008080Baroness of Retribution Card^000000\n^008080Book of Soyga^000000\nIncreases the experience given from Angel race monsters by 5%.\nIf ^008080Book of Soyga^000000 upgrade level is +6 or higher,\nIncreases the experience given from Angel race monsters by an additional 5%.\nIf ^008080Book of Soyga^000000 upgrade level is +8 or higher,\nIncreases the experience given from Angel race monsters by an additional 5%.',
-    cardPrefix: 'Snack',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -15163,6 +15162,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4391',
     type: 'normal',
+    cardSuffix: 'Snack',
   },
   '4392': {
     aegisName: 'Observation_Card',
@@ -15228,7 +15228,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^F4AD42Priest Bonus^000000\nAdds a chance of casting ^0000FFLevel 5 Grand Cross^000000 when performing a physical attack.',
-    cardPrefix: 'Devine Cross',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -15251,6 +15250,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4394',
     type: 'normal',
+    cardSuffix: 'Devine Cross',
   },
   '4395': {
     aegisName: 'Tha_Maero_Card',
@@ -15258,7 +15258,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 5\nAdds a chance of casting ^0000FFLevel 3 Decrease Agility^000000 on the target when performing a physical attack.',
-    cardPrefix: 'Slug',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -15291,13 +15290,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4395',
     type: 'normal',
+    cardSuffix: 'Slug',
   },
   '4396': {
     aegisName: 'Tha_Odium_Card',
     name: 'Odium of Thanatos Card',
     resName: '이름없는카드',
     description: 'Agi - 5\nAgi + 1 per upgrade level of the compounded item.',
-    cardPrefix: 'Dull',
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -15330,13 +15329,13 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4396',
     type: 'normal',
+    cardSuffix: 'Dull',
   },
   '4397': {
     aegisName: 'Tha_Despero_Card',
     name: 'Despero of Thanatos Card',
     resName: '이름없는카드',
     description: 'Int - 6\nInt + 1 per upgrade level of the compounded item.',
-    cardPrefix: 'Thickheaded',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -15369,13 +15368,13 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4397',
     type: 'normal',
+    cardSuffix: 'Thickheaded',
   },
   '4398': {
     aegisName: 'Tha_Dolor_Card',
     name: 'Dolor of Thanatos Card',
     resName: '이름없는카드',
     description: 'Increases magical damage on Angel race targets by 10%.',
-    cardPrefix: 'Darkness',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -15408,6 +15407,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4398',
     type: 'normal',
+    cardSuffix: 'Darkness',
   },
   '4399': {
     aegisName: 'Thanatos_Card',
@@ -15415,7 +15415,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Enchants compounded\nweapon with the Occult\nImpaction skill effect.^FFFFFF^000000 Each attack drains 1 SP.\nDEF -30, Flee -30.\n',
-    cardPrefix: 'Penetration',
     dropsFromItem: [
       {
         sourceId: 14664,
@@ -15438,6 +15437,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4399',
     type: 'mvp',
+    cardSuffix: 'Penetration',
   },
   '4400': {
     aegisName: 'Aliza_Card',
@@ -15479,7 +15479,6 @@ export const card_data: CardData = {
     name: 'Alicel Card',
     resName: '이름없는카드',
     description: 'Def - 5\nFlee + 10',
-    cardPrefix: 'Swift',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -15507,6 +15506,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4401',
     type: 'normal',
+    cardSuffix: 'Swift',
   },
   '4402': {
     aegisName: 'Aliot_Card',
@@ -15514,7 +15514,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^F4AD42Swordman, Merchant and Thief Bonus^000000\nStr + 2\nMax HP + 5%\n^F4AD42Archer, Acolyte and Mage Bonus^000000\nInt + 2\nMax SP + 5%',
-    cardPrefix: 'Strange',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -15542,6 +15541,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4402',
     type: 'normal',
+    cardSuffix: 'Strange',
   },
   '4403': {
     aegisName: 'Kiel_Card',
@@ -15658,7 +15658,6 @@ export const card_data: CardData = {
     name: 'Skeggiold Card',
     resName: '이름없는카드',
     description: 'Increases magical damage on Demon race targets by 2%.',
-    cardPrefix: 'Twinkle',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -15681,6 +15680,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4406',
     type: 'normal',
+    cardSuffix: 'Twinkle',
   },
   '4407': {
     aegisName: 'Randgris_Card',
@@ -15718,7 +15718,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nIncreases physical damage on Holy property targets by 40%.\nIncreases physical damage on Shadow property targets by 40%\nIncreases physical damage on Angel race targets by 40%.\nIncreases physical damage on Demon race targets by 40%.',
-    cardPrefix: 'Abyss',
     dropsFromItem: [
       {
         sourceId: 16371,
@@ -15746,13 +15745,13 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4408',
     type: 'mvp',
+    cardSuffix: 'Abyss',
   },
   '4409': {
     aegisName: 'Agav_Card',
     name: 'Agav Card',
     resName: '이름없는카드',
     description: 'Matk + 5%\nDef - 10\n^F4AD42Mage Bonus^000000\nMax SP + 100',
-    cardPrefix: 'Panic',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -15785,13 +15784,13 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4409',
     type: 'normal',
+    cardSuffix: 'Panic',
   },
   '4410': {
     aegisName: 'Echio_Card',
     name: 'Echio Card',
     resName: '이름없는카드',
     description: 'Atk + 15\n^F4AD42Swordman Bonus^000000\nMax HP + 500',
-    cardPrefix: 'Mad',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -15824,6 +15823,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4410',
     type: 'normal',
+    cardSuffix: 'Mad',
   },
   '4411': {
     aegisName: 'Vanberk_Card',
@@ -15831,7 +15831,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Str + 2\nAdds a chance of buffing the user for 5 seconds when performing a physical attack; Crit + 100.',
-    cardPrefix: "Arta's",
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -15864,6 +15863,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4411',
     type: 'normal',
+    cardSuffix: "Arta's",
   },
   '4412': {
     aegisName: 'Isilla_Card',
@@ -15871,7 +15871,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Int + 2\nAdds a chance of buffing the user for 5 seconds when performing a magical attack;\nFlee + 30\nReduces the variable casting time of skills by 50%.',
-    cardPrefix: 'Aria',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -15909,6 +15908,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4412',
     type: 'normal',
+    cardSuffix: 'Aria',
   },
   '4413': {
     aegisName: 'Hodremlin_Card',
@@ -15916,7 +15916,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from small, medium and large size enemies by 15%.\nAdds a chance of buffing the user for 10 seconds when receiving a physical or a magical attack; Perfect Dodge + 30.',
-    cardPrefix: 'Resistant',
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -15944,6 +15943,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4413',
     type: 'normal',
+    cardSuffix: 'Resistant',
   },
   '4414': {
     aegisName: 'Seeker_Card',
@@ -15951,7 +15951,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Mdef + 10\nEnables ^0000FFLevel 1 Stone Curse^000000.\nIncreases resistance to ^800000Stone^000000 by 30%.',
-    cardPrefix: "Gorgon's",
     dropsFromItem: [
       {
         sourceId: 12692,
@@ -15979,6 +15978,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4414',
     type: 'normal',
+    cardSuffix: "Gorgon's",
   },
   '4415': {
     aegisName: 'Snowier_Card',
@@ -15986,7 +15986,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of gaining ^008080Ice Cream^000000 when a monster is killed.\nIncreases the recovery rate of ^008080Ice Cream^000000 consumables by 100%.',
-    cardPrefix: 'Sweet',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -16014,6 +16013,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4415',
     type: 'normal',
+    cardSuffix: 'Sweet',
   },
   '4416': {
     aegisName: 'Siroma_Card',
@@ -16126,7 +16126,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nIncreases physical damage on Fire property targets by 50%.\nAdds a chance of casting ^0000FFLevel 10 Frost Nova^000000 on the attacker when receiving a physical or a magical attack.',
-    cardPrefix: "Jack Frost's",
     dropsFromItem: [
       {
         sourceId: 22654,
@@ -16144,6 +16143,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4419',
     type: 'mvp',
+    cardSuffix: "Jack Frost's",
   },
   '4420': {
     aegisName: 'Muscipular_Card',
@@ -16220,7 +16220,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Flee + 5\nPerfect Dodge + 3\nIncreases physical damage on Water property targets by 10%.\nCrit + 15 on Fish race targets.',
-    cardPrefix: 'Breezy',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -16248,6 +16247,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4422',
     type: 'normal',
+    cardSuffix: 'Breezy',
   },
   '4423': {
     aegisName: 'Galion_Card',
@@ -16285,7 +16285,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Enables ^0000FFLevel 1 Find Stone^000000 and ^0000FFLevel 1 Stone Fling^000000.',
-    cardPrefix: 'Stony',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -16313,6 +16312,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4424',
     type: 'normal',
+    cardSuffix: 'Stony',
   },
   '4425': {
     aegisName: 'Atroce_Card',
@@ -16320,7 +16320,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nAtk + 25\nAdds a chance of buffing the user for 10 seconds when performing a physical attack; Aspd + 100%.',
-    cardPrefix: 'Beast',
     dropsFromItem: [
       {
         sourceId: 17120,
@@ -16343,13 +16342,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4425',
     type: 'mvp',
+    cardSuffix: 'Beast',
   },
   '4426': {
     aegisName: 'Byorgue_Card',
     name: 'Byorgue Card',
     resName: '이름없는카드',
     description: '^F4AD42Rogue Bonus^000000\nAtk + 10%\nMatk + 10%',
-    cardPrefix: 'Exceeding',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -16372,6 +16371,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4426',
     type: 'normal',
+    cardSuffix: 'Exceeding',
   },
   '4427': {
     aegisName: 'Sword_Guardian_Card',
@@ -16439,7 +16439,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFFire Pillar^000000 and ^0000FFMeteor Storm^000000 by 40%.',
-    cardPrefix: "Nessus's",
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -16467,6 +16466,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4429',
     type: 'normal',
+    cardSuffix: "Nessus's",
   },
   '4430': {
     aegisName: 'Ifrit_Card',
@@ -16504,7 +16504,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of casting ^0000FFLevel 5 Fire Ball^000000 or ^0000FFLevel 5 Fire Bolt^000000 on the target when performing a physical attack.',
-    cardPrefix: 'Stygian',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -16527,6 +16526,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4431',
     type: 'normal',
+    cardSuffix: 'Stygian',
   },
   '4432': {
     aegisName: 'Magmaring_Card',
@@ -16534,7 +16534,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 5\nIncreases physical damage on Earth property targets by 10%.\nCrit + 15 on Brute, Doram, and Plant race targets.',
-    cardPrefix: 'Scorching',
     dropsFromItem: [
       {
         sourceId: 12693,
@@ -16562,6 +16561,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4432',
     type: 'normal',
+    cardSuffix: 'Scorching',
   },
   '4433': {
     aegisName: 'Imp_Card',
@@ -16609,7 +16609,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage on Formless race targets by 5%.\nAdds a chance of gaining ^008080Rough Oridecon^000000 or ^008080Rough Elunium^000000 when a Formless race monster is killed.',
-    cardPrefix: "Miner's",
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -16637,6 +16636,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4434',
     type: 'normal',
+    cardSuffix: "Miner's",
   },
   '4435': {
     aegisName: 'Zombie_Slaughter_Card',
@@ -16644,7 +16644,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical and magical damage on Demi-Human race targets by 1%.\nIncreases physical and magical damage on Human Player race targets by 1%.\nRestores 50 HP to the user when a monster is killed by a physical attack.\n^800080Set Bonus^000000\n^008080Zombie Slaughter Card^000000\n^008080Ragged Zombie Card^000000\nRestores 2 SP to the user when a Demi-Human Race monster is killed by a physical attack.\nRestores 2 SP to the user when a Human Player Race monster is killed by a physical attack.',
-    cardPrefix: 'Outrageous',
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -16672,6 +16671,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4435',
     type: 'normal',
+    cardSuffix: 'Outrageous',
   },
   '4436': {
     aegisName: 'Ragged_Zombie_Card',
@@ -16679,7 +16679,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Crit + 5 on Demi-Human race targets.\nIncreases physical and magical damage on Demi-Human race targets by 1%.\nCrit + 5 on Human Player race targets.\nIncreases physical and magical damage on Human Player race targets by 1%.\nAdds a chance of inflicting ^800000Bleed^000000 on the user when performing a physical attack.\n^800080Set Bonus^000000\n^008080Ragged Zombie Card^000000\n^008080Zombie Slaughter Card^000000\nRestores 2 SP to the user when a Demi-Human Race monster is killed by a physical attack.\nRestores 2 SP to the user when a Human Player Race monster is killed by a physical attack.',
-    cardPrefix: 'Lunatic',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -16712,6 +16711,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4436',
     type: 'normal',
+    cardSuffix: 'Lunatic',
   },
   '4437': {
     aegisName: 'Hell_Poodle_Card',
@@ -16719,7 +16719,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Hit + 1\nIncreases the recovery rate of ^008080Meat^000000 consumables by 100%.\nAdds a chance of inflicting ^800000Bleed^000000 on the target when performing a physical attack.',
-    cardPrefix: 'Rabid',
     dropsFromItem: [
       {
         sourceId: 12695,
@@ -16747,6 +16746,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4437',
     type: 'normal',
+    cardSuffix: 'Rabid',
   },
   '4438': {
     aegisName: 'Banshee_Card',
@@ -16754,7 +16754,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^F4AD42Mage Bonus^000000\nMax HP - 100\nMax SP + 100\nIncreases the damage of ^0000FFSoul Strike^000000, ^0000FFNapalm Beat^000000, and ^0000FFNapalm Vulcan^000000 by 20%.',
-    cardPrefix: 'Mental',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -16782,6 +16781,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4438',
     type: 'normal',
+    cardSuffix: 'Mental',
   },
   '4439': {
     aegisName: 'Flame_Skull_Card',
@@ -16854,7 +16854,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nMatk + 10%\nMax SP - 50%\nIncreases magical damage on Demi-Human, Human Player, and Angel race targets by 50%.',
-    cardPrefix: 'Arrogant',
     dropsFromItem: [
       {
         sourceId: 12577,
@@ -16887,6 +16886,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4441',
     type: 'mvp',
+    cardSuffix: 'Arrogant',
   },
   '4442': {
     aegisName: 'Tatacho_Card',
@@ -17138,7 +17138,6 @@ export const card_data: CardData = {
     name: 'Banshee Master Card',
     resName: '이름없는카드',
     description: 'Int + 1\nMatk + 10',
-    cardPrefix: 'Surplus',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -17166,6 +17165,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4450',
     type: 'normal',
+    cardSuffix: 'Surplus',
   },
   '4451': {
     aegisName: 'Ant_Buyanne_Card',
@@ -17206,7 +17206,6 @@ export const card_data: CardData = {
     name: 'Centipede Larva Card',
     resName: '이름없는카드',
     description: 'Int + 1\nMatk + 3',
-    cardPrefix: 'Magical',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -17239,13 +17238,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4452',
     type: 'normal',
+    cardSuffix: 'Magical',
   },
   '4453': {
     aegisName: 'Hilsrion_Card',
     name: 'Hillslion Card',
     resName: '이름없는카드',
     description: 'Atk + 25',
-    cardPrefix: 'Violent',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -17278,6 +17277,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4453',
     type: 'normal',
+    cardSuffix: 'Violent',
   },
   '4454': {
     aegisName: 'Light_Up_Card1',
@@ -17285,12 +17285,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'This card has no function.\nThere is a memo. "Any disadvantages you might get after usage of this card you picked up is totally your responsibility. - Val Kiwi"\nCollection merchant might buy this.\n',
-    cardPrefix: 'Sorry',
     dropsFromItem: [],
     dateAdded: '2020-04-01',
     compositionPos: 'Weapon',
     id: '4454',
     type: 'normal',
+    cardSuffix: 'Sorry',
   },
   '4455': {
     aegisName: 'Light_Up_Card2',
@@ -17298,12 +17298,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'This card has no function.\nThere is a memo. "Any disadvantages you might get after usage of this card you picked up is totally your responsibility. - Val Kiwi"\nCollection merchant might buy this.\n',
-    cardPrefix: 'Love',
     dropsFromItem: [],
     dateAdded: '2020-04-01',
     compositionPos: 'Weapon',
     id: '4455',
     type: 'normal',
+    cardSuffix: 'Love',
   },
   '4478': {
     aegisName: 'Light_Up_Card3',
@@ -17311,12 +17311,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '아무 효과도 없는 카드.\n"본 증을 습득하신 뒤 카드로 사용 시 발생하는 모든 불이익은 사용자에게 있습니다. - 밝히리" 라고 적혀있다.\n수집품 상인이 사줄 지도 모른다.\n',
-    cardPrefix: '말해봐요',
     dropsFromItem: [],
     dateAdded: '2020-04-01',
     id: '4478',
     type: 'normal',
     compositionPos: '신발',
+    cardSuffix: '말해봐요',
   },
   '4479': {
     aegisName: 'Light_Up_Card4',
@@ -17324,12 +17324,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '아무 효과도 없는 카드.\n"본 증을 습득하신 뒤 카드로 사용 시 발생하는 모든 불이익은 사용자에게 있습니다. - 밝히리" 라고 적혀있다.\n수집품 상인이 사줄 지도 모른다.\n',
-    cardPrefix: '왜그랬어요',
     dropsFromItem: [],
     dateAdded: '2020-04-01',
     id: '4479',
     type: 'normal',
     compositionPos: '걸칠것',
+    cardSuffix: '왜그랬어요',
   },
   '4456': {
     aegisName: 'Nidhogg_Shadow_Card',
@@ -17337,7 +17337,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000Account Bound^000000\nInt + 5\n^F4AD42High Wizard & Warlock Bonus^000000\nReduces the fixed casting time of skills by 50%.',
-    cardPrefix: 'Spell Master',
     dropsFromItem: [
       {
         sourceId: 22654,
@@ -17355,6 +17354,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4456',
     type: 'boss',
+    cardSuffix: 'Spell Master',
   },
   '4457': {
     aegisName: 'Nahtzigger_Card',
@@ -17362,7 +17362,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of Ghost property magical attacks on targets by 30%.',
-    cardPrefix: 'Psychic',
     dropsFromItem: [
       {
         sourceId: 22654,
@@ -17380,6 +17379,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4457',
     type: 'boss',
+    cardSuffix: 'Psychic',
   },
   '4458': {
     aegisName: 'Duneirre_Card',
@@ -17567,7 +17567,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Def + 5\nIf the compounded item upgrade level is +12 or higher,\nMax HP + 10%\nDef + 20\nIf the compounded item upgrade level is +14 or higher,\nAdditional Max HP + 3%',
-    cardPrefix: 'Prime Defense',
     dropsFromItem: [
       {
         sourceId: 12691,
@@ -17590,6 +17589,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4462',
     type: 'normal',
+    cardSuffix: 'Prime Defense',
   },
   '4463': {
     aegisName: 'Tendrilion_Card',
@@ -17597,7 +17597,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Crit + 5\nIf the compounded item upgrade level is +12 or higher,\nAtk + 35\nIf the compounded item upgrade level is +14 or higher,\nAdditional Crit + 10',
-    cardPrefix: 'Prime Offense',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -17620,13 +17619,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4463',
     type: 'normal',
+    cardSuffix: 'Prime Offense',
   },
   '4464': {
     aegisName: 'Aunoe_Card',
     name: 'Aunoe Card',
     resName: '이름없는카드',
     description: 'Increases critical damage on targets by 20%.',
-    cardPrefix: 'Fatal',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -17654,6 +17653,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4464',
     type: 'normal',
+    cardSuffix: 'Fatal',
   },
   '4465': {
     aegisName: 'Panat_Card',
@@ -17661,7 +17661,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 10\nIf compounded to Two Handed Sword,\nIf upgrade level is +10 or higher, Aspd + 1.\nIf upgrade level is +14 or higher, additional Aspd + 1.',
-    cardPrefix: 'Sweeping',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -17689,6 +17688,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4465',
     type: 'normal',
+    cardSuffix: 'Sweeping',
   },
   '4466': {
     aegisName: 'Beholder_Master_Card',
@@ -17696,7 +17696,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases long-ranged damage on targets by 3%.\nIf compounded to bow,\nIf upgrade level is +10 or higher, Aspd + 1.\nIf upgrade level is +14 or higher, additional Aspd + 1.',
-    cardPrefix: 'Straight Shooting',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -17724,6 +17723,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4466',
     type: 'normal',
+    cardSuffix: 'Straight Shooting',
   },
   '4467': {
     aegisName: 'Heavy_Metaling_Card',
@@ -17731,7 +17731,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Str + 2\n^F4AD42Merchant Bonus^000000\nIncreases the damage of ^0000FFCart Revolution^000000 by 50%.\nIncreases the SP cost of ^0000FFCart Revolution^000000 by 12.',
-    cardPrefix: 'Heavy',
     dropsFromItem: [
       {
         sourceId: 12694,
@@ -17759,6 +17758,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4467',
     type: 'normal',
+    cardSuffix: 'Heavy',
   },
   '4468': {
     aegisName: 'Pinguicula_Dark_Card',
@@ -17766,7 +17766,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 10\nAdds a chance of gaining\n^008080Poison Herb Nerium^000000,\n^008080Poison Herb Rantana^000000,\n^008080Poison Herb Makulata^000000,\n^008080Poison Herb Seratum^000000,\n^008080Poison Herb Amoena^000000,\nor ^008080Poison Herb Scopolia^000000 when a monster is killed.',
-    cardPrefix: 'Polution',
     dropsFromItem: [
       {
         sourceId: 12690,
@@ -17794,13 +17793,13 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4468',
     type: 'normal',
+    cardSuffix: 'Polution',
   },
   '4469': {
     aegisName: 'Naga_Card',
     name: 'Naga Card',
     resName: '이름없는카드',
     description: 'Increases magical damage on Fish race targets by 10%.',
-    cardPrefix: 'Marine',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -17828,13 +17827,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4469',
     type: 'normal',
+    cardSuffix: 'Marine',
   },
   '4470': {
     aegisName: 'Nepenthes_Card',
     name: 'Nepenthes Card',
     resName: '이름없는카드',
     description: 'Increases magical damage on Plant race targets by 10%.',
-    cardPrefix: 'Botany',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -17862,13 +17861,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4470',
     type: 'normal',
+    cardSuffix: 'Botany',
   },
   '4471': {
     aegisName: 'Egg_Of_Draco_Card',
     name: 'Draco Egg Card',
     resName: '이름없는카드',
     description: 'Increases magical damage on Dragon race targets by 10%.',
-    cardPrefix: 'Draco',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -17896,6 +17895,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4471',
     type: 'normal',
+    cardSuffix: 'Draco',
   },
   '4472': {
     aegisName: 'Bradium_Goram_Card',
@@ -17903,7 +17903,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases magical damage on Brute, Doram race targets by 10%.',
-    cardPrefix: 'Carnivore',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -17931,13 +17930,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4472',
     type: 'normal',
+    cardSuffix: 'Carnivore',
   },
   '4473': {
     aegisName: 'Ancient_Tree_Card',
     name: 'Ancient Tree Card',
     resName: '이름없는카드',
     description: 'Increases magical damage on Undead race targets by 10%.',
-    cardPrefix: 'Undead',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -17965,6 +17964,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4473',
     type: 'normal',
+    cardSuffix: 'Undead',
   },
   '4474': {
     aegisName: 'Jakudam_Card',
@@ -17972,7 +17972,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases magical damage on Demi-Human race targets by 10%.\nIncreases magical damage on Human Player race targets by 10%.',
-    cardPrefix: 'Mortal',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -18000,13 +17999,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4474',
     type: 'normal',
+    cardSuffix: 'Mortal',
   },
   '4475': {
     aegisName: 'Cobalt_Mineral_Card',
     name: 'Cobalt Mineral Card',
     resName: '이름없는카드',
     description: 'Increases magical damage on Formless race targets by 10%.',
-    cardPrefix: 'Intangible',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -18034,13 +18033,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4475',
     type: 'normal',
+    cardSuffix: 'Intangible',
   },
   '4476': {
     aegisName: 'Pinguicula_Card',
     name: 'Pinguicula Card',
     resName: '이름없는카드',
     description: 'Increases magical damage on Insect race targets by 10%.',
-    cardPrefix: 'Entomic',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -18068,13 +18067,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4476',
     type: 'normal',
+    cardSuffix: 'Entomic',
   },
   '4477': {
     aegisName: 'Hell_Apocalips_Card',
     name: 'Hell Apocalypse Card',
     resName: '이름없는카드',
     description: 'Increases magical damage on Demon race targets by 10%.',
-    cardPrefix: 'Demonic',
     dropsFromItem: [
       {
         sourceId: 12698,
@@ -18102,6 +18101,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4477',
     type: 'normal',
+    cardSuffix: 'Demonic',
   },
   '4505': {
     aegisName: 'Scaraba_Card',
@@ -18168,7 +18168,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage on Scaraba monsters by 30%.\nAdds a chance of gaining ^008080Scaraba Scroll^000000 when a monster is killed.',
-    cardPrefix: 'Scaraba',
     dropsFromItem: [
       {
         sourceId: 22654,
@@ -18186,6 +18185,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4507',
     type: 'mvp',
+    cardSuffix: 'Scaraba',
   },
   '4508': {
     aegisName: 'Gold_Scaraba_Card',
@@ -18237,7 +18237,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of inflicting ^800000Deep Sleep^000000 on the target when performing a physical attack.',
-    cardPrefix: 'Black-out',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -18260,6 +18259,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4510',
     type: 'normal',
+    cardSuffix: 'Black-out',
   },
   '4511': {
     aegisName: 'Little_Fatum_Card',
@@ -18267,7 +18267,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of inflicting ^800000Silence^000000 on the target when performing a magical attack.',
-    cardPrefix: 'Silentium',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -18290,6 +18289,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4511',
     type: 'normal',
+    cardSuffix: 'Silentium',
   },
   '4512': {
     aegisName: 'Parus_Card',
@@ -18356,7 +18356,6 @@ export const card_data: CardData = {
     name: 'Pom Spider Card',
     resName: '이름없는카드',
     description: 'Increases physical damage on Undead property targets by 20%.',
-    cardPrefix: 'Exorcism',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -18379,6 +18378,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4514',
     type: 'normal',
+    cardSuffix: 'Exorcism',
   },
   '4515': {
     aegisName: 'Alnoldi_Card',
@@ -18386,7 +18386,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from Plant race enemies by 30%.\n^800080Set Bonus^000000\n^008080Alnold Card^000000\n^008080Happy Shield [1]^000000\nIncreases the experience given from Plant race monsters by 5%.\nIf ^008080Happy Shield [1]^000000 upgrade level is +6 or higher,\nIncreases the experience given from Plant race monsters by an additional 5%.\nIf ^008080Happy Shield [1]^000000 upgrade level is +8 or higher,\nIncreases the experience given from Plant race monsters by an additional 5%.',
-    cardPrefix: 'Flora',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -18409,6 +18408,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4515',
     type: 'normal',
+    cardSuffix: 'Flora',
   },
   '4516': {
     aegisName: 'Comodo_Card',
@@ -18475,7 +18475,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of inflicting ^800000Burn^000000 on the target when performing a physical attack.',
-    cardPrefix: 'Burning',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -18498,13 +18497,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4518',
     type: 'normal',
+    cardSuffix: 'Burning',
   },
   '4519': {
     aegisName: 'Butoijo_Card',
     name: 'Butoijo Card',
     resName: '이름없는카드',
     description: 'Increases physical damage on Angel race targets by 20%.',
-    cardPrefix: 'Seraphim',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -18527,6 +18526,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4519',
     type: 'normal',
+    cardSuffix: 'Seraphim',
   },
   '4520': {
     aegisName: 'Leak_Card',
@@ -18534,7 +18534,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Str + 3\nAdds a chance of inflicting ^800000Chaos^000000 on the attacker when receiving a physical or a magical attack.',
-    cardPrefix: 'Screaming',
     dropsFromItem: [
       {
         sourceId: 23684,
@@ -18547,13 +18546,13 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4520',
     type: 'mvp',
+    cardSuffix: 'Screaming',
   },
   '4521': {
     aegisName: 'Sedora_Card',
     name: 'Sedora Card',
     resName: '이름없는카드',
     description: 'Increases critical damage on targets by 15%.',
-    cardPrefix: 'Mortal Blow',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -18576,13 +18575,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4521',
     type: 'normal',
+    cardSuffix: 'Mortal Blow',
   },
   '4522': {
     aegisName: 'Sropho_Card',
     name: 'Sropho Card',
     resName: '이름없는카드',
     description: 'When attack closely, make enemy to freeze.\n',
-    cardPrefix: 'Cold',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -18605,6 +18604,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4522',
     type: 'normal',
+    cardSuffix: 'Cold',
   },
   '4523': {
     aegisName: 'Pot_Dofle_Card',
@@ -18612,7 +18612,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Reduces damage taken from Fish race enemies by 10%.\nWhen compounded, the item's property becomes Water.",
-    cardPrefix: 'Aquarius',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -18635,6 +18634,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4523',
     type: 'normal',
+    cardSuffix: 'Aquarius',
   },
   '4524': {
     aegisName: 'King_Dramoh_Card',
@@ -18667,7 +18667,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Flee + 10\nEnables ^0000FFLevel 1 Hide^000000 and ^0000FFLevel 1 Sightless Mind^000000.\nAdds a chance of inflicting ^800000Bleed^000000 on the target when using ^0000FFSightless Mind^000000.',
-    cardPrefix: 'Sweeping',
     dropsFromItem: [
       {
         sourceId: 22654,
@@ -18685,6 +18684,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4525',
     type: 'mvp',
+    cardSuffix: 'Sweeping',
   },
   '4526': {
     aegisName: 'Odd_Coelacanth_Card',
@@ -18730,7 +18730,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Matk + 2%\nAdditional Matk + 1% per 2 upgrade levels of the compounded item.\nMax HP - 1% per 2 upgrade levels of the compounded item.',
-    cardPrefix: 'Spirit',
     dropsFromItem: [
       {
         sourceId: 22654,
@@ -18743,6 +18742,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4528',
     type: 'mvp',
+    cardSuffix: 'Spirit',
   },
   '4529': {
     aegisName: 'Cruel_Coelacanth_Card',
@@ -18750,7 +18750,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'ATK + 2%\nFor each 2 refine, ATK + 1%, Max SP - 1%\nATK + 2%, per2 refine ATK + 1%, MSP - 1%.\n',
-    cardPrefix: 'Physical',
     dropsFromItem: [
       {
         sourceId: 22654,
@@ -18763,6 +18762,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4529',
     type: 'mvp',
+    cardSuffix: 'Physical',
   },
   '4530': {
     aegisName: 'Siorava_Card',
@@ -18800,7 +18800,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of inflicting ^800000Curse^000000 on the target when performing a magical attack.',
-    cardPrefix: 'Under Curse',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -18823,6 +18822,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4531',
     type: 'normal',
+    cardSuffix: 'Under Curse',
   },
   '4532': {
     aegisName: 'Wild_Rider_Card',
@@ -18830,7 +18830,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Agi + 1\nAdds a chance of casting ^0000FFLevel 1 Increase Agility^000000 on the user when performing a physical attack.',
-    cardPrefix: 'Sprinting',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -18848,6 +18847,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4532',
     type: 'normal',
+    cardSuffix: 'Sprinting',
   },
   '4533': {
     aegisName: 'Mini_Octopus_Card',
@@ -18855,7 +18855,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of inflicting ^800000Blind^000000 on the target when performing a magical attack.',
-    cardPrefix: 'Blinding',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -18878,13 +18877,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4533',
     type: 'normal',
+    cardSuffix: 'Blinding',
   },
   '4534': {
     aegisName: 'Giant_Octopus_Card',
     name: 'Giant Octopus Card',
     resName: '이름없는카드',
     description: 'Max HP + 12%\nEnables ^0000FFLevel 5 Waterball^000000.',
-    cardPrefix: 'Water Bomb',
     dropsFromItem: [
       {
         sourceId: 22654,
@@ -18897,6 +18896,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4534',
     type: 'mvp',
+    cardSuffix: 'Water Bomb',
   },
   '4545': {
     aegisName: 'Novice_Poring_Card',
@@ -18904,7 +18904,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'LUK + 1.\nGives extra ATK + 5, MATK + 5 when equipping with Criatura Academy Hat.\n',
-    cardPrefix: 'Novice',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -18927,6 +18926,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4545',
     type: 'normal',
+    cardSuffix: 'Novice',
   },
   '4546': {
     aegisName: 'Light_Up_Card5',
@@ -18934,12 +18934,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '아무 효과도 없는 카드.\n"본 증을 습득하셔서 카드로 사용시 발생하는 모든 불이익은 사용자에게 있습니다. - 밝히리" 라고 적혀있다.\n',
-    cardPrefix: '망한',
     dropsFromItem: [],
     dateAdded: '2020-04-01',
     id: '4546',
     type: 'normal',
     compositionPos: '무기',
+    cardSuffix: '망한',
   },
   '4488': {
     aegisName: 'Sealed_D_Lord_Card',
@@ -19070,7 +19070,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases damage to Fire Property monsters by 25%.\nHas a low chance of auto-casting Frost Nova while being attacked.\nIf this card is slotted into an armor refined to +15 or higher, increases damage to Fire Property monsters by an additional 10%.',
-    cardPrefix: 'Half Jack Frost',
     dropsFromItem: [
       {
         sourceId: 12545,
@@ -19097,6 +19096,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4481',
     type: 'sealed',
+    cardSuffix: 'Half Jack Frost',
   },
   '4482': {
     aegisName: 'Sealed_B_Ygnizem_Card',
@@ -19153,7 +19153,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a 5% chance of restoring 5% of damage as SP when performing a physical attack.\nIf this card is slotted into a weapon refined to +15 or higher, the chance of absorption increases to 7%.',
-    cardPrefix: 'Half Spiritual',
     dropsFromItem: [
       {
         sourceId: 12403,
@@ -19195,6 +19194,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4483',
     type: 'sealed',
+    cardSuffix: 'Half Spiritual',
   },
   '4484': {
     aegisName: 'Sealed_Mistress_Card',
@@ -19256,7 +19256,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage by 20% to Holy, Dark, Angel and Demon-type monsters.\nIf this card is slotted into an armor refined to +15 or higher, increases physical damage by an additional 10% to Holy, Dark, Angel and Demon-type monsters.',
-    cardPrefix: 'Half Abyss',
     dropsFromItem: [
       {
         sourceId: 12577,
@@ -19298,6 +19297,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4485',
     type: 'sealed',
+    cardSuffix: 'Half Abyss',
   },
   '4486': {
     aegisName: 'Sealed_Berz_Card',
@@ -19363,7 +19363,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 1, Crit + 1, and Hit +1 for every 20 job levels.\nAdds a chance of casting ^0000FFLevel 2 Earthquake^000000 when receiving a physical attack.',
-    cardPrefix: 'Half Inferno',
     dropsFromItem: [
       {
         sourceId: 14713,
@@ -19395,6 +19394,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4487',
     type: 'sealed',
+    cardSuffix: 'Half Inferno',
   },
   '4489': {
     aegisName: 'Sealed_Pharaoh_Card',
@@ -19446,7 +19446,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Enables the use of Increase Agility Level 1 skill.\nIf this card is slotted into shoes refined to +15 or higher, enables the use of Increase Agility Level 5 skill.',
-    cardPrefix: 'Half Hasty',
     dropsFromItem: [
       {
         sourceId: 22735,
@@ -19473,6 +19472,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4490',
     type: 'sealed',
+    cardSuffix: 'Half Hasty',
   },
   '4491': {
     aegisName: 'Sealed_B_Shecil_Card',
@@ -19519,7 +19519,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^808080increase resistance 40%. VIT + 3.\nadditional 20% of resistance stun if refine is over 15 lv\nincrease resistance 40%. VIT + 3.\nadditional 20% of resistance stun if refine is over 15 lv',
-    cardPrefix: 'half neutral',
     dropsFromItem: [
       {
         sourceId: 14664,
@@ -19546,6 +19545,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4492',
     type: 'sealed',
+    cardSuffix: 'half neutral',
   },
   '4493': {
     aegisName: 'Sealed_Tao_Card',
@@ -19553,7 +19553,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^808080MaxHP + 50%, DEF, MDEF - 50.\nif refine is over 15, MaxHP + 75%, DEF,MDEF - 50.\nMaxHP + 50%, DEF, MDEF - 50.\nif refine is over 15, MaxHP + 75%, DEF,MDEF - 50.',
-    cardPrefix: 'Sealed Highly Dangerous',
     dropsFromItem: [
       {
         sourceId: 12828,
@@ -19595,6 +19594,7 @@ export const card_data: CardData = {
     compositionPos: 'armor',
     id: '4493',
     type: 'sealed',
+    cardSuffix: 'Sealed Highly Dangerous',
   },
   '4494': {
     aegisName: 'Sealed_TurtleG_Card',
@@ -19602,7 +19602,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'ATK +10%\nAdds a chance of auto casting level 10 Magnum Break whenever performing a Physical Attack.\nIf this card is slotted into a weapon refined to +15 or higher, adds an additional ATK +5%.',
-    cardPrefix: 'Half Explosive',
     dropsFromItem: [
       {
         sourceId: 12827,
@@ -19639,6 +19638,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4494',
     type: 'sealed',
+    cardSuffix: 'Half Explosive',
   },
   '4495': {
     aegisName: 'Sealed_Amon_Ra_Card',
@@ -19646,7 +19646,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^808080all status+ 1,\nwhen having physical damage, cast L raison Lv5\nif over INT 99, you can more opportunity for casting\nif refine is over 15, cast Giriae L raison Lv8 \nall status+ 1,\nwhen having physical damage, cast L raison Lv5\nif over INT 99, you can more opportunity for casting\nif refine is over 15, cast Giriae L raison Lv8 ',
-    cardPrefix: "Sealed Protective's",
     dropsFromItem: [
       {
         sourceId: 12827,
@@ -19658,6 +19657,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoe',
     id: '4495',
     type: 'sealed',
+    cardSuffix: "Sealed Protective's",
   },
   '4496': {
     aegisName: 'Sealed_Drake_Card',
@@ -19678,7 +19678,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of casting ^0000FFLevel 1 Storm Gust^000000 when performing a short-ranged Physical Attack.\nAdds a 10% chance of inflicting ^800000Frozen^000000 on the target when performing a Physical Attack.\nIf this card is slotted into a weapon refined to +15 or higher, adds an additional 5% chance of inflicting ^800000Frozen^000000 on the target when performing a Physical Attack.',
-    cardPrefix: 'Half Storm-Bringer',
     dropsFromItem: [
       {
         sourceId: 12829,
@@ -19710,6 +19709,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4497',
     type: 'sealed',
+    cardSuffix: 'Half Storm-Bringer',
   },
   '4498': {
     aegisName: 'Sealed_Lady_Tanee_Card',
@@ -19717,7 +19717,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^808080MHP -60%, MSP +50%.\nwhen hunting monster, can get banana and its recovery rate is 50%.\nif refine is over 15 , MHP -50%, MSP +50%, can get banan and its recovery rate is added 30%\nMHP -60%, MSP +50%.\nwhen hunting monster, can get banana and its recovery rate is 50%.\nif refine is over 15 , MHP -50%, MSP +50%, can get banan and its recovery rate is added 30%',
-    cardPrefix: 'Sealed Manaful',
     dropsFromItem: [
       {
         sourceId: 12829,
@@ -19759,6 +19758,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoe',
     id: '4498',
     type: 'sealed',
+    cardSuffix: 'Sealed Manaful',
   },
   '4499': {
     aegisName: 'Sealed_Samurai_Card',
@@ -19766,7 +19766,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Bypass 100% of hard defense of normal monsters and players when performing a physical attack.\nHP Recovery - 100%\nDrains 888 HP from the user every 5 seconds.\nDrains 999 HP from the user when the compounded item is equipped.\nIf this card is slotted into a weapon refined to +15 or higher, drains 777 HP from the user every 8 seconds instead.',
-    cardPrefix: 'Half Bloodlust',
     dropsFromItem: [
       {
         sourceId: 14624,
@@ -19818,6 +19817,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4499',
     type: 'sealed',
+    cardSuffix: 'Half Bloodlust',
   },
   '4500': {
     aegisName: 'Sealed_Orc_Load_Card',
@@ -19825,7 +19825,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reflects 15% of the received short-ranged damage back to the attacker.\nIf this card is slotted into an armor refined to +15 or higher, reflects 25% of the received short-ranged damage back to the attacker instead.',
-    cardPrefix: 'Half Mirror',
     dropsFromItem: [
       {
         sourceId: 12828,
@@ -19862,6 +19861,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4500',
     type: 'sealed',
+    cardSuffix: 'Half Mirror',
   },
   '4501': {
     aegisName: 'Sealed_B_Magaleta_Card',
@@ -19869,7 +19869,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of casting ^0000FFLevel 1 Assumptio^000000 on the user when receiving a physical or a magical attack.\nIf this card is slotted into an armor refined to +15 or higher, the chance of autocast in increased.',
-    cardPrefix: 'Sealed Protection',
     dropsFromItem: [
       {
         sourceId: 12851,
@@ -19906,6 +19905,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4501',
     type: 'sealed',
+    cardSuffix: 'Sealed Protection',
   },
   '4502': {
     aegisName: 'Sealed_B_Harword_Card',
@@ -19913,7 +19913,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Adds a 5% chance of destroying an enemy's weapon and a 4% chance of destroying its armor each time the wearer physically attacks.\nIf this card is slotted into a weapon refined to +15 or higher, has a 8% chance of destroying an enemy's weapon and a 6% chance of destroying its armor each time the wearer physically attacks instead.",
-    cardPrefix: 'Half Holgren',
     dropsFromItem: [
       {
         sourceId: 12852,
@@ -19940,6 +19939,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4502',
     type: 'sealed',
+    cardSuffix: 'Half Holgren',
   },
   '4503': {
     aegisName: 'Sealed_Apocalips_H_Card',
@@ -19986,7 +19986,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Max HP - 50%\nAdds a permanent ^0000FFLevel 1 Endure^000000 effect to the compounded item.\nIf this card is slotted into shoes refined to +15 or higher, Max HP - 35% instead.',
-    cardPrefix: "Half Bearer's",
     dropsFromItem: [
       {
         sourceId: 12853,
@@ -20013,6 +20012,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4504',
     type: 'sealed',
+    cardSuffix: "Half Bearer's",
   },
   '4535': {
     aegisName: 'Sealed_Rand_Card',
@@ -20033,7 +20033,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^808080ATK + 15.\nWhen physical attack, 50% attack speed increased during 10 second.\nWhen more than 15 refine, ATK + 25. 75% physical attack speed increased during 10 second.\nEquip : ^777777weapon^000000\nATK + 15.\nWhen physical attack, 50% attack speed increased during 10 second.\nWhen more than 15 refine, ATK + 25. 75% physical attack speed increased during 10 second.\nEquip : ^777777weapon^000000',
-    cardPrefix: 'Half_Beast',
     dropsFromItem: [
       {
         sourceId: 17239,
@@ -20045,6 +20044,7 @@ export const card_data: CardData = {
     compositionPos: 'card',
     id: '4536',
     type: 'sealed',
+    cardSuffix: 'Half_Beast',
   },
   '4537': {
     aegisName: 'Sealed_Phreeoni_Card',
@@ -20052,7 +20052,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^808080accuracy rate+ 50.\nif refine is over15, accuracy rate+ 75.\naccuracy rate+ 50.\nif refine is over15, accuracy rate+ 75.',
-    cardPrefix: 'Half_Perfect',
     dropsFromItem: [
       {
         sourceId: 14624,
@@ -20064,6 +20063,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4537',
     type: 'sealed',
+    cardSuffix: 'Half_Perfect',
   },
   '4538': {
     aegisName: 'Sealed_Bacsojin_Card',
@@ -20071,7 +20071,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the effect of the Heal, Sanctuary and Potion Pitcher skills by 15% when they are cast by the wearer, but also increases SP Consumption by 30%.\nIf this card is slotted into a headgear refined to +15 or higher, increases the effect of the Heal, Sanctuary and Potion Pitcher skills by 25% when they are cast by the wearer, but also increases SP Consumption by 20%.',
-    cardPrefix: 'Half Life Stream',
     dropsFromItem: [
       {
         sourceId: 14687,
@@ -20113,6 +20112,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4538',
     type: 'sealed',
+    cardSuffix: 'Half Life Stream',
   },
   '4539': {
     aegisName: 'Sealed_F_Bishop_Card',
@@ -20120,7 +20120,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MATK +5%\nMaxSP -50%\nIncreases Magic Damage to Demi-human and Angel monsters by 25%.\nIf this card is slotted into shoes refined to +15 or higher,\nMATK +8%\nMaxSP -50%\nIncreases Magic Damage to Demi-human and Angel monsters by 33% instead.',
-    cardPrefix: 'Half Arrogant',
     dropsFromItem: [
       {
         sourceId: 14705,
@@ -20157,6 +20156,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4539',
     type: 'sealed',
+    cardSuffix: 'Half Arrogant',
   },
   '4540': {
     aegisName: 'SLD_Lord_Of_Death_Card',
@@ -20164,7 +20164,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^808080There is a certain rate to inflict Coma status on enemies,\nThere is a certain rate to inflict Stunned, Cursed, Silence, Poisoned, Wound status in melee combat.\nIf compounded equipment is refined to +15 and above, the rate to inflict the status above is increased.\nThere is a certain rate to inflict Coma status on enemies,\nThere is a certain rate to inflict Stunned, Cursed, Silence, Poisoned, Wound status in melee combat.\nIf compounded equipment is refined to +15 and above, the rate to inflict the status above is increased.',
-    cardPrefix: 'Half Crucial',
     dropsFromItem: [
       {
         sourceId: 17211,
@@ -20181,6 +20180,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4540',
     type: 'sealed',
+    cardSuffix: 'Half Crucial',
   },
   '4541': {
     aegisName: 'SLD_B_Katrinn_Card',
@@ -20259,7 +20259,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^808080INT+3.\nHave chance resist to Darkness and Curse.\nIf compounded equipment is refined to +15 and above, have higher chance resist to Darkness and Curse.\nINT+3.\nHave chance resist to Darkness and Curse.\nIf compounded equipment is refined to +15 and above, have higher chance resist to Darkness and Curse.',
-    cardPrefix: 'Half Curse Lift',
     dropsFromItem: [
       {
         sourceId: 14626,
@@ -20276,6 +20275,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4544',
     type: 'sealed',
+    cardSuffix: 'Half Curse Lift',
   },
   '4556': {
     aegisName: 'Fenrir_Card',
@@ -20283,13 +20283,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MATK +50. Additional MATK +5 per each Upgrade level.\n-70% Fixed Casting.\n',
-    cardPrefix: 'Power Ward',
     dropsFromItem: [],
     dateAdded: '2015-03-11',
     dropFrom: ['2564', '20872'],
     compositionPos: 'Helm',
     id: '4556',
     type: 'boss',
+    cardSuffix: 'Power Ward',
   },
   '4557': {
     aegisName: 'Fenrir_Card_',
@@ -20320,12 +20320,12 @@ export const card_data: CardData = {
     name: 'Lord Morocc Card',
     resName: '이름없는카드',
     description: 'Aspd + 1\nMax SP - 10%',
-    cardPrefix: 'Blitz',
     dropsFromItem: [],
     dateAdded: '2015-08-13',
     compositionPos: 'Shoes',
     id: '4559',
     type: 'morocc',
+    cardSuffix: 'Blitz',
   },
   '4908': {
     aegisName: 'Force1',
@@ -21100,7 +21100,6 @@ export const card_data: CardData = {
     name: 'Daehyon Card',
     resName: '이름없는카드',
     description: 'Atk + 100, if compounded to One-Handed or Two-Handed Sword.',
-    cardPrefix: 'Sword Master',
     dropsFromItem: [
       {
         sourceId: 22617,
@@ -21123,6 +21122,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4574',
     type: 'mvp',
+    cardSuffix: 'Sword Master',
   },
   '4575': {
     aegisName: 'Soheon_Card',
@@ -21130,7 +21130,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 10\nAspd + 1, if compounded to upgrade level +10 or higher Dagger.\nIf Dagger upgrade level is +14 or higher, additional Aspd + 1.',
-    cardPrefix: 'Short Cut',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -21148,6 +21147,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4575',
     type: 'normal',
+    cardSuffix: 'Short Cut',
   },
   '4576': {
     aegisName: 'Gioia_Card',
@@ -21155,7 +21155,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of Wind and Ghost property magical attacks on targets by 100%.\nIncreases damage taken from all property attacks by 30%.',
-    cardPrefix: 'Educe',
     dropsFromItem: [
       {
         sourceId: 22617,
@@ -21178,6 +21177,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4576',
     type: 'mvp',
+    cardSuffix: 'Educe',
   },
   '4577': {
     aegisName: 'Elvira_Card',
@@ -21185,7 +21185,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of Wind and Ghost property magical attacks on targets by 20%.',
-    cardPrefix: 'Psychic',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -21203,6 +21202,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4577',
     type: 'normal',
+    cardSuffix: 'Psychic',
   },
   '4578': {
     aegisName: 'Pyuriel_Card',
@@ -21210,7 +21210,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases critical damage on targets by 30%.\nIncreases damage taken from all race enemies by 10%.',
-    cardPrefix: 'Fear',
     dropsFromItem: [
       {
         sourceId: 22617,
@@ -21233,6 +21232,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4578',
     type: 'mvp',
+    cardSuffix: 'Fear',
   },
   '4579': {
     aegisName: 'Lora_Card',
@@ -21240,7 +21240,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'If compounded to a Mace,\nAtk + 20\nCrit + 10\nAdditional Atk + 1 and Crit + 1 per upgrade level of the Mace.',
-    cardPrefix: 'Morning Star',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -21258,6 +21257,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4579',
     type: 'normal',
+    cardSuffix: 'Morning Star',
   },
   '4580': {
     aegisName: 'Kades_Card',
@@ -21295,7 +21295,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of buffing the user with the following effects for 3 seconds when receiving a physical attack;\nAgi + 44\nIncreased Movement Speed.\nCasts ^0000FFLevel 1 Endure^000000.\nDrains 40 SP from the user.',
-    cardPrefix: 'Toilet',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -21313,13 +21312,13 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4581',
     type: 'normal',
+    cardSuffix: 'Toilet',
   },
   '4582': {
     aegisName: 'Bungisngis_Card',
     name: 'Bungisngis Card',
     resName: '이름없는카드',
     description: 'MaxHP +1% every 2 Upgrade levels.\n',
-    cardPrefix: 'Stamina',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -21342,6 +21341,7 @@ export const card_data: CardData = {
     compositionPos: 'Helm',
     id: '4582',
     type: 'normal',
+    cardSuffix: 'Stamina',
   },
   '4583': {
     aegisName: 'Engkanto_Card',
@@ -21379,7 +21379,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Max SP - 1%\nRestores 1 SP to the user when performing a physical attack.',
-    cardPrefix: 'Vampiric',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -21402,6 +21401,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4584',
     type: 'normal',
+    cardSuffix: 'Vampiric',
   },
   '4585': {
     aegisName: 'Mangkukulam_Card',
@@ -21409,7 +21409,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Max SP + 10%\nDrains 666 HP from the user when a monster is killed by a physical attack.',
-    cardPrefix: 'Cursed',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -21432,6 +21431,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4585',
     type: 'normal',
+    cardSuffix: 'Cursed',
   },
   '4586': {
     aegisName: 'Tikbalang_Card',
@@ -21469,7 +21469,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Crit + 12 on Demi-Human, Brute, Doram, Human Player, and Fish race targets.',
-    cardPrefix: 'Slasher',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -21492,6 +21491,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4587',
     type: 'normal',
+    cardSuffix: 'Slasher',
   },
   '4588': {
     aegisName: 'Wakwak_Card',
@@ -22160,7 +22160,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'ATK + 15.\nIncreases physical damage inflicted on Medium and Large size monsters by 20%.\nWith Khalitzburg Knight Card:\nIncreases physical damage inflicted on Medium and Large size monsters by 15%.\nReduces physical damage taken from Medium and Large size monsters by 5%.\n',
-    cardPrefix: "Knight's",
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22183,6 +22182,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4608',
     type: 'normal',
+    cardSuffix: "Knight's",
   },
   '4609': {
     aegisName: 'Khaliz_Knightage_Card',
@@ -22190,7 +22190,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'DEF + 20.\nReduces physical and magical damage taken from Medium and Large size monsters by 25%.\nwith White Knight Card:\nReduces physical and magical damage taken from Medium and Large size monsters by 5%.\nIncreases physical damage inflicted on Large size monsters by 15%.\n',
-    cardPrefix: "Knight's",
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22213,6 +22212,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4609',
     type: 'normal',
+    cardSuffix: "Knight's",
   },
   '4551': {
     aegisName: 'Upd_Necromancer_Card',
@@ -22232,7 +22232,6 @@ export const card_data: CardData = {
     name: 'Time Holder Card',
     resName: '이름없는카드',
     description: 'Matk + 20%\nIncreases the SP cost of skills by 10%.',
-    cardPrefix: "Wise Man's",
     dropsFromItem: [
       {
         sourceId: 23684,
@@ -22245,6 +22244,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4625',
     type: 'mvp',
+    cardSuffix: "Wise Man's",
   },
   '4626': {
     aegisName: 'Big_Ben_Card',
@@ -22282,7 +22282,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage on Formless and Demon race targets by 10%.\n^800080Set Bonus^000000\n^008080Big Bell Card^000000\n^008080Neo Punk Card^000000\nReduces damage taken from Formless and Demon race enemies by an additional 5%.\nBypass 50% of hard defense of Formless and Demon race targets when performing a physical attack.',
-    cardPrefix: 'Vibrating',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22305,6 +22304,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4627',
     type: 'normal',
+    cardSuffix: 'Vibrating',
   },
   '4628': {
     aegisName: 'Neo_Punk_Card',
@@ -22312,7 +22312,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from Formless and Demon race enemies by 20%.\n^800080Set Bonus^000000\n^008080Big Ben Card^000000\n^008080Neo Punk Card^000000\nReduces damage taken from Formless and Demon race enemies by an additional 5%.\nBypass 50% of hard magic defense of Formless and Demon race targets when performing a magical attack.\n^800080Set Bonus^000000\n^008080Big Bell Card^000000\n^008080Neo Punk Card^000000\nReduces damage taken from Formless and Demon race enemies by an additional 5%.\nBypass 50% of hard defense of Formless and Demon race targets when performing a physical attack.',
-    cardPrefix: 'Invisible Horror',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22335,6 +22334,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4628',
     type: 'normal',
+    cardSuffix: 'Invisible Horror',
   },
   '4629': {
     aegisName: 'Arc_Elder_Card',
@@ -22342,7 +22342,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from Neutral property attacks by 15%.\nIncreases the damage of Earth property magical attacks on targets by 3% per upgrade level of the compounded item.\n^800080Set Bonus^000000\n^008080Arc Elder Card^000000\n^008080Time Keeper Card^000000\nReduces damage taken from Neutral property attacks by an additional 5%.\nAdds an additional chance of inflicting ^800000Curse^000000 on any target within 11-11 cells of the user when receiving a physical or a magical attack.',
-    cardPrefix: 'Skinny',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22365,6 +22364,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4629',
     type: 'normal',
+    cardSuffix: 'Skinny',
   },
   '4630': {
     aegisName: 'Time_Keeper_Card',
@@ -22372,7 +22372,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of inflicting ^800000Curse^000000 on any target within 11-11 cells of the user when receiving a physical or a magical attack.\n^800080Set Bonus^000000\n^008080Arc Elder Card^000000\n^008080Time Keeper Card^000000\nReduces damage taken from Neutral property attacks by an additional 5%.\nAdds an additional chance of inflicting ^800000Curse^000000 on any target within 11-11 cells of the user when receiving a physical or a magical attack.',
-    cardPrefix: "Time Keeper's",
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22395,6 +22394,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4630',
     type: 'normal',
+    cardSuffix: "Time Keeper's",
   },
   '4631': {
     aegisName: 'Owl_Viscount_Card',
@@ -22402,7 +22402,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Aspd + 3%\n^800080Set Bonus^000000\n^008080Owl Viscount Card^000000\n^008080Owl Marquees Card^000000\nAdds a chance of casting ^0000FFLevel 1 Lord of Vermilion^000000 on the target when performing a physical attack.',
-    cardPrefix: 'Mercurial',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -22420,6 +22419,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4631',
     type: 'normal',
+    cardSuffix: 'Mercurial',
   },
   '4632': {
     aegisName: 'Owl_Marquees_Card',
@@ -22427,7 +22427,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of casting ^0000FFLevel 1 Whirlwind^000000 when performing a physical attack.\nIf ^0000FFWhirlwind^000000 is at level 5, ^0000FFLevel 5 Whirlwind^000000 will be cast instead.\n^800080Set Bonus^000000\n^008080Owl Viscount Card^000000\n^008080Owl Marquees Card^000000\nAdds a chance of casting ^0000FFLevel 1 Lord of Vermilion^000000 on the target when performing a physical attack.',
-    cardPrefix: 'Voltaic',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -22445,6 +22444,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4632',
     type: 'normal',
+    cardSuffix: 'Voltaic',
   },
   '4446': {
     aegisName: 'P_Skeleton_Card',
@@ -22452,7 +22452,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 15\nAdds a 2% chance of inflicting ^800000Stun^000000 on the attacker when performing a physical attack.\nIf the users base level is 100 or higher,\nAdds an additional 1% chance of inflicting ^800000Stun^000000 on the attacker when performing a physical attack.',
-    cardPrefix: 'Sharpen',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22475,6 +22474,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4446',
     type: 'normal',
+    cardSuffix: 'Sharpen',
   },
   '4633': {
     aegisName: 'P_Archer_Skeleton_Card',
@@ -22482,7 +22482,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases long-ranged damage on targets by 10%.\nIf the users base level is 100 or higher,\nIncreases long-ranged damage on targets by an additional 2%.',
-    cardPrefix: 'Queenbird',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22505,6 +22504,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4633',
     type: 'normal',
+    cardSuffix: 'Queenbird',
   },
   '4634': {
     aegisName: 'P_Soldier_Skeleton_Card',
@@ -22512,7 +22512,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Crit + 9\nIf the users base level is 100 or higher,\nAdditional Crit + 1\nIncreases critical damage on targets by 5%.',
-    cardPrefix: 'Fatal',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22535,6 +22534,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4634',
     type: 'normal',
+    cardSuffix: 'Fatal',
   },
   '4635': {
     aegisName: 'P_Amdarais_Card',
@@ -22542,7 +22542,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Def + 10 per upgrade level of the item.\nFlee - 2 per upgrade level of the item.\nIf the users base level is 100 or higher,\nMax HP + 500\n^800080Set Bonus^000000\n^008080Bijou Card^000000\n^008080Powerful Amdarais Card^000000\nReduces damage taken from Shadow and Undead property attacks by 100%.',
-    cardPrefix: 'Solid',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22565,6 +22564,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4635',
     type: 'normal',
+    cardSuffix: 'Solid',
   },
   '4636': {
     aegisName: 'Bijou_Card',
@@ -22572,13 +22572,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 10%\nMatk + 10%\nImmune to ^800000Frozen^000000.\n^800080Set Bonus^000000\n^008080Bijou Card^000000\n^008080Powerful Amdarais Card^000000\nReduces damage taken from Shadow and Undead property attacks by 100%.',
-    cardPrefix: 'Legion',
     dropsFromItem: [],
     dateAdded: '2017-05-05',
     dropFrom: ['3450'],
     compositionPos: 'Shield',
     id: '4636',
     type: 'boss',
+    cardSuffix: 'Legion',
   },
   '4637': {
     aegisName: 'Immotal_Corps_Card',
@@ -22616,7 +22616,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 30\nDrains 5 SP from the user when receiving a physical attack.',
-    cardPrefix: 'Plaid',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22639,13 +22638,13 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4638',
     type: 'normal',
+    cardSuffix: 'Plaid',
   },
   '4639': {
     aegisName: 'Tappy_Card',
     name: 'Taffy Card',
     resName: '이름없는카드',
     description: 'Atk + 1%',
-    cardPrefix: 'Force',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22668,13 +22667,13 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4639',
     type: 'normal',
+    cardSuffix: 'Force',
   },
   '4640': {
     aegisName: 'Frozenwolf_Card',
     name: 'Frozen Wolf Card',
     resName: '이름없는카드',
     description: 'Matk + 1%',
-    cardPrefix: 'Intelligence',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22697,6 +22696,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '4640',
     type: 'normal',
+    cardSuffix: 'Intelligence',
   },
   '4641': {
     aegisName: 'Zombie_Guard_Card',
@@ -22734,13 +22734,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase magic damage against Shadow and Undead monsters by 50%\nIncrease magic damage against Demon and Undead race monsters by 50%\n',
-    cardPrefix: 'Punishment',
     dropsFromItem: [],
     dateAdded: '2016-10-07',
     dropFrom: ['2362'],
     compositionPos: 'Armor',
     id: '4652',
     type: 'mvp',
+    cardSuffix: 'Punishment',
   },
   '4653': {
     aegisName: 'Grave_Arclouse_Card',
@@ -22748,7 +22748,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from Brute, Doram, and Undead race enemies by 20%.\n^800080Set Bonus^000000\n^008080Nightmare Arclouse Card^000000\n^008080Nightmare Mimic Card^000000\nReduces damage taken from Brute and Undead race enemies by an additional 5%.\nBypass 50% of hard magic defense of Brute and Undead race targets when performing a magical attack.\n^800080Set Bonus^000000\n^008080Nightmare Arclouse Card^000000\n^008080Nightmare Minorous Card^000000\nReduces damage taken from Brute and Undead race enemies by an additional 5%.\nBypass 50% of hard defense of Brute and Undead race targets when performing a physical attack.',
-    cardPrefix: "Undead Animal's",
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22771,6 +22770,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4653',
     type: 'normal',
+    cardSuffix: "Undead Animal's",
   },
   '4654': {
     aegisName: 'Grave_Mimic_Card',
@@ -22778,7 +22778,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases magical damage on Brute, Doram, and Undead race targets 5%.\n^800080Set Bonus^000000\n^008080Nightmare Arclouse Card^000000\n^008080Nightmare Mimic Card^000000\nReduces damage taken from Brute, Doram, and Undead race enemies by an additional 5%.\nBypass 50% of hard magic defense of Brute, Doram, and Undead race targets when performing a magical attack.',
-    cardPrefix: "Tomb Raider's",
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22801,6 +22800,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4654',
     type: 'normal',
+    cardSuffix: "Tomb Raider's",
   },
   '4655': {
     aegisName: 'Grave_Minorous_Card',
@@ -22808,7 +22808,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage on Brute, Doram, and Undead race targets by 10%.\n^800080Set Bonus^000000\n^008080Nightmare Arclouse Card^000000\n^008080Nightmare Minorous Card^000000\nReduces damage taken from Brute, Doram, and Undead race enemies by an additional 5%.\nBypass 50% of hard defense of Brute, Doram, and Undead race targets when performing a physical attack.',
-    cardPrefix: "Grave Keeper's",
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22831,6 +22830,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4655',
     type: 'normal',
+    cardSuffix: "Grave Keeper's",
   },
   '4656': {
     aegisName: 'Grave_Mummy_Card',
@@ -22838,7 +22838,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a chance of inflicting ^800000Sleep^000000 on any target within 11-11 cells of the user when receiving a physical or a magical attack.\n^800080Set Bonus^000000\n^008080Nightmare Mummy Card^000000\n^008080Nightmare Ancient Mummy Card^000000\nReduces damage taken from Neutral property attacks by an additional 5%.\nAdds an additional chance of inflicting ^800000Sleep^000000 on any target within 11-11 cells of the user when receiving a physical or a magical attack.',
-    cardPrefix: 'Hypnotist',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22861,6 +22860,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4656',
     type: 'normal',
+    cardSuffix: 'Hypnotist',
   },
   '4657': {
     aegisName: 'Grave_A_Mummy_Card',
@@ -22868,7 +22868,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from Neutral property attacks by 15%.\nIncreases the damage of Fire property magical attacks on targets by 3% per upgrade level of the compounded item.\n^800080Set Bonus^000000\n^008080Nightmare Mummy Card^000000\n^008080Nightmare Ancient Mummy Card^000000\nReduces damage taken from Neutral property attacks by an additional 5%.\nAdds an additional chance of inflicting ^800000Sleep^000000 on any target within 11-11 cells of the user when receiving a physical or a magical attack.',
-    cardPrefix: 'Flame',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22891,6 +22890,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4657',
     type: 'normal',
+    cardSuffix: 'Flame',
   },
   '4658': {
     aegisName: 'Grave_Verit_Card',
@@ -22927,7 +22927,6 @@ export const card_data: CardData = {
     name: 'Eggring Card',
     resName: '이름없는카드',
     description: 'Luk + 2\nMax HP + 50',
-    cardPrefix: "Adventurer's",
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22950,6 +22949,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4659',
     type: 'normal',
+    cardSuffix: "Adventurer's",
   },
   '4660': {
     aegisName: 'Basilisk1_Card',
@@ -22957,7 +22957,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Type: Miscellaneous\nClass: Card\nReduces damage taken from Small, Medium size attackers by 5%.',
-    cardPrefix: 'Strong Willed',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -22980,6 +22979,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4660',
     type: 'normal',
+    cardSuffix: 'Strong Willed',
   },
   '4661': {
     aegisName: 'Basilisk2_Card',
@@ -22987,7 +22987,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Type: Miscellaneous\nClass: Card\nReduces damage taken from Medium, Large size attackers by 20%.\nIncreases damage taken from Small size attackers by 15%.',
-    cardPrefix: 'Toughness',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -23010,6 +23009,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '4661',
     type: 'normal',
+    cardSuffix: 'Toughness',
   },
   '4662': {
     aegisName: 'Big_Eggring_Card',
@@ -23017,13 +23017,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "^FF0000The reductions applied won't fall below zero.^000000\nMax HP + 1000\nMax HP - 200 for every 10 base Vit.\nAtk + 25\nAtk - 5 for every 10 base Str.\nMatk + 25\nMatk - 5 for every 10 base Int.\nAspd + 10%\nAspd - 2% for every 10 base Agi.\nIncreases long-ranged damage on targets by 5%.\nReduces long-ranged damage on targets by 1% for every 10 base Dex.\nIncreases critical damage on targets by 10%.\nReduces critical damage on targets by 2% for every 10 base Luk.",
-    cardPrefix: 'Trinitarian',
     dropsFromItem: [],
     dateAdded: '2017-01-27',
     dropFrom: ['3505'],
     compositionPos: 'Garment',
     id: '4662',
     type: 'mvp',
+    cardSuffix: 'Trinitarian',
   },
   '4642': {
     aegisName: 'IFN_Toad_Card',
@@ -23031,7 +23031,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Perfect dodge + 2.\nRefined to +7, Perfect dodge + 2.\nRefined to +9, Perfect dodge + 3.\n',
-    cardPrefix: 'Side Staff',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -23049,6 +23048,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4642',
     type: 'normal',
+    cardSuffix: 'Side Staff',
   },
   '4643': {
     aegisName: 'IFN_V_Wolf_Card',
@@ -23056,7 +23056,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'ATK + 10.\nRefined to +7, ATK + 10.\nRefined to +9, ATK + 15.\n',
-    cardPrefix: 'Strike',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -23074,6 +23073,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4643',
     type: 'normal',
+    cardSuffix: 'Strike',
   },
   '4644': {
     aegisName: 'IFN_Vocal_Card',
@@ -23081,7 +23081,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MDEF + 5.\nRefined to +7, MDEF + 10.\nRefined to +9, MDEF + 15.\n',
-    cardPrefix: 'Magic Shield',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -23099,6 +23098,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4644',
     type: 'normal',
+    cardSuffix: 'Magic Shield',
   },
   '4645': {
     aegisName: 'IFN_Eclipse_Card',
@@ -23106,7 +23106,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MaxHP + 300.\nRefined to +7, MaxHP + 300.\nRefined to +9, MaxHP + 400.\n',
-    cardPrefix: 'Physical',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -23124,6 +23123,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4645',
     type: 'normal',
+    cardSuffix: 'Physical',
   },
   '4646': {
     aegisName: 'IFN_Chimera_Card',
@@ -23131,7 +23131,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MaxHP +8%, MaxSP +4%\nWhen equipped with shoes compounded with one of Infinite Toad Card, Infinite Vagabond Wolf Card, Infinite Eclipse or Infinite Vocal Card\nATK + 10% and MATK + 10%.\n',
-    cardPrefix: 'Chimera',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -23149,6 +23148,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '4646',
     type: 'normal',
+    cardSuffix: 'Chimera',
   },
   '4647': {
     aegisName: 'IFN_Osiris_Card',
@@ -23156,13 +23156,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'When killing monster with melee physical attack, recover HP by 300.\n',
-    cardPrefix: 'Immortal',
     dropsFromItem: [],
     dateAdded: '2020-04-01',
     dropFrom: ['3427'],
     compositionPos: 'Accessory',
     id: '4647',
     type: 'boss',
+    cardSuffix: 'Immortal',
   },
   '4648': {
     aegisName: 'IFN_Eddga_Card',
@@ -23170,26 +23170,26 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '50% chance to auto cast Level 10 Provoke on enemy when attacked by physical attack.\n',
-    cardPrefix: 'Provocation',
     dropsFromItem: [],
     dateAdded: '2020-04-01',
     dropFrom: ['3426'],
     compositionPos: 'Shoes',
     id: '4648',
     type: 'boss',
+    cardSuffix: 'Provocation',
   },
   '4649': {
     aegisName: 'IFN_Phreeoni_Card',
     name: 'Infinite Phreeoni Card',
     resName: '이름없는카드',
     description: 'CRI + 100.\n',
-    cardPrefix: 'Deadly Blow',
     dropsFromItem: [],
     dateAdded: '2020-04-01',
     dropFrom: ['3428'],
     compositionPos: 'Weapon',
     id: '4649',
     type: 'boss',
+    cardSuffix: 'Deadly Blow',
   },
   '4650': {
     aegisName: 'IFN_OrcHero_Card',
@@ -23197,33 +23197,32 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'When received magical attack, give 100% chance to stun the attacker.\nVIT + 3.\n',
-    cardPrefix: 'Magic Stun',
     dropsFromItem: [],
     dateAdded: '2020-04-01',
     dropFrom: ['3429'],
     compositionPos: 'Headgear',
     id: '4650',
     type: 'boss',
+    cardSuffix: 'Magic Stun',
   },
   '4651': {
     aegisName: 'IFN_Tao_Gunka_Card',
     name: 'Infinite Tao Gunka Card',
     resName: '이름없는카드',
     description: 'MHP + 10000.\nAGI - 10.\n',
-    cardPrefix: 'Monarch',
     dropsFromItem: [],
     dateAdded: '2020-04-01',
     dropFrom: ['3430'],
     compositionPos: 'Armor',
     id: '4651',
     type: 'boss',
+    cardSuffix: 'Monarch',
   },
   '4663': {
     aegisName: 'Leaf_Lunatic_Card',
     name: 'Leaf Lunatic Card',
     resName: '이름없는카드',
     description: 'Max SP + 5',
-    cardPrefix: 'Pretty',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -23246,13 +23245,13 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4663',
     type: 'normal',
+    cardSuffix: 'Pretty',
   },
   '4664': {
     aegisName: 'Grass_Fabre_Card',
     name: 'Grass Fabre Card',
     resName: '이름없는카드',
     description: 'Luk + 1\nMax HP + 100',
-    cardPrefix: 'Pure',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -23275,13 +23274,13 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4664',
     type: 'normal',
+    cardSuffix: 'Pure',
   },
   '4665': {
     aegisName: 'Wild_Honet_Card',
     name: 'Wild Hornet Card',
     resName: '이름없는카드',
     description: 'Type: Miscellaneous\nClass: Card\nATK + 5',
-    cardPrefix: 'Honey',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -23304,13 +23303,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4665',
     type: 'normal',
+    cardSuffix: 'Honey',
   },
   '4666': {
     aegisName: 'Sw_Roda_Frog_Card',
     name: 'Sweet Roda Frog Card',
     resName: '이름없는카드',
     description: 'Max HP + 300\nMax SP + 10',
-    cardPrefix: 'Sugar',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -23333,13 +23332,13 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '4666',
     type: 'normal',
+    cardSuffix: 'Sugar',
   },
   '4667': {
     aegisName: 'Hunter_Wolf_Card',
     name: 'Hunter Wolf Card',
     resName: '이름없는카드',
     description: 'Max SP + 30',
-    cardPrefix: 'Wake',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -23362,13 +23361,13 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '4667',
     type: 'normal',
+    cardSuffix: 'Wake',
   },
   '4668': {
     aegisName: 'Trance_Spore_Card',
     name: 'Trans Spore Card',
     resName: '이름없는카드',
     description: 'Type: Miscellaneous\nClass: Card\nVIT + 1\nINT + 1',
-    cardPrefix: 'Silky',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -23391,6 +23390,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '4668',
     type: 'normal',
+    cardSuffix: 'Silky',
   },
   '4669': {
     aegisName: 'Ju_Mandragora_Card',
@@ -23398,7 +23398,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases magical damage on Wind property targets by 3%.\nIf upgrade level is +7 or higher,\nIncreases magical damage on Wind property targets by an additional 5%.\nIf upgrade level is +9 or higher,\nIncreases magical damage on Wind property targets by an additional 7%.',
-    cardPrefix: 'Gust',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -23421,6 +23420,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4669',
     type: 'normal',
+    cardSuffix: 'Gust',
   },
   '4670': {
     aegisName: 'Fru_Pom_Spider_Card',
@@ -23428,7 +23428,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases magical damage on Fire property targets by 3%.\nIf upgrade level is +7 or higher,\nIncreases magical damage on Fire property targets by an additional 5%.\nIf upgrade level is +9 or higher,\nIncreases magical damage on Fire property targets by an additional 7%.',
-    cardPrefix: 'Blaze',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -23451,6 +23450,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4670',
     type: 'normal',
+    cardSuffix: 'Blaze',
   },
   '31006': {
     aegisName: 'LoVA_Hades_Card',
@@ -23847,7 +23847,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFCross Impact^000000 by 20%.\nIncreases the damage of ^0000FFCross Impact^000000 by an additional 20% when compounded to a level 4 weapon.\nIf upgrade level is +10 or higher,\nIncreases the damage of ^0000FFCross Impact^000000 by an additional 20%.\n^800080Set Bonus^000000\n^008080Guillotine Cross Eremes Card^000000\n^008080True Eremes Guile Card^000000\nAdds a 3% chance of buffing the user for 6 seconds when performing a physical attack; Atk + 100.',
-    cardPrefix: 'Cross',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -23865,6 +23864,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4684',
     type: 'normal',
+    cardSuffix: 'Cross',
   },
   '4685': {
     aegisName: 'Real_Magaleta_Card',
@@ -23872,7 +23872,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFAdoramus^000000 by 20%.\nIncreases the damage of ^0000FFAdoramus^000000 by an additional 20% when compounded to a level 4 weapon.\nIf upgrade level is +10 or higher,\nIncreases the damage of ^0000FFAdoramus^000000 by an additional 20%.\n^800080Set Bonus^000000\n^008080Arch Bishop Margaretha Card^000000\n^008080True Margaretha Sorin Card^000000\nAdds a 3% chance of buffing the user for 6 seconds when performing a magical attack; Matk + 100.',
-    cardPrefix: 'Adoramus',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -23890,6 +23889,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4685',
     type: 'normal',
+    cardSuffix: 'Adoramus',
   },
   '4686': {
     aegisName: 'Real_Katrinn_Card',
@@ -23897,7 +23897,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFCrimson Rock^000000 by 20%.\nIncreases the damage of ^0000FFCrimson Rock^000000 by an additional 20% when compounded to a level 4 weapon.\nIf upgrade level is +10 or higher,\nIncreases the damage of ^0000FFCrimson Rock^000000 by an additional 20%.\n^800080Set Bonus^000000\n^008080True Kathryne Keyron Card^000000\n^008080Warlock Kathryne Card^000000\nAdds a 3% chance of buffing the user for 6 seconds when performing a magical attack; Matk + 100.',
-    cardPrefix: 'Crimson',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -23915,6 +23914,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4686',
     type: 'normal',
+    cardSuffix: 'Crimson',
   },
   '4687': {
     aegisName: 'Real_Shecil_Card',
@@ -23922,7 +23922,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFBomb Cluster^000000 by 20%.\nIncreases the damage of ^0000FFBomb Cluster^000000 by an additional 20% when compounded to a level 4 weapon.\nIf upgrade level is +10 or higher,\nIncreases the damage of ^0000FFBomb Cluster^000000 by an additional 20%.\n^800080Set Bonus^000000\n^008080Ranger Cecil Card^000000\n^008080True Cecil Damon Card^000000\nAdds a 3% chance of buffing the user for 6 seconds when performing a physical attack; Atk + 100.',
-    cardPrefix: 'Cluster',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -23940,6 +23939,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4687',
     type: 'normal',
+    cardSuffix: 'Cluster',
   },
   '4688': {
     aegisName: 'Real_Harword_Card',
@@ -23947,7 +23947,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFAxe Tornado^000000 by 20%.\nIncreases the damage of ^0000FFAxe Tornado^000000 by an additional 20% when compounded to a level 4 weapon.\nIf upgrade level is +10 or higher,\nIncreases the damage of ^0000FFAxe Tornado^000000 by an additional 20%.\n^800080Set Bonus^000000\n^008080Mechanic Howard Card^000000\n^008080True Howard Alt-Eisen Card^000000\nAdds a 3% chance of buffing the user for 6 seconds when performing a physical attack; Atk + 100.',
-    cardPrefix: 'Power Storm',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -23965,6 +23964,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4688',
     type: 'normal',
+    cardSuffix: 'Power Storm',
   },
   '4689': {
     aegisName: 'Real_Seyren_Card',
@@ -23972,7 +23972,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFIgnition Break^000000 by 20%.\nIncreases the damage of ^0000FFIgnition Break^000000 by an additional 20% when compounded to a level 4 weapon.\nIf upgrade level is +10 or higher,\nIncreases the damage of ^0000FFIgnition Break^000000 by an additional 20%.\n^800080Set Bonus^000000\n^008080Rune Knight Seyren Card^000000\n^008080True Seyren Windsor Card^000000\nAdds a 3% chance of buffing the user for 6 seconds when performing a physical attack; Atk + 100.',
-    cardPrefix: 'Ignition',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -23990,6 +23989,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4689',
     type: 'normal',
+    cardSuffix: 'Ignition',
   },
   '4690': {
     aegisName: 'Real_Randel_Card',
@@ -23997,7 +23997,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFEarth Drive^000000 by 20%.\nIncreases the damage of ^0000FFEarth Drive^000000 by an additional 20% when compounded to a level 4 weapon.\nIf upgrade level is +10 or higher,\nIncreases the damage of ^0000FFEarth Drive^000000 by an additional 20%.\n^800080Set Bonus^000000\n^008080Royal Guard Randel Card^000000\n^008080True Randel Lawrence Card^000000\nAdds a 3% chance of buffing the user for 6 seconds when performing a physical attack; Atk + 100.',
-    cardPrefix: 'Drive',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -24015,6 +24014,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4690',
     type: 'normal',
+    cardSuffix: 'Drive',
   },
   '4691': {
     aegisName: 'Real_Flamel_Card',
@@ -24022,7 +24022,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFCart Tornado^000000 by 20%.\nIncreases the damage of ^0000FFCart Tornado^000000 by an additional 20% when compounded to a level 4 weapon.\nIf upgrade level is +10 or higher,\nIncreases the damage of ^0000FFCart Tornado^000000 by an additional 20%.\n^800080Set Bonus^000000\n^008080Geneticist Flamel Card^000000\n^008080True Flamel Emure Card^000000\nAdds a 3% chance of buffing the user for 6 seconds when performing a physical attack; Atk + 100.',
-    cardPrefix: 'Neo Storm',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -24040,6 +24039,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4691',
     type: 'normal',
+    cardSuffix: 'Neo Storm',
   },
   '4692': {
     aegisName: 'Real_Ceila_Card',
@@ -24047,7 +24047,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFVaretyr Spear^000000 by 20%.\nIncreases the damage of ^0000FFVaretyr Spear^000000 by an additional 20% when compounded to a level 4 weapon.\nIf upgrade level is +10 or higher,\nIncreases the damage of ^0000FFVaretyr Spear^000000 by an additional 20%.\n^800080Set Bonus^000000\n^008080Sorcerer Celia Card^000000\n^008080True Celia Alde Card^000000\nAdds a 3% chance of buffing the user for 6 seconds when performing a magical attack; Matk + 100.',
-    cardPrefix: 'Varetyr',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -24065,6 +24064,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4692',
     type: 'normal',
+    cardSuffix: 'Varetyr',
   },
   '4693': {
     aegisName: 'Real_Chen_Card',
@@ -24072,7 +24072,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFRampage Blast^000000 by 20%.\nIncreases the damage of ^0000FFRampage Blast^000000 by an additional 20% when compounded to a level 4 weapon.\nIf upgrade level is +10 or higher,\nIncreases the damage of ^0000FFRampage Blast^000000 by an additional 20%.\n^800080Set Bonus^000000\n^008080Sura Chen Card^000000\n^008080True Chen Lio Card^000000\nAdds a 3% chance of buffing the user for 6 seconds when performing a physical attack; Atk + 100.',
-    cardPrefix: 'Rampage',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -24090,6 +24089,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4693',
     type: 'normal',
+    cardSuffix: 'Rampage',
   },
   '4694': {
     aegisName: 'Real_Gertie_Card',
@@ -24097,7 +24097,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFFeint Bomb^000000 by 20%.\nIncreases the damage of ^0000FFFeint Bomb^000000 by an additional 20% when compounded to a level 4 weapon.\nIf upgrade level is +10 or higher,\nIncreases the damage of ^0000FFFeint Bomb^000000 by an additional 20%.\n^800080Set Bonus^000000\n^008080Shadow Chaser Gertie Card^000000\n^008080True Gertie Wie Card^000000\nAdds a 3% chance of buffing the user for 6 seconds when performing a physical attack; Atk + 100.',
-    cardPrefix: 'Feint',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -24115,6 +24114,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4694',
     type: 'normal',
+    cardSuffix: 'Feint',
   },
   '4695': {
     aegisName: 'Real_Trentini_Card',
@@ -24122,7 +24122,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFSevere Rainstorm^000000 by 20%.\nIncreases the damage of ^0000FFSevere Rainstorm^000000 by an additional 20% when compounded to a level 4 weapon.\nIf upgrade level is +10 or higher,\nIncreases the damage of ^0000FFSevere Rainstorm^000000 by an additional 20%.\n^800080Set Bonus^000000\n^008080Wanderer Trentini Card^000000\n^008080True Trentini Card^000000\nAdds a 3% chance of buffing the user for 6 seconds when performing a physical attack; Atk + 100.',
-    cardPrefix: 'Rainstorm',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -24140,6 +24139,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4695',
     type: 'normal',
+    cardSuffix: 'Rainstorm',
   },
   '4696': {
     aegisName: 'Real_Alphoccio_Card',
@@ -24147,7 +24147,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFReverberation^000000 by 20%.\nIncreases the damage of ^0000FFReverberation^000000 by an additional 20% when compounded to a level 4 weapon.\nIf upgrade level is +10 or higher,\nIncreases the damage of ^0000FFReverberation^000000 by an additional 20%.\n^800080Set Bonus^000000\n^008080Maestro Alphoccio Card^000000\n^008080True Alphoccio Basil Card^000000\nAdds a 3% chance of buffing the user for 6 seconds when performing a physical attack; Atk + 100.',
-    cardPrefix: 'Reverberation',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -24165,6 +24164,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4696',
     type: 'normal',
+    cardSuffix: 'Reverberation',
   },
   '31024': {
     aegisName: 'As_Bdy_Knight_Card',
@@ -24172,7 +24172,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Type: Miscellaneous\nClass: Card\nAtk + 10%\nAdds a 2% chance of casting ^0000FFLevel 5 Ignition Break^000000 on the target when performing a physical attack.\n^800080Set Bonus^000000\n^008080Immortal Cursed Knight Card^000000\n^008080Stephen Jack Ernest Wolf Card^000000\nAspd + 1',
-    cardPrefix: 'Volcanic',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -24190,6 +24189,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '31024',
     type: 'normal',
+    cardSuffix: 'Volcanic',
   },
   '31025': {
     aegisName: 'As_Wind_Ghost_Card',
@@ -24197,7 +24197,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Type: Miscellaneous\nClass: Card\nMatk + 10%\nAdds a 1% chance of casting ^0000FFLevel 5 Killing Cloud^000000 on the target when performing a magical attack.\n^800080Set Bonus^000000\n^008080Stephen Jack Ernest Wolf Card^000000\n^008080Immortal Wind Ghost Card^000000\nReduces the variable casting time of skills by 10%.',
-    cardPrefix: 'Deadly',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -24215,6 +24214,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '31025',
     type: 'normal',
+    cardSuffix: 'Deadly',
   },
   '31026': {
     aegisName: 'As_Ragged_Golem_Card',
@@ -24222,13 +24222,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Type: Miscellaneous\nClass: Card\nAdds a 3.5% chance of casting ^0000FFLevel 5 Fire Walk^000000 on the user when receiving a physical attack.\nAdds a 8% chance of casting ^0000FFLevel 5 Electric Walk^000000 on the user when receiving a magical attack.\nAdds a 3% chance of buffing the user for 10 seconds when performing a physical attack; Flee + 200.\nAdds a 2.5% chance of buffing the user for 10 seconds when performing a magical attack; Increased Movement Speed.\n^800080Set Bonus^000000\n^008080Immortal Cursed Knight Card^000000\n^008080Stephen Jack Ernest Wolf Card^000000\nAspd + 1\n^800080Set Bonus^000000\n^008080Stephen Jack Ernest Wolf Card^000000\n^008080Immortal Wind Ghost Card^000000\nReduces the variable casting time of skills by 10%.',
-    cardPrefix: 'Auto Magic',
     dropsFromItem: [],
     dateAdded: '2017-05-05',
     dropFrom: ['3473'],
     compositionPos: 'Shoes',
     id: '31026',
     type: 'boss',
+    cardSuffix: 'Auto Magic',
   },
   '31016': {
     aegisName: 'XM_Tree_Card',
@@ -24295,7 +24295,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Max HP - 1225\nAdds a 50% chance of inflicting ^800000Curse^000000 on the target when performing a magical attack.',
-    cardPrefix: 'Frustration',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24318,6 +24317,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '31018',
     type: 'normal',
+    cardSuffix: 'Frustration',
   },
   '31019': {
     aegisName: 'XM_Lude_Card',
@@ -24325,7 +24325,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Max HP - 13%\nAdds a 40% chance of inflicting ^800000Curse^000000 on the attacker when receiving a magical attack.',
-    cardPrefix: 'Chilly',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24348,6 +24347,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '31019',
     type: 'normal',
+    cardSuffix: 'Chilly',
   },
   '31020': {
     aegisName: 'XM_Hylozoist_Card',
@@ -24384,7 +24384,6 @@ export const card_data: CardData = {
     name: 'Dancing Marionette Card',
     resName: '이름없는카드',
     description: 'Atk - 3%\nAspd + 10%',
-    cardPrefix: 'Madness',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24407,6 +24406,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '31021',
     type: 'normal',
+    cardSuffix: 'Madness',
   },
   '31022': {
     aegisName: 'XM_Teddy_Bear_Card',
@@ -24414,7 +24414,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Max SP + 20%\nAdds a 0.2% chance of inflicting ^800000Curse^000000 on the user when performing a physical or magical attack.',
-    cardPrefix: 'Desperation',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24437,6 +24436,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '31022',
     type: 'normal',
+    cardSuffix: 'Desperation',
   },
   '31023': {
     aegisName: 'XM_Celine_Kimi_Card',
@@ -24444,13 +24444,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Matk + 10%\nAdds a 0.5% chance of inflicting ^800000Critical Wound^000000 on any target within 11-11 cells of the user when performing a magical attack.\nAdds an additional 1% chance of inflicting ^800000Critical Wound^000000 on any target within 11-11 cells of the user when performing a magical attack per 3 upgrade levels of the compounded item.',
-    cardPrefix: 'Maniac',
     dropsFromItem: [],
     dateAdded: '2018-04-13',
     dropFrom: ['3019', '2996'],
     compositionPos: 'Weapon',
     id: '31023',
     type: 'boss',
+    cardSuffix: 'Maniac',
   },
   '27012': {
     aegisName: 'Kick_Step_Card',
@@ -24458,7 +24458,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Max HP + 8%\n^F4AD42Mechanic Bonus^000000\nReduces damage taken from long-ranged attacks by 30%.\n^800080Set Bonus^000000\n^008080Charleston Card^000000\n^008080Kick Step Card^000000\nMadogear will no longer consume ^008080Magic Gear Fuel^000000.\n^800080Set Bonus^000000\n^008080Rock Step Card^000000\n^008080Kick Step Card^000000\nMadogear will no longer consume ^008080Magic Gear Fuel^000000.\n^800080Set Bonus^000000\n^008080Kick And Kick Card^000000\n^008080Kick Step Card^000000\nMadogear will no longer consume ^008080Magic Gear Fuel^000000.',
-    cardPrefix: 'Active Protection',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24481,6 +24480,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '27012',
     type: 'normal',
+    cardSuffix: 'Active Protection',
   },
   '27013': {
     aegisName: 'KickAndKick_Card',
@@ -24488,7 +24488,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFVulcan Arm^000000 by 10%.\nIf upgrade level is +10 or higher,\nIncreases the damage of ^0000FFVulcan Arm^000000 by an additional 20%.\n^800080Set Bonus^000000\n^008080Kick And Kick Card^000000\n^008080Kick Step Card^000000\nMadogear will no longer consume ^008080Magic Gear Fuel^000000.',
-    cardPrefix: 'Balkan',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24511,6 +24510,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27013',
     type: 'normal',
+    cardSuffix: 'Balkan',
   },
   '27014': {
     aegisName: 'GreenCenere_Card',
@@ -24518,7 +24518,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Max HP + 2%\nAdds a chance to restore 1000 HP to the user every second for 5 seconds when receiving a physical or magical attack.',
-    cardPrefix: 'Mirage',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24541,6 +24540,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '27014',
     type: 'normal',
+    cardSuffix: 'Mirage',
   },
   '27015': {
     aegisName: 'RepairRobot_T_Card',
@@ -24548,7 +24548,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase natural HP and SP regeneration rate by 25%.\nRecover +30 HP and +3 SP each time a monster is killed by Physical Melee Damage.\n+ 7 Refined, additional +10 HP and +1 SP each time a monster is killed by Physical Melee Damage.\n',
-    cardPrefix: 'Restore',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24571,6 +24570,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '27015',
     type: 'normal',
+    cardSuffix: 'Restore',
   },
   '27016': {
     aegisName: 'ExplorationRover_T_Card',
@@ -24578,7 +24578,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Critical Rate + 30% on Formless monster.\nEquip with Repair Robot Turbo Card for additional Critical Damage +10%.\n',
-    cardPrefix: 'All Scanning',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24601,6 +24600,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27016',
     type: 'normal',
+    cardSuffix: 'All Scanning',
   },
   '27017': {
     aegisName: 'Scr_MT_Robots_Card',
@@ -24608,7 +24608,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from Formless race enemies by 10%.\nIf upgrade level is +7 or higher,\nReduces damage taken from Formless race enemies by an additional 5%.\nAdds a chance of gaining the following items when a monster is killed,\n^008080Rusty Screw^000000\n^008080Iron^000000\n^008080Used Iron Plate^000000\n^008080Metal Fragment^000000',
-    cardPrefix: 'Tempur',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24631,6 +24630,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '27017',
     type: 'normal',
+    cardSuffix: 'Tempur',
   },
   '27018': {
     aegisName: 'GC109_Card',
@@ -24638,7 +24638,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Aspd + 1%\nIf the user's base level is 90 or higher,\nAdditional Aspd + 1%\nIf the user's base level is 120 or higher,\nAdditional Aspd + 1%\n^800080Set Bonus^000000\n^008080DR815 Card^000000\n^008080GC109 Card^000000\nAdds a 2% chance of buffing the user for 5 seconds when performing a short-ranged attack; Aspd + 5.",
-    cardPrefix: 'Overclocking',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24661,6 +24660,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '27018',
     type: 'normal',
+    cardSuffix: 'Overclocking',
   },
   '27019': {
     aegisName: 'DR815_Card',
@@ -24668,7 +24668,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Hit + 1\nIf the user's base level is 90 or higher,\nAdditional Hit + 1\nIf the user's base level is 120 or higher,\nAdditional Hit + 1\nAspd + 1%\n^800080Set Bonus^000000\n^008080DR815 Card^000000\n^008080GC109 Card^000000\nAdds a 2% chance of buffing the user for 5 seconds when performing a short-ranged attack; Aspd + 5.",
-    cardPrefix: 'Debugging',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24691,6 +24690,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '27019',
     type: 'normal',
+    cardSuffix: 'Debugging',
   },
   '27020': {
     aegisName: 'T_W_O_Card',
@@ -24698,13 +24698,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 10%\nAdds a 0.5% chance to drain 40% SP from the enemies in a 15-15 area around the target when performing a short-ranged attack.\nAdds an additional 1% chance to drain 40% SP from the enemies in a 15-15 area around the target when performing a short-ranged attack per 3 upgrade levels of the compounded item.',
-    cardPrefix: 'System-Error',
     dropsFromItem: [],
     dateAdded: '2016-12-02',
     dropFrom: ['3254'],
     compositionPos: 'Weapon',
     id: '27020',
     type: 'boss',
+    cardSuffix: 'System-Error',
   },
   '4697': {
     aegisName: 'Charleston_Card',
@@ -24712,7 +24712,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Max SP - 300\nAdds a chance of damaging the target's armor when performing a physical attack.\n^800080Set Bonus^000000\n^008080Charleston Card^000000\n^008080Kick Step Card^000000\nMadogear will no longer consume ^008080Magic Gear Fuel^000000.",
-    cardPrefix: 'Overload',
     dropsFromItem: [
       {
         sourceId: 23684,
@@ -24725,6 +24724,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4697',
     type: 'boss',
+    cardSuffix: 'Overload',
   },
   '4698': {
     aegisName: 'Step_Card',
@@ -24732,7 +24732,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFAxe Boomerang^000000 by 30%.\nIf upgrade level of the compounded item is +10 or higher,\nIncreases the damage of ^0000FFAxe Boomerang^000000 by an additional 30%.',
-    cardPrefix: 'Boomerang',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24755,6 +24754,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4698',
     type: 'normal',
+    cardSuffix: 'Boomerang',
   },
   '4699': {
     aegisName: 'Rock_Step_Card',
@@ -24762,7 +24762,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFArm Cannon^000000 by 20%.\nIf upgrade level of the compounded item is +10 or higher,\nIncreases the damage of ^0000FFArm Cannon^000000 by an additional 20%.\n^800080Set Bonus^000000\n^008080Rock Step Card^000000\n^008080Kick Step Card^000000\nMadogear will no longer consume ^008080Magic Gear Fuel^000000.',
-    cardPrefix: 'Dual Cannon',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24785,6 +24784,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '4699',
     type: 'normal',
+    cardSuffix: 'Dual Cannon',
   },
   '29230': {
     aegisName: 'JP_EV02',
@@ -24857,7 +24857,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces the variable casting time of ^0000FFFireball^000000 by 50%.\nIncreases the skill damage bonus of ^0000FFFireball^000000 by 100%.',
-    cardPrefix: '타오르는',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24880,6 +24879,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '27026',
     type: 'normal',
+    cardSuffix: '타오르는',
   },
   '27027': {
     aegisName: 'Fire_Sand_Man_Card',
@@ -24887,7 +24887,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'DEF + 50.\nReduces damage taken from Fire property enemies by 10%.',
-    cardPrefix: '불타는',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24910,6 +24909,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '27027',
     type: 'normal',
+    cardSuffix: '불타는',
   },
   '27028': {
     aegisName: 'Fire_Frilldora_Card',
@@ -24917,7 +24917,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases magical damage on Earth property targets by 3%.\nIf compounded item upgrade level is +7 or higher,\nIncreases magical damage on Earth property targets by 5%.\nIf compounded item upgrade level is +9 or higher,\nIncreases magical damage on Earth property targets by 7%.',
-    cardPrefix: '이글거리는',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24940,6 +24939,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27028',
     type: 'normal',
+    cardSuffix: '이글거리는',
   },
   '27029': {
     aegisName: 'Fire_Golem_Card',
@@ -24947,7 +24947,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from Fire property enemies by 20%.\nIncreases Physical damage on Fire property targets by 5%.',
-    cardPrefix: '플레임이터',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -24970,6 +24969,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '27029',
     type: 'normal',
+    cardSuffix: '플레임이터',
   },
   '27030': {
     aegisName: 'Fulbuk_Card',
@@ -24977,7 +24977,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a 20% chance of inflicting ^800000Burning^000000 on the target when performing a melee attack.\nAdds a 2% chance of inflicting ^800000Burning^000000 on the target when performing a magical attack.',
-    cardPrefix: '파이어버그',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25000,6 +24999,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '27030',
     type: 'normal',
+    cardSuffix: '파이어버그',
   },
   '27031': {
     aegisName: 'Labyrinth_Bapho_Card',
@@ -25033,13 +25033,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'DEF + 30, MDEF + 10.\nHas a chance to inflict Silence status on attacker when receiving physical or magical attack.\nWhen equipped with Guardian Ring of King: ATK +5%, MATK +5%.\nWhen dealing physical or magical attack, has a low chance to possess the wearer with Death Lord for 7 seconds.\nWhen possessed, all physical and magical defense of targets will be pierced by 100%.',
-    cardPrefix: '고귀한',
     dropsFromItem: [],
     dateAdded: '2021-06-11',
     dropFrom: ['3658', '3659'],
     compositionPos: 'Accessory',
     id: '27025',
     type: 'boss',
+    cardSuffix: '고귀한',
   },
   '27050': {
     aegisName: 'Anniversary_card1',
@@ -25112,13 +25112,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Enables ^0000FFLevel 4 Gloria Domini^000000.\n^800080Set Bonus^000000\n^008080Angry Moonlight Flower Card^000000\n^008080Moonlight Flower Card^000000\nAdds a 7% chance of buffing the user for 5 seconds when performing a short-ranged attack; Perfect Dodge + 10.',
-    cardPrefix: 'Moonlight',
     dropsFromItem: [],
     dateAdded: '2018-07-06',
     dropFrom: ['3758'],
     compositionPos: 'Armor',
     id: '27081',
     type: 'mvp',
+    cardSuffix: 'Moonlight',
   },
   '27082': {
     aegisName: 'AngerNineTail_Card',
@@ -25126,7 +25126,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Crit + 5\nIncreases critical damage on targets by 10%.\nIf upgrade level is +10 or higher,\nAdditional Crit + 10\n^800080Set Bonus^000000\n^008080Angry Nine Tail Card^000000\n^008080Nine Tail Card^000000\nAdds a 2% chance of buffing the user for 5 seconds when performing a short-ranged attack; Flee + 10.',
-    cardPrefix: 'Fox Tail',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25149,6 +25148,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '27082',
     type: 'normal',
+    cardSuffix: 'Fox Tail',
   },
   '27083': {
     aegisName: 'BitterBonGun_Card',
@@ -25156,7 +25156,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 20\nMatk + 20\n^800080Set Bonus^000000\n^008080Bongun Card^000000\n^008080Resentful Bongun Card^000000\nAdds a 2% chance of buffing the user for 5 seconds when receiving a short-ranged attack; Increases damage taken from Munak by 100%.',
-    cardPrefix: 'Growth',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25179,6 +25178,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '27083',
     type: 'normal',
+    cardSuffix: 'Growth',
   },
   '27084': {
     aegisName: 'BitterSohee_Card',
@@ -25186,7 +25186,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Matk + 10\nIf upgrade level is +10 or higher,\nMatk + 2%\n^800080Set Bonus^000000\n^008080Resentful Sohee Card^000000\n^008080Sohee Card^000000\nAdds a 2% chance of buffing the user for 5 seconds when performing a magical attack; SP Recovery + 100%.',
-    cardPrefix: 'Macabre',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25209,6 +25208,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '27084',
     type: 'normal',
+    cardSuffix: 'Macabre',
   },
   '27085': {
     aegisName: 'BitterMunak_Card',
@@ -25216,7 +25216,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Atk + 15\nMatk + 15\n^800080Set Bonus^000000\n^008080Girl's Diary^000000\n^008080Resentful Munak Card^000000\nAtk + 100\nMatk + 100\n^800080Set Bonus^000000\n^008080Munak Card^000000\n^008080Resentful Munak Card^000000\nAdds a 2% chance of buffing the user for 5 seconds when performing a short-ranged attack; Adds a 50% chance of inflicting ^800000Stun^000000 on the target when performing a physical attack.",
-    cardPrefix: 'Delicate',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25239,6 +25238,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27085',
     type: 'normal',
+    cardSuffix: 'Delicate',
   },
   '27086': {
     aegisName: 'BitterArcherSk_Card',
@@ -25246,7 +25246,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a 3% chance of casting ^0000FFLevel 5 Double Strafe^000000 on the target when performing a physical attack when using a bow.\nIf upgrade level is +10 or higher,\nIncreases physical damage on targets by 20% when using a bow.\n^800080Set Bonus^000000\n^008080Archer Skeleton Card^000000\n^008080Resentful Soldier Card^000000\nAdds a 2% chance of buffing the user for 5 seconds when performing a physical attack; Aspd + 1.',
-    cardPrefix: 'Sagittarius',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25269,6 +25268,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27086',
     type: 'normal',
+    cardSuffix: 'Sagittarius',
   },
   '27087': {
     aegisName: 'WizardOfVeritas_Card',
@@ -25276,7 +25276,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Matk + 25\nAdds a 0.5% chance of buffing the user for 5 seconds when performing a magical attack; The users casting cannot be interrupted outside of WoE.',
-    cardPrefix: 'Truth',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25299,6 +25298,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27087',
     type: 'normal',
+    cardSuffix: 'Truth',
   },
   '27088': {
     aegisName: 'FuryHero_Card',
@@ -25306,7 +25306,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 2%\nAdds a 0.5% chance of buffing the user for 5 seconds when performing a short-ranged attack.\nBuff: ^0000FFLevel 1 Endure^000000.',
-    cardPrefix: 'Instigating',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25329,6 +25328,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '27088',
     type: 'normal',
+    cardSuffix: 'Instigating',
   },
   '27101': {
     aegisName: 'SweetNightM_Card',
@@ -25336,7 +25336,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Matk + 20\nThe user's casting cannot be interrupted outside of WoE.\n^800080Set Bonus^000000\n^008080Sweet Nightmare Card^000000\n^008080Vampire's Familiar [1]^000000\nMatk + 1% per 3 upgrade levels of the compounded armor.",
-    cardPrefix: 'Sorcery',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25359,6 +25358,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '27101',
     type: 'normal',
+    cardSuffix: 'Sorcery',
   },
   '27102': {
     aegisName: 'MattDrainliar_Card',
@@ -25366,7 +25366,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Immune to ^800000Burn^000000.\n^800080Set Bonus^000000\n^008080Matte Drainliar Card^000000\n^008080Vampire's Familiar [1]^000000\nPerfect Dodge + 5",
-    cardPrefix: 'Fire Immune',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25389,6 +25388,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '27102',
     type: 'normal',
+    cardSuffix: 'Fire Immune',
   },
   '27103': {
     aegisName: 'LivingDead_Card',
@@ -25396,7 +25396,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Atk + 20\nArmor and Weapon are indestructible in battle.\n^800080Set Bonus^000000\n^008080Restless Dead Card^000000\n^008080Vampire's Familiar [1]^000000\nAtk + 1% per 3 upgrade levels of the compounded armor.",
-    cardPrefix: 'Vigor',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25419,6 +25418,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '27103',
     type: 'normal',
+    cardSuffix: 'Vigor',
   },
   '27104': {
     aegisName: 'Ill_Dracula_Card',
@@ -25426,13 +25426,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Enables ^0000FFLevel 1 Indulge^000000.\n^800080Set Bonus^000000\n^008080Angry Dracula Card^000000\n^008080Vampire's Familiar [1]^000000\nRestores 30 HP and 1 SP to the user every 3 seconds.\n^800080Set Bonus^000000\n^008080Angry Dracula Card^000000\n^008080Bomi Card^000000\nMax HP + 1000\nMax SP + 50\nIf compounded garment upgrade level is +9 or higher,\nAdditional Max HP + 1000\nAdditonal Max SP + 50",
-    cardPrefix: 'Compassion',
     dropsFromItem: [],
     dateAdded: '2018-11-30',
     dropFrom: ['3757'],
     compositionPos: 'Garment',
     id: '27104',
     type: 'mvp',
+    cardSuffix: 'Compassion',
   },
   '27105': {
     aegisName: 'Bomi_Card',
@@ -25440,7 +25440,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Enables ^0000FFLevel 4 Napalm Vulcan^000000.\n^800080Set Bonus^000000\n^008080Bomi Card^000000\n^008080Vampire's Familiar [1]^000000\nMatk + 30\n^800080Set Bonus^000000\n^008080Angry Dracula Card^000000\n^008080Bomi Card^000000\nMax HP + 1000\nMax SP + 50\nIf compounded garment upgrade level is +9 or higher,\nAdditional Max HP + 1000\nAdditonal Max SP + 50",
-    cardPrefix: 'Sorrow',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -25458,6 +25457,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '27105',
     type: 'normal',
+    cardSuffix: 'Sorrow',
   },
   '27106': {
     aegisName: 'Grand_Pere_Card',
@@ -25465,7 +25465,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'When worn by Bard/Dancer Group characters, MATK +15 per 1 refinement.',
-    cardPrefix: "Musician's",
     dropsFromItem: [
       {
         sourceId: 23684,
@@ -25478,6 +25477,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '27106',
     type: 'boss',
+    cardSuffix: "Musician's",
   },
   '27107': {
     aegisName: 'PlayingPere_Card',
@@ -25485,13 +25485,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Position: ^808080Right Accessory^000000\nWhen equipped with singing Ferre Card, Metallic Sound DMG +50%.\nPhysical Damage dealt to Neutral Monsters +20%.',
-    cardPrefix: 'Dancing',
     dropsFromItem: [],
     dateAdded: '2020-02-04',
     dropFrom: ['3069', '3072'],
     compositionPos: 'Accessory',
     id: '27107',
     type: 'normal',
+    cardSuffix: 'Dancing',
   },
   '27108': {
     aegisName: 'SingingPere_Card',
@@ -25499,13 +25499,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Position: ^808080Left Accessory^000000\nWhen equipped with Playing Ferre Card, Reverberation DMG +50%.\nMagic damage dealt to Neutral Monsters +20%.',
-    cardPrefix: 'Singing',
     dropsFromItem: [],
     dateAdded: '2020-02-04',
     dropFrom: ['3070', '3071'],
     compositionPos: 'Accessory',
     id: '27108',
     type: 'normal',
+    cardSuffix: 'Singing',
   },
   '27109': {
     aegisName: 'JitterbugCard',
@@ -25513,13 +25513,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'All physical or magic damage taken from Neutral Monsters reduced by 10%.\nMax HP +500\nWhen equipped together with Singing Ferre or Performing Ferre card, chance to transform into an Awakened Ferre for 6 sec on physical and magic attacks.\nUpon transformation, restores 2,000 HP and increases physical and magic damage to Neutral Monsters by 200%.',
-    cardPrefix: 'Jitterbug',
     dropsFromItem: [],
     dateAdded: '2020-02-04',
     dropFrom: ['3108', '3109'],
     compositionPos: 'Headgear',
     id: '27109',
     type: 'normal',
+    cardSuffix: 'Jitterbug',
   },
   '27110': {
     aegisName: 'AngerGazeti_Card',
@@ -25527,7 +25527,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from long-ranged attacks by 20%.\n^800080Set Bonus^000000\n^008080Angry Gazeti Card^000000\n^008080Angry Snowier Card^000000\nReduces damage taken from small size enemies by 20%.',
-    cardPrefix: 'Fast-footed',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25550,6 +25549,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '27110',
     type: 'normal',
+    cardSuffix: 'Fast-footed',
   },
   '27111': {
     aegisName: 'AngerSnowier_Card',
@@ -25557,7 +25557,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the recovery rate of the following consumables by 50%;\n^008080Red Raffle Sap^000000\n^008080Yellow Raffle Sap^000000\n^008080White Raffle Sap^000000\n^800080Set Bonus^000000\n^008080Angry Gazeti Card^000000\n^008080Angry Snowier Card^000000\nReduces damage taken from Small size enemies by 20%.\n^800080Set Bonus^000000\n^008080Angry Ice Titan Card^000000\n^008080Angry Snowier Card^000000\nReduces damage taken from Medium size enemies by 20%.',
-    cardPrefix: 'Crisp',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25580,6 +25579,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '27111',
     type: 'normal',
+    cardSuffix: 'Crisp',
   },
   '27112': {
     aegisName: 'AngerIceTitan_Card',
@@ -25587,7 +25587,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Def + 5\nDef + 5 per upgrade level of the compounded item.\n^800080Set Bonus^000000\n^008080Angry Ice Titan Card^000000\n^008080Angry Snowier Card^000000\nReduces damage taken from Medium size enemies by 20%.',
-    cardPrefix: 'Hardy',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25610,6 +25609,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '27112',
     type: 'normal',
+    cardSuffix: 'Hardy',
   },
   '27113': {
     aegisName: 'AwakenKtullanux_Card',
@@ -25617,13 +25617,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Increases the damage of Water property magical attacks on targets by 20%.\nIncreases the damage of Water property magical attacks on targets by an additional 3% per upgrade level of the compounded armor.\n^800080Set Bonus^000000\n^008080Awakened Ktullanux Card^000000\n^008080Saphien's Armor of Ocean [1]^000000\nAdds a 5% chance of casting ^0000FFLevel 5 Waterball^000000 on the attacker when receiving a short-ranged attack.",
-    cardPrefix: 'Frozen',
     dropsFromItem: [],
     dateAdded: '2019-05-24',
     dropFrom: ['3796'],
     compositionPos: 'Armor',
     id: '27113',
     type: 'mvp',
+    cardSuffix: 'Frozen',
   },
   '27127': {
     aegisName: 'AncientKing_Groza_Card',
@@ -25813,7 +25813,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MHP + 10% DEF + 50 \nMaxHP + 1% per 3 upgrade levels,\nIf base level is 160 or higher, DEF + 50, VIT+3\n',
-    cardPrefix: 'Indomitable',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25836,6 +25835,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '27114',
     type: 'normal',
+    cardSuffix: 'Indomitable',
   },
   '27115': {
     aegisName: 'OminousPermeter_Card',
@@ -25843,7 +25843,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'INT + 1, MSP + 80.\nMaxSP + 10 per 2 refine rate.\nIf refine rate is 7 or higher, increases SP recovery rate by 30%.\nIf equipped with Ominous Solider Card,\nMaxHP + 1% per 3 refine rate of armor, and MaxSP + 5 per 2 refine rate of headgear.\n',
-    cardPrefix: 'Sagacious',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25866,6 +25865,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '27115',
     type: 'normal',
+    cardSuffix: 'Sagacious',
   },
   '27116': {
     aegisName: 'OminousHeater_Card',
@@ -25873,7 +25873,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'CRI+ 3, Increase critical damage by 5%\nIf equipped with [Ominous Assaulter Card],\nCRI+ 2,Increase critical damage by 2% \n',
-    cardPrefix: 'Dual Critical',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25896,6 +25895,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '27116',
     type: 'normal',
+    cardSuffix: 'Dual Critical',
   },
   '27117': {
     aegisName: 'OminousAssulter_Card',
@@ -25903,7 +25903,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase critical damage by 10%.\nIf compounded on Whip, Musical Instrument, Book, Two-Handed Sword or Two-Handed Spear weapons, CRI+5\nATK + 3 per upgrade level, Increase critical damage by 1% per upgrade level.\n',
-    cardPrefix: 'Lethal',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25926,6 +25925,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27117',
     type: 'normal',
+    cardSuffix: 'Lethal',
   },
   '27118': {
     aegisName: 'OminousFreezer_Card',
@@ -25933,7 +25933,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MHP + 10 % STR+ 2\nIf base level is 160 or higher, increases the damage of Hundred Spear and Over Brand by 10%.\nIf refine rate is 9 or higher, further increases the damage of Hundred Spear and Over Brand by 10%.\n',
-    cardPrefix: 'Of Pierce',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -25956,6 +25955,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '27118',
     type: 'normal',
+    cardSuffix: 'Of Pierce',
   },
   '27119': {
     aegisName: 'OminousTurtleG_Card',
@@ -25963,13 +25963,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'DEF+ 30 MDEF+ 5\nReduces the damage taken from all size monsters by 25%.\nIf equipped with [Turtle General Card], further reduces damage from all size monsters by 5%.\nAccuracy + 25. Increases the damage against all size monsters by 20% additionally.\n',
-    cardPrefix: 'Of Turtle Shell',
     dropsFromItem: [],
     dateAdded: '2020-12-18',
     dropFrom: ['3804'],
     compositionPos: 'Shield',
     id: '27119',
     type: 'mvp',
+    cardSuffix: 'Of Turtle Shell',
   },
   '27120': {
     aegisName: 'Iara_Card',
@@ -25977,7 +25977,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '[Recovery] Lv. 1 available\nIf equipped with Obeaune Card, MSP +50\n',
-    cardPrefix: 'Recovery',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -26000,6 +25999,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '27120',
     type: 'normal',
+    cardSuffix: 'Recovery',
   },
   '27121': {
     aegisName: 'Piranha_Card',
@@ -26007,7 +26007,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Physical and Magical Damage to Fish type monsters +10%\nIf the shoes's refinement level is above 9, additionally physical and magical damage to fish type monsters +5%\n",
-    cardPrefix: 'Serrasalmus',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -26030,6 +26029,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '27121',
     type: 'normal',
+    cardSuffix: 'Serrasalmus',
   },
   '27122': {
     aegisName: 'Curupira_Card',
@@ -26037,7 +26037,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MATK to water property enemy +3%\nIf the refine level is above 7,\nMATK to water property enemy +5%\nIf the refine level is above 9,\nMATK to water property enemy +7%\n',
-    cardPrefix: 'Tidal Wave',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -26060,6 +26059,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27122',
     type: 'normal',
+    cardSuffix: 'Tidal Wave',
   },
   '27123': {
     aegisName: 'Toucan_Card',
@@ -26067,7 +26067,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "MATK to Insect type enemy +10%\nIf the headgear's refinement level is above 9, additionally MATK to Insect type enemy +5% \n \n \n",
-    cardPrefix: 'Insect collective',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -26090,6 +26089,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '27123',
     type: 'normal',
+    cardSuffix: 'Insect collective',
   },
   '27124': {
     aegisName: 'Jaguar_Card',
@@ -26097,7 +26097,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "MATK to Brute type monster +10%\nIf the headgear's refinement level is above 9, additionally MATK to Brute type enemy +5% \n",
-    cardPrefix: 'Hunting',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -26120,13 +26119,13 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '27124',
     type: 'normal',
+    cardSuffix: 'Hunting',
   },
   '27125': {
     aegisName: 'Headless_Mule_Card',
     name: 'Headless Mule Card',
     resName: '이름없는카드',
     description: 'Magical Damage of Water property and Holy property +20%\n',
-    cardPrefix: 'Aqua Benedict',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -26149,6 +26148,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '27125',
     type: 'normal',
+    cardSuffix: 'Aqua Benedict',
   },
   '27126': {
     aegisName: 'Boitata_Card',
@@ -26156,13 +26156,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Physical damage to Brute Enemy, Insect Monster, Wind-property enemy, and Earth-property enemy +40%\n \n \n',
-    cardPrefix: 'Python',
     dropsFromItem: [],
     dateAdded: '2020-08-21',
     dropFrom: ['2068'],
     compositionPos: 'Armor',
     id: '27126',
     type: 'mvp',
+    cardSuffix: 'Python',
   },
   '27147': {
     aegisName: 'Human_Kimera_Card',
@@ -26170,7 +26170,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Hit + 5\nAdditional Hit + 10, if the users base level is 90 or higher.\n^800080Set Bonus^000000\n^008080Humanoid Type Chimera Card^000000\n^008080Material Type Chimera Card^000000\nReduces the cast delay of skills by 3%.\n',
-    cardPrefix: 'Intensive',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -26193,6 +26192,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '27147',
     type: 'normal',
+    cardSuffix: 'Intensive',
   },
   '27148': {
     aegisName: 'Matter_Kimera_Card',
@@ -26200,7 +26200,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Flee + 10\nAdditional Flee + 10, if the users base level is 90 or higher.\n^800080Set Bonus^000000\n^008080Humanoid Type Chimera Card^000000\n^008080Material Type Chimera Card^000000\nReduces the cast delay of skills by 3%.\n',
-    cardPrefix: 'Default',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -26223,6 +26222,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '27148',
     type: 'normal',
+    cardSuffix: 'Default',
   },
   '27149': {
     aegisName: 'Heart_Hunter_Card',
@@ -26230,7 +26230,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases long-ranged damage on targets by 5%, if the user has a Grenade Launcher, Revolver or Rifle equipped.\nIncreases long-ranged damage on targets by an additional 1% per upgrade level of the compounded item, if the user has a Grenade Launcher, Revolver or Rifle equipped.\nIf upgrade level is +10 or higher,\nIncreases long-ranged damage on targets by an additional 5%\n',
-    cardPrefix: 'Sniping',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -26253,6 +26252,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27149',
     type: 'normal',
+    cardSuffix: 'Sniping',
   },
   '27150': {
     aegisName: 'Venom_Kimera_Card',
@@ -26300,7 +26300,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Agi + 1 per 2 upgrade levels of the compounded item.\nMax HP + 10%\nAspd + 1% per 2 upgrade levels of the compounded item.\n',
-    cardPrefix: 'Prompt',
     dropsFromItem: [
       {
         sourceId: 23684,
@@ -26313,6 +26312,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '27152',
     type: 'boss',
+    cardSuffix: 'Prompt',
   },
   '27153': {
     aegisName: 'Golden_Bug_Card_Z',
@@ -26470,7 +26470,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases magical damage inflicted on Demon monsters by 10%.\nIf the compounded gear is refined to +9 or higher, Increases magical damage inflicted on Demon monsters by an additional 5%.\nCard : ^777777Card^000000\n',
-    cardPrefix: 'Demon Hunter',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -26493,6 +26492,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '27159',
     type: 'normal',
+    cardSuffix: 'Demon Hunter',
   },
   '27160': {
     aegisName: 'Vavayaga_Card',
@@ -26500,7 +26500,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Every refine level of the compounded gear increases FLEE by 2.\nCard : ^777777Card^000000\n',
-    cardPrefix: 'Dodge',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -26523,6 +26522,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '27160',
     type: 'normal',
+    cardSuffix: 'Dodge',
   },
   '27161': {
     aegisName: 'Mavka_Card',
@@ -26530,7 +26530,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases Fire and Earth elemental magic damage by 20%.\nCard : ^777777Card^000000\n',
-    cardPrefix: 'Land Blast',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -26553,6 +26552,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '27161',
     type: 'normal',
+    cardSuffix: 'Land Blast',
   },
   '27162': {
     aegisName: 'Gopinich_Card',
@@ -26560,7 +26560,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Recover 5 SP per enemy hit by physical damage.\nIncrease SP consumption of skills by 50%.\nCard : ^777777Card^000000\n',
-    cardPrefix: 'Soul Steel',
     dropsFromItem: [
       {
         sourceId: 23684,
@@ -26573,6 +26572,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '27162',
     type: 'mvp',
+    cardSuffix: 'Soul Steel',
   },
   '27163': {
     aegisName: 'Faceworm_Card',
@@ -26580,7 +26580,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Agi - 1\nDex - 1\nAspd + 3%\n^800080Set Bonus^000000\n^008080Faceworm Card^000000\n^008080Faceworm Dark Card^000000\nAgi + 2\nDex + 2\nVit + 2\nInt + 2\nReduces the global delay of skills by 3%',
-    cardPrefix: 'Abranchia',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -26602,6 +26601,7 @@ export const card_data: CardData = {
     dropFrom: ['2528'],
     id: '27163',
     type: 'normal',
+    cardSuffix: 'Abranchia',
   },
   '27164': {
     aegisName: 'Faceworm_Q_Card',
@@ -26609,13 +26609,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Max HP - 10%\nCrit + 15\nFor every upgrade level of the compounded item,\nCrit + 1\nIncreases critical damage on targets by 1%.',
-    cardPrefix: 'Coya',
     dropsFromItem: [],
     dateAdded: '2019-02-01',
     dropFrom: ['2529', '2532', '2533', '2534', '2535'],
     compositionPos: 'Shoes',
     id: '27164',
     type: 'boss',
+    cardSuffix: 'Coya',
   },
   '27165': {
     aegisName: 'Faceworm_D_Card',
@@ -26623,7 +26623,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Vit - 1\nInt - 1\nReduces the global delay of skills by 3%\n^800080Set Bonus^000000\n^008080Faceworm Card^000000\n^008080Faceworm Dark Card^000000\nAgi + 2\nDex + 2\nVit + 2\nInt + 2\nReduces the global delay of skills by 3%',
-    cardPrefix: 'Avian',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -26640,6 +26639,7 @@ export const card_data: CardData = {
     dropFrom: ['2530'],
     id: '27165',
     type: 'normal',
+    cardSuffix: 'Avian',
   },
   '27166': {
     aegisName: 'Faceworm_Egg_Card',
@@ -26647,7 +26647,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from Fire property attacks by 2%.\nReduces damage taken from Fire property magical attacks by 2%.\nIf upgrade level is +7 or higher, reduces damage taken from Fire property attacks and magical attacks by an additional 1%.\nIf upgrade level is +9 or higher, reduces damage taken from Fire property attacks and magical attacks by an additional 2%.\n^800080Set Bonus^000000\n^008080Faceworm Egg Card^000000\n^008080Faceworm Larva Card^000000\nReduces damage taken from Neutral property attacks by 5%.\nIncreases magic damage on Fire property targets by 10%.',
-    cardPrefix: 'Frio',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -26669,6 +26668,7 @@ export const card_data: CardData = {
     dropFrom: ['2540'],
     id: '27166',
     type: 'normal',
+    cardSuffix: 'Frio',
   },
   '27167': {
     aegisName: 'Faceworm_L_Card',
@@ -26676,7 +26676,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from Neutral property attacks by 15%.\nFor every upgrade level of the compounded item, Water property magic damage is increased by 3%.\n^800080Set Bonus^000000\n^008080Faceworm Egg Card^000000\n^008080Faceworm Larva Card^000000\nReduces damage taken from Neutral property attacks by 5%.\nIncreases magic damage on Fire property targets by 10%.',
-    cardPrefix: 'Glacial',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -26699,6 +26698,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '27167',
     type: 'normal',
+    cardSuffix: 'Glacial',
   },
   '27168': {
     aegisName: 'Irene_Elder_Card',
@@ -26706,7 +26706,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Hit + 10\nFor every 3 upgrade levels of compounded item, additional Hit + 5.\n^800080Set Bonus^000000\n^008080Irene Elder Card^000000\n^008080Sarah Card^000000\nATK + 100\nAdds a high chance of transforming into Sarah Irene for 60 seconds when performing a physical attack.',
-    cardPrefix: 'Padre',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -26723,6 +26722,7 @@ export const card_data: CardData = {
     dropFrom: ['2542'],
     id: '27168',
     type: 'normal',
+    cardSuffix: 'Padre',
   },
   '27169': {
     aegisName: 'Payon_Soldier_Card',
@@ -26730,7 +26730,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 5\nMAtk + 5\nIf compounded to a Spear type weapon and compounded item upgrade level is +10 or higher, gain an additional Atk + 20 and MAtk + 20.\nIf compounded to a Spear type weapon and compounded item upgrade level is +14 or higher, gain an additional Atk + 20 and MAtk + 20.',
-    cardPrefix: 'Infante',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -26752,6 +26751,7 @@ export const card_data: CardData = {
     dropFrom: ['2543', '2544'],
     id: '27169',
     type: 'normal',
+    cardSuffix: 'Infante',
   },
   '27181': {
     aegisName: 'AirShip_Raid_Card',
@@ -26759,7 +26759,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases ranged damage on targets by 1%.\nFor every 2 upgrade levels of the compounded item,\nIncreases ranged damage on targets by an additional 1%.\nCrit + 1',
-    cardPrefix: 'Bane Band',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -26782,6 +26781,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27181',
     type: 'normal',
+    cardSuffix: 'Bane Band',
   },
   '27182': {
     aegisName: 'Felock_Card',
@@ -26789,12 +26789,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Atk + 30\nIncreases the damage of ^0000FFAnti-Material Blast^000000 by 30%.\nIncreases the damage of ^0000FFGod's Hammer^000000 by 30%.\nIf compounded item upgrade level is +10 or higher, increases the damage of ^0000FFAnti-Material Blast^000000 and ^0000FFGod's Hammer^000000 by an additional 30%.",
-    cardPrefix: 'Hammer Shooter',
     dropsFromItem: [],
     dateAdded: '2019-02-01',
     dropFrom: ['3188'],
     id: '27182',
     type: 'boss',
+    cardSuffix: 'Hammer Shooter',
   },
   '27183': {
     aegisName: 'Gigantes_Card',
@@ -26802,7 +26802,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 20\nAdditional Atk + 20 and Aspd + 3% if the users base Str is 120 or higher.',
-    cardPrefix: 'Onslaught',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -26819,6 +26818,7 @@ export const card_data: CardData = {
     dropFrom: ['3191', '3192', '3193', '3194', '3195', '3196'],
     id: '27183',
     type: 'normal',
+    cardSuffix: 'Onslaught',
   },
   '27184': {
     aegisName: 'Knight_Sakray_Card',
@@ -26826,7 +26826,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 20\nIncreases physical damage on Demon race targets by 30%.\nIncreases physical damage on Undead race targets by 30%.',
-    cardPrefix: 'Salvation',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -26842,6 +26841,7 @@ export const card_data: CardData = {
     dateAdded: '2019-02-01',
     id: '27184',
     type: 'normal',
+    cardSuffix: 'Salvation',
   },
   '27196': {
     aegisName: 'S_Nihil_Card',
@@ -26849,7 +26849,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases Magical damage to small sized enemy by 15%.\nIf equipped with ^008080Spica Nerius Card^000000, increases Magical damage to small sized beast enemies by an additional 5%.',
-    cardPrefix: 'Heine',
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -26866,6 +26865,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27196',
     type: 'normal',
+    cardSuffix: 'Heine',
   },
   '27197': {
     aegisName: 'S_Agnes_Card',
@@ -26873,7 +26873,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases Physical damage to small sized enemy by 15%.\nIf equipped with ^008080Jurgen Wigner Card^000000, increases Physical damage to small sized beast enemies by an additional 5%.',
-    cardPrefix: 'Lugenburg',
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -26890,13 +26889,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27197',
     type: 'normal',
+    cardSuffix: 'Lugenburg',
   },
   '27198': {
     aegisName: 'S_Jurgen_Card',
     name: 'Jurgen Wigner Card',
     resName: '이름없는카드',
     description: 'Increases Physical damage to Beast monsters by 15%.',
-    cardPrefix: 'Wigner',
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -26913,13 +26912,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27198',
     type: 'normal',
+    cardSuffix: 'Wigner',
   },
   '27199': {
     aegisName: 'S_Spica_Card',
     name: 'Spica Nerius Card',
     resName: '이름없는카드',
     description: 'Increases Magical damage to Beast monsters by 15%.',
-    cardPrefix: 'Nerius',
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -26936,6 +26935,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27199',
     type: 'normal',
+    cardSuffix: 'Nerius',
   },
   '27200': {
     aegisName: 'Nihil_Card',
@@ -26943,7 +26943,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^FF0000"You are the most free here."\n~Nihil M. Heine^000000\n',
-    cardPrefix: "Nihil's",
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -26970,13 +26969,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27200',
     type: 'normal',
+    cardSuffix: "Nihil's",
   },
   '27201': {
     aegisName: 'Agnes_Card',
     name: 'Agnes Card',
     resName: '이름없는카드',
     description: '',
-    cardPrefix: "Agnes's",
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -27003,13 +27002,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27201',
     type: 'normal',
+    cardSuffix: "Agnes's",
   },
   '27202': {
     aegisName: 'Jurgen_Card',
     name: 'Jurgen Card',
     resName: '이름없는카드',
     description: '',
-    cardPrefix: "Juergen's",
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -27036,13 +27035,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27202',
     type: 'normal',
+    cardSuffix: "Juergen's",
   },
   '27203': {
     aegisName: 'Spica_Card',
     name: 'Spica Card',
     resName: '이름없는카드',
     description: '',
-    cardPrefix: "Spica's",
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -27069,6 +27068,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27203',
     type: 'normal',
+    cardSuffix: "Spica's",
   },
   '27330': {
     aegisName: 'Kronecker_Card',
@@ -27076,7 +27076,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '"A natural right for a member of Heinega is everything he can enjoy in the name of Heine" - Kronecker G. Heine.\n \n',
-    cardPrefix: 'Of Kronecker',
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -27103,6 +27102,7 @@ export const card_data: CardData = {
     id: '27330',
     type: 'normal',
     compositionPos: 'Accessory(left)',
+    cardSuffix: 'Of Kronecker',
   },
   '27331': {
     aegisName: 'S_Kronecker_Card',
@@ -27110,7 +27110,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduce variable casting by 5%.\nWhen equipped with Nihil M. Heine Card, \nreduce delay after skill by 3%.\n \n',
-    cardPrefix: 'Of Grantz Heine',
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -27127,13 +27126,13 @@ export const card_data: CardData = {
     id: '27331',
     type: 'normal',
     compositionPos: 'Accessory(Right)',
+    cardSuffix: 'Of Grantz Heine',
   },
   '27332': {
     aegisName: 'Skia_Card',
     name: 'Skia Card',
     resName: '이름없는카드',
     description: '"You\'re the warrior of the rumor!" - SKIA NERIUS\n',
-    cardPrefix: 'Of Skia',
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -27160,6 +27159,7 @@ export const card_data: CardData = {
     id: '27332',
     type: 'normal',
     compositionPos: 'Accessory(Left)',
+    cardSuffix: 'Of Skia',
   },
   '27333': {
     aegisName: 'S_Skia_Card',
@@ -27167,7 +27167,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduce delay after attack by 5%.\nWhen equipped with Agnes Lugenburg Card, \nATK + 5%.\n \n',
-    cardPrefix: 'Of Shiny Nerius',
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -27184,6 +27183,7 @@ export const card_data: CardData = {
     id: '27333',
     type: 'normal',
     compositionPos: 'Accessory(Left)',
+    cardSuffix: 'Of Shiny Nerius',
   },
   '300127': {
     aegisName: 'Wolf_Card_E',
@@ -27191,7 +27191,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '"I devote a lot of effort to protect honor, justice and tradition of Lugenburg." - Wolf Lugenburg\n-\n',
-    cardPrefix: "Wolf's",
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -27208,6 +27207,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300127',
     type: 'normal',
+    cardSuffix: "Wolf's",
   },
   '300128': {
     aegisName: 'S_Wolf_Card',
@@ -27234,7 +27234,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '"Richard royal family always produce the excellent warriors" - Poe Richard\n',
-    cardPrefix: "Poe's",
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -27261,6 +27260,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300129',
     type: 'normal',
+    cardSuffix: "Poe's",
   },
   '300130': {
     aegisName: 'S_Poe_Card',
@@ -27287,7 +27287,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '"Rogenburg is dedicated to the defense of honor,\njustice and tradition." - Wolfe Lugenburg\n',
-    cardPrefix: "Wolfe's",
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -27304,6 +27303,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27389',
     type: 'normal',
+    cardSuffix: "Wolfe's",
   },
   '27390': {
     aegisName: 'S_Wolf_Card_E',
@@ -27330,12 +27330,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '"The Richard royal family has always produced outstanding warriors." - Poe Richard\n',
-    cardPrefix: "Poe's",
     dropsFromItem: [],
     dateAdded: '2022-09-30',
     compositionPos: 'Weapon',
     id: '27391',
     type: 'normal',
+    cardSuffix: "Poe's",
   },
   '27392': {
     aegisName: 'S_Poe_Card_E',
@@ -27362,7 +27362,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage on Scaraba monsters by 15%.\nAdds a chance of gaining Scaraba Scroll when a monster is killed.\nIf compounded equipment is refined to +15 or above, increases physical damage on Scaraba monsters by 25% instead.',
-    cardPrefix: 'Half Scaraba',
     dropsFromItem: [
       {
         sourceId: 23719,
@@ -27384,6 +27383,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27209',
     type: 'sealed',
+    cardSuffix: 'Half Scaraba',
   },
   '27210': {
     aegisName: 'SLD_Thanatos_Card',
@@ -27391,12 +27391,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Enchants compounded weapon with the Occult Impaction skill effect.\nEach attack drains 3 SP.\nDEF -60, Flee -60.\nIf compounded equipment is refined to +15 or above,\nEach attack drains 2 SP.\nDEF -40, Flee -40.\n^ff0000Warning! ^000088Sillit Pong^ff0000 is not available for card removal.^000000\n',
-    cardPrefix: 'Half Penetration',
     dropsFromItem: [],
     dateAdded: '2016-09-29',
     compositionPos: 'Weapon',
     id: '27210',
     type: 'sealed',
+    cardSuffix: 'Half Penetration',
   },
   '27211': {
     aegisName: 'SLD_Baphomet_Card',
@@ -27404,7 +27404,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Physical attacks deal splash damage in a 3x3 area around the target.\nHIT - 30.\nIf compounded equipment is refined to +15 or above,\nHIT - 20 instead.',
-    cardPrefix: 'Half Scythelike',
     dropsFromItem: [
       {
         sourceId: 23719,
@@ -27426,6 +27425,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27211',
     type: 'sealed',
+    cardSuffix: 'Half Scythelike',
   },
   '27212': {
     aegisName: 'SLD_Maya_Card',
@@ -27433,7 +27433,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a 15% chance to reflect magical attacks that do not target the ground back to the attacker.\nIf compounded equipment is refined to +15 or above,\nThe chance is increase to 30% instead.',
-    cardPrefix: 'Half Reflect',
     dropsFromItem: [
       {
         sourceId: 23719,
@@ -27455,6 +27454,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '27212',
     type: 'sealed',
+    cardSuffix: 'Half Reflect',
   },
   '27213': {
     aegisName: 'SLD_Clown_Card',
@@ -27665,7 +27665,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'ATK + 50 if compounded to One-Handed or Two-Handed Sword.\nIf compounded equipment is refined to +15 or above,\nATK +75 instead.',
-    cardPrefix: 'Half Sword Master',
     dropsFromItem: [
       {
         sourceId: 23719,
@@ -27686,6 +27685,7 @@ export const card_data: CardData = {
     dateAdded: '2020-09-25',
     id: '27220',
     type: 'sealed',
+    cardSuffix: 'Half Sword Master',
   },
   '27221': {
     aegisName: 'SLD_Gioia_Card',
@@ -27693,7 +27693,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of Wind and Ghost property magical attacks on targets by 50%.\nIncreases damage taken from all property attacks by 60%.\nIf compounded equipment is refined to +15 or above,\nIncreases the damage of Wind and Ghost property magical attacks on targets by 75%.\nIncreases damage taken from all property attacks by 40%.',
-    cardPrefix: 'Half Educe',
     dropsFromItem: [
       {
         sourceId: 23719,
@@ -27715,6 +27714,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '27221',
     type: 'sealed',
+    cardSuffix: 'Half Educe',
   },
   '27222': {
     aegisName: 'SLD_Pyuriel_Card',
@@ -27722,7 +27722,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases critical damage on targets by 20%.\nIncreases damage taken from all race enemies by 20%.\nIf compounded equipment is refined to +15 or above,\nIncreases critical damage on targets by 25%.\nIncreases damage taken from all race enemies by 15%.',
-    cardPrefix: 'Half Fear',
     dropsFromItem: [
       {
         sourceId: 23719,
@@ -27744,6 +27743,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27222',
     type: 'sealed',
+    cardSuffix: 'Half Fear',
   },
   '27224': {
     aegisName: 'SLD_Kades_Card',
@@ -27780,7 +27780,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MATK + 10%\nIncreases the SP cost of skills by 20%.\nIf compounded equipment is refined to +15 or above,\nMATK + 15%.\nIncreases the SP cost of skills by 15%.',
-    cardPrefix: "Half Wise Man's",
     dropsFromItem: [
       {
         sourceId: 23719,
@@ -27802,6 +27801,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27225',
     type: 'sealed',
+    cardSuffix: "Half Wise Man's",
   },
   '27170': {
     aegisName: 'Cowraiders1_Card',
@@ -27809,7 +27809,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Agi + 7\nHit + 7\n^800080Set Bonus^000000\n^008080Cowraiders Class 1 Card^000000\n^008080Cowraiders Class 2 Card^000000\nStr + 3\nAtk + 3%\n^800080Set Bonus^000000\n^008080Cowraiders Class 1 Card^000000\n^008080Cowraiders Class 3 Card^000000\nIncreases physical damage on small size targets by an additional 15%.\nIncreases magical damage on small size targets by an additional 15%.\n^800080Set Bonus^000000\n^008080Cowraiders Class 1 Card^000000\n^008080Mine Cowraiders Class 1 Card^000000\nIncreases the damage of ^0000FFSpread Attack^000000 by 50%.',
-    cardPrefix: 'Dust',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -27831,6 +27830,7 @@ export const card_data: CardData = {
     dropFrom: ['3736'],
     id: '27170',
     type: 'normal',
+    cardSuffix: 'Dust',
   },
   '27171': {
     aegisName: 'Cowraiders2_Card',
@@ -27838,7 +27838,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Str + 4\nAtk% + 4\n^800080Set Bonus^000000\n^008080Cowraiders Class 1 Card^000000\n^008080Cowraiders Class 2 Card^000000\nStr + 3\nAtk + 3%\n^800080Set Bonus^000000\n^008080Cowraiders Class 2 Card^000000\n^008080Mine Cowraiders Class 2 Card^000000\nIncreases the damage of ^0000FFRapid Shower^000000 by 50%.',
-    cardPrefix: 'Sunset',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -27860,6 +27859,7 @@ export const card_data: CardData = {
     dropFrom: ['3737'],
     id: '27171',
     type: 'normal',
+    cardSuffix: 'Sunset',
   },
   '27172': {
     aegisName: 'Cowraiders3_Card',
@@ -27867,7 +27867,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 5\nMAtk + 5\nIf compounded on a One-Handed Sword and upgrade level is +10 or higher, additional Atk + 20 and MAtk + 20.\nIf compounded on a One-Handed Sword and upgrade level is +14 or higher, additional Atk + 20 and MAtk + 20.\n^800080Set Bonus^000000\n^008080Cowraiders Class 1 Card^000000\n^008080Cowraiders Class 3 Card^000000\nIncreases physical damage on small size targets by an additional 15%.\nIncreases magical damage on small size targets by an additional 15%.\n^800080Set Bonus^000000\n^008080Cowraiders Class 3 Card^000000\n^008080Mine Cowraiders Class 3 Card^000000\nIncreases physical damage on small size targets by an additional 10%.\nIncreases magical damage on small size targets by an additional 10%.',
-    cardPrefix: 'Sharp Sword',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -27889,6 +27888,7 @@ export const card_data: CardData = {
     dropFrom: ['3738'],
     id: '27172',
     type: 'normal',
+    cardSuffix: 'Sharp Sword',
   },
   '27173': {
     aegisName: 'E_Cowraiders1_Card',
@@ -27896,7 +27896,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFSpread Attack^000000 by 10%.\nIf upgrade level is +10 or higher, increases the damage of ^0000FFSpread Attack^000000 by an additional 20%.\nIf upgrade level is +14 or higher, increases the damage of ^0000FFSpread Attack^000000 by an additional 20%.\n^800080Set Bonus^000000\n^008080Cowraiders Class 1 Card^000000\n^008080Mine Cowraiders Class 1 Card^000000\nIncreases the damage of ^0000FFSpread Attack^000000 by 50%.',
-    cardPrefix: 'Dusty',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -27918,6 +27917,7 @@ export const card_data: CardData = {
     dropFrom: ['3747'],
     id: '27173',
     type: 'normal',
+    cardSuffix: 'Dusty',
   },
   '27174': {
     aegisName: 'E_Cowraiders2_Card',
@@ -27925,7 +27925,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFRapid Shower^000000 by 10%.\nIf upgrade level is +10 or higher, increases the damage of ^0000FFRapid Shower^000000 by an additional 20%.\nIf upgrade level is +14 or higher, increases the damage of ^0000FFRapid Shower^000000 by an additional 20%.\n^800080Set Bonus^000000\n^008080Cowraiders Class 2 Card^000000\n^008080Mine Cowraiders Class 2 Card^000000\nIncreases the damage of ^0000FFRapid Shower^000000 by 50%.',
-    cardPrefix: 'Sunset',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -27947,6 +27946,7 @@ export const card_data: CardData = {
     dropFrom: ['3748'],
     id: '27174',
     type: 'normal',
+    cardSuffix: 'Sunset',
   },
   '27175': {
     aegisName: 'E_Cowraiders3_Card',
@@ -27954,7 +27954,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage on small size targets by an additional 10%.\nIncreases magical damage on small size targets by an additional 10%.\n^800080Set Bonus^000000\n^008080Cowraiders Class 3 Card^000000\n^008080Mine Cowraiders Class 3 Card^000000\nIncreases physical damage on small size targets by an additional 10%.\nIncreases magical damage on small size targets by an additional 10%.',
-    cardPrefix: 'Small Hunter',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -27976,6 +27975,7 @@ export const card_data: CardData = {
     dropFrom: ['3749'],
     id: '27175',
     type: 'normal',
+    cardSuffix: 'Small Hunter',
   },
   '27176': {
     aegisName: 'Rr_Cramp_Card',
@@ -27983,7 +27983,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 3 for every 10 base Str.\nAspd + 1% for every 10 base Str.\nAtk + 40 if users base Str is 120 or higher.',
-    cardPrefix: 'Dirty',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28005,6 +28004,7 @@ export const card_data: CardData = {
     dropFrom: ['3788'],
     id: '27176',
     type: 'normal',
+    cardSuffix: 'Dirty',
   },
   '27177': {
     aegisName: 'Rr_Arclouse_Card',
@@ -28012,7 +28012,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MAtk + 3 for every 10 base Int.\nAspd + 1% for every 10 base Int.\nMAtk + 40 if users base Int is 120 or higher.',
-    cardPrefix: 'Marsh',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28034,6 +28033,7 @@ export const card_data: CardData = {
     dropFrom: ['3787'],
     id: '27177',
     type: 'normal',
+    cardSuffix: 'Marsh',
   },
   '27178': {
     aegisName: 'Gaster_Card',
@@ -28041,7 +28041,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from normal monsters by 25%.\nIncreases damage taken from boss monsters by 50%.',
-    cardPrefix: 'Zero Guard',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28064,6 +28063,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '27178',
     type: 'normal',
+    cardSuffix: 'Zero Guard',
   },
   '27179': {
     aegisName: 'Coyote_Card',
@@ -28071,7 +28071,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Max HP - 12%\nMax SP - 6%\nThe user's casting cannot be interrupted outside of WoE.\nIf compounded item upgrade level is +10 or higher,\nAdditional Max HP + 6%.\nAdditional Max SP + 3%.",
-    cardPrefix: 'Wild Fang',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28094,6 +28093,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '27179',
     type: 'normal',
+    cardSuffix: 'Wild Fang',
   },
   '27180': {
     aegisName: 'Mechaspider_Card',
@@ -28101,7 +28101,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a 10% chance of damaging the targets weapon when performing a physical attack.\nAdds a 10% chance of damaging the targets armor when performing a physical attack.',
-    cardPrefix: 'Power Break',
     dropsFromItem: [
       {
         sourceId: 23684,
@@ -28113,13 +28112,13 @@ export const card_data: CardData = {
     dropFrom: ['3741'],
     id: '27180',
     type: 'mvp',
+    cardSuffix: 'Power Break',
   },
   '27249': {
     aegisName: 'Archi_Card',
     name: 'Archi Card',
     resName: '이름없는카드',
     description: 'Atk + 15\nMAtk + 15\nMax HP + 500\nHit + 15\nFlee + 15',
-    cardPrefix: 'Archi',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28141,6 +28140,7 @@ export const card_data: CardData = {
     dropFrom: ['2549', '20856'],
     id: '27249',
     type: 'normal',
+    cardSuffix: 'Archi',
   },
   '27250': {
     aegisName: 'Dio_Anemos_Card',
@@ -28148,7 +28148,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MAtk + 3%\nIncreases the damage of Earth property magical attacks on targets by 5%.\nIncreases the damage of Neutral property magical attacks on targets by 5%.',
-    cardPrefix: 'Anemos',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28170,13 +28169,13 @@ export const card_data: CardData = {
     dropFrom: ['2550'],
     id: '27250',
     type: 'normal',
+    cardSuffix: 'Anemos',
   },
   '27251': {
     aegisName: 'Geffen_Gang_Card',
     name: 'Geffen Gang Card',
     resName: '이름없는카드',
     description: 'Aspd + 5%\nIncreases critical damage on targets by 3%.',
-    cardPrefix: 'Gangster',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28198,13 +28197,13 @@ export const card_data: CardData = {
     dropFrom: ['2553', '20860'],
     id: '27251',
     type: 'normal',
+    cardSuffix: 'Gangster',
   },
   '27252': {
     aegisName: 'Geffen_Thug_Card',
     name: 'Geffen Thug Card',
     resName: '이름없는카드',
     description: 'Aspd + 3%\nIncreases critical damage on targets by 5%.',
-    cardPrefix: 'Bully',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28226,6 +28225,7 @@ export const card_data: CardData = {
     dropFrom: ['2552', '20859'],
     id: '27252',
     type: 'normal',
+    cardSuffix: 'Bully',
   },
   '27253': {
     aegisName: 'Geffen_Thief_Card',
@@ -28233,7 +28233,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MAtk + 3%\nIncreases the damage of Fire property magical attacks on targets by 5%.\nIncreases the damage of Holy property magical attacks on targets by 5%.',
-    cardPrefix: 'Shoplifter',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28255,6 +28254,7 @@ export const card_data: CardData = {
     dropFrom: ['2551', '20858'],
     id: '27253',
     type: 'normal',
+    cardSuffix: 'Shoplifter',
   },
   '27254': {
     aegisName: 'Pa_Monk_Card',
@@ -28262,7 +28262,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'SP Recovery + 10%\nAdds a 1% chance of casting ^0000FFZen^000000 on the the user when performing a physical attack.',
-    cardPrefix: 'Faymont',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28284,6 +28283,7 @@ export const card_data: CardData = {
     dropFrom: ['2554', '20861'],
     id: '27254',
     type: 'normal',
+    cardSuffix: 'Faymont',
   },
   '27255': {
     aegisName: 'Ordre_Card',
@@ -28291,7 +28291,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MAtk + 3%\nIncreases the damage of Wind property magical attacks on targets by 5%.\nIncreases the damage of Water property magical attacks on targets by 5%.',
-    cardPrefix: 'Ordre',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28313,13 +28312,13 @@ export const card_data: CardData = {
     dropFrom: ['2555', '20862'],
     id: '27255',
     type: 'normal',
+    cardSuffix: 'Ordre',
   },
   '27256': {
     aegisName: 'Blut_Hase_Card',
     name: 'Blut Hase Card',
     resName: '이름없는카드',
     description: 'Atk + 3%\nIncreases ranged physical damage on targets by 5%.',
-    cardPrefix: 'Hase',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28341,6 +28340,7 @@ export const card_data: CardData = {
     dropFrom: ['2556', '20863'],
     id: '27256',
     type: 'normal',
+    cardSuffix: 'Hase',
   },
   '27257': {
     aegisName: 'Kuro_Akuma_Card',
@@ -28348,7 +28348,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces the variable casting time of skills by 3%.\nIncreases ranged physical damage on targets by 5%.\nIncreases the damage of ^0000FFFlaming Petals^000000 by 5%.\nIncreases the damage of ^0000FFFreezing Spear^000000 by 5%.\nIncreases the damage of ^0000FFWind Blade^000000 by 5%.',
-    cardPrefix: 'Akuma',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28370,13 +28369,13 @@ export const card_data: CardData = {
     dropFrom: ['2557'],
     id: '27257',
     type: 'normal',
+    cardSuffix: 'Akuma',
   },
   '27258': {
     aegisName: 'Hyper_Death_Card',
     name: 'Hyper Death Card',
     resName: '이름없는카드',
     description: 'Atk + 3%\nAspd + 5%',
-    cardPrefix: 'Ifodes',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28398,6 +28397,7 @@ export const card_data: CardData = {
     dropFrom: ['2558', '20865'],
     id: '27258',
     type: 'normal',
+    cardSuffix: 'Ifodes',
   },
   '27259': {
     aegisName: 'Rechenier_Card',
@@ -28405,7 +28405,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MAtk + 3%\nIncreases the damage of Holy property magical attacks on targets by 5%.\nIncreases the recovery rate of recovery skills by 5%.',
-    cardPrefix: 'Licheniyes',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28427,6 +28426,7 @@ export const card_data: CardData = {
     dropFrom: ['2559', '20866'],
     id: '27259',
     type: 'normal',
+    cardSuffix: 'Licheniyes',
   },
   '27260': {
     aegisName: 'Odorico_Card',
@@ -28434,7 +28434,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Aspd + 3%\nIncreases ranged physical damage on targets by 5%.',
-    cardPrefix: 'Odorico',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28456,6 +28455,7 @@ export const card_data: CardData = {
     dropFrom: ['2560', '20867'],
     id: '27260',
     type: 'normal',
+    cardSuffix: 'Odorico',
   },
   '27261': {
     aegisName: 'Jew_Card',
@@ -28463,7 +28463,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of ^0000FFCold Bolt^000000, ^0000FFFire Bolt^000000, and ^0000FFLightning Bolt^000000 by 10%.\nIf equipped with a Book type weapon, increases the damage of ^0000FFCold Bolt^000000, ^0000FFFire Bolt^000000, and ^0000FFLightning Bolt^000000 by an additional 20%.\nIf upgrade level is +14 or higher, increases the damage of ^0000FFCold Bolt^000000, ^0000FFFire Bolt^000000, and ^0000FFLightning Bolt^000000 by an additional 20%.',
-    cardPrefix: 'Juu',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28485,6 +28484,7 @@ export const card_data: CardData = {
     dropFrom: ['2561', '20868'],
     id: '27261',
     type: 'normal',
+    cardSuffix: 'Juu',
   },
   '27262': {
     aegisName: 'Dy_Card',
@@ -28492,7 +28492,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the damage of Neutral property magical attacks on targets by 20%.\nIncreases the damage of Shadow property magical attacks on targets by 20%.',
-    cardPrefix: 'Dwigh',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -28509,6 +28508,7 @@ export const card_data: CardData = {
     dropFrom: ['2562', '20869'],
     id: '27262',
     type: 'normal',
+    cardSuffix: 'Dwigh',
   },
   '27263': {
     aegisName: 'Fei_Kanabian_Card',
@@ -28516,7 +28516,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a 20% chance of transforming the user into Golem for 10 seconds when performing a short-ranged attack;\nDef + 300 for the duration of the transformation.',
-    cardPrefix: 'Kanavian',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -28534,6 +28533,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '27263',
     type: 'normal',
+    cardSuffix: 'Kanavian',
   },
   '27264': {
     aegisName: 'Evil_Shadow_Card',
@@ -28541,7 +28541,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases damage taken from Holy property enemies by 30%.\nIncreases damage taken from Fire property enemies by 30%.\nReduces damage taken from Undead property enemies by 30%.\nReduces damage taken from Shadow property enemies by 30%.\n^800080Set Bonus^000000\n^008080Evil Shadow Card^000000\n^008080Evil Fanatics Card^000000\nReduces damage taken from Undead property enemies by 15%.\nReduces damage taken from Shadow property enemies by 15%.\nIncreases physical damage on Undead property targets by 15%.\nIncreases physical damage on Shadow property targets by 15%.\nIncreases magic damage on Undead property targets by 15%.\nIncreases magic damage on Shadow property targets by 15%.',
-    cardPrefix: 'Evil Shadow',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28563,6 +28562,7 @@ export const card_data: CardData = {
     dropFrom: ['2939', '2940', '2941'],
     id: '27264',
     type: 'normal',
+    cardSuffix: 'Evil Shadow',
   },
   '27265': {
     aegisName: 'Evil_Fanatics_Card',
@@ -28570,12 +28570,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage on Undead property targets by 30%.\nIncreases physical damage on Shadow property targets by 30%.\nIncreases magic damage on Undead property targets by 30%.\nIncreases magic damage on Shadow property targets by 30%.\nReduces physical damage on Holy property targets by 30%.\nReduces physical damage on Fire property targets by 30%.\nReduces magic damage on Holy property targets by 30%.\nReduces magic damage on Fire property targets by 30%.\n^800080Set Bonus^000000\n^008080Evil Shadow Card^000000\n^008080Evil Fanatics Card^000000\nReduces damage taken from Undead property attacks by 15%.\nReduces damage taken from Shadow property attacks by 15%.\nIncreases physical damage on Undead property targets by 15%.\nIncreases physical damage on Shadow property targets by 15%.\nIncreases magic damage on Undead property targets by 15%.\nIncreases magic damage on Shadow property targets by 15%.',
-    cardPrefix: 'Evil Fanatic',
     dropsFromItem: [],
     dateAdded: '2019-02-01',
     dropFrom: ['2942'],
     id: '27265',
     type: 'boss',
+    cardSuffix: 'Evil Fanatic',
   },
   '27270': {
     aegisName: 'Extra_Joker_Card_Z',
@@ -28637,7 +28637,6 @@ export const card_data: CardData = {
     name: 'Colorful Teddy Bear Card',
     resName: '이름없는카드',
     description: 'MATK +5\nMagic damage +15% on Large enemies\n',
-    cardPrefix: 'Lumping',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28660,6 +28659,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27286',
     type: 'normal',
+    cardSuffix: 'Lumping',
   },
   '27287': {
     aegisName: 'Shining_T_Bear_Card',
@@ -28710,7 +28710,6 @@ export const card_data: CardData = {
     name: 'Soul Fragment Card',
     resName: '이름없는카드',
     description: 'MATK +5.\nMagic damage +15% on Medium enemies\n',
-    cardPrefix: 'Proper',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28733,6 +28732,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27289',
     type: 'normal',
+    cardSuffix: 'Proper',
   },
   '27290': {
     aegisName: 'Sinister_Obsidian_Card',
@@ -28769,7 +28769,6 @@ export const card_data: CardData = {
     name: 'Ancient Tri Joint Card',
     resName: '이름없는카드',
     description: 'ATK + 30, MHP - 1%.\n------------------------\n',
-    cardPrefix: 'Full Charging',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28792,6 +28791,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27291',
     type: 'normal',
+    cardSuffix: 'Full Charging',
   },
   '27292': {
     aegisName: 'Ancient_Sta_Golem_Card',
@@ -28828,7 +28828,6 @@ export const card_data: CardData = {
     name: 'Ancient Megalith Card',
     resName: '이름없는카드',
     description: 'MATK + 30, MSP - 1%.\n------------------------\n',
-    cardPrefix: 'Circular',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28851,6 +28850,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27293',
     type: 'normal',
+    cardSuffix: 'Circular',
   },
   '27294': {
     aegisName: 'Ancient_Tao_Gunka_Card',
@@ -28932,7 +28932,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase critical damage by 10%.\n------------------------\nCRI + 5.\n------------------------\n',
-    cardPrefix: 'Wootan Fist',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -28955,6 +28954,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27297',
     type: 'normal',
+    cardSuffix: 'Wootan Fist',
   },
   '27298': {
     aegisName: 'Ancient_W_Deffend_Card',
@@ -28988,7 +28988,6 @@ export const card_data: CardData = {
     name: 'E-EA2S Card',
     resName: '이름없는카드',
     description: 'HP Recovery +50%',
-    cardPrefix: "Hell's",
     dropsFromItem: [
       {
         sourceId: 616,
@@ -29016,6 +29015,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '27304',
     type: 'normal',
+    cardSuffix: "Hell's",
   },
   '27305': {
     aegisName: 'EL_A17T_Card',
@@ -29023,7 +29023,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Adds a low chance of casting ^0000FFLevel 3 Hell Inferno^000000 when performing a Short-ranged Physical attack.',
-    cardPrefix: 'Hell Inferno',
     dropsFromItem: [
       {
         sourceId: 102813,
@@ -29036,6 +29035,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '27305',
     type: 'boss',
+    cardSuffix: 'Hell Inferno',
   },
   '27306': {
     aegisName: 'Bellare_Card',
@@ -29043,7 +29043,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Hit +20 Long-ranged Physical Atk +5% if the user has [Revolvers] equipped.\nAdditional Long-ranged Physical Atk +1% per upgrade level.\nIf upgrade level is +10 or higher,\nIncreases the damage of ^0000FFFire Dance^000000 by an additional 15%.',
-    cardPrefix: 'Fire Dance',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -29076,6 +29075,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27306',
     type: 'normal',
+    cardSuffix: 'Fire Dance',
   },
   '27307': {
     aegisName: 'High_Bellare_Card',
@@ -29083,7 +29083,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'If compounded to ^008080Gatling Gun^000000 type weapon;\nHit + 20\nIncreases long-ranged damage on targets by 5%.\nAdditional 1% long-ranged damage per upgrade level of the compounded item.\nIf upgrade level is +10 or higher, increases the damage of ^0000FFRound Trip^000000 by 10%.',
-    cardPrefix: 'Heavy Trip',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -29116,6 +29115,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27307',
     type: 'normal',
+    cardSuffix: 'Heavy Trip',
   },
   '27308': {
     aegisName: 'Sanare_Card',
@@ -29123,7 +29123,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases the recovery rate of recovery skills by +2%\nIf upgrade level is +9 or higher,\nIncreases the recovery rate of recovery skills by an additional +3%\nIf upgrade level is +11 or higher,\nIncreases the recovery rate of recovery skills by an additional +5%',
-    cardPrefix: 'Sacred',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -29156,6 +29155,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27308',
     type: 'normal',
+    cardSuffix: 'Sacred',
   },
   '27309': {
     aegisName: 'High_Sanare_Card',
@@ -29163,7 +29163,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Matk +10\nHoly Magic damage +5%\nIf upgrade level is +9 or higher,\nAdditional Holy Magic damage +5%',
-    cardPrefix: 'Of Holy Power',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -29196,6 +29195,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '27309',
     type: 'normal',
+    cardSuffix: 'Of Holy Power',
   },
   '27310': {
     aegisName: 'Plaga_Card',
@@ -29203,7 +29203,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Matk +10\nNeutral Magic damage +5%\nIf upgrade level is +9 or higher,\nAdditional Neutral Magic damage +5%',
-    cardPrefix: 'Of Immortal',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -29236,6 +29235,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '27310',
     type: 'normal',
+    cardSuffix: 'Of Immortal',
   },
   '27311': {
     aegisName: 'Mutant_Plaga_Card',
@@ -29243,7 +29243,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Hit +20 and Atk +15 if the user has [Knuckles] equipped.\nIncreases Physical damage on Large monsters by an additional +1% per upgrade level.\nIf upgrade level is +10 or higher,\nIncreases Physical damage on Large monsters by an additional +15%',
-    cardPrefix: 'Heavy Knuckle',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -29276,13 +29275,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27311',
     type: 'normal',
+    cardSuffix: 'Heavy Knuckle',
   },
   '27312': {
     aegisName: 'Dolor_Card',
     name: 'Dolor Card',
     resName: '이름없는카드',
     description: 'Increases Physical damage on Demon monsters by +5%.',
-    cardPrefix: 'Evil Piercing',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -29315,6 +29314,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '27312',
     type: 'normal',
+    cardSuffix: 'Evil Piercing',
   },
   '27313': {
     aegisName: 'Mt_Dolor_Card',
@@ -29322,7 +29322,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Cri +7 and Atk +15 if the user has [Katars] equipped.\nCritical Damage +2% per upgrade level of the item.\nIf upgrade level is +10 or higher,\nIncreases damage on Large monster by an additional 15%.',
-    cardPrefix: 'Power Fist',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -29355,13 +29354,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27313',
     type: 'normal',
+    cardSuffix: 'Power Fist',
   },
   '27314': {
     aegisName: 'Venenum_Card',
     name: 'Venenum Card',
     resName: '이름없는카드',
     description: 'Increases Physical Damage on Brute enemies by 15%.',
-    cardPrefix: 'Animal Hunter',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -29394,13 +29393,13 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '27314',
     type: 'normal',
+    cardSuffix: 'Animal Hunter',
   },
   '27315': {
     aegisName: 'Mt_Venenum_Card',
     name: 'Mutant Venenum Card',
     resName: '이름없는카드',
     description: 'Increases Magic Damage on Brute enemies by 15%.',
-    cardPrefix: 'Animal Magic Hunter',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -29433,6 +29432,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '27315',
     type: 'normal',
+    cardSuffix: 'Animal Magic Hunter',
   },
   '27316': {
     aegisName: 'Caput_Card',
@@ -29440,7 +29440,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Def +50\nReduces Physical and Magic Damage taken from Poison monsters by -10%.',
-    cardPrefix: 'Anti Poison',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -29473,13 +29472,13 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '27316',
     type: 'normal',
+    cardSuffix: 'Anti Poison',
   },
   '27317': {
     aegisName: 'Mt_Caput_Card',
     name: 'Mutant Twin Caput Card',
     resName: '이름없는카드',
     description: 'Increases Physical Damage on Formless monsters by 5%.',
-    cardPrefix: 'Natural Piercing',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -29507,6 +29506,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '27317',
     type: 'normal',
+    cardSuffix: 'Natural Piercing',
   },
   '27318': {
     aegisName: 'Miguel_Card',
@@ -29514,7 +29514,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Critical Damage +20%\nResistance -10% against all enemy types',
-    cardPrefix: 'Of Tigerpower',
     dropsFromItem: [
       {
         sourceId: 102813,
@@ -29527,6 +29526,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '27318',
     type: 'boss',
+    cardSuffix: 'Of Tigerpower',
   },
   '27319': {
     aegisName: 'R48_85_Bestia_Card',
@@ -29534,7 +29534,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases Physical damage on Poison enemies by an additional 40%.',
-    cardPrefix: 'Poison Break',
     dropsFromItem: [
       {
         sourceId: 102813,
@@ -29547,6 +29546,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '27319',
     type: 'mvp',
+    cardSuffix: 'Poison Break',
   },
   '27320': {
     aegisName: 'E_EA1L_Card',
@@ -29554,7 +29554,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Fire Magic damage +3%\nIf upgrade level is +9 or higher,\nAdditional Fire Magic damage +2%\nIf upgrade level is +11 or higher,\nAdditional Fire Magic damage +5%',
-    cardPrefix: 'Inhance Fire',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -29582,6 +29581,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27320',
     type: 'normal',
+    cardSuffix: 'Inhance Fire',
   },
   '27325': {
     aegisName: 'Muspellskoll_Card',
@@ -29589,7 +29589,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduce physical and magical damage taken from fire property enemies by 30%.\n------------------------\nWhen equipped with Brinaranea Card, reduce physical and magical damage taken from fire property enemies by additional 10%.\n------------------------\n',
-    cardPrefix: 'Muspelheim',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -29607,6 +29606,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '27325',
     type: 'normal',
+    cardSuffix: 'Muspelheim',
   },
   '27326': {
     aegisName: 'MinionOfMorocc_Card',
@@ -29614,13 +29614,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'ATK + 100. ASPD + 25%.\n------------------------\nMHP - 20%.\n------------------------\nWhen equipped with Despair God Morocc Card, MHP + 50%.\n------------------------\n',
-    cardPrefix: 'Destructive',
     dropsFromItem: [],
     dateAdded: '2024-02-06',
     dropFrom: ['3000'],
     compositionPos: 'Armor',
     id: '27326',
     type: 'boss',
+    cardSuffix: 'Destructive',
   },
   '27327': {
     aegisName: 'ReaperAnkou_Card',
@@ -29628,13 +29628,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'When receiving physical or magical damage, has a chance to curse all enemies in 17x17 cells around the user, ATK + 25% and MATK + 25% for 10 seconds.\n------------------------\nIncrease the chance depending on the refine level of the Headgear.\n------------------------\nTransforms into Grim Reaper Ankou for 5 seconds when using First Aid.\n------------------------\n',
-    cardPrefix: 'Grim Reaper Ankou',
     dropsFromItem: [],
     dateAdded: '2024-02-06',
     dropFrom: ['3029'],
     compositionPos: 'Headgear',
     id: '27327',
     type: 'boss',
+    cardSuffix: 'Grim Reaper Ankou',
   },
   '27321': {
     aegisName: 'DespairGodMorocc_Card',
@@ -29642,13 +29642,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Transforms into Despair God Morocc for 5 seconds when using First Aid.\n------------------------\nATK + 10%, MHP - 50%. \n------------------------\nIncrease physical damage against Demi Human, Angel, and Human Player race by 30%.\n------------------------\n \n \n',
-    cardPrefix: "Demon God's",
     dropsFromItem: [],
     dateAdded: '2024-02-06',
     dropFrom: ['3097'],
     compositionPos: 'Shoes',
     id: '27321',
     type: 'boss',
+    cardSuffix: "Demon God's",
   },
   '27328': {
     aegisName: 'LivingDeath_Card',
@@ -29656,7 +29656,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MHP + 500, MSP + 50\n------------------------\nIncrease damage taken from angel race monsters by 50%.\n------------------------\nWhen equipped with Orc Baby Card, reduces damage taken from neutral property by 5%, FLEE + 5.\n------------------------\nWhen equipped with Baby Desert Wolf Card, INT + 3, MSP + 100, MATK + 5%.\n------------------------\nWhen equipped with Familiar Card, ATK + 15, increase physical damage against shadow property enemies by 20%.\n------------------------\nWhen equipped with Orc Warrior Card, reduce damage taken from Demi Human and Human Player race by 15%.\n------------------------\nWhen equipped with Desert Wolf Card, increase physical damage against medium and large enemies by 15%.\n------------------------\nWhen equipped with Phen Card, reduces variable casting time by 25%.\n------------------------\nWhen equipped with Orc Zombie Card, HIT + 15, FLEE + 15, Critical Damage + 15%.\n------------------------\nWhen equipped with Verit Card, MHP + 4%, MSP + 4%.\n------------------------\nWhen equipped with Megalodon Card, DEF + 100.\n------------------------\n',
-    cardPrefix: 'Corrupt Life',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -29689,6 +29688,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '27328',
     type: 'normal',
+    cardSuffix: 'Corrupt Life',
   },
   '27322': {
     aegisName: 'Ahat_Card',
@@ -29696,7 +29696,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "MSP + 5%.\n------------------------\nWhen equipped with Demon God's Apostle Shnaim Card, additional MaxSP + 5%.\n------------------------\n",
-    cardPrefix: "Dominator's",
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -29714,6 +29713,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '27322',
     type: 'normal',
+    cardSuffix: "Dominator's",
   },
   '27323': {
     aegisName: 'Shnaim_Card',
@@ -29721,7 +29721,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "MHP + 5%.\n------------------------\nWhen equipped with Demon God's Apostle Ahat Card, additional MaxHP + 5%.\n------------------------\n",
-    cardPrefix: "Coordinator's",
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -29739,6 +29738,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '27323',
     type: 'normal',
+    cardSuffix: "Coordinator's",
   },
   '27324': {
     aegisName: 'Brinaranea_Card',
@@ -29746,7 +29746,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase Water property magical damage by 15%.\n------------------------\nWhen equipped with Muspellskoll Card, increase Water property magical damage by additional 10%.\n------------------------\n',
-    cardPrefix: 'Brinaranea',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -29764,6 +29763,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27324',
     type: 'normal',
+    cardSuffix: 'Brinaranea',
   },
   '27329': {
     aegisName: 'Schmidt_Card',
@@ -29815,7 +29815,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'ATK + 20.\n------------------------\nIncrease physical damage against small and large size monsters by 25%.\n------------------------\n^FF0000Set Bonus:^000000\n^4D4DFFChaotic Ghostring Card^000000\n^4D4DFFGhostring Card^000000\nATK + 10%.\n------------------------\n',
-    cardPrefix: 'Ghost',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -29838,6 +29837,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27339',
     type: 'normal',
+    cardSuffix: 'Ghost',
   },
   '27340': {
     aegisName: 'Chaos_K_Mantis_Card',
@@ -29949,7 +29949,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'HIT + 10.\n------------------------\nReduce damage taken from Earth property attacks by 20%.\n------------------------\nReduce damage taken from Neutral property attacks by 10%.\n------------------------\n',
-    cardPrefix: 'Metal Ground',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -29972,6 +29971,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '27342',
     type: 'normal',
+    cardSuffix: 'Metal Ground',
   },
   '27336': {
     aegisName: 'Chaos_S_Winder_Card',
@@ -30008,7 +30008,6 @@ export const card_data: CardData = {
     name: 'Chaotic Acolyte Card',
     resName: '이름없는카드',
     description: 'Reduce after cast delay by 4%.\n------------------------\n',
-    cardPrefix: 'Holy Spell',
     dropsFromItem: [
       {
         sourceId: 12246,
@@ -30026,6 +30025,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory (Left)',
     id: '27343',
     type: 'normal',
+    cardSuffix: 'Holy Spell',
   },
   '27337': {
     aegisName: 'Chaos_H_Fly_Card',
@@ -30033,7 +30033,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduce damage taken from Wind property enemies by 15%.\n------------------------\nReduce damage taken from Insect race enemies by 15%.\n------------------------\n',
-    cardPrefix: 'Hunting Breeze',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -30056,6 +30055,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '27337',
     type: 'normal',
+    cardSuffix: 'Hunting Breeze',
   },
   '27344': {
     aegisName: 'Witch_Zilant_Card',
@@ -30103,7 +30103,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase magical damage dealt to earth monsters by 10%.\nWhen equipped with Fire Frilldora Card,\nAdditional increase magical damage to earth monsters by 8%.\n',
-    cardPrefix: 'Crack',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -30126,6 +30125,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27347',
     type: 'normal',
+    cardSuffix: 'Crack',
   },
   '27348': {
     aegisName: 'Firm_Lava_G_Card',
@@ -30133,7 +30133,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase magical damage to neutral monsters by 3%.\nIf refined to +7 or higher, inrease magical damage to neutral monster by 5%.\nIf refined to +9 or higher, inrease magical damage to neutral monster by 7%.\n',
-    cardPrefix: 'Nowhere',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -30156,6 +30155,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27348',
     type: 'normal',
+    cardSuffix: 'Nowhere',
   },
   '27349': {
     aegisName: 'Firm_Explosion_Card',
@@ -30252,7 +30252,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MSP + 5%.\nWhen equipped with Nightmare Terror Card, ATK + 10%.\nWhen equipped with Nightmare Terror Card, MSP + 10%.\n',
-    cardPrefix: 'Slumber',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -30275,6 +30274,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '27352',
     type: 'normal',
+    cardSuffix: 'Slumber',
   },
   '27353': {
     aegisName: 'Firm_Blazzer_Card',
@@ -30342,7 +30342,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase physical ranged attack by 10%.\nWhen equipped with Powerful Archer Skeleton Card, additionally increase physical ranged attack by 10%.\n',
-    cardPrefix: 'Deapraved',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -30365,6 +30364,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27355',
     type: 'normal',
+    cardSuffix: 'Deapraved',
   },
   '27356': {
     aegisName: 'Frozen_Gargoyle_Card',
@@ -30432,7 +30432,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase resistance to poison, earth, wind, shadow, undead attacks by 30%.\nIncrease damage taken from holy, ghost, fire property attacks by 100%.\n',
-    cardPrefix: 'Breaking',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -30455,6 +30454,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '27358',
     type: 'normal',
+    cardSuffix: 'Breaking',
   },
   '27359': {
     aegisName: 'Ice_Ghost_Card',
@@ -30462,13 +30462,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase magical damage to Water type enemies by 15%.\nWhen equipped with Curupira Card,\nAdditionally increase magical damage to water type enemies by 8%.\n',
-    cardPrefix: 'Cold Magic',
     dropsFromItem: [],
     dateAdded: '2021-12-03',
     dropFrom: ['20379'],
     compositionPos: 'Weapon',
     id: '27359',
     type: 'normal',
+    cardSuffix: 'Cold Magic',
   },
   '27360': {
     aegisName: 'Flame_Ghost_Card',
@@ -30476,7 +30476,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase magical damage to fire type enemies by 15%.\nWhen equipped with Fruits Pom Spider Card,\nAdditionally increase magical damage to fire type enemies by 8%.\n',
-    cardPrefix: 'Fire Magic',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -30499,6 +30498,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27360',
     type: 'normal',
+    cardSuffix: 'Fire Magic',
   },
   '27361': {
     aegisName: 'Polluted_W_Man_Card',
@@ -30506,7 +30506,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase physical damage to medium, large(big) monsters by 30%.\n',
-    cardPrefix: 'Heavy Blade',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -30529,6 +30528,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27361',
     type: 'normal',
+    cardSuffix: 'Heavy Blade',
   },
   '27362': {
     aegisName: 'Polluted_Spi_Q_Card',
@@ -30550,13 +30550,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "ASPD + 1.\nWhen equipped with Dark Lord Card, Increase fire magical damage by 15%, increase meteor storm's damage by 15%.\n",
-    cardPrefix: 'Doomed',
     dropsFromItem: [],
     dateAdded: '2021-12-03',
     dropFrom: ['20422'],
     id: '27363',
     type: 'mvp',
     compositionPos: 'Accessary(Right)',
+    cardSuffix: 'Doomed',
   },
   '27381': {
     aegisName: 'C_Himel_Card',
@@ -30618,7 +30618,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Matk + 15.\nIncreases magical damage against medium and large size enemies by 20%.\n------------------------\n^FF0000Set Bonus^000000\n^4D4DFFMutating White Knight Card^000000\n^4D4DFFMutating Khalitzburg Card^000000\nReduces physical and magical damage taken from medium and large size enemies by 5%.\nIncreases magical damage against medium and large size enemies by 5%.\n------------------------\n',
-    cardPrefix: 'Magical Knightage',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -30641,6 +30640,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '27384',
     type: 'normal',
+    cardSuffix: 'Magical Knightage',
   },
   '27385': {
     aegisName: 'C_Khaliz_Knight_Card',
@@ -30648,7 +30648,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Mdef + 10.\nReduces physical and magical damage taken from medium and large size enemies by 25%.\n------------------------\n',
-    cardPrefix: 'Magical Knightage',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -30671,6 +30670,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '27385',
     type: 'normal',
+    cardSuffix: 'Magical Knightage',
   },
   '27386': {
     aegisName: 'C_Raydric_Card',
@@ -30678,7 +30678,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage against undead race enemies by 5%.\n------------------------\n^FF0000Set Bonus^000000\n^4D4DFFCursed Raydric Card^000000\n^4D4DFFCursed Raydric Archer Card^000000\nIncreases physical damage against undead and demon race enemies by additional 5%.\n------------------------\n',
-    cardPrefix: "Exorcist's",
     dropsFromItem: [
       {
         sourceId: 616,
@@ -30701,6 +30700,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory (Left)',
     id: '27386',
     type: 'normal',
+    cardSuffix: "Exorcist's",
   },
   '27387': {
     aegisName: 'C_Raydric_Archer_Card',
@@ -30708,7 +30708,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage against demon race enemies by 5%.\n------------------------\n',
-    cardPrefix: "Undead Slayer's",
     dropsFromItem: [
       {
         sourceId: 616,
@@ -30731,6 +30730,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory (Right)',
     id: '27387',
     type: 'normal',
+    cardSuffix: "Undead Slayer's",
   },
   '27388': {
     aegisName: 'C_Cursed_Butler',
@@ -30738,13 +30738,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases HP recovery rate by 30%.\n------------------------\n^FF0000Set Bonus^000000\n^4D4DFFCursed Butler Card^000000\n^4D4DFFZombie Card^000000\nMaxHP + 15%.\n------------------------\n',
-    cardPrefix: 'Strong Recovery',
     dropsFromItem: [],
     dateAdded: '2023-12-05',
     dropFrom: ['20579', '20580'],
     compositionPos: 'Accessory',
     id: '27388',
     type: 'normal',
+    cardSuffix: 'Strong Recovery',
   },
   '300001': {
     aegisName: 'Poisonous_Card',
@@ -30752,7 +30752,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'ATK +25% on Poison enemies.\nIf equipped with Anacondaq Card, additional ATK +15% on Poison enemies.\n',
-    cardPrefix: 'High Envenom',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -30775,6 +30774,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300001',
     type: 'normal',
+    cardSuffix: 'High Envenom',
   },
   '300002': {
     aegisName: 'Toxious_Card',
@@ -30931,13 +30931,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'DMG +40% on Shapeless monsters, Plant monsters, Fire enemies, and Water enemies.\n',
-    cardPrefix: 'Solid Break',
     dropsFromItem: [],
     dateAdded: '2023-04-27',
     dropFrom: ['20601'],
     compositionPos: 'Armor',
     id: '300007',
     type: 'mvp',
+    cardSuffix: 'Solid Break',
   },
   '300008': {
     aegisName: 'Angelgolt_Card',
@@ -30945,7 +30945,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MATK +10% on Demon monsters.\nIf equipped with Skeggiold Card, additional MATK +3% on Demon monsters for every 2 weapon refine levels.\n',
-    cardPrefix: 'Holy Twinkle',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -30968,6 +30967,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300008',
     type: 'normal',
+    cardSuffix: 'Holy Twinkle',
   },
   '300009': {
     aegisName: 'Plasma_Spt_Card',
@@ -30975,7 +30975,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'When equipping a One-handed Staff or Two-handed Staff, Ghost Magic damage +10%.\nWhen refined to +10, Additional Ghost Magic damage +10%.\nWhen refined to +14, Additional Ghost Magic damage +10%.\n',
-    cardPrefix: 'Ghost Magical',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -30998,6 +30997,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300009',
     type: 'normal',
+    cardSuffix: 'Ghost Magical',
   },
   '300010': {
     aegisName: 'Plasma_Arch_Card',
@@ -31005,7 +31005,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'When equipping a One-handed Staff or Two-handed Staff, Wind Magic damage +10%.\nWhen refined to +10, Additional Wind Magic damage +10%.\nWhen refined to +14, Additional Wind Magic damage +10%.\n',
-    cardPrefix: 'Wind Magical',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -31028,6 +31027,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300010',
     type: 'normal',
+    cardSuffix: 'Wind Magical',
   },
   '300011': {
     aegisName: 'Holy_Frus_Card',
@@ -31035,7 +31035,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'When equipping a One-handed Staff or Two-handed Staff, Holy Magic damage +10%.\nWhen refined to +10, Additional Holy Magic damage +10%.\nWhen refined to +14, Additional Holy Magic damage +10%.\n',
-    cardPrefix: 'Saint Magical',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -31058,6 +31057,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300011',
     type: 'normal',
+    cardSuffix: 'Saint Magical',
   },
   '300012': {
     aegisName: 'Holy_Skogul_Card',
@@ -31095,7 +31095,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Indestructible.\nATK +30%, MaxHP -15%.\nIf equipped with Randgris Card, additional ATK +10%, MaxHP +5%.\n',
-    cardPrefix: 'Reginleif',
     dropsFromItem: [
       {
         sourceId: 23684,
@@ -31108,6 +31107,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '300013',
     type: 'mvp',
+    cardSuffix: 'Reginleif',
   },
   '300014': {
     aegisName: 'Ingrid_Card',
@@ -31115,7 +31115,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Indestructible.\nMaxHP +40%, ATK -15%.\nDrains 1,000 HP every 4 sec.\nDrains 10,000 HP when unequipped.\nIf equipped with Randgris Card, additional MaxHP +10%, ATK +5%.\n',
-    cardPrefix: 'Ingrid',
     dropsFromItem: [
       {
         sourceId: 23684,
@@ -31128,6 +31127,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '300014',
     type: 'mvp',
+    cardSuffix: 'Ingrid',
   },
   '300015': {
     aegisName: 'Ferus_P_Card',
@@ -31135,7 +31135,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'ATK +3%, MaxHP -5%, MaxSP -5%, ATK +1% for every 4 refine levels.\nIf equipped with Gold Acidus Card, additional MaxHP +4% and MaxSP +4% for every 4 shoe refine levels.\n',
-    cardPrefix: 'Low-level Remedy',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -31158,6 +31157,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '300015',
     type: 'normal',
+    cardSuffix: 'Low-level Remedy',
   },
   '300016': {
     aegisName: 'Treasure_Mimic_Card',
@@ -31195,7 +31195,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'ATK +25% on Shadow enemies.\nIf equipped with Santa Poring Card, additional ATK +15% on Shadow enemies.\n',
-    cardPrefix: 'High Hallowed',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -31218,6 +31217,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300017',
     type: 'normal',
+    cardSuffix: 'High Hallowed',
   },
   '300018': {
     aegisName: 'Acidus_S_Card',
@@ -31225,7 +31225,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'ATK +25% on Holy enemies.\nIf equipped with Orc Skeleton Card, additional ATK +15% on Holy enemies.\n',
-    cardPrefix: 'High Damned',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -31248,6 +31247,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300018',
     type: 'normal',
+    cardSuffix: 'High Damned',
   },
   '300019': {
     aegisName: 'Bone_Ferus_Card',
@@ -31255,7 +31255,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'DMG +5% on Dragon enemies.\nIf equipped with Bone Acidus Card, additional DMG +5% on Dragon enemies.\nLocation: ^777777Accessory (Left Slot)^000000\n',
-    cardPrefix: "Dragon Slayer's",
     dropsFromItem: [
       {
         sourceId: 616,
@@ -31277,6 +31276,7 @@ export const card_data: CardData = {
     dropFrom: ['20616'],
     id: '300019',
     type: 'normal',
+    cardSuffix: "Dragon Slayer's",
   },
   '300020': {
     aegisName: 'Bone_Acidus_Card',
@@ -31284,7 +31284,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'DMG +5% on Animal enemies.\nIf equipped with Bone Ferus Card, additional DMG +5% on Animal enemies.\nLocation: ^777777Accessory (Right Slot)^000000\n',
-    cardPrefix: "Poacher's",
     dropsFromItem: [
       {
         sourceId: 616,
@@ -31306,6 +31305,7 @@ export const card_data: CardData = {
     dropFrom: ['20617'],
     id: '300020',
     type: 'normal',
+    cardSuffix: "Poacher's",
   },
   '300021': {
     aegisName: 'Bone_Detale_Card',
@@ -31313,7 +31313,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'DMG +40% on Dragon monsters, Undead monsters, Undead enemies, and Ghost enemies.\n',
-    cardPrefix: 'Dragon Killer',
     dropsFromItem: [
       {
         sourceId: 23684,
@@ -31326,6 +31325,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '300021',
     type: 'mvp',
+    cardSuffix: 'Dragon Killer',
   },
   '300076': {
     aegisName: 'Beta_Guards_Ng_Card',
@@ -31402,7 +31402,6 @@ export const card_data: CardData = {
     name: 'Sweetie Card',
     resName: '이름없는카드',
     description: 'Fire Dance damage +60%.\nFire Dance SP consumption +25%.\n',
-    cardPrefix: 'Mad Dance',
     dropsFromItem: [
       {
         sourceId: 102813,
@@ -31415,6 +31414,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300078',
     type: 'boss',
+    cardSuffix: 'Mad Dance',
   },
   '300079': {
     aegisName: 'Redpepper_Card',
@@ -31422,7 +31422,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Magic damage +30% on Shapeless and Fish enemies.\nMagic damage +30% on Holy and Water enemies.\n',
-    cardPrefix: 'Middle Dry',
     dropsFromItem: [
       {
         sourceId: 102813,
@@ -31435,6 +31434,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '300079',
     type: 'boss',
+    cardSuffix: 'Middle Dry',
   },
   '300080': {
     aegisName: 'Redpepper_H_Card',
@@ -31442,7 +31442,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Magic damage +50% on Shapeless and Fish enemies.\nMagic damage +50% on Holy and Water enemies.\n',
-    cardPrefix: 'Dry',
     dropsFromItem: [
       {
         sourceId: 23684,
@@ -31455,6 +31454,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '300080',
     type: 'boss',
+    cardSuffix: 'Dry',
   },
   '300081': {
     aegisName: 'Assistant_Card',
@@ -31496,7 +31496,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'If compounded on One-handed or Two-handed Spear, Long-ranged Physical damage +10%.\nAdditional Long-ranged Physical damage +2% for every 2 weapon refine levels.\n',
-    cardPrefix: 'Piercing',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -31524,6 +31523,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300082',
     type: 'normal',
+    cardSuffix: 'Piercing',
   },
   '300083': {
     aegisName: 'Dry_Rafflesia_Card',
@@ -31619,7 +31619,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'When equipping a Two-handed Sword, Melee Physical damage +10%.\nAdditional Melee Physical damage +1% for every refine level.\nWhen refined to +11 or higher, Indestructible.\n',
-    cardPrefix: 'Heavy Attack',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -31642,6 +31641,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300086',
     type: 'normal',
+    cardSuffix: 'Heavy Attack',
   },
   '300087': {
     aegisName: 'Beta_Scissore_Ng_Card',
@@ -31684,7 +31684,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'When equipping a Book, HIT +20, ATK +5%,\nadditional Melee Physical damage +1% for every weapon refine level, +10 Effect: Full Moon Kick and Falling Stars damage +15%.\n',
-    cardPrefix: 'Cross Flower',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -31712,6 +31711,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300088',
     type: 'normal',
+    cardSuffix: 'Cross Flower',
   },
   '300089': {
     aegisName: 'Verporta_Card',
@@ -31888,7 +31888,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'If compounded on Two-handed Sword, Critical damage +20%.\nAdditional Critical damage +2% for every 2 weapon refine levels.\n',
-    cardPrefix: 'Mad Lethal',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -31921,6 +31920,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300094',
     type: 'normal',
+    cardSuffix: 'Mad Lethal',
   },
   '300095': {
     aegisName: 'Papila_Cae_Card',
@@ -31958,7 +31958,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'When equipping a Instrument or Whip, MATK +20.\n+10 Effect: MATK +20, Variable Cast Time -10%.\n+13 Effect: MATK +20.\n',
-    cardPrefix: 'Harmony',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -31991,6 +31990,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300096',
     type: 'normal',
+    cardSuffix: 'Harmony',
   },
   '300097': {
     aegisName: 'Aries_Card',
@@ -32032,7 +32032,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MATK +5.\nWind Blade, Freezing Spear, Flaming Petals damage +10%.\nWhen refined to +7 or higher, Variable Cast Time -5%.\n',
-    cardPrefix: "Ninja's",
     dropsFromItem: [
       {
         sourceId: 616,
@@ -32060,6 +32059,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '300098',
     type: 'normal',
+    cardSuffix: "Ninja's",
   },
   '300099': {
     aegisName: 'Silva_Papilia_Card',
@@ -32187,7 +32187,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MATK +15.\nWhen refined to +7 or higher, Magic damage +10% on Fish and Demi-Human enemies.\nWhen refined to +11 or higher, Post-skill delay -3%.\n',
-    cardPrefix: 'Mermaid',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -32215,6 +32214,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '300103',
     type: 'normal',
+    cardSuffix: 'Mermaid',
   },
   '300104': {
     aegisName: 'Bookworm_Card',
@@ -32292,7 +32292,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'When equipping a One-handed or Two-handed Staff, Fire Magic damage +10%.\nWhen refined to +10, Additional Fire Magic damage +10%.\nWhen refined to +14, Additional Fire Magic damage +10%.\n',
-    cardPrefix: 'Fire Magical',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -32320,13 +32319,13 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300106',
     type: 'normal',
+    cardSuffix: 'Fire Magical',
   },
   '300107': {
     aegisName: 'Pitaya_Boss_Card',
     name: 'Meow Card',
     resName: '이름없는카드',
     description: "Apple's and Banana's recovery rate +300%.\n",
-    cardPrefix: 'Fruits',
     dropsFromItem: [
       {
         sourceId: 102813,
@@ -32339,6 +32338,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '300107',
     type: 'boss',
+    cardSuffix: 'Fruits',
   },
   '300108': {
     aegisName: 'Venenum3_Card',
@@ -32556,7 +32556,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'When equipping a One-handed or Two-handed Staff, Neutral Magic damage +10%.\nWhen refined to +10, Additional Neutral Magic damage +10%.\nWhen refined to +14, Additional Neutral Magic damage +10%.\n',
-    cardPrefix: 'Immortal Magical',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -32584,6 +32583,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300114',
     type: 'normal',
+    cardSuffix: 'Immortal Magical',
   },
   '300115': {
     aegisName: 'Sanare3_Card',
@@ -32836,7 +32836,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Neutral Resistance +15%.\nHoly Magic damage +3% for every refine level.\nIf equipped with Boiling Marc Card, additional Neutral Resistance +5%.\n',
-    cardPrefix: 'Holy',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -32869,6 +32868,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '300122',
     type: 'normal',
+    cardSuffix: 'Holy',
   },
   '300123': {
     aegisName: 'Pitaya_V_Card',
@@ -32876,7 +32876,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Neutral Resistance +15%.\nNeutral Magic damage +3% for every refine level.\nIf equipped with Boiling Marc Card, additional Neutral Resistance +5%.\n',
-    cardPrefix: 'Shapeless',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -32909,6 +32908,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '300123',
     type: 'normal',
+    cardSuffix: 'Shapeless',
   },
   '300124': {
     aegisName: 'Pitaya_B_Card',
@@ -32916,7 +32916,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'When equipping a One-handed or Two-handed Staff, Water Magic damage +10%.\nWhen refined to +10, Additional Water Magic damage +10%.\nWhen refined to +14, Additional Water Magic damage +10%.\n',
-    cardPrefix: 'Water Magical',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -32949,6 +32948,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300124',
     type: 'normal',
+    cardSuffix: 'Water Magical',
   },
   '300125': {
     aegisName: 'Pitaya_G_Card',
@@ -32996,7 +32996,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase Wind property magical damage by 3%.\n------------------------\nWhen the refine of compounded item is +9 or higher, increase Wind property magical damage by additional 2%.\n------------------------\nWhen the refine of compounded item is +11 or higher, increase Wind property magical damage by additional 5%.\n------------------------\n',
-    cardPrefix: 'Enhance Thunder',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -33019,6 +33018,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300140',
     type: 'normal',
+    cardSuffix: 'Enhance Thunder',
   },
   '300141': {
     aegisName: 'ILL_Obeaune_Card',
@@ -33026,7 +33026,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MATK + 30.\n------------------------\n^FF0000Set Bonus:^000000\n^4D4DFFAbysmal Obeaune Card^000000\n^4D4DFFBoiling Piranha Card^000000\nIncrease magical damage against Water property enemies by 15%.\n------------------------\n',
-    cardPrefix: "Mermaid's",
     dropsFromItem: [
       {
         sourceId: 616,
@@ -33049,6 +33048,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '300141',
     type: 'normal',
+    cardSuffix: "Mermaid's",
   },
   '300142': {
     aegisName: 'ILL_Deviace_Card',
@@ -33056,7 +33056,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase physical damage against Water property and Fish race monsters by 5%.\n------------------------\nWhen the refine of compounded item is +9 or higher, increase physical damage against Water property enemies by additional 5%.\n------------------------\nWhen the refine of compounded item is +11 or higher, increase physical damage against Fish race monsters by 5%.\n------------------------\n',
-    cardPrefix: 'Undersea',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -33079,6 +33078,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300142',
     type: 'normal',
+    cardSuffix: 'Undersea',
   },
   '300143': {
     aegisName: 'ILL_Marse_Card',
@@ -33116,7 +33116,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'For every 15 base STR, ATK + 4.\n------------------------\n^FF0000Set Bonus:^000000\n^4D4DFFAbysmal Merman Card^000000\n^4D4DFFAbysmal King Dramoh Card^000000\nCritical Damage + 15%.\n------------------------\n',
-    cardPrefix: 'Stabbing',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -33139,6 +33138,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '300144',
     type: 'normal',
+    cardSuffix: 'Stabbing',
   },
   '300145': {
     aegisName: 'ILL_Abysmal_Witch_Card',
@@ -33166,7 +33166,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase critical rate against Fish race monsters by 30%.\n------------------------\n^FF0000Set Bonus:^000000\n^4D4DFFAbysmal Sedora Card^000000\n^4D4DFFSedora Card^000000\nCritical Damage + 15%.\n------------------------\n',
-    cardPrefix: 'Fatal Fish',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -33189,6 +33188,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300146',
     type: 'normal',
+    cardSuffix: 'Fatal Fish',
   },
   '300147': {
     aegisName: 'ILL_Sword_Fish_Card',
@@ -33196,7 +33196,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduce damage taken from Water property attacks by 10%.\n------------------------\nWhen the refine of compounded item is +9 or higher, increase magical damage against Water property enemies by 10%.\n------------------------\n^FF0000Set Bonus:^000000\n^4D4DFFAbysmal Swordfish Card^000000\n^4D4DFFSwordfish Card^000000\nMATK + 3%.\n------------------------\n',
-    cardPrefix: 'Seabed',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -33219,6 +33218,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '300147',
     type: 'normal',
+    cardSuffix: 'Seabed',
   },
   '300148': {
     aegisName: 'ILL_Strouf_Card',
@@ -33226,7 +33226,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MHP + 10%, MSP + 5%.\n------------------------\nWhen the refine of compounded item is +9 or higher, increase physical and magical damage against Water property enemies by 5%.\n------------------------\n^FF0000Set Bonus:^000000\n^4D4DFFAbysmal Strouf Card^000000\n^4D4DFFAbysmal Deviace Card^000000\nATK + 30.\n------------------------\n^FF0000Set Bonus:^000000\n^4D4DFFAbysmal Strouf Card^000000\n^4D4DFFAbysmal Sropho Card^000000\nMATK + 30.\n------------------------\n',
-    cardPrefix: 'Deep Sea',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -33249,6 +33248,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '300148',
     type: 'normal',
+    cardSuffix: 'Deep Sea',
   },
   '300149': {
     aegisName: 'ILL_Phen_Card',
@@ -33316,13 +33316,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase long ranged physical damage by 25%.\n------------------------\nPerfect Hit + 5.\n------------------------\n',
-    cardPrefix: 'Marine Nightmare',
     dropsFromItem: [],
     dateAdded: '2024-04-23',
     dropFrom: ['20811'],
     compositionPos: 'Weapon',
     id: '300151',
     type: 'mvp',
+    cardSuffix: 'Marine Nightmare',
   },
   '300170': {
     aegisName: 'MD_Airboat_Card',
@@ -33330,7 +33330,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases HP recovery rate by 100%.\nIncreases all damage against insect race monsters by 10%.\n------------------------\n',
-    cardPrefix: 'Rotten',
     dropsFromItem: [
       {
         sourceId: 100462,
@@ -33343,6 +33342,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '300170',
     type: 'normal',
+    cardSuffix: 'Rotten',
   },
   '300171': {
     aegisName: 'MD_Airboat_Card2',
@@ -33350,7 +33350,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Every 4 refine level, ignore magical defense rate by 2% and increase damage taken from physical damage by 2%.\n------------------------\nWhen compounded on ^4D4DFFstaff^000000 or ^4D4DFFtwo-handed staff^000000, ignore magical defense rate of all race monsters (except players) by additional 10%.\n------------------------\n',
-    cardPrefix: 'Digger',
     dropsFromItem: [
       {
         sourceId: 100462,
@@ -33363,6 +33362,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300171',
     type: 'normal',
+    cardSuffix: 'Digger',
   },
   '300172': {
     aegisName: 'MD_Airboat_Card3',
@@ -33370,7 +33370,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "MHP - 15%.\nDrains 2 SP on each normal attack.\nWhen performing physical attack, there's a chance to restore 20% of damage as HP.\n------------------------\n",
-    cardPrefix: 'Melting',
     dropsFromItem: [
       {
         sourceId: 100462,
@@ -33383,6 +33382,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300172',
     type: 'normal',
+    cardSuffix: 'Melting',
   },
   '300173': {
     aegisName: 'MD_Airboat_Card4',
@@ -33390,7 +33390,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduce variable casting time by 7%.\nReduce ASPD by 3%.\n------------------------\n',
-    cardPrefix: 'Annoying',
     dropsFromItem: [
       {
         sourceId: 100462,
@@ -33403,6 +33402,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '300173',
     type: 'normal',
+    cardSuffix: 'Annoying',
   },
   '300174': {
     aegisName: 'MD_Airboat_Card5',
@@ -33410,7 +33410,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MHP + 10%.\n------------------------\nWhen base VIT is 100 or higher, reduce damage taken from earth and poison property by 1%.\n------------------------\nWhen base VIT is 130 or higher, reduce damage taken from earth and poison property by additional 3%.\n------------------------\n',
-    cardPrefix: 'Denied',
     dropsFromItem: [
       {
         sourceId: 100462,
@@ -33423,6 +33422,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '300174',
     type: 'normal',
+    cardSuffix: 'Denied',
   },
   '300175': {
     aegisName: 'MD_Airboat_Card6',
@@ -33430,7 +33430,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases poison and shadow property magical damage by 30%.\nIncreases damage taken from holy property by 10%.\n------------------------\n',
-    cardPrefix: 'Unknown',
     dropsFromItem: [
       {
         sourceId: 100462,
@@ -33443,6 +33442,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory (Right)',
     id: '300175',
     type: 'boss',
+    cardSuffix: 'Unknown',
   },
   '300176': {
     aegisName: 'MD_Airboat_Card7',
@@ -33474,7 +33474,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '"The less words the better, If you don\'t talk, you won\'t make the mistake." - Kathryn Wigner.\n',
-    cardPrefix: "Kathryn's",
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -33501,6 +33500,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '27393',
     type: 'normal',
+    cardSuffix: "Kathryn's",
   },
   '27394': {
     aegisName: 'S_Kathryn_Card',
@@ -33532,7 +33532,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '"I think the more desolate mood make you more smile." - Isaac Wigner.\n',
-    cardPrefix: "Isaac's",
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -33559,6 +33558,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '27395',
     type: 'normal',
+    cardSuffix: "Isaac's",
   },
   '27396': {
     aegisName: 'S_Issac_Card',
@@ -33590,12 +33590,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases damage against all size monsters by 5%, MaxHP + 1000, Flee + 35.\n------------------------\n',
-    cardPrefix: 'Midnight Arhi',
     dropsFromItem: [],
     dateAdded: '2023-12-05',
     compositionPos: 'Shoes',
     id: '300177',
     type: 'normal',
+    cardSuffix: 'Midnight Arhi',
   },
   '300178': {
     aegisName: 'MD_Geffen_Dio_Card',
@@ -33603,12 +33603,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases earth and neutral property magical damage by 10%.\n------------------------\n',
-    cardPrefix: 'Midnight Anemos',
     dropsFromItem: [],
     dateAdded: '2023-12-05',
     compositionPos: 'Shoes',
     id: '300178',
     type: 'normal',
+    cardSuffix: 'Midnight Anemos',
   },
   '300179': {
     aegisName: 'MD_Geffen_Thief_Card',
@@ -33616,12 +33616,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases fire and holy property magical damage by 10%.\n------------------------\n',
-    cardPrefix: 'Midnight Shoplifter',
     dropsFromItem: [],
     dateAdded: '2023-12-05',
     compositionPos: 'Shoes',
     id: '300179',
     type: 'normal',
+    cardSuffix: 'Midnight Shoplifter',
   },
   '300180': {
     aegisName: 'MD_Geffen_Gang_Card',
@@ -33629,12 +33629,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases ASPD by 10%.\nIncreases critical damage by 7%.\n------------------------\n',
-    cardPrefix: 'Midnight Gangster',
     dropsFromItem: [],
     dateAdded: '2023-12-05',
     compositionPos: 'Shoes',
     id: '300180',
     type: 'normal',
+    cardSuffix: 'Midnight Gangster',
   },
   '300181': {
     aegisName: 'MD_Geffen_Thug_Card',
@@ -33642,12 +33642,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases ASPD by 7%.\nIncreases critical damage by 10%.\n------------------------\n',
-    cardPrefix: 'Midnight Bully',
     dropsFromItem: [],
     dateAdded: '2023-12-05',
     compositionPos: 'Shoes',
     id: '300181',
     type: 'normal',
+    cardSuffix: 'Midnight Bully',
   },
   '300182': {
     aegisName: 'MD_Geffen_Monk_Card',
@@ -33655,12 +33655,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MSP + 20%.\nWhen receiving physical damage, has a chance to auto-cast Zen lv. 1.\n------------------------\n',
-    cardPrefix: 'Midnight Faymont',
     dropsFromItem: [],
     dateAdded: '2023-12-05',
     compositionPos: 'Shoes',
     id: '300182',
     type: 'normal',
+    cardSuffix: 'Midnight Faymont',
   },
   '300183': {
     aegisName: 'MD_Geffen_Ordre_Card',
@@ -33668,12 +33668,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases wind and water property magical damage by 10%.\n------------------------\n',
-    cardPrefix: 'Midnight Ordre',
     dropsFromItem: [],
     dateAdded: '2023-12-05',
     compositionPos: 'Shoes',
     id: '300183',
     type: 'normal',
+    cardSuffix: 'Midnight Ordre',
   },
   '300184': {
     aegisName: 'MD_Geffen_Blut_Card',
@@ -33681,12 +33681,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'ATK + 5%.\nIncreases long ranged physical damage by 7%..\n------------------------\n',
-    cardPrefix: 'Midnight Hase',
     dropsFromItem: [],
     dateAdded: '2023-12-05',
     compositionPos: 'Shoes',
     id: '300184',
     type: 'normal',
+    cardSuffix: 'Midnight Hase',
   },
   '300185': {
     aegisName: 'MD_Geffen_Akuma_Card',
@@ -33694,12 +33694,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces variable casting time by 10%.\nIncreases Wind Blade, Freezing Spear, Flaming Petals damage by 15%.\nIncreases long ranged physical damage by 8%.\n------------------------\n',
-    cardPrefix: 'Midnight Akuma',
     dropsFromItem: [],
     dateAdded: '2023-12-05',
     compositionPos: 'Shoes',
     id: '300185',
     type: 'normal',
+    cardSuffix: 'Midnight Akuma',
   },
   '300186': {
     aegisName: 'MD_Geffen_Hyper_Card',
@@ -33707,12 +33707,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases ASPD by 7%.\nIncreases melee physical damage by 7%.\n------------------------\n',
-    cardPrefix: 'Midnight Ifodes',
     dropsFromItem: [],
     dateAdded: '2023-12-05',
     compositionPos: 'Shoes',
     id: '300186',
     type: 'normal',
+    cardSuffix: 'Midnight Ifodes',
   },
   '300187': {
     aegisName: 'MD_Geffen_Odorico_Card',
@@ -33720,12 +33720,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases ASPD by 7%.\nIncreases long ranged physical damage by 7%.\n------------------------\n',
-    cardPrefix: 'Midnight Odoric',
     dropsFromItem: [],
     dateAdded: '2023-12-05',
     compositionPos: 'Shoes',
     id: '300187',
     type: 'normal',
+    cardSuffix: 'Midnight Odoric',
   },
   '300188': {
     aegisName: 'MD_Geffen_Reche_Card',
@@ -33733,12 +33733,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases holy property magical damage by 10%.\nIncreases heal effectiveness by 20%.\n------------------------\n',
-    cardPrefix: 'Midnight Licheniyes',
     dropsFromItem: [],
     dateAdded: '2023-12-05',
     compositionPos: 'Shoes',
     id: '300188',
     type: 'normal',
+    cardSuffix: 'Midnight Licheniyes',
   },
   '300189': {
     aegisName: 'MD_Geffen_Jew_Card',
@@ -33746,12 +33746,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases Fire Bolt, Cold Bolt, Lightning Bolt damage by 15%.\nIf compounded on Book, increases Fire Bolt, Cold Bolt, Lightning Bolt damage by additional 20%.\nIf refine rate is 14 or higher, increases Fire Bolt, Cold Bolt, Lightning Bolt damage by additional 30%.\n------------------------\n',
-    cardPrefix: 'Midnight Ju',
     dropsFromItem: [],
     dateAdded: '2023-12-05',
     compositionPos: 'Weapon',
     id: '300189',
     type: 'normal',
+    cardSuffix: 'Midnight Ju',
   },
   '300190': {
     aegisName: 'MD_Geffen_Fei_Card',
@@ -33759,12 +33759,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases neutral and earth property magical damage by 10%.\nWhen dealing melee physical damage, has a low chance to transform into Golem for 5 seconds.\nDuring Golem form, Def + 500.\n------------------------\n',
-    cardPrefix: 'Midnight Kanavian',
     dropsFromItem: [],
     dateAdded: '2023-12-05',
     compositionPos: 'Shoes',
     id: '300190',
     type: 'normal',
+    cardSuffix: 'Midnight Kanavian',
   },
   '300191': {
     aegisName: 'MD_Geffen_Dy_Card',
@@ -33772,12 +33772,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases neutral, shadow and undead property magical damage by 20%.\n------------------------\n',
-    cardPrefix: 'Midnight Dy',
     dropsFromItem: [],
     dateAdded: '2023-12-05',
     compositionPos: 'Accessory',
     id: '300191',
     type: 'normal',
+    cardSuffix: 'Midnight Dy',
   },
   '300192': {
     aegisName: 'Sakray_Card',
@@ -33785,7 +33785,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'P.ATK + 1, S.MATK + 1.\nReduce After Cast Delay by 5%.\n------------------------\n^FF0000[Set Bonus]^000000\n^4D4DFFSakray Card^000000\n^4D4DFFTiara Card^000000\nP.ATK + 3, S.MATK + 3.\nReduce After Cast Delay by additional 10%.\n------------------------\n',
-    cardPrefix: 'Pisa',
     dropsFromItem: [
       {
         sourceId: 23684,
@@ -33798,6 +33797,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '300192',
     type: 'normal',
+    cardSuffix: 'Pisa',
   },
   '300193': {
     aegisName: 'Tiara_Card',
@@ -33805,7 +33805,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'P.ATK + 1, S.MATK + 1.\nReduce After Cast Delay by 5%.\n------------------------\n',
-    cardPrefix: 'Bobetta',
     dropsFromItem: [
       {
         sourceId: 23684,
@@ -33818,6 +33817,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '300193',
     type: 'normal',
+    cardSuffix: 'Bobetta',
   },
   '300211': {
     aegisName: 'EP18_Ash_Toad_Card',
@@ -33825,7 +33825,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase Earth property magic damage by 35%.\n------------------------\nIncrease SP consumption of skills by 10%.\n------------------------\n',
-    cardPrefix: 'Magic Ground',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -33853,6 +33852,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory (Left)',
     id: '300211',
     type: 'normal',
+    cardSuffix: 'Magic Ground',
   },
   '300212': {
     aegisName: 'EP18_Rakehand_Card',
@@ -33860,7 +33860,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'DEF + 50.\n------------------------\nReduce physical and magic damage taken from Shadow property enemies by 10%.\n------------------------\n',
-    cardPrefix: 'Anti Darkness',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -33888,6 +33887,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '300212',
     type: 'normal',
+    cardSuffix: 'Anti Darkness',
   },
   '300213': {
     aegisName: 'EP18_Spark_Card',
@@ -33895,7 +33895,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'ATK + 5.\n------------------------\nIncrease physical damage against Fire property enemies by 10%.\n------------------------\nIncrease critical chance against Undead and Demon race enemies by 15%.\n------------------------\n',
-    cardPrefix: 'Devil Catch',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -33923,6 +33922,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '300213',
     type: 'normal',
+    cardSuffix: 'Devil Catch',
   },
   '300214': {
     aegisName: 'EP18_Hot_Molar_Card',
@@ -33930,7 +33930,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'When compounded on ^FF0000Katar^000000:\n------------------------\nIncrease melee physical damage by 10%.\n------------------------\nFor every 2 refine level of Katar, increase melee physical damage by additional 1%.\n------------------------\n',
-    cardPrefix: 'Power Quarter',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -33958,6 +33957,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300214',
     type: 'normal',
+    cardSuffix: 'Power Quarter',
   },
   '300215': {
     aegisName: 'EP18_Volcaring_Card',
@@ -33965,7 +33965,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase Fire and Earth property magic damage by 5%.\n------------------------\nFor every 2 refine level of Shoes, increase Fire and Earth property magic damage by additional 1%.\n------------------------\n',
-    cardPrefix: 'Geothermal',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -33993,6 +33992,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '300215',
     type: 'normal',
+    cardSuffix: 'Geothermal',
   },
   '300216': {
     aegisName: 'EP18_Lava_Toad_Card',
@@ -34000,7 +34000,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase Fire property magic damage by 35%.\n------------------------\nIncrease SP consumption of skills by 10%.\n------------------------\n',
-    cardPrefix: 'High Blast',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34033,6 +34032,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory (Left)',
     id: '300216',
     type: 'normal',
+    cardSuffix: 'High Blast',
   },
   '300217': {
     aegisName: 'EP18_Burning_Fang_Card',
@@ -34065,7 +34065,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase Neutral property magic damage by 35%.\n------------------------\nIncrease SP consumption of skills by 10%.\n------------------------\n',
-    cardPrefix: 'High Immortal',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34098,6 +34097,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory (Left)',
     id: '300218',
     type: 'normal',
+    cardSuffix: 'High Immortal',
   },
   '300219': {
     aegisName: 'EP18_Ashring_Card',
@@ -34105,7 +34105,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'When compounded on ^FF0000Staff^000000 or ^FF0000Two-handed Staff^000000:\n------------------------\nIncrease Shadow property magic damage by 10%.\n------------------------\nWhen weapon refined to +10 or higher, increase Shadow property magic damage by additional 10%.\n------------------------\nWhen weapon refined to +14 or higher, increase Shadow property magic damage by additional 10%.\n------------------------\n',
-    cardPrefix: 'Dark Magical',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34133,6 +34132,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300219',
     type: 'normal',
+    cardSuffix: 'Dark Magical',
   },
   '300220': {
     aegisName: 'EP18_Grey_Wolf_Card',
@@ -34140,7 +34140,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase melee physical damage by 6%.\n------------------------\n^FF0000Set Bonus:^000000\n^4D4DFFGrey Wolf Card^000000\n^4D4DFFPhantom Wolf Card^000000\nIncrease melee physical damage by additional 8%.\n------------------------\n',
-    cardPrefix: 'Wolf Scratch',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34173,6 +34172,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory (Left)',
     id: '300220',
     type: 'normal',
+    cardSuffix: 'Wolf Scratch',
   },
   '300221': {
     aegisName: 'EP18_Tumble_Ring_Card',
@@ -34180,7 +34180,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase Neutral and Shadow property magic damage by 5%.\n------------------------\nFor every 2 refine level of Shoes, increase Neutral and Shadow property magic damage by additional 1%.\n------------------------\n',
-    cardPrefix: 'Intangible Exorcist',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34208,6 +34207,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '300221',
     type: 'normal',
+    cardSuffix: 'Intangible Exorcist',
   },
   '300222': {
     aegisName: 'EP18_Firewind_Kite_Card',
@@ -34215,7 +34215,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase Wind property magic damage by 35%.\n------------------------\nIncrease SP consumption of skills by 10%.\n------------------------\n',
-    cardPrefix: 'High Wind',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34248,6 +34247,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory (Left)',
     id: '300222',
     type: 'normal',
+    cardSuffix: 'High Wind',
   },
   '300223': {
     aegisName: 'EP18_Phantom_Wolf_Card',
@@ -34255,7 +34255,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase melee physical damage by 6%.\n------------------------\n',
-    cardPrefix: 'Wolf Tackle',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34288,6 +34287,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory (Right)',
     id: '300223',
     type: 'normal',
+    cardSuffix: 'Wolf Tackle',
   },
   '300227': {
     aegisName: 'EP18_Schulang_Card',
@@ -34295,7 +34295,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase magic damage against Angel race enemies by 75%.\n------------------------\nIncrease damage taken from Angel race enemies by 25%.\n------------------------\n',
-    cardPrefix: 'Angel Killer',
     dropsFromItem: [
       {
         sourceId: 23684,
@@ -34312,6 +34311,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '300227',
     type: 'boss',
+    cardSuffix: 'Angel Killer',
   },
   '300228': {
     aegisName: 'EP18_Demi_Freyja_Card',
@@ -34319,7 +34319,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase magic damage against Demon race enemies by 75%.\n------------------------\nIncrease damage taken from Demon race enemies by 25%.\n------------------------\n',
-    cardPrefix: 'Devil Killer',
     dropsFromItem: [
       {
         sourceId: 23684,
@@ -34336,6 +34335,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '300228',
     type: 'boss',
+    cardSuffix: 'Devil Killer',
   },
   '300240': {
     aegisName: 'Gan_Ceann_Card',
@@ -34343,7 +34343,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'ATK + 15.\n------------------------\nIncreases physical damage against large size enemies by 15%.\n------------------------\nIf user base level is 200 or higher, increases physical damage against large size enemies by additional 25%.\n------------------------\n^4D4DFFWhen equipped with Dullahan Card^000000, increases physical damage against large size enemies by additional 30%.\n------------------------\n',
-    cardPrefix: 'Fatal Heavy',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34366,6 +34365,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300240',
     type: 'normal',
+    cardSuffix: 'Fatal Heavy',
   },
   '300241': {
     aegisName: 'Brutal_Murderer_Card',
@@ -34373,7 +34373,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "ATK + 15.\n------------------------\nIncreases physical damage against medium size enemies by 15%..\n------------------------\nIf the user's base level is 200 or higher, increases physical damage against medium size enemies by additional 25%.\n------------------------\n^4D4DFFWhen equipped with Bloody Murderer Card^000000, increases physical damage against medium size enemies by additional 30%.\n------------------------\n",
-    cardPrefix: 'Fatal Boned',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34396,6 +34395,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300241',
     type: 'normal',
+    cardSuffix: 'Fatal Boned',
   },
   '300242': {
     aegisName: 'Ghost_Cube_Card',
@@ -34403,7 +34403,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^4D4DFFWhen equipped by Novice or Super Novice^000000, Atk + 10%, MaxHP + 1500,\n------------------------\n^4D4DFFWhen equipped with Lude Gal Card and both are equipped by Novice or Super Novice^000000, has a chance to negate size penalty for 7 seconds dealing physical damage.\n------------------------\n',
-    cardPrefix: 'Shrewd',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34426,6 +34425,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '300242',
     type: 'normal',
+    cardSuffix: 'Shrewd',
   },
   '300243': {
     aegisName: 'Lude_Gal_Card',
@@ -34433,7 +34433,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '^4D4DFFWhen equipped by Novice or Super Novice^000000, Matk + 10%, MaxSP + 500,\n------------------------\n^4D4DFFWhen equipped with Ghost Cube Card and both are equipped by Novice or Super Novice^000000, has a chance to increase water and fire property magical damage by 40% for 7 seconds dealing magical damage.\n------------------------\n',
-    cardPrefix: 'Strong Patient',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34456,6 +34455,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '300243',
     type: 'normal',
+    cardSuffix: 'Strong Patient',
   },
   '300244': {
     aegisName: 'Disguiser_Card',
@@ -34603,7 +34603,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Increases physical damage against formless race monsters by 5%.\n------------------------\nIf the user's base level is 200 or higher, increases physical damage against formless race monsters by additional 15%.\n------------------------\n",
-    cardPrefix: "Formless Destroyer's",
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34626,6 +34625,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '300249',
     type: 'normal',
+    cardSuffix: "Formless Destroyer's",
   },
   '300250': {
     aegisName: 'Dolorian_Card',
@@ -34633,7 +34633,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Increases physical damage against demon race monsters by 5%.\n------------------------\nIf the user's base level is 200 or higher, increases physical damage against demon race monsters by additional 15%.\n------------------------\n",
-    cardPrefix: 'Demon Slayer',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34656,6 +34655,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '300250',
     type: 'normal',
+    cardSuffix: 'Demon Slayer',
   },
   '300251': {
     aegisName: 'Plagarion_Card',
@@ -34723,7 +34723,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MATK + 15.\n------------------------\nIncreases poison property magical damage by 7%, increases SP consumption of skills by 5%.\n------------------------\n',
-    cardPrefix: 'Venomous',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34746,6 +34745,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '300253',
     type: 'normal',
+    cardSuffix: 'Venomous',
   },
   '300254': {
     aegisName: 'Amitera_Card',
@@ -34783,7 +34783,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MATK + 15.\n------------------------\nIncreases wind property magical damage by 7%, increases SP consumption of skills by 5%.\n------------------------\n',
-    cardPrefix: 'Gale',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34806,6 +34805,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '300255',
     type: 'normal',
+    cardSuffix: 'Gale',
   },
   '300256': {
     aegisName: 'Fillia_Card',
@@ -34813,7 +34813,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MATK + 15.\n------------------------\nIncreases fire property magical damage by 7%, increases SP consumption of skills by 5%.\n------------------------\n',
-    cardPrefix: 'Hellfire',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34836,6 +34835,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '300256',
     type: 'normal',
+    cardSuffix: 'Hellfire',
   },
   '300257': {
     aegisName: 'Vanilaqus_Card',
@@ -34843,7 +34843,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MATK + 15.\n------------------------\nIncreases water property magical damage by 7%, increases SP consumption of skills by 5%.\n------------------------\n',
-    cardPrefix: 'Torrent',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34866,6 +34865,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '300257',
     type: 'normal',
+    cardSuffix: 'Torrent',
   },
   '300258': {
     aegisName: 'Lava_Eater_Card',
@@ -34873,7 +34873,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MATK + 15.\n------------------------\nIncreases shadow property magical damage by 7%, increases SP consumption of skills by 5%.\n------------------------\n',
-    cardPrefix: 'Deep Darkness',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34896,6 +34895,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '300258',
     type: 'normal',
+    cardSuffix: 'Deep Darkness',
   },
   '300259': {
     aegisName: 'Fulgor_Card',
@@ -34903,7 +34903,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MATK + 15.\n------------------------\nIncreases earth property magical damage by 7%, increases SP consumption of skills by 5%.\n------------------------\n',
-    cardPrefix: 'Earthquake',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -34926,6 +34925,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '300259',
     type: 'normal',
+    cardSuffix: 'Earthquake',
   },
   '300260': {
     aegisName: 'Napeo_Card',
@@ -34993,13 +34993,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MATK + 10%, increases SP consumption of skills by 50%.\n------------------------\nIncreases magical damage against undead and dragon race monsters by 50%.\n------------------------\n',
-    cardPrefix: "Undead Dragon Hunter's",
     dropsFromItem: [],
     dateAdded: '2023-09-07',
     dropFrom: ['20928'],
     compositionPos: 'Shoes',
     id: '300262',
     type: 'mvp',
+    cardSuffix: "Undead Dragon Hunter's",
   },
   '300281': {
     aegisName: 'R001_Bestia_Card',
@@ -35021,7 +35021,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'ATK + 5%.\n------------------------\nWhen compounded on dagger, one-handed sword or two-handed sword, increase melee physical damage by 10%. and additional 2% per 3 refine rate of weapon.\n------------------------\nWhen base level is 200 or higher, increase melee physical damage by additional 3% per 3 refine rate of weapon.\n------------------------\n',
-    cardPrefix: 'Guardman',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35044,6 +35043,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300263',
     type: 'normal',
+    cardSuffix: 'Guardman',
   },
   '300264': {
     aegisName: 'Reken_H_Guard_Card',
@@ -35051,7 +35051,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'ATK + 5%.\n------------------------\nWhen compounded on one-handed spear or two-handed spear, increase long ranged physical damage by 10% and additional 2% per 3 refine rate of weapon.\n------------------------\nWhen base level is 200 or higher, increase long ranged physical damage by additional 3% per 3 refine rate of weapon.\n------------------------\n',
-    cardPrefix: 'High Guardman',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35074,6 +35073,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300264',
     type: 'normal',
+    cardSuffix: 'High Guardman',
   },
   '300265': {
     aegisName: 'Regen_Scientist_Card',
@@ -35081,7 +35081,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MATK + 5%.\n------------------------\nWhen compounded on two-handed staff, increase all property magical damage by 10% and additional 2% per 3 refine rate of weapon,\n------------------------\nWhen base level is 200 or higher, increase all property magical damage by additional 3% per 3 refine rate of weapon.\n------------------------\n',
-    cardPrefix: 'Magic Guardman',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35104,6 +35103,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300265',
     type: 'normal',
+    cardSuffix: 'Magic Guardman',
   },
   '300266': {
     aegisName: 'Unknown_Swordman_Card',
@@ -35185,7 +35185,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase ghost property magical damage by 10%, MSP - 25%.\n------------------------\nWhen equipped with Dame of Sentinel Card and base level is 200 or higher,\nIncrease ghost property magical damage by additional 15% per 40 base INT.\n------------------------\n',
-    cardPrefix: 'Eldest',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35208,6 +35207,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '300269',
     type: 'normal',
+    cardSuffix: 'Eldest',
   },
   '300270': {
     aegisName: 'Empathizer_Card',
@@ -35215,7 +35215,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase long ranged physical damage by10%, MSP - 25%.\n------------------------\nWhen equipped with Dame of Sentinel Card and base level is 200 or higher,\nIncrease long ranged physical damage by additional 15% per 40 base DEX.\n------------------------\n',
-    cardPrefix: 'Empathic',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35243,6 +35242,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '300270',
     type: 'normal',
+    cardSuffix: 'Empathic',
   },
   '300271': {
     aegisName: 'Happy_Giver_Card',
@@ -35250,7 +35250,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase melee physical damage by 10%, MSP - 25%.\n------------------------\nWhen equipped with Mistress of Shelter Card and base level is 200 or higher,\nIncrease melee physical damage by additional 15% per 40 base STR.\n------------------------\n',
-    cardPrefix: 'Happy',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35278,6 +35277,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '300271',
     type: 'normal',
+    cardSuffix: 'Happy',
   },
   '300272': {
     aegisName: 'Pray_Giver_Card',
@@ -35285,7 +35285,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase holy property magical damage by 10%, MSP - 25%.\n------------------------\nWhen equipped with Lady Solace Card and base level is 200 or higher,\nIncrease holy property magical damage by additional 15% per 40 base INT.\n------------------------\n',
-    cardPrefix: 'Pray',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35313,6 +35312,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '300272',
     type: 'normal',
+    cardSuffix: 'Pray',
   },
   '300273': {
     aegisName: 'Smile_Giver_Card',
@@ -35320,7 +35320,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase neutral property magical damage by 10%, MSP - 25%.\n------------------------\nWhen equipped with Lady Solace Card and base level is 200 or higher,\nIncrease neutral property magical damage by additional 15% per 40 base INT.\n------------------------\n',
-    cardPrefix: 'Smile',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35348,6 +35347,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '300273',
     type: 'normal',
+    cardSuffix: 'Smile',
   },
   '300274': {
     aegisName: 'Tha_Anger_Card',
@@ -35415,7 +35415,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase magical damage against angel race monsters by 10%.\n------------------------\nWhen base level is 200 or higher, increase magical damage against angel race monsters by additional 20%.\n------------------------\nWhen equipped with Dolor of Thanatos Card, increases magical damage against angel race monsters by additional 20%.\n------------------------\n',
-    cardPrefix: 'Wing Breaker',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35438,6 +35437,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300276',
     type: 'normal',
+    cardSuffix: 'Wing Breaker',
   },
   '300277': {
     aegisName: 'Tha_Resent_Card',
@@ -35505,7 +35505,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase Soul Expansion damage by 30%.\n------------------------\nWhen equipped with Death Word Card and base level is 200 or higher, increase ghost property magical damage by 30%.\n------------------------\n',
-    cardPrefix: 'Dead-pansion',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35528,6 +35527,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300279',
     type: 'normal',
+    cardSuffix: 'Dead-pansion',
   },
   '300280': {
     aegisName: 'Broken_Thanatos_Card',
@@ -35535,13 +35535,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increase physical damage against demihuman and demon race monsters (except players) by 40%.\n------------------------\nIncrease physical damage taken from demihuman and demon race monsters (except players) by 30%.\n------------------------\n',
-    cardPrefix: "Corrupted Magic Swordsman's",
     dropsFromItem: [],
     dateAdded: '2024-02-06',
     dropFrom: ['20785'],
     compositionPos: 'Shoes',
     id: '300280',
     type: 'boss',
+    cardSuffix: "Corrupted Magic Swordsman's",
   },
   '300230': {
     aegisName: 'ILL_Andre_Card',
@@ -35549,7 +35549,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MaxHP + 1% per refine rate.\nReduces physical and magical damage taken from insect race monsters by 20%.\nWhen equipped with Diligent Andre Larva Card, increases physical damage against insect race monsters by 20%.\n',
-    cardPrefix: 'Yellow Spawn',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35572,6 +35571,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '300230',
     type: 'normal',
+    cardSuffix: 'Yellow Spawn',
   },
   '300231': {
     aegisName: 'ILL_Andre_soldier_Card',
@@ -35579,7 +35579,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Increases physical damage against small and medium size monsters by 20%.\nHas a chance to destroy target's armor when dealing physical damage.\n",
-    cardPrefix: 'Royal Spawn',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35602,6 +35601,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300231',
     type: 'normal',
+    cardSuffix: 'Royal Spawn',
   },
   '300232': {
     aegisName: 'ILL_Andre_larva_Card',
@@ -35609,7 +35609,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical and magical damage against insect race monsters by 20%.\n',
-    cardPrefix: 'Spawn',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35632,6 +35631,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300232',
     type: 'normal',
+    cardSuffix: 'Spawn',
   },
   '300233': {
     aegisName: 'ILL_Deniro_Card',
@@ -35639,7 +35639,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MaxHP + 1% per refine rate.\nReduces physical and magical damage taken from insect race monsters by 20%.\nWhen equipped with Diligent Andre Larva Card, increases magical damage against insect race monsters by 20%.\n',
-    cardPrefix: 'Red Spawn',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35662,6 +35661,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '300233',
     type: 'normal',
+    cardSuffix: 'Red Spawn',
   },
   '300234': {
     aegisName: 'ILL_Piere_Card',
@@ -35669,7 +35669,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Ignores defense rate of plant race monsters by 15%.\nIncreases physical damage against plant race monsters by 5% per 2 refine rate.\n',
-    cardPrefix: 'Green Spawn',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35692,13 +35691,13 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '300234',
     type: 'normal',
+    cardSuffix: 'Green Spawn',
   },
   '300235': {
     aegisName: 'ILL_Ant_egg_Card',
     name: 'Mushy Ant Egg Card',
     resName: '이름없는카드',
     description: 'MaxSP + 10%.\nMaxHP + 1% per refine rate.\n',
-    cardPrefix: 'Fray',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35721,6 +35720,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '300235',
     type: 'normal',
+    cardSuffix: 'Fray',
   },
   '300236': {
     aegisName: 'ILL_Giearth_Card',
@@ -35728,7 +35728,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases resistance to confusion and blind by 100%.\nIncreases physical damage against insect race monsters by 4% per 2 refine rate.\n',
-    cardPrefix: 'Stubborn',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35751,6 +35750,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '300236',
     type: 'normal',
+    cardSuffix: 'Stubborn',
   },
   '300237': {
     aegisName: 'ILL_Farmiliar_Card',
@@ -35758,7 +35758,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Ignores magical defense rate of brute race monsters by 15%.\nIncreases magical damage against brute race monsters by 5% per 2 refine rate.\n',
-    cardPrefix: 'Pierce',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35781,6 +35780,7 @@ export const card_data: CardData = {
     compositionPos: 'Weapon',
     id: '300237',
     type: 'normal',
+    cardSuffix: 'Pierce',
   },
   '300238': {
     aegisName: 'ILL_Vitata_Card',
@@ -35788,7 +35788,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases poison property magical damage by 5%.\nIf refine rate is 9 or higher, increases poison property magical damage by additional 5%.\nEnables to use Heal level 5.\n',
-    cardPrefix: 'Double Heal',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35811,6 +35810,7 @@ export const card_data: CardData = {
     compositionPos: 'Headgear',
     id: '300238',
     type: 'normal',
+    cardSuffix: 'Double Heal',
   },
   '300239': {
     aegisName: 'ILL_Maya_Card',
@@ -35818,13 +35818,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases magical damage against brute race enemies and plant race monsters by 50%.\nIncreases SP consumption of skills by 50%.\n',
-    cardPrefix: 'Distortion',
     dropsFromItem: [],
     dateAdded: '2021-03-17',
     dropFrom: ['21395'],
     compositionPos: 'Shield',
     id: '300239',
     type: 'mvp',
+    cardSuffix: 'Distortion',
   },
   '300292': {
     aegisName: 'Extra_Joker_Card',
@@ -35832,7 +35832,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Matk + 5%.\nIf refine rate is 7 or higher, increases magical damage against demon race monsters by 10%.\nIf refine rate is 9 or higher, increases magical damage against demon race monsters by additional 7%.\n',
-    cardPrefix: 'Devil Joker',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35854,6 +35853,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '300292',
     type: 'normal',
+    cardSuffix: 'Devil Joker',
   },
   '300293': {
     aegisName: 'Erzsebet_Card',
@@ -35890,7 +35890,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases poison and undead property magical damage by 20%.\n',
-    cardPrefix: 'Poison Dead',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35912,6 +35911,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory',
     id: '300294',
     type: 'normal',
+    cardSuffix: 'Poison Dead',
   },
   '300295': {
     aegisName: 'General_Orc_Card',
@@ -35919,7 +35919,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Matk + 5%.\nIf refine rate is 7 or higher, increases magical damage against brute race monsters by 10%.\nIf refine rate is 9 or higher, increases magical damage against brute race monsters by additional 7%.\n',
-    cardPrefix: 'Animal Killer',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35941,6 +35940,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '300295',
     type: 'normal',
+    cardSuffix: 'Animal Killer',
   },
   '300296': {
     aegisName: 'Sieglouse_Card',
@@ -35948,7 +35948,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Matk + 5%.\nIf refine rate is 7 or higher, increases magical damage against insect race monsters by 10%.\nIf refine rate is 9 or higher, increases magical damage against insect race monsters by additional 7%.\n',
-    cardPrefix: 'Mad Bug',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -35970,6 +35969,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '300296',
     type: 'normal',
+    cardSuffix: 'Mad Bug',
   },
   '300297': {
     aegisName: 'Goblin_King_Card',
@@ -35977,12 +35977,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 10%.\nIncreases physical damage against brute race monsters by 35%.\nIncreases physical and magical damage taken from brute race enemies by 10%.\n',
-    cardPrefix: "Senior Hunter's",
     dropsFromItem: [],
     dateAdded: '2021-11-03',
     compositionPos: 'Shoes',
     id: '300297',
     type: 'mvp',
+    cardSuffix: "Senior Hunter's",
   },
   '300307': {
     aegisName: 'Meyer_Card',
@@ -35990,7 +35990,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '"Look like a place I can\'t recall, won\'t you treat me as uninvited guess?." - Meyer Lugenburg.\n',
-    cardPrefix: "Meyer's",
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -36007,6 +36006,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '300307',
     type: 'normal',
+    cardSuffix: "Meyer's",
   },
   '300308': {
     aegisName: 'S_Meyer_Card',
@@ -36033,7 +36033,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '"I still want to get out. This place is a bit boring for me" - Helmut Lugenburg.\n',
-    cardPrefix: "Helmut's",
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -36050,6 +36049,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '300309',
     type: 'normal',
+    cardSuffix: "Helmut's",
   },
   '300310': {
     aegisName: 'S_Helmut_Card',
@@ -36236,7 +36236,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases water property magical damage by 35%.\nIncreases SP consumption of skills by 10%.\n',
-    cardPrefix: 'Sea Water',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -36259,13 +36258,13 @@ export const card_data: CardData = {
     compositionPos: 'Accessory (Left)',
     id: '300364',
     type: 'normal',
+    cardSuffix: 'Sea Water',
   },
   '300365': {
     aegisName: 'Primitive_Rgan_Card',
     name: 'Primitive Rgan Card',
     resName: '이름없는카드',
     description: 'Increases melee physical damage by 8%.\n',
-    cardPrefix: 'Primitive',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -36288,13 +36287,13 @@ export const card_data: CardData = {
     compositionPos: 'Accessory (Right)',
     id: '300365',
     type: 'normal',
+    cardSuffix: 'Primitive',
   },
   '300366': {
     aegisName: 'Lowest_Rgan_Card',
     name: 'Lowest Rgan Card',
     resName: '이름없는카드',
     description: 'Cri + 6, C.Rate + 1.\n',
-    cardPrefix: 'Lowest',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -36322,6 +36321,7 @@ export const card_data: CardData = {
     compositionPos: 'Accessory (Right)',
     id: '300366',
     type: 'normal',
+    cardSuffix: 'Lowest',
   },
   '300367': {
     aegisName: 'Junior_Rgan_Card',
@@ -36569,7 +36569,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces damage taken from neutral property by 20%.\nIf refine rate is lower than 12, reduces shadow, holy, ghost and neutral property magical damage by 25%.\nIf refine rate is 12 or higher, increases shadow, holy, ghost and neutral property magical damage by 25%.\nIf level of compounded equipment is 2, increases shadow, holy, ghost and neutral property magical damage by 8%.\n',
-    cardPrefix: 'Higher Level',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -36592,6 +36591,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '300375',
     type: 'normal',
+    cardSuffix: 'Higher Level',
   },
   '300376': {
     aegisName: 'Eyes_Dollocaris_Card',
@@ -36599,7 +36599,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Def + 100, Res + 50.\nIf refine rate is lower than 12, MaxHP - 30%, Atk - 10%, Matk - 10%.\nIf refine rate is 12 or higher, MaxHP + 30%, Atk + 10%, Matk + 10%.\nIf level of compounded equipment is 2, Res + 50.\n',
-    cardPrefix: 'Higher Level',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -36622,6 +36621,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '300376',
     type: 'normal',
+    cardSuffix: 'Higher Level',
   },
   '300377': {
     aegisName: 'Ultra_Limacina_Card',
@@ -36668,7 +36668,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Reduces physical and magical damage taken from all race monsters (except players) by 15%.\nIf refine rate is lower than 12, increases physical and magical damage taken from all size enemies by 25%.\nIf refine rate is 12 or higher, reduces physical and magical damage taken from all size enemies by 25%.\nIf level of compounded equipment is 2, Res + 50, Mres + 50.\n',
-    cardPrefix: 'Higher Level',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -36691,6 +36690,7 @@ export const card_data: CardData = {
     compositionPos: 'Shield',
     id: '300379',
     type: 'normal',
+    cardSuffix: 'Higher Level',
   },
   '300380': {
     aegisName: 'E_Inter_Rgan_Card',
@@ -36698,7 +36698,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Cri + 5.\nIf refine rate is lower than 12, Cri - 15, reduces critical damage by 10%.\nIf refine rate is 12 or higher, Cri + 15, increases critical damage by 10%.\nIf level of compounded equipment is 2, C.Rate + 5.\n',
-    cardPrefix: 'Higher Level',
     dropsFromItem: [
       {
         sourceId: 616,
@@ -36721,6 +36720,7 @@ export const card_data: CardData = {
     compositionPos: 'Shoes',
     id: '300380',
     type: 'normal',
+    cardSuffix: 'Higher Level',
   },
   '300381': {
     aegisName: 'Heart_Hunter_AT_Card',
@@ -36758,7 +36758,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases poison and undead property magical damage by 100%.\nIncreases damage taken from all property by 30%.\n',
-    cardPrefix: 'Aquila',
     dropsFromItem: [
       {
         sourceId: 23684,
@@ -36771,6 +36770,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '300382',
     type: 'boss',
+    cardSuffix: 'Aquila',
   },
   '101522': {
     aegisName: 'F_VR_Book001',
@@ -36885,7 +36885,6 @@ export const card_data: CardData = {
     name: 'Catherine Card',
     resName: '이름없는카드',
     description: '"I wish everyone be in peace." - Catherine Gaebolg.\n',
-    cardPrefix: "Catherine's",
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -36902,6 +36901,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '300421',
     type: 'normal',
+    cardSuffix: "Catherine's",
   },
   '300422': {
     aegisName: 'S_Catherine_Card',
@@ -36928,7 +36928,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '"Take one more step forward in the time of regret. That is Heine" - Friedrich Heine.\n',
-    cardPrefix: "Friedrich's",
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -36945,6 +36944,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '300423',
     type: 'normal',
+    cardSuffix: "Friedrich's",
   },
   '300424': {
     aegisName: 'S_Friedrich_Card',
@@ -36971,7 +36971,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       '"My place is always here. One step behind you. I know it" - Crux Findel.\n',
-    cardPrefix: "Crux's",
     dropsFromItem: [
       {
         sourceId: 9932,
@@ -36988,6 +36987,7 @@ export const card_data: CardData = {
     compositionPos: 'Garment',
     id: '300425',
     type: 'normal',
+    cardSuffix: "Crux's",
   },
   '300426': {
     aegisName: 'S_Crux_Card',
@@ -37014,13 +37014,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Atk + 5%.\nWhen compounded on one-handed axe or two-handed axe, increases long ranged physical damage by 10% and additional 2% per 3 refine rate of weapon,\nif the user's base level is 200 or higher, increases long ranged physical damage by additional 3% per 3 refine rate of weapon.\n",
-    cardPrefix: 'Hell Burning',
     dropsFromItem: [],
     dateAdded: '2022-12-21',
     dropFrom: ['21946'],
     compositionPos: 'Weapon',
     id: '300441',
     type: 'normal',
+    cardSuffix: 'Hell Burning',
   },
   '300442': {
     aegisName: 'Dedsera_Card',
@@ -37028,13 +37028,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Matk + 5%.\nWhen compounded on one-handed staff, increases all property magical damage by 10% and additional 2% per 3 refine rate of weapon,\nif the user's base level is 200 or higher, increases all property magical damage by additional 3% per 3 refine rate of weapon.\n",
-    cardPrefix: 'Dead Plant',
     dropsFromItem: [],
     dateAdded: '2022-12-21',
     dropFrom: ['21947'],
     compositionPos: 'Weapon',
     id: '300442',
     type: 'normal',
+    cardSuffix: 'Dead Plant',
   },
   '300443': {
     aegisName: 'Hardrock_Titan_Card',
@@ -37056,13 +37056,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 5%.\nIf refine rate is 7 or higher, additional Atk + 3%.\nIf refine rate is 9 or higher, additional Atk + 2%.\n',
-    cardPrefix: 'Living Dead',
     dropsFromItem: [],
     dateAdded: '2022-12-21',
     dropFrom: ['21949'],
     compositionPos: 'Shoes',
     id: '300444',
     type: 'normal',
+    cardSuffix: 'Living Dead',
   },
   '300445': {
     aegisName: 'Gaia_Pol_Card',
@@ -37070,13 +37070,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage against neutral and earth property enemies, plant and demihuman race monsters by 40%.\n',
-    cardPrefix: 'Mother Earth',
     dropsFromItem: [],
     dateAdded: '2022-12-21',
     dropFrom: ['21950'],
     compositionPos: 'Armor',
     id: '300445',
     type: 'mvp',
+    cardSuffix: 'Mother Earth',
   },
   '300446': {
     aegisName: 'Punch_Bug_Card',
@@ -37084,13 +37084,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       "Atk + 5%.\nWhen compounded on knuckle, increases melee physical damage by 10% and additional 2% per 3 refine rate of weapon,\nif the user's base level is 200 or higher, increases melee physical damage by additional 3% per 3 refine rate of weapon.\n",
-    cardPrefix: 'Punching',
     dropsFromItem: [],
     dateAdded: '2022-12-21',
     dropFrom: ['21951'],
     compositionPos: 'Weapon',
     id: '300446',
     type: 'normal',
+    cardSuffix: 'Punching',
   },
   '300447': {
     aegisName: 'Aferde_Card',
@@ -37098,13 +37098,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases long ranged physical damage by 6%.\nWhen equipped with Timbers card, increases long ranged physical damage by additional 8%.\n',
-    cardPrefix: 'Magic Bug',
     dropsFromItem: [],
     dateAdded: '2022-12-21',
     dropFrom: ['21952'],
     compositionPos: 'Accessory (Left)',
     id: '300447',
     type: 'normal',
+    cardSuffix: 'Magic Bug',
   },
   '300448': {
     aegisName: 'Dispol_Card',
@@ -37125,13 +37125,13 @@ export const card_data: CardData = {
     name: 'Timbers Card',
     resName: '이름없는카드',
     description: 'Increases long ranged physical damage by 6%.\n',
-    cardPrefix: 'Magic Tree',
     dropsFromItem: [],
     dateAdded: '2022-12-21',
     dropFrom: ['21954'],
     compositionPos: 'Accessory (Right)',
     id: '300449',
     type: 'normal',
+    cardSuffix: 'Magic Tree',
   },
   '300450': {
     aegisName: 'Renire_Card',
@@ -37139,13 +37139,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases SP consumption of skills by 10%.\nIncreases wind property magical damage by 3% per refine rate.\n',
-    cardPrefix: 'Thunder',
     dropsFromItem: [],
     dateAdded: '2022-12-21',
     dropFrom: ['21955'],
     compositionPos: 'Shoes',
     id: '300450',
     type: 'normal',
+    cardSuffix: 'Thunder',
   },
   '300195': {
     aegisName: 'SLD_Boitata_Card',
@@ -37153,7 +37153,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage against brute race enemies, insect race monsters, wind and earth property enemies by 20%.\nIf refine rate is 15 or higher, increases physical damage against brute race enemies, insect race monsters, wind and earth property enemies by additional 10%.\n^ff0000Warning! ^000088Sillit Pong^ff0000 is not available for card removal.^000000\n',
-    cardPrefix: 'Half Python',
     dropsFromItem: [
       {
         sourceId: 102226,
@@ -37165,6 +37164,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '300195',
     type: 'sealed',
+    cardSuffix: 'Half Python',
   },
   '300201': {
     aegisName: 'SLD_P_Spi_Q_Card',
@@ -37210,7 +37210,6 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases magical damage against undead and shadow property, undead and demon race monster by 25%.\nIf refine rate is 15 or higher, increases magical damage against undead and shadow property, undead and demon race monster by additional 12%.\nWarning! Sillit Pong is not available for card removal.\n^ff0000Warning! ^000088Sillit Pong^ff0000 is not available for card removal.^000000\n',
-    cardPrefix: 'Mild Punishment',
     dropsFromItem: [
       {
         sourceId: 102226,
@@ -37222,6 +37221,7 @@ export const card_data: CardData = {
     compositionPos: 'Armor',
     id: '300209',
     type: 'sealed',
+    cardSuffix: 'Mild Punishment',
   },
   '300455': {
     aegisName: 'Copo_Card',
@@ -37229,13 +37229,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical and magical damage against small size enemies by 15%.\nEvery 4 refine rate, increases physical and magical damage against small size enemies by additional 5%.\nIf level of compounded weapon is 5, increases physical and magical damage against medium size enemies by 12%,\nevery 3 refine rate, increases physical and magical damage against medium size enemies by additional 4%.\n',
-    cardPrefix: 'Copo',
     dropsFromItem: [],
     dateAdded: '2023-03-02',
     dropFrom: ['21965', '21968'],
     compositionPos: 'Weapon',
     id: '300455',
     type: 'normal',
+    cardSuffix: 'Copo',
   },
   '300456': {
     aegisName: 'Icewind_Egg_Card',
@@ -37299,13 +37299,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Matk + 40, increases neutral, shadow and ghost property magical damage by 5%.\nIf refine rate is 10 or higher, increases neutral, shadow and ghost property magical damage by 5%.\nIf level of compounded weapon is 5, increases neutral, shadow and ghost property magical damage by additional 10%.\nWhen equipped with Jormungandr Church Bishop Card, increases neutral, shadow and ghost property magical damage by 15%.\n',
-    cardPrefix: 'Spell Force',
     dropsFromItem: [],
     dateAdded: '2023-03-02',
     dropFrom: ['21972', '21973'],
     compositionPos: 'Weapon',
     id: '300460',
     type: 'normal',
+    cardSuffix: 'Spell Force',
   },
   '300461': {
     aegisName: 'Fake_Iwin_S_Card',
@@ -37313,13 +37313,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 40, increases melee physical damage by 5%.\nIf refine rate is 10 or higher, increases melee physical damage by additional 5%.\nIf level of compounded weapon is 5, increases melee physical damage by additional 10%.\nWhen equipped with Jormungandr Church Bishop Card, increases melee physical damage by 15%.\n',
-    cardPrefix: 'Faker',
     dropsFromItem: [],
     dateAdded: '2023-03-02',
     dropFrom: ['21974', '21975', '21976', '21977', '21978'],
     compositionPos: 'Weapon',
     id: '300461',
     type: 'normal',
+    cardSuffix: 'Faker',
   },
   '300462': {
     aegisName: 'S_Rgan_Warlock_Card',
@@ -37327,13 +37327,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Matk + 40, increases fire, wind and earth property magical damage by 5%.\nIf refine rate is 10 or higher, increases fire, wind and earth property magical damage by 5%.\nIf level of compounded weapon is 5, increases fire, wind and earth property magical damage by additional 10%.\nWhen equipped with Jormungandr Church Bishop Card, increases fire, wind and earth property magical damage by 15%.\n',
-    cardPrefix: 'Sorceric',
     dropsFromItem: [],
     dateAdded: '2023-03-02',
     dropFrom: ['21985'],
     compositionPos: 'Weapon',
     id: '300462',
     type: 'normal',
+    cardSuffix: 'Sorceric',
   },
   '300463': {
     aegisName: 'S_Rgan_Healer_Card',
@@ -37341,13 +37341,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Matk + 40, increases water, poison and holy property magical damage by 5%.\nIf refine rate is 10 or higher, increases water, poison and holy property magical damage by 5%.\nIf level of compounded weapon is 5, increases water, poison and holy property magical damage by additional 10%.\nWhen equipped with Jormungandr Church Bishop Card, increases water, poison and holy property magical damage by 15%.\n',
-    cardPrefix: 'Impure',
     dropsFromItem: [],
     dateAdded: '2023-03-02',
     dropFrom: ['21986'],
     compositionPos: 'Weapon',
     id: '300463',
     type: 'normal',
+    cardSuffix: 'Impure',
   },
   '300464': {
     aegisName: 'E_Rgan_Warlock_Card',
@@ -37383,13 +37383,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Atk + 40, increases long ranged physical damage by 5%.\nIf refine rate is 10 or higher, increases long ranged physical damage by additional 5%.\nIf level of compounded weapon is 5, increases long ranged physical damage by additional 10%.\nWhen equipped with Jormungandr Church Bishop Card, increases long ranged physical damage by 15%.\n',
-    cardPrefix: 'Cleaning',
     dropsFromItem: [],
     dateAdded: '2023-03-02',
     dropFrom: ['21990'],
     compositionPos: 'Weapon',
     id: '300466',
     type: 'normal',
+    cardSuffix: 'Cleaning',
   },
   '300467': {
     aegisName: 'Angel_Iceslug_Card',
@@ -37411,13 +37411,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases long ranged physical damage by 15%.\nIf base LUK is 90 or higher, Cri - 15.\n',
-    cardPrefix: 'Snowing',
     dropsFromItem: [],
     dateAdded: '2023-03-02',
     dropFrom: ['21969'],
     compositionPos: 'Accessory (Right)',
     id: '300468',
     type: 'normal',
+    cardSuffix: 'Snowing',
   },
   '300469': {
     aegisName: 'Melibe_Iceslug_Card',
@@ -37425,13 +37425,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases fire, wind and earth property magical damage by 25%.\nIf base INT is 90 or higher, increases SP consumption of skills by 7%.\n',
-    cardPrefix: 'Melibe',
     dropsFromItem: [],
     dateAdded: '2023-03-02',
     dropFrom: ['21970'],
     compositionPos: 'Accessory (Right)',
     id: '300469',
     type: 'normal',
+    cardSuffix: 'Melibe',
   },
   '300470': {
     aegisName: 'Icebear_Card',
@@ -37439,13 +37439,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases neutral, shadow and ghost property magical damage by 25%.\nIf base INT is 90 or higher, increases SP consumption of skills by 7%.\n',
-    cardPrefix: 'Ice Bear',
     dropsFromItem: [],
     dateAdded: '2023-03-02',
     dropFrom: ['21971'],
     compositionPos: 'Accessory (Right)',
     id: '300470',
     type: 'normal',
+    cardSuffix: 'Ice Bear',
   },
   '300471': {
     aegisName: 'F_Angel_Iceslug_Card',
@@ -37453,13 +37453,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'MaxHP - 20%.\nIncreases physical damage against demon and brute race monsters by 25%.\nIncreases physical damage against shadow and water property enemies by 25%.\n',
-    cardPrefix: 'Fallen',
     dropsFromItem: [],
     dateAdded: '2023-03-02',
     dropFrom: ['21982'],
     compositionPos: 'Accessory (Left)',
     id: '300471',
     type: 'boss',
+    cardSuffix: 'Fallen',
   },
   '300472': {
     aegisName: 'Demigod_Lasgand_Card',
@@ -37495,12 +37495,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases melee physical damage by 30%,\nevery 20 base LUK, Cri - 5.\nEvery 3 refine rate, increases melee physical damage by additional 5%.\nIf level of compounded equipment is 2, increases physical damage against boss monsters by 10%.\n',
-    cardPrefix: 'Chief',
     dropsFromItem: [],
     dateAdded: '2023-03-02',
     compositionPos: 'Garment',
     id: '300474',
     type: 'mvp',
+    cardSuffix: 'Chief',
   },
   '300482': {
     aegisName: 'R_Recycle_Card',
@@ -37815,13 +37815,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage against small size enemies by 10%.\nIf level of compounded weapon is 5, increases physical damage against small size enemies by additional 10%.\n',
-    cardPrefix: 'Scalleg',
     dropsFromItem: [],
     dateAdded: '2024-04-03',
     dropFrom: ['22314'],
     compositionPos: 'Weapon',
     id: '300506',
     type: 'normal',
+    cardSuffix: 'Scalleg',
   },
   '300507': {
     aegisName: '',
@@ -37829,13 +37829,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases magical damage against small size enemies by 10%.\nIf level of compounded weapon is 5, increases magical damage against small size enemies by additional 10%.\n',
-    cardPrefix: 'Velelling',
     dropsFromItem: [],
     dateAdded: '2024-04-03',
     dropFrom: ['22315'],
     compositionPos: 'Weapon',
     id: '300507',
     type: 'normal',
+    cardSuffix: 'Velelling',
   },
   '300508': {
     aegisName: '',
@@ -37997,13 +37997,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage against medium and large size enemies by 10%.\nIf level of compounded weapon is 5, increases physical damage against medium and large size enemies by additional 10%.\nWhen equipped with Scalleg Card, increases physical damage against all size enemies by 15%.\nIf level of compounded weapon is 5 and the weapon type is two-handed sword, two-handed spear, two-handed staff, two-handed axe, katar, bow, huuma shuriken, or firearms, P.Atk + 5, increases physical damage against all size enemies by additional 25%.\n',
-    cardPrefix: 'Yormi',
     dropsFromItem: [],
     dateAdded: '2024-04-03',
     dropFrom: ['22353'],
     compositionPos: 'Weapon',
     id: '300519',
     type: 'normal',
+    cardSuffix: 'Yormi',
   },
   '300520': {
     aegisName: '',
@@ -38011,13 +38011,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases magical damage against medium and large size enemies by 10%.\nIf level of compounded weapon is 5, increases magical damage against medium and large size enemies by additional 10%.\nWhen equipped with Velelling Card, increases magical damage against all size enemies by 15%.\nIf level of compounded weapon is 5 and the weapon type is two-handed sword, two-handed spear, two-handed staff, two-handed axe, katar, bow, huuma shuriken, or firearms, S.Matk + 5, increases magical damage against all size enemies by additional 25%.\n',
-    cardPrefix: 'Missionary',
     dropsFromItem: [],
     dateAdded: '2024-04-03',
     dropFrom: ['22354'],
     compositionPos: 'Weapon',
     id: '300520',
     type: 'normal',
+    cardSuffix: 'Missionary',
   },
   '300521': {
     aegisName: '',
@@ -38065,13 +38065,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'P.Atk + 10, MaxHP - 7%, Flee + 30.\nEvery 10 base STR, Atk + 2%.\nEvery 10 base LUK, Cri - 3.\n',
-    cardPrefix: 'Yoscopus',
     dropsFromItem: [],
     dateAdded: '2024-04-03',
     dropFrom: ['22358'],
     compositionPos: 'Armor',
     id: '300524',
     type: 'normal',
+    cardSuffix: 'Yoscopus',
   },
   '300525': {
     aegisName: '',
@@ -38092,12 +38092,12 @@ export const card_data: CardData = {
     name: 'Yorker Worker Card',
     resName: '이름없는카드',
     description: 'Cri + 5, reduces variable casting time by 7%.\n',
-    cardPrefix: 'Working',
     dropsFromItem: [],
     dateAdded: '2024-04-03',
     compositionPos: 'Accessory (Right)',
     id: '300526',
     type: 'normal',
+    cardSuffix: 'Working',
   },
   '300527': {
     aegisName: '',
@@ -38105,12 +38105,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Cri + 5, reduces variable casting time by 7%.\nWhen equipped with Yorker Worker Card, C.Rate + 2, increases critical damage by 12%.\n',
-    cardPrefix: 'Trading',
     dropsFromItem: [],
     dateAdded: '2024-04-03',
     compositionPos: 'Accessory (Left)',
     id: '300527',
     type: 'normal',
+    cardSuffix: 'Trading',
   },
   '300528': {
     aegisName: '',
@@ -38131,12 +38131,12 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'S.Matk + 10, MaxHP - 7%, Flee + 30.\nEvery 10 base INT, Matk + 2%.\nEvery 10 base DEX, increases SP consumption of skills by 3%.\n',
-    cardPrefix: 'Yortus',
     dropsFromItem: [],
     dateAdded: '2024-04-03',
     compositionPos: 'Armor',
     id: '300529',
     type: 'normal',
+    cardSuffix: 'Yortus',
   },
   '300530': {
     aegisName: '',
@@ -38170,13 +38170,13 @@ export const card_data: CardData = {
     resName: '이름없는카드',
     description:
       'Increases physical damage against boss type enemies by 20%.\nIf level of compounded weapon is 5, increases physical damage against boss type enemies by additional 10%.\n',
-    cardPrefix: 'Captain',
     dropsFromItem: [],
     dateAdded: '2024-04-03',
     dropFrom: ['22370'],
     compositionPos: 'Weapon',
     id: '300532',
     type: 'normal',
+    cardSuffix: 'Captain',
   },
   '300533': {
     aegisName: '',

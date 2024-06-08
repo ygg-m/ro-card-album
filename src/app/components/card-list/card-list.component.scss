@@ -1,7 +1,29 @@
-.card-list {
+section {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: 16px;
-  align-items: center;
-  justify-content: center;
+  color: var(--base-black);
+
+  &.card-list {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 16px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .pagination {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    .select-label {
+      font-size: 0.85rem;
+    }
+  }
+
+  .bottom {
+    margin-top: 16px;
+  }
 }

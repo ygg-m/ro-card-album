@@ -20,13 +20,13 @@ def fetch_data_from_api(id):
     
     if response.status_code == 200:
         data = response.json()
-        return {
+        card_prefix = data.get('cardPrefix', '')
+        card_data = {
             'id': data.get('id'),
             'aegisName': data.get('aegisName'),
             'name': data.get('name'),
             'resName': data.get('resName'),
             'description': data.get('description'),
-            'cardPrefix': data.get('cardPrefix'),
             'dropsFromItem': [
                 {
                     'sourceId': item.get('sourceId'),
@@ -36,6 +36,13 @@ def fetch_data_from_api(id):
                 for item in data.get('itemSummonInfoContainedIn', [])
             ]
         }
+        
+        if 'of' in card_prefix:
+            card_data['cardSuffix'] = card_prefix
+        else:
+            card_data['cardPrefix'] = card_prefix
+        
+        return card_data
     else:
         print(f"Failed to fetch data for ID {id}: {response.status_code}")
         return None
@@ -63,9 +70,13 @@ def main():
                 'name': data['name'],
                 'resName': data['resName'],
                 'description': data['description'],
-                'cardPrefix': data['cardPrefix'],
                 'dropsFromItem': data['dropsFromItem']
             }
+            # Add cardPrefix or cardSuffix based on condition
+            if 'cardPrefix' in data:
+                existing_data[id]['cardPrefix'] = data['cardPrefix']
+            if 'cardSuffix' in data:
+                existing_data[id]['cardSuffix'] = data['cardSuffix']
 
     # Write the updated data back to the JSON file
     with open(json_file_path, 'w', encoding='utf-8') as json_file:
