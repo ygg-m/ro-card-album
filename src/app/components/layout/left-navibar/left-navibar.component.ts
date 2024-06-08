@@ -15,7 +15,6 @@ import {
 } from '@angular/router';
 import { FooterComponent } from './footer/footer.component';
 import { RadiusComponent } from './radius/radius.component';
-import { SearchComponent } from './search/search.component';
 import { ToggleComponent } from './toggle/toggle.component';
 
 @Component({
@@ -25,7 +24,6 @@ import { ToggleComponent } from './toggle/toggle.component';
     ToggleComponent,
     RadiusComponent,
     FooterComponent,
-    SearchComponent,
     RouterLink,
     RouterLinkActive,
   ],

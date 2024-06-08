@@ -1,7 +1,15 @@
 import { CardsService } from '@/services/cards.service';
 import { SearchService } from '@/services/search.service';
-import { Component, EventEmitter, inject, Input, Output } from '@angular/core';
+import {
+  Component,
+  EventEmitter,
+  inject,
+  Input,
+  OnInit,
+  Output,
+} from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
+import { debounceTime, distinctUntilChanged } from 'rxjs';
 import { TagComponent } from './tag/tag.component';
 
 @Component({
@@ -11,7 +19,7 @@ import { TagComponent } from './tag/tag.component';
   templateUrl: './search.component.html',
   styleUrl: './search.component.scss',
 })
-export class SearchComponent {
+export class SearchComponent implements OnInit {
   @Input() album: string[];
   @Output() searchEmitter = new EventEmitter<string[]>();
 
@@ -23,6 +31,20 @@ export class SearchComponent {
   form = this.fb.nonNullable.group({
     search: ['', Validators.required],
   });
+
+  ngOnInit(): void {
+    this.form = this.fb.group({
+      search: [''],
+    });
+
+    // Subscribe to value changes
+    this.form
+      .get('search')
+      .valueChanges.pipe(debounceTime(50), distinctUntilChanged())
+      .subscribe(() => {
+        this.makeSearch();
+      });
+  }
 
   makeSearch() {
     const value = this.form.value.search;

@@ -31,7 +31,14 @@ export class CardComponent implements OnInit {
   divine_pride_url: string = 'https://www.divine-pride.net/database/item/';
 
   async ngOnInit(): Promise<void> {
-    this.data = card_data[this.id];
+    if (this.id === 'random') {
+      const randomNum = Math.floor(
+        Math.random() * this.cards.album_complete.length,
+      );
+      const randomID = this.cards.album_complete[randomNum];
+      this.data = card_data[randomID];
+    } else this.data = card_data[this.id];
+
     this.url = this.cards.getImageUrl(this.data.id);
     this.favorited = this.cards.isfavorite(this.data.id);
   }

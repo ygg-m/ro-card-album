@@ -1,6 +1,6 @@
 <section>
   <!-- Pagination -->
-  <div class="pagination">
+  <div class="pagination" *ngIf="card_id_list.length > setting.items_per_page">
     <span class="select-label"> Cards per page:</span>
     <app-cards-per-page (selectedValueChange)="onSelectedValueChange($event)" />
 
@@ -23,11 +23,21 @@
   <!-- Empty List -->
   <section class="empty" *ngIf="pages_array.length < 1">
     <img src="../../../assets/icons/whisp.gif" alt="Whisp Emote" />
-    <p class="text-2xl italic text-dim">Oops, the list is empty.</p>
+    <p>
+      <span>Oops, the list is empty... take this random card. </span>
+      <span>It's from my personal album.</span>
+    </p>
+  </section>
+
+  <section *ngIf="pages_array.length < 1" class="card-list">
+    <app-card [id]="'random'" />
   </section>
 
   <!-- Pagination -->
-  <div class="pagination bottom">
+  <div
+    class="pagination bottom"
+    *ngIf="card_id_list.length > setting.items_per_page"
+  >
     <span class="select-label"> Cards per page:</span>
     <app-cards-per-page
       [invert]="true"

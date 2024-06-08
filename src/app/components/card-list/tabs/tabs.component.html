@@ -1,9 +1,0 @@
-<ng-template ngFor let-tab let-i="index" [ngForOf]="tabs">
-  <app-tab
-    [label]="tab.label"
-    [icon]="tab.icon"
-    [active]="activeTabIndex === i"
-    (click)="setTab(i)"
-    (click)="cards.showAlbum(tab.album)"
-  />
-</ng-template>

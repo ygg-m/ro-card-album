@@ -1,25 +1,21 @@
 import { TooltipDirective } from '@/directives/tooltip.directive';
+import { CardsService } from '@/services/cards.service';
 import { SearchService } from '@/services/search.service';
 import { SettingsService } from '@/services/settings.service';
 import { CommonModule } from '@angular/common';
 import {
-  AfterViewInit,
   Component,
-  ElementRef,
   inject,
   Input,
   OnChanges,
   OnInit,
-  Renderer2,
   SimpleChanges,
-  ViewChild,
 } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { CardComponent } from './card/card.component';
 import { CardsFoundComponent } from './cards-found/cards-found.component';
 import { CardsPerPageComponent } from './cards-per-page/cards-per-page.component';
 import { PaginationComponent } from './pagination/pagination.component';
-import { TabsComponent } from './tabs/tabs.component';
 
 @Component({
   selector: 'app-card-list',
@@ -30,7 +26,6 @@ import { TabsComponent } from './tabs/tabs.component';
     CardsFoundComponent,
     CardsPerPageComponent,
     PaginationComponent,
-    TabsComponent,
     TooltipDirective,
     RouterOutlet,
   ],
@@ -40,6 +35,7 @@ import { TabsComponent } from './tabs/tabs.component';
 export class CardListComponent implements OnInit, OnChanges {
   setting = inject(SettingsService);
   search = inject(SearchService);
+  cards = inject(CardsService);
 
   @Input() card_id_list: string[];
 

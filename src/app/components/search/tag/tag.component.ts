@@ -1,10 +1,12 @@
 import { SearchService } from '@/services/search.service';
 import {
   Component,
+  EventEmitter,
   inject,
   Input,
   OnChanges,
   OnInit,
+  Output,
   SimpleChanges,
 } from '@angular/core';
 
@@ -19,6 +21,8 @@ export class TagComponent implements OnChanges, OnInit {
   @Input() label: string;
   @Input() var: string;
   @Input() value: boolean;
+  @Output() toggleEmitter = new EventEmitter<string[]>();
+
   search = inject(SearchService);
   active: boolean;
 
@@ -35,5 +39,6 @@ export class TagComponent implements OnChanges, OnInit {
   toggle() {
     this.search.toggle(this.var);
     this.active = this.search.include[this.var];
+    this.toggleEmitter.emit();
   }
 }

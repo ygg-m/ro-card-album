@@ -14,11 +14,7 @@ export class CardsService {
   util = inject(UtilService);
   setting = inject(SettingsService);
 
-  // Cards Control
-
   // ID Lists
-  album_show$ = new BehaviorSubject<string[]>([]);
-  album_items$ = this.album_show$.asObservable();
   album_complete: string[] = Object.values(card_data)
     .map((e) => e.id)
     .filter((e) => card_data[e].name !== null);
@@ -33,26 +29,8 @@ export class CardsService {
   }
 
   init(): void {
-    this.album_show$.next(Object.values(card_data).map((e) => e.id));
-
     const favorites = this.storage.getItem('favorites');
     if (favorites !== null) this.album_favorite = JSON.parse(favorites);
-  }
-
-  showAlbum(album: string) {
-    switch (album) {
-      case 'all':
-        this.album_show$.next(this.album_complete);
-        break;
-      case 'random':
-        this.album_show$.next(this.album_random);
-        break;
-      case 'favorite':
-        this.album_show$.next(this.album_favorite);
-        break;
-      default:
-        this.album_show$.next(this.album_random);
-    }
   }
 
   updateAlbum(album?: string) {
@@ -107,12 +85,16 @@ export class CardsService {
       this.album_favorite.splice(index, 1);
     }
 
-    this.showAlbum('favorite');
-
     this.storage.setItem('favorites', JSON.stringify(this.album_favorite));
   }
 
   isfavorite(id: string) {
     return this.album_favorite.includes(id);
+  }
+
+  getRandomCard() {
+    return this.album_complete[
+      Math.floor(Math.random() * this.album_complete.length)
+    ];
   }
 }
