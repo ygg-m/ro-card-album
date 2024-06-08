@@ -5,29 +5,3 @@ section {
   flex-direction: column;
   gap: 16px;
 }
-
-.buttons {
-  display: flex;
-  gap: 8px;
-
-  button {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 4px;
-
-    padding: 4px 8px;
-    border-radius: var(--radius);
-    cursor: pointer;
-
-    background-color: var(--base-light);
-    border: 1px solid var(--base);
-    transition-duration: 200ms;
-
-    &:hover {
-      background-color: var(--primary);
-      border-color: var(--primary-dark);
-      color: var(--primary-black);
-    }
-  }
-}

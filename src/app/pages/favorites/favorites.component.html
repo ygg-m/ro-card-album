@@ -1,1 +1,27 @@
-<p>favorites works!</p>
+<section *ngIf="album.length > 0">
+  <app-search
+    [album]="album"
+    (searchEmitter)="makeSearch($event)"
+    (querryEmitter)="saveQuerry($event)"
+    [searchQuerry]="searchQuerry"
+  />
+  <app-card-list [card_id_list]="showing_cards" />
+</section>
+
+<!-- Empty List -->
+<section class="empty" *ngIf="album.length < 1">
+  <img src="../../../assets/icons/whisp.gif" alt="Whisp Emote" />
+  <p>
+    <span>Oops, the list is empty... </span>
+    <span
+      >Try adding cards to your Favorites using the
+      <span class="material-symbols-outlined"> star </span>
+      button on the bottom right of a card.</span
+    >
+    <span>Here's a sugestion from my personal album.</span>
+  </p>
+</section>
+
+<section *ngIf="album.length < 1" class="card-list">
+  <app-card [id]="'random'" />
+</section>

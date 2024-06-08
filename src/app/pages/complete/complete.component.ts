@@ -18,14 +18,14 @@ export class CompleteComponent implements OnInit {
   storage = inject(LocalStorageService);
   searchQuerry: string;
 
-  all_cards: string[];
+  album: string[];
   showing_cards: string[];
 
   ngOnInit() {
-    this.all_cards = this.cards.album_complete;
+    this.album = this.cards.album_complete;
     this.searchQuerry = localStorage.getItem('search_complete');
 
-    const showing_cards = localStorage.getItem('all_cards_showing_cards');
+    const showing_cards = localStorage.getItem('complete_showing_cards');
 
     this.showing_cards = showing_cards
       ? JSON.parse(showing_cards)
@@ -40,7 +40,7 @@ export class CompleteComponent implements OnInit {
     this.showing_cards = result;
 
     localStorage.setItem(
-      'all_cards_showing_cards',
+      'complete_showing_cards',
       JSON.stringify(this.showing_cards),
     );
   }

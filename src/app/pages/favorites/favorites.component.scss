@@ -1,0 +1,54 @@
+section {
+  padding: 16px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  &.empty {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    background-color: var(--secondary-light);
+    padding: 16px;
+    border-radius: var(--radius);
+
+    img {
+      width: 72px;
+      height: 72px;
+
+      filter: drop-shadow(2px 2px 4px rgb(0, 0, 0, 0.25));
+
+      // Remove anti-alising
+      image-rendering: optimizeSpeed; /* STOP SMOOTHING, GIVE ME SPEED  */
+      image-rendering: -moz-crisp-edges; /* Firefox                        */
+      image-rendering: -o-crisp-edges; /* Opera                          */
+      image-rendering: -webkit-optimize-contrast; /* Chrome (and eventually Safari) */
+      image-rendering: pixelated; /* Universal support since 2021   */
+      image-rendering: optimize-contrast; /* CSS3 Proposed                  */
+      -ms-interpolation-mode: nearest-neighbor; /* IE8+                           */
+    }
+
+    p {
+      font-size: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      color: var(--secondary-black);
+      line-height: 1.8rem;
+
+      span {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+    }
+  }
+
+  &.card-list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}

@@ -55,10 +55,10 @@ export class SearchService {
   }
 
   search(query: string, album: string[]): string[] {
+    if (query.length < 1) return album;
+
     const lowerQuery = query.toLowerCase();
     const result: string[] = [];
-
-    if (query.length < 1) return album;
 
     for (let i = 0; i < album.length; i++) {
       const card_id = album[i];
