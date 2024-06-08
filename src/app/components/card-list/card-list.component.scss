@@ -10,6 +10,9 @@ section {
     align-items: center;
     justify-content: center;
     gap: 16px;
+    background-color: var(--secondary-light);
+    padding: 8px 16px;
+    border-radius: var(--radius);
 
     img {
       width: 72px;
@@ -29,7 +32,8 @@ section {
       font-size: 1.5rem;
       display: flex;
       flex-direction: column;
-      color: var(--base);
+      color: var(--secondary-black);
+      line-height: 1.8rem;
     }
   }
 

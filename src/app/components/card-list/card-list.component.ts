@@ -117,6 +117,7 @@ export class CardListComponent implements OnInit, OnChanges {
       default:
         this.update('pages_array');
         this.update('cards_showing');
+        this.changePage(0);
     }
   }
 

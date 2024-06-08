@@ -22,9 +22,12 @@ import { TagComponent } from './tag/tag.component';
 export class SearchComponent implements OnInit {
   @Input() album: string[];
   @Output() searchEmitter = new EventEmitter<string[]>();
+  @Output() querryEmitter = new EventEmitter<string>();
+  @Input() searchQuerry: string;
 
   cards = inject(CardsService);
   search = inject(SearchService);
+
   private fb = inject(FormBuilder);
   includeDescription: boolean = false;
 
@@ -34,14 +37,17 @@ export class SearchComponent implements OnInit {
 
   ngOnInit(): void {
     this.form = this.fb.group({
-      search: [''],
+      search: [this.searchQuerry || ''],
     });
 
-    // Subscribe to value changes
+    this.makeSearch();
+
     this.form
       .get('search')
       .valueChanges.pipe(debounceTime(50), distinctUntilChanged())
-      .subscribe(() => {
+      .subscribe((value) => {
+        localStorage.setItem(this.searchQuerry, value);
+        this.querryEmitter.emit(value);
         this.makeSearch();
       });
   }

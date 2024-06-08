@@ -11,6 +11,10 @@
   -webkit-backface-visibility: hidden;
 }
 
+.shrik {
+  letter-spacing: -0.5px;
+}
+
 .card {
   user-select: none;
   position: relative;
@@ -551,6 +555,7 @@
           align-items: center;
           gap: 4px;
           color: var(--txt-data-title);
+          height: 16px;
 
           .item {
             font-size: 0.85rem;
@@ -583,6 +588,9 @@
             padding: 8px;
             overflow-y: auto;
             line-height: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
 
             border-radius: var(--radius);
             background-color: var(--bg-item);

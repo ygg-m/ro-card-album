@@ -47,7 +47,7 @@
     <div class="back">
       <div *ngIf="cardInfo" class="data">
         <div class="title">
-          <span class="name">{{
+          <span class="name" [class.shrik]="data.name.length > 25">{{
             data.name
               .replace("Card", "")
               .replace("カード", "")
@@ -108,14 +108,14 @@
     <div class="front">
       <div *ngIf="setting.custom_card_design" class="data">
         <div class="top">
-          <span class="name">
+          <span class="name" [class.shrik]="data.name.length > 25">
             {{
               data.name
                 .replace("Card", "")
                 .replace("カード", "")
                 .replace("카드", "")
             }}
-            <span class="stroke">
+            <span class="stroke" [class.shrik]="data.name.length > 25">
               {{
                 data.name
                   .replace("Card", "")

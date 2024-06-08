@@ -1,4 +1,9 @@
 <section>
-  <app-search [album]="all_cards" (searchEmitter)="makeSearch($event)" />
+  <app-search
+    [album]="all_cards"
+    (searchEmitter)="makeSearch($event)"
+    (querryEmitter)="saveQuerry($event)"
+    [searchQuerry]="searchQuerry"
+  />
   <app-card-list [card_id_list]="showing_cards" />
 </section>
