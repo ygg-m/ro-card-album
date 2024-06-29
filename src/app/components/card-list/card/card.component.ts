@@ -33,13 +33,13 @@ export class CardComponent implements OnInit {
   async ngOnInit(): Promise<void> {
     if (this.id === 'random') {
       const randomNum = Math.floor(
-        Math.random() * this.cards.album_complete.length,
+        Math.random() * this.cards.album['complete'].length,
       );
-      const randomID = this.cards.album_complete[randomNum];
+      const randomID = this.cards.album['complete'][randomNum];
       this.data = card_data[randomID];
     } else this.data = card_data[this.id];
 
-    this.url = this.cards.getImageUrl(this.data.id);
+    this.url = `../../assets/card/original/${this.data.id}.bmp`;
     this.favorited = this.cards.isfavorite(this.data.id);
   }
 

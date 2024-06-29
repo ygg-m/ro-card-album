@@ -52,12 +52,15 @@ export class CardListComponent implements OnInit, OnChanges {
   }
 
   totalPages(): number {
-    return Math.ceil(this.card_id_list.length / this.setting.items_per_page);
+    return Math.ceil(
+      this.card_id_list.length / this.setting.cardArray['itemsPerPage'],
+    );
   }
 
   itemsToShow(): any[] {
-    const startIndex = this.currentPage * this.setting.items_per_page;
-    const endIndex = startIndex + this.setting.items_per_page;
+    const startIndex =
+      this.currentPage * this.setting.cardArray['itemsPerPage'];
+    const endIndex = startIndex + this.setting.cardArray['itemsPerPage'];
     return this.card_id_list.slice(startIndex, endIndex);
   }
 
@@ -101,7 +104,7 @@ export class CardListComponent implements OnInit, OnChanges {
     return pages;
   }
 
-  changeNumPerPage(opt: string | number) {
+  changeNumPerPage(opt: number) {
     this.setting.changeNumPerPage(opt);
     this.update();
   }

@@ -1,0 +1,75 @@
+<div class="parameters">
+  <span>Include:</span>
+  <app-tag
+    [label]="'Name'"
+    [var]="'name'"
+    [value]="search.include['name']"
+    (toggleEmitter)="makeSearch()"
+  />
+  <app-tag
+    [label]="'ID Name'"
+    [var]="'idName'"
+    [value]="search.include['idName']"
+    (toggleEmitter)="makeSearch()"
+  />
+  <app-tag
+    [label]="'ID Number'"
+    [var]="'idNumber'"
+    [value]="search.include['idNumber']"
+    (toggleEmitter)="makeSearch()"
+  />
+  <app-tag
+    [label]="'Description'"
+    [var]="'description'"
+    [value]="search.include['description']"
+    (toggleEmitter)="makeSearch()"
+  />
+  <app-tag
+    [label]="'Equip'"
+    [var]="'composition'"
+    [value]="search.include['composition']"
+    (toggleEmitter)="makeSearch()"
+  />
+  <app-tag
+    [label]="'Type'"
+    [var]="'type'"
+    [value]="search.include['type']"
+    (toggleEmitter)="makeSearch()"
+  />
+  <app-tag
+    [label]="'Prefix'"
+    [var]="'prefix'"
+    [value]="search.include['prefix']"
+    (toggleEmitter)="makeSearch()"
+  />
+  <app-tag
+    [label]="'Suffix'"
+    [var]="'suffix'"
+    [value]="search.include['suffix']"
+    (toggleEmitter)="makeSearch()"
+  />
+  <app-tag
+    [label]="'Date Added'"
+    [var]="'dateAdded'"
+    [value]="search.include['dateAdded']"
+    (toggleEmitter)="makeSearch()"
+  />
+  <app-tag
+    [label]="'Item Spawner'"
+    [var]="'itemSpawn'"
+    [value]="search.include['itemSpawn']"
+    (toggleEmitter)="makeSearch()"
+  />
+  <app-tag
+    [label]="'Who Drops'"
+    [var]="'whoDrops'"
+    [value]="search.include['whoDrops']"
+    (toggleEmitter)="makeSearch()"
+  />
+  <app-tag
+    [label]="'All'"
+    [var]="'all'"
+    [value]="search.include['all']"
+    (toggleEmitter)="makeSearch()"
+  />
+</div>

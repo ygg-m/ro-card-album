@@ -1,6 +1,6 @@
 import { card_data } from '@/data/card_data';
-import { inject, Injectable, signal } from '@angular/core';
-import { BehaviorSubject, Observable } from 'rxjs';
+import { inject, Injectable } from '@angular/core';
+import { BehaviorSubject } from 'rxjs';
 import { LocalStorageService } from './local-storage.service';
 import { SettingsService } from './settings.service';
 import { UtilService } from './util.service';
@@ -10,28 +10,46 @@ import { UtilService } from './util.service';
 })
 export class CardsService {
   storage = inject(LocalStorageService);
-
   util = inject(UtilService);
   setting = inject(SettingsService);
 
-  // ID Lists
-  album_complete: string[] = Object.values(card_data)
-    .map((e) => e.id)
-    .filter((e) => card_data[e].name !== null);
+  album: { [key: string]: string[] } = {
+    complete: [],
+    favorites: [],
+    random: [],
+  };
 
-  album_random: string[] = this.util.getRandomItems(
-    this.album_complete,
-    this.setting.num_of_random_cards,
+  // -------------------------------
+  // Favorites Album Subscription
+  // -------------------------------
+  albumFavoritesSub = new BehaviorSubject<string[]>(this.loadAlbumFavorites());
+  albumFavorites$ = this.albumFavoritesSub.asObservable();
+
+  showingCardsFavoritesSub = new BehaviorSubject<string[]>(
+    this.loadShowingCards(),
   );
+  showingCards$ = this.showingCardsFavoritesSub.asObservable();
 
-  albumSubject = new BehaviorSubject<string[]>(this.loadAlbum());
-  album$ = this.albumSubject.asObservable();
-
-  showingCardsSubject = new BehaviorSubject<string[]>(this.loadShowingCards());
-  showingCards$ = this.showingCardsSubject.asObservable();
-
+  // -------------------------------
+  // Constructor
+  // -------------------------------
   constructor() {
-    this.album$.subscribe((album) => {
+    const complete = Object.values(card_data)
+      .map((e) => e.id)
+      .filter((e) => card_data[e].name !== null);
+    const random = this.util.getRandomItems(
+      complete,
+      this.setting.cardArray['randomCards'],
+    );
+
+    this.album['complete'] = complete;
+    this.album['random'] = random;
+
+    // -------------------------------
+    // Favorites Album Init
+
+    this.albumFavorites$.subscribe((album) => {
+      this.album['favorites'] = album;
       localStorage.setItem('favorites_album', JSON.stringify(album));
     });
 
@@ -43,13 +61,15 @@ export class CardsService {
     });
   }
 
+  // -------------------------------
   // Gets
+  // -------------------------------
   getImagePath(): string {
-    const base_path: string = '../../assets';
-    const scale: string = this.setting.scale;
-    const model: string = this.setting.upscale_model;
-    if (this.setting.scale == 'original_scale')
-      return `${base_path}/card_original`;
+    const base_path: string = '../../assets/card';
+    const scale: string = this.setting.upscale['scale'];
+    const model: string = this.setting.upscale['model'];
+
+    if (scale == 'original') return `${base_path}/original`;
 
     const full_path: string = `${base_path}/${scale}/${model}`;
 
@@ -58,12 +78,16 @@ export class CardsService {
 
   getImageUrl(id: string): string {
     const path = this.getImagePath();
-    const ext = this.setting.scale === 'original_scale' ? 'bmp' : 'jpg';
+    const ext = this.setting.upscale['scale'] === 'original' ? 'bmp' : 'jpg';
 
     return `${path}/${id}.${ext}`;
   }
 
-  loadAlbum(): string[] {
+  // -------------------------------
+  // Favorites Album
+  // -------------------------------
+
+  loadAlbumFavorites(): string[] {
     return JSON.parse(localStorage.getItem('favorites_album')) || [];
   }
 
@@ -71,40 +95,38 @@ export class CardsService {
     const storedShowingCards = localStorage.getItem('favorites_showing_cards');
     return storedShowingCards
       ? JSON.parse(storedShowingCards)
-      : this.loadAlbum();
+      : this.loadAlbumFavorites();
   }
 
-  addToAlbum(cardId: string) {
-    const album = [...this.albumSubject.value, cardId];
-    this.albumSubject.next(album);
+  addToAlbumFavorites(cardId: string) {
+    const album = [...this.albumFavoritesSub.value, cardId];
+    this.albumFavoritesSub.next(album);
 
-    this.updateShowingCards(album);
+    this.updateShowingCardsFavorites(album);
   }
 
-  removeFromAlbum(cardId: string) {
-    const album = this.albumSubject.value.filter((id) => id !== cardId);
-    this.albumSubject.next(album);
+  removeFromAlbumFavorites(cardId: string) {
+    const album = this.albumFavoritesSub.value.filter((id) => id !== cardId);
+    this.albumFavoritesSub.next(album);
   }
 
-  updateShowingCards(album: string[]) {
+  updateShowingCardsFavorites(album: string[]) {
     const showingCards = album;
 
-    this.showingCardsSubject.next(showingCards);
+    this.showingCardsFavoritesSub.next(showingCards);
   }
 
   toggleFavorite(id: string) {
-    const index = this.albumSubject.value.indexOf(id);
+    const index = this.albumFavoritesSub.value.indexOf(id);
 
     if (index === -1) {
-      this.addToAlbum(id);
+      this.addToAlbumFavorites(id);
     } else {
-      this.removeFromAlbum(id);
+      this.removeFromAlbumFavorites(id);
     }
-
-    // this.updateShowingCards(album);
   }
 
   isfavorite(id: string) {
-    return this.albumSubject.value.includes(id);
+    return this.albumFavoritesSub.value.includes(id);
   }
 }

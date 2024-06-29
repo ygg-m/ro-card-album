@@ -106,7 +106,7 @@
     <!-- Front Card -->
 
     <div class="front">
-      <div *ngIf="setting.custom_card_design" class="data">
+      <div *ngIf="setting.visibility['customCardDesign']" class="data">
         <div class="top">
           <span class="name" [class.shrik]="data.name.length > 25">
             {{
@@ -133,7 +133,7 @@
 
       <!-- Blur effect -->
       <div
-        *ngIf="setting.no_back_card && cardInfo && !showFront"
+        *ngIf="cardInfo && !showFront"
         class="absolute h-[400px] w-[300px] rounded-card-sm backdrop-blur-md"
       ></div>
 
@@ -145,7 +145,7 @@
           height="400"
           priority
           [alt]="data.name"
-          [class.mask]="setting.custom_card_design"
+          [class.mask]="setting.visibility['customCardDesign']"
           (load)="imgLoad()"
         />
       </div>

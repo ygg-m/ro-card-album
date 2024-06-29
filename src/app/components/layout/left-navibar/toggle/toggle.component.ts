@@ -18,6 +18,6 @@ export class ToggleComponent {
   }
 
   getValue(): boolean {
-    return this.setting.getValue(this.value);
+    return this.setting.visibility[this.value];
   }
 }

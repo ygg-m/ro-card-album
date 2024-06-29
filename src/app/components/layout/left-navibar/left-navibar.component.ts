@@ -6,13 +6,21 @@ import {
   transition,
   trigger,
 } from '@angular/animations';
-import { Component, inject, Input } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import {
+  Component,
+  ElementRef,
+  HostListener,
+  inject,
+  Input,
+} from '@angular/core';
 import {
   NavigationEnd,
   Router,
   RouterLink,
   RouterLinkActive,
 } from '@angular/router';
+import { ModalComponent } from '../modal/modal.component';
 import { FooterComponent } from './footer/footer.component';
 import { RadiusComponent } from './radius/radius.component';
 import { ToggleComponent } from './toggle/toggle.component';
@@ -26,6 +34,8 @@ import { ToggleComponent } from './toggle/toggle.component';
     FooterComponent,
     RouterLink,
     RouterLinkActive,
+    ModalComponent,
+    CommonModule,
   ],
   templateUrl: './left-navibar.component.html',
   styleUrl: './left-navibar.component.scss',
@@ -41,24 +51,6 @@ import { ToggleComponent } from './toggle/toggle.component';
         'closed',
         style({
           transform: 'translate(-240px)',
-        }),
-      ),
-      transition('open => closed', [animate('0.4s')]),
-      transition('closed => open', [animate('0.2s')]),
-    ]),
-    trigger('settings', [
-      state(
-        'open',
-        style({
-          height: 528,
-          transform: 'translateY(0px)',
-        }),
-      ),
-      state(
-        'closed',
-        style({
-          height: 0,
-          transform: 'translateY(-528px)',
         }),
       ),
       transition('open => closed', [animate('0.4s')]),
@@ -80,6 +72,10 @@ export class LeftNavibarComponent {
   }
 
   toggleSetting() {
-    this.setting.toggle('sett_open');
+    this.setting.toggle('settings');
+  }
+
+  closeSettings() {
+    this.setting.toggleToFalse('settings');
   }
 }

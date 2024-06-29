@@ -40,4 +40,12 @@ export class CardsPerPageComponent {
       this.open = false;
     }
   }
+
+  matchItemsPerPage(num: number) {
+    return this.setting.cardArray['itemsPerPage'] === num;
+  }
+
+  currentItemsPerPage() {
+    return this.setting.cardArray['itemsPerPage'];
+  }
 }

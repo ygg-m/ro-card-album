@@ -19,10 +19,6 @@ export class ThemeService {
     });
   }
 
-  getThemeURL(opt: string) {
-    return this.sanitizer.bypassSecurityTrustResourceUrl(`${opt}.css`);
-  }
-
   changeTheme(theme: string) {
     this.theme.set(theme);
     this.storage.setItem('theme', theme);

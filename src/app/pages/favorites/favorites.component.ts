@@ -30,28 +30,33 @@ export class FavoritesComponent implements OnInit, OnDestroy {
   ngOnInit() {
     this.searchQuerry = localStorage.getItem('search_favorites') || '';
 
+    // -------------------------------
     // Album Subscription
+    // -------------------------------
     this.subscriptions.add(
-      this.cards.album$.subscribe((album) => {
+      this.cards.albumFavorites$.subscribe((album) => {
         this.album = album;
 
         this.showing_cards = localStorage.getItem('favorites_showing_cards')
           ? JSON.parse(localStorage.getItem('favorites_showing_cards'))
           : album;
 
-        const query = localStorage.getItem('search_favorites');
+        const query = this.searchQuerry;
         const searchLength = this.search.search(query, album).length;
         const albumLength = album.length;
 
-        if (albumLength === searchLength) {
-          this.cards.updateShowingCards(album);
-        } else {
-          this.cards.updateShowingCards(this.search.search(query, album));
-        }
+        if (albumLength === searchLength)
+          this.cards.updateShowingCardsFavorites(album);
+        else
+          this.cards.updateShowingCardsFavorites(
+            this.search.search(query, album),
+          );
       }),
     );
 
+    // -------------------------------
     // Showing Cards Subscription
+    // -------------------------------
     this.subscriptions.add(
       this.cards.showingCards$.subscribe((showingCards) => {
         this.showing_cards = showingCards;
@@ -60,6 +65,7 @@ export class FavoritesComponent implements OnInit, OnDestroy {
   }
 
   saveQuerry(value: string) {
+    this.searchQuerry = value;
     localStorage.setItem('search_favorites', value);
   }
 

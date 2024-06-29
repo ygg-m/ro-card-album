@@ -1,12 +1,12 @@
 <section>
   <!-- Pagination -->
-  <div class="pagination" *ngIf="card_id_list.length > setting.items_per_page">
+  <div class="pagination" *ngIf="card_id_list.length > setting.cardArray['itemsPerPage']">
     <span class="select-label"> Cards per page:</span>
     <app-cards-per-page (selectedValueChange)="onSelectedValueChange($event)" />
 
     <app-pagination
       [currentPage]="currentPage"
-      [itemsPerPage]="setting.items_per_page"
+      [itemsPerPage]="setting.cardArray['itemsPerPage']"
       [totalItems]="card_id_list.length"
       [cardsShowing]="cards_showing.length"
       (pageChange)="changePage($event)"
@@ -24,7 +24,7 @@
   <section class="empty" *ngIf="pages_array.length < 1">
     <img src="../../../assets/icons/whisp.gif" alt="Whisp Emote" />
     <p>
-      <span>Oops, couldn't find any card list this... </span>
+      <span>Oops, couldn't find any card like this... </span>
       <span>Take this random card. </span>
       <span>It's from my personal album.</span>
     </p>
@@ -37,7 +37,7 @@
   <!-- Pagination -->
   <div
     class="pagination bottom"
-    *ngIf="card_id_list.length > setting.items_per_page"
+    *ngIf="card_id_list.length > setting.cardArray['itemsPerPage']"
   >
     <span class="select-label"> Cards per page:</span>
     <app-cards-per-page
@@ -47,7 +47,7 @@
 
     <app-pagination
       [currentPage]="currentPage"
-      [itemsPerPage]="setting.items_per_page"
+      [itemsPerPage]="setting.cardArray['itemsPerPage']"
       [totalItems]="card_id_list.length"
       [cardsShowing]="cards_showing.length"
       (pageChange)="changePage($event)"

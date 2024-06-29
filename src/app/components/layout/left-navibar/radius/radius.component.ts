@@ -27,11 +27,11 @@ export class RadiusComponent {
     if (this.themeName) {
       this.theme.changeTheme(this.themeName);
     } else if (this.value) {
-      this.setting.changeScale(this.value);
+      this.setting.setScale(this.value);
     }
   }
+
   toggleTheme(): void {
-    this.theme.getThemeURL(this.themeName);
     this.theme.changeTheme(this.themeName);
   }
 
@@ -44,6 +44,6 @@ export class RadiusComponent {
   }
 
   getScale(): boolean {
-    return this.setting.scale === this.value;
+    return this.setting.upscale['scale'] === this.value;
   }
 }

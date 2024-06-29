@@ -1,0 +1,19 @@
+<section>
+  <span>Sort By: </span>
+
+  <button [class.active]="active === 'default'" (click)="sortAlbum('default')">
+    Default
+  </button>
+  <button [class.active]="active === 'id'" (click)="sortAlbum('id')">
+    ID Number
+  </button>
+  <button [class.active]="active === 'name'" (click)="sortAlbum('name')">
+    Name
+  </button>
+  <button
+    [class.active]="active === 'dateAdded'"
+    (click)="sortAlbum('dateAdded')"
+  >
+    Date Added
+  </button>
+</section>
