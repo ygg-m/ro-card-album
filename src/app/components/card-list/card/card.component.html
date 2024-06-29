@@ -57,17 +57,21 @@
         </div>
 
         <div class="equip-prefix">
-          <span class="item" appTooltip="Card Suffix" *ngIf="data.cardSuffix">
+          <span
+            class="item suffix"
+            appTooltip="Card Suffix"
+            *ngIf="data.cardSuffix"
+          >
             {{ data.cardSuffix }}
           </span>
 
-          <span *ngIf="data.cardSuffix">-</span>
+          <!-- <span *ngIf="data.cardSuffix">-</span> -->
 
           <span class="item" appTooltip="Equip">{{ data.compositionPos }}</span>
 
-          <span *ngIf="data.cardPrefix">-</span>
+          <!-- <span *ngIf="data.cardPrefix">-</span> -->
 
-          <span class="item" appTooltip="Card Prefix">
+          <span class="item suffix" appTooltip="Card Prefix">
             {{ data.cardPrefix }}
           </span>
         </div>

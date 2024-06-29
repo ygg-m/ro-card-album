@@ -27,6 +27,11 @@ export class SettingsService {
     scale: 'original',
   };
 
+  sort: { [key: string]: string } = {
+    complete: 'default',
+    favorites: 'default',
+  };
+
   constructor() {
     const visibility = localStorage.getItem('visibility');
     const cardArray = localStorage.getItem('cardArray');

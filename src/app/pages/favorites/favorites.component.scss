@@ -52,3 +52,38 @@ section {
     justify-content: center;
   }
 }
+
+.show-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  span {
+    user-select: none;
+    cursor: pointer;
+
+    padding: 4px;
+    border-radius: var(--radius);
+    background-color: var(--base-light);
+    border: 1px solid var(--base);
+
+    transition-duration: 200ms;
+
+    &:hover {
+      background-color: var(--base);
+      border-color: var(--base-dark);
+    }
+
+    &.active {
+      background-color: var(--primary-light);
+      color: var(--primary-black);
+      border-color: var(--primary);
+
+      &:hover {
+        background-color: var(--primary);
+        color: var(--primary-black);
+        border-color: var(--primary-dark);
+      }
+    }
+  }
+}

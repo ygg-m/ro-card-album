@@ -1,4 +1,4 @@
-import { card_data } from '@/data/card_data';
+import { card_data } from '@/pages/data/card_data';
 import { inject, Injectable } from '@angular/core';
 import { BehaviorSubject } from 'rxjs';
 import { LocalStorageService } from './local-storage.service';
@@ -10,7 +10,7 @@ import { UtilService } from './util.service';
 })
 export class CardsService {
   storage = inject(LocalStorageService);
-  util = inject(UtilService);
+  // util = inject(UtilService);
   setting = inject(SettingsService);
 
   album: { [key: string]: string[] } = {
@@ -37,13 +37,13 @@ export class CardsService {
     const complete = Object.values(card_data)
       .map((e) => e.id)
       .filter((e) => card_data[e].name !== null);
-    const random = this.util.getRandomItems(
-      complete,
-      this.setting.cardArray['randomCards'],
-    );
+    // const random = this.util.getRandomItems(
+    //   complete,
+    //   this.setting.cardArray['randomCards'],
+    // );
 
     this.album['complete'] = complete;
-    this.album['random'] = random;
+    // this.album['random'] = random;
 
     // -------------------------------
     // Favorites Album Init

@@ -1,5 +1,5 @@
-import { card_data } from '@/data/card_data';
 import { TooltipDirective } from '@/directives/tooltip.directive';
+import { card_data } from '@/pages/data/card_data';
 import { CardDescriptionParserPipe } from '@/pipes/card-description-parser.pipe';
 import { CardsService } from '@/services/cards.service';
 import { SettingsService } from '@/services/settings.service';

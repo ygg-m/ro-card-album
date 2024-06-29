@@ -7,6 +7,13 @@ export const routes: Routes = [
     redirectTo: 'complete',
   },
   {
+    path: 'card-full/:id',
+    loadComponent: () =>
+      import('./pages/card-full/card-full.component').then(
+        (c) => c.CardFullComponent,
+      ),
+  },
+  {
     path: 'complete',
     loadComponent: () =>
       import('./pages/complete/complete.component').then(

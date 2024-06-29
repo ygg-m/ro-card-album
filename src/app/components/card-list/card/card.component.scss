@@ -564,6 +564,10 @@
             gap: 4px;
             align-items: center;
 
+            &.suffix {
+              font-style: italic;
+            }
+
             .title {
               font-size: 0.75rem;
               font-style: italic;

@@ -1,9 +1,10 @@
-import { Injectable } from '@angular/core';
+import { inject, Injectable } from '@angular/core';
 
 @Injectable({
   providedIn: 'root',
 })
 export class UtilService {
+  setting = inject(UtilService);
   constructor() {}
 
   getRandomItem(arr: any[]) {

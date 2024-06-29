@@ -28,14 +28,14 @@
 
   <app-search-parameters
     *ngIf="show['tune']"
-    [album]="album"
+    [album]="showing_cards"
     (searchEmitter)="makeSearch($event)"
     [searchQuerry]="searchQuerry"
   />
 
   <app-sort
     *ngIf="show['sort']"
-    [album]="album"
+    [active]="sort"
     (sortEmitter)="sortAlbum($event)"
   />
 

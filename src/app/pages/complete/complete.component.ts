@@ -3,6 +3,7 @@ import { SearchParametersComponent } from '@/components/search-parameters/search
 import { SearchComponent } from '@/components/search/search.component';
 import { SortComponent } from '@/components/sort/sort.component';
 import { TooltipDirective } from '@/directives/tooltip.directive';
+import { card_data } from '@/pages/data/card_data';
 import { CardsService } from '@/services/cards.service';
 import { LocalStorageService } from '@/services/local-storage.service';
 import { SearchService } from '@/services/search.service';
@@ -37,19 +38,21 @@ export class CompleteComponent implements OnInit {
     sort: false,
   };
 
+  sort: string = 'default';
+
   toggle(option: string) {
     this.show[option] = !this.show[option];
+    localStorage.setItem('completeShow', JSON.stringify(this.show));
   }
 
   ngOnInit() {
     this.album = this.cards.album['complete'];
     this.searchQuerry = localStorage.getItem('search_complete') || '';
-
-    const showing_cards = localStorage.getItem('complete_showing_cards');
-
-    this.showing_cards = showing_cards
-      ? JSON.parse(showing_cards)
-      : this.cards.album['complete'];
+    this.show = JSON.parse(localStorage.getItem('completeShow')) || {
+      tune: false,
+      sort: false,
+    };
+    this.sort = localStorage.getItem('completeSort') || 'default';
   }
 
   saveQuerry(value: string) {
@@ -59,6 +62,7 @@ export class CompleteComponent implements OnInit {
 
   makeSearch(result: string[]) {
     this.showing_cards = result;
+    this.sortAlbum(this.sort);
 
     localStorage.setItem(
       'complete_showing_cards',
@@ -66,8 +70,60 @@ export class CompleteComponent implements OnInit {
     );
   }
 
-  sortAlbum(result: string[]) {
-    this.album = result;
-    this.showing_cards = this.search.search(this.searchQuerry, result);
+  sortAlbum(option: string) {
+    const sortedAlbum = [...this.album]; // Create a copy to avoid mutating the original array
+    switch (option) {
+      case 'id':
+        localStorage.setItem(`completeSort`, 'id');
+        const resultID = sortedAlbum.sort((a, b) => {
+          const idA = parseInt(card_data[a].id);
+          const idB = parseInt(card_data[b].id);
+          return idA - idB;
+        });
+        this.showing_cards = this.search.search(this.searchQuerry, resultID);
+        localStorage.setItem(
+          'complete_showing_cards',
+          JSON.stringify(this.showing_cards),
+        );
+        break;
+
+      case 'name':
+        localStorage.setItem(`completeSort`, 'name');
+        const resultName = sortedAlbum.sort((a, b) => {
+          const nameA = card_data[a].name.toLowerCase();
+          const nameB = card_data[b].name.toLowerCase();
+          return nameA.localeCompare(nameB);
+        });
+        this.showing_cards = this.search.search(this.searchQuerry, resultName);
+        localStorage.setItem(
+          'complete_showing_cards',
+          JSON.stringify(this.showing_cards),
+        );
+        break;
+
+      case 'dateAdded':
+        localStorage.setItem(`completeSort`, 'dateAdded');
+        const resultDate = sortedAlbum.sort((a, b) => {
+          const dateA = new Date(card_data[a].dateAdded);
+          const dateB = new Date(card_data[b].dateAdded);
+          return dateA.getTime() - dateB.getTime();
+        });
+        this.showing_cards = this.search.search(this.searchQuerry, resultDate);
+        localStorage.setItem(
+          'complete_showing_cards',
+          JSON.stringify(this.showing_cards),
+        );
+        break;
+
+      case 'default':
+      default:
+        localStorage.setItem(`completeSort`, 'default');
+        this.showing_cards = this.search.search(this.searchQuerry, this.album);
+        localStorage.setItem(
+          'complete_showing_cards',
+          JSON.stringify(this.showing_cards),
+        );
+        break;
+    }
   }
 }

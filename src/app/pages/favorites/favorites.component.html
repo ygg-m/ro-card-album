@@ -5,6 +5,39 @@
     (querryEmitter)="saveQuerry($event)"
     [searchQuerry]="searchQuerry"
   />
+  <div class="show-buttons">
+    <span
+      (click)="toggle('tune')"
+      appTooltip="Search Controls"
+      class="material-symbols-outlined"
+      [class.active]="show['tune']"
+    >
+      tune
+    </span>
+
+    <span
+      (click)="toggle('sort')"
+      appTooltip="Sort Controls"
+      class="material-symbols-outlined"
+      [class.active]="show['sort']"
+    >
+      sort
+    </span>
+  </div>
+
+  <app-search-parameters
+    *ngIf="show['tune']"
+    [album]="album"
+    (searchEmitter)="makeSearch($event)"
+    [searchQuerry]="searchQuerry"
+  />
+
+  <app-sort
+    *ngIf="show['sort']"
+    [active]="sort"
+    (sortEmitter)="sortAlbum($event)"
+  />
+
   <app-card-list [card_id_list]="showing_cards" />
 </section>
 
