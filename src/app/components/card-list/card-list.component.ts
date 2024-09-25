@@ -39,7 +39,7 @@ export class CardListComponent implements OnInit, OnChanges {
 
   @Input() card_id_list: string[];
 
-  currentPage: number = 0;
+  currentPage: number = this.setting.cardArray['currentPage'];
   pages_array: number[];
   cards_showing: string[];
 
@@ -87,6 +87,7 @@ export class CardListComponent implements OnInit, OnChanges {
         if (isNumber) this.currentPage = num;
     }
 
+    this.setting.changeCurrentPage(this.currentPage);
     this.update('cards_showing');
   }
 
@@ -120,12 +121,16 @@ export class CardListComponent implements OnInit, OnChanges {
       default:
         this.update('pages_array');
         this.update('cards_showing');
-        this.changePage(0);
+        this.changePage(
+          this.setting.cardArray['currentPage'] > this.totalPages()
+            ? 0
+            : this.setting.cardArray['currentPage'],
+        );
     }
   }
 
-  onSelectedValueChange(value: string) {
-    this.setting.changeNumPerPage(Number(value));
+  onSelectedValueChange(value: number) {
+    this.setting.changeNumPerPage(value);
     this.update();
   }
 }

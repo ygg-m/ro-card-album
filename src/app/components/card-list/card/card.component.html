@@ -14,7 +14,7 @@
 
   <!-- Action Buttons -->
   <div class="buttons" *ngIf="showFront">
-    <button appTooltip="Expand Card">
+    <button appTooltip="Expand Card" (click)="openCard(id)">
       <span class="material-symbols-outlined"> expand_content </span>
     </button>
 

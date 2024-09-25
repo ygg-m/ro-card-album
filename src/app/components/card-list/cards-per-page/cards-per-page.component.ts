@@ -18,14 +18,14 @@ import {
   styleUrl: './cards-per-page.component.scss',
 })
 export class CardsPerPageComponent {
-  @Output() selectedValueChange = new EventEmitter<string>();
+  @Output() selectedValueChange = new EventEmitter<number>();
   @Input() invert: boolean;
   setting = inject(SettingsService);
   open: boolean = false;
 
   elementRef = inject(ElementRef);
 
-  select(opt: string) {
+  select(opt: number) {
     this.selectedValueChange.emit(opt);
     this.open = false;
   }

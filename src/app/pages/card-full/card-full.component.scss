@@ -1,0 +1,88 @@
+.container {
+  padding: 16px;
+  height: 100%;
+  position: relative;
+}
+
+.card-image {
+  aspect-ratio: 300 / 400;
+}
+
+.info-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  .info.table {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    .item {
+      display: flex;
+      gap: 4px;
+
+      transition: 50ms;
+
+      &:hover {
+        background-color: var(--base-300);
+
+        .head {
+          background-color: var(--base-400);
+        }
+      }
+
+      .head,
+      .content {
+        height: 24px;
+
+        display: flex;
+        align-items: center;
+        justify-items: center;
+
+        border-radius: var(--radius);
+
+        transition: 50ms;
+      }
+
+      .head {
+        font-size: 0.75rem;
+
+        background-color: var(--base-300);
+        padding: 4px 8px;
+      }
+
+      .list {
+        display: flex;
+        flex-direction: column;
+      }
+    }
+
+    .content {
+    }
+  }
+}
+
+button.back {
+  position: fixed;
+  right: 8px;
+  top: 8px;
+  cursor: pointer;
+
+  width: 32px;
+  height: 32px;
+
+  background-color: var(--base-light);
+  border-radius: var(--radius);
+  border: 1px solid var(--base);
+  color: var(--base-dark);
+
+  transition: 200ms;
+
+  &:hover {
+    background-color: var(--base);
+    border-color: var(--base-dark);
+    color: var(--base-black);
+  }
+}

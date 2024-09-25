@@ -1,11 +1,12 @@
 import { TooltipDirective } from '@/directives/tooltip.directive';
+import { SettingsService } from '@/services/settings.service';
 import { CommonModule } from '@angular/common';
 import {
   Component,
   EventEmitter,
+  inject,
   Input,
   OnChanges,
-  OnInit,
   Output,
 } from '@angular/core';
 import { FormsModule } from '@angular/forms';
@@ -22,6 +23,8 @@ export class PaginationComponent implements OnChanges {
   @Input() itemsPerPage: number;
   @Input() totalItems: number;
   @Input() cardsShowing: number;
+
+  settings = inject(SettingsService);
 
   @Output() pageChange = new EventEmitter<string | number>();
 

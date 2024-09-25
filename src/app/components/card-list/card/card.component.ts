@@ -6,6 +6,7 @@ import { SettingsService } from '@/services/settings.service';
 import { CardDataItem } from '@/types/cardData';
 import { CommonModule, NgOptimizedImage } from '@angular/common';
 import { Component, inject, Input, OnInit } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-card',
@@ -29,6 +30,7 @@ export class CardComponent implements OnInit {
   showFront: boolean = false;
   cardInfo: boolean = false;
   divine_pride_url: string = 'https://www.divine-pride.net/database/item/';
+  router = inject(Router);
 
   async ngOnInit(): Promise<void> {
     if (this.id === 'random') {
@@ -57,5 +59,9 @@ export class CardComponent implements OnInit {
       this.cardInfo = true;
     }, 600);
     this.toggleFlip();
+  }
+
+  openCard(id: string) {
+    this.router.navigate(['/card', id]);
   }
 }

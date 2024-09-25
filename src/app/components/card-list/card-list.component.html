@@ -1,6 +1,9 @@
 <section>
   <!-- Pagination -->
-  <div class="pagination" *ngIf="card_id_list.length > setting.cardArray['itemsPerPage']">
+  <div
+    class="pagination"
+    *ngIf="card_id_list.length > setting.cardArray['itemsPerPage']"
+  >
     <span class="select-label"> Cards per page:</span>
     <app-cards-per-page (selectedValueChange)="onSelectedValueChange($event)" />
 

@@ -6,9 +6,11 @@ import { TooltipDirective } from '@/directives/tooltip.directive';
 import { card_data } from '@/pages/data/card_data';
 import { CardsService } from '@/services/cards.service';
 import { LocalStorageService } from '@/services/local-storage.service';
+import { NavigationService } from '@/services/navigation.service';
 import { SearchService } from '@/services/search.service';
 import { CommonModule } from '@angular/common';
 import { Component, inject, OnInit } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-complete',
@@ -28,6 +30,9 @@ export class CompleteComponent implements OnInit {
   cards = inject(CardsService);
   search = inject(SearchService);
   storage = inject(LocalStorageService);
+  navigationService = inject(NavigationService);
+  router = inject(Router);
+
   searchQuerry: string;
 
   album: string[];
@@ -46,6 +51,8 @@ export class CompleteComponent implements OnInit {
   }
 
   ngOnInit() {
+    this.navigationService.setLastPage(this.router.url);
+
     this.album = this.cards.album['complete'];
     this.searchQuerry = localStorage.getItem('search_complete') || '';
     this.show = JSON.parse(localStorage.getItem('completeShow')) || {
@@ -71,7 +78,7 @@ export class CompleteComponent implements OnInit {
   }
 
   sortAlbum(option: string) {
-    const sortedAlbum = [...this.album]; // Create a copy to avoid mutating the original array
+    const sortedAlbum = [...this.album];
     switch (option) {
       case 'id':
         localStorage.setItem(`completeSort`, 'id');

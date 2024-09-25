@@ -1,1 +1,83 @@
-<p>card-full works!</p>
+<section class="container" #componentRoot>
+  <div class="info-container">
+    <img
+      src="{{ img['url'] }}"
+      height="{{ img['height'] }}"
+      priority
+      [alt]="data.name"
+      class="card-image"
+      [class.mask]="setting.visibility['customCardDesign']"
+      (load)="imgLoad()"
+    />
+
+    <div class="info table">
+      <div class="item">
+        <span class="head">ID Number</span>
+        <span class="content">{{ data.id }}</span>
+      </div>
+
+      <div class="item">
+        <span class="head">Name</span>
+        <span class="content">{{ data.name }}</span>
+      </div>
+
+      <div class="item">
+        <span class="head">ID Name</span>
+        <span class="content">{{ data.aegisName }}</span>
+      </div>
+
+      <div class="item">
+        <span class="head">kRO Name</span>
+        <span class="content">{{ data.resName }}</span>
+      </div>
+
+      <div class="item">
+        <span class="head">Description</span>
+        <span class="content">{{ data.description }}</span>
+      </div>
+
+      <div class="item">
+        <span class="head">Date Added</span>
+        <span class="content">{{ data.dateAdded }}</span>
+      </div>
+
+      <div class="item">
+        <span class="head">Equip</span>
+        <span class="content">{{ data.compositionPos }}</span>
+      </div>
+
+      <div class="item">
+        <span class="head">Type</span>
+        <span class="content">{{ data.type }}</span>
+      </div>
+
+      <div class="item" *ngIf="data.cardSuffix">
+        <span class="head">Suffix</span>
+        <span class="content">{{ data.cardSuffix }}</span>
+      </div>
+
+      <div class="item" *ngIf="data.cardPrefix">
+        <span class="head">Prefix</span>
+        <span class="content">{{ data.cardPrefix }}</span>
+      </div>
+
+      <div class="item" *ngIf="data.dropsFromItem">
+        <span class="head">Acquired From</span>
+        <div class="list">
+          <ng-template
+            ngFor
+            let-item
+            [ngForOf]="data.dropsFromItem"
+            let-i="index"
+          >
+            <span class="content">{{ item.sourceName }}</span>
+          </ng-template>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="back" appTooltip="Close" (click)="goBack()">
+    <span class="material-symbols-outlined"> close </span>
+  </button>
+</section>

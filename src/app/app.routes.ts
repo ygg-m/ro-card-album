@@ -7,7 +7,7 @@ export const routes: Routes = [
     redirectTo: 'complete',
   },
   {
-    path: 'card-full/:id',
+    path: 'card/:id',
     loadComponent: () =>
       import('./pages/card-full/card-full.component').then(
         (c) => c.CardFullComponent,
@@ -20,6 +20,15 @@ export const routes: Routes = [
         (c) => c.CompleteComponent,
       ),
     title: 'RO Card Album - Complete',
+    children: [
+      {
+        path: ':id',
+        loadComponent: () =>
+          import('./pages/card-full/card-full.component').then(
+            (c) => c.CardFullComponent,
+          ),
+      },
+    ],
   },
   {
     path: 'favorites',

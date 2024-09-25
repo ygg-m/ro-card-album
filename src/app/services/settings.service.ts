@@ -20,6 +20,7 @@ export class SettingsService {
   cardArray: { [key: string]: number } = {
     randomCards: 6,
     itemsPerPage: 25,
+    currentPage: 1,
   };
 
   upscale: { [key: string]: string } = {
@@ -59,6 +60,12 @@ export class SettingsService {
 
   changeNumPerPage(opt: number) {
     this.cardArray['itemsPerPage'] = opt;
+    this.save();
+  }
+
+  changeCurrentPage(opt: number) {
+    this.cardArray['currentPage'] = opt;
+    this.save();
   }
 
   private save() {
