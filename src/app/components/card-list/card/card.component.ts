@@ -37,6 +37,7 @@ export class CardComponent implements OnInit {
       const randomNum = Math.floor(
         Math.random() * this.cards.album['complete'].length,
       );
+
       const randomID = this.cards.album['complete'][randomNum];
       this.data = card_data[randomID];
     } else this.data = card_data[this.id];

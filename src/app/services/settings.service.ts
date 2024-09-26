@@ -1,4 +1,5 @@
 import { inject, Injectable } from '@angular/core';
+import { BehaviorSubject } from 'rxjs';
 import { LocalStorageService } from './local-storage.service';
 
 @Injectable({
@@ -22,6 +23,22 @@ export class SettingsService {
     itemsPerPage: 25,
     currentPage: 1,
   };
+
+  upscaleSource = new BehaviorSubject<{ [key: string]: string }>({
+    model: 'realesrgan',
+    scale: 'original',
+  });
+
+  upscale$ = this.upscaleSource.asObservable();
+  setUpscale(newUpscale: { [key: string]: string }) {
+    this.upscaleSource.next(newUpscale);
+    this.save();
+  }
+  updateUpscaleProperty(key: string, value: string) {
+    const currentUpscale = this.upscaleSource.value;
+    this.upscaleSource.next({ ...currentUpscale, [key]: value });
+    this.save();
+  }
 
   upscale: { [key: string]: string } = {
     model: 'realesrgan',

@@ -1,16 +1,31 @@
 <section class="container" #componentRoot>
-  <div class="info-container">
-    <img
-      src="{{ img['url'] }}"
-      height="{{ img['height'] }}"
-      priority
-      [alt]="data.name"
-      class="card-image"
-      [class.mask]="setting.visibility['customCardDesign']"
-      (load)="imgLoad()"
-    />
+  <div class="info-container" [class]="data.type">
+    <div
+      class="img-container"
+      [ngStyle]="{
+        'border-radius.rem': borderRadius,
+        'height.px': img['height'],
+        'width.px': img['width']
+      }"
+    >
+      <img
+        src="{{ img['url'] }}"
+        height="{{ img['height'] }}"
+        priority
+        [alt]="data.name"
+        class="card-image"
+        [class.mask]="setting.visibility['customCardDesign']"
+        (load)="imgLoad()"
+        [style.border-radius]="borderRadius"
+      />
+    </div>
 
-    <div class="info table">
+    <div
+      class="info table"
+      [ngStyle]="{
+        'width.px': infoWidth
+      }"
+    >
       <div class="item">
         <span class="head">ID Number</span>
         <span class="content">{{ data.id }}</span>

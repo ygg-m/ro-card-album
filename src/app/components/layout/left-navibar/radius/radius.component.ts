@@ -1,7 +1,8 @@
 import { SettingsService } from '@/services/settings.service';
 import { ThemeService } from '@/services/theme.service';
 import { CommonModule } from '@angular/common';
-import { Component, inject, Input } from '@angular/core';
+import { Component, inject, Input, OnDestroy, OnInit } from '@angular/core';
+import { Subscription } from 'rxjs';
 
 @Component({
   selector: 'app-radius',
@@ -10,7 +11,7 @@ import { Component, inject, Input } from '@angular/core';
   templateUrl: './radius.component.html',
   styleUrl: './radius.component.scss',
 })
-export class RadiusComponent {
+export class RadiusComponent implements OnInit, OnDestroy {
   @Input() imgUrl: string;
   @Input() iconName: string;
   @Input() label: string;
@@ -18,8 +19,24 @@ export class RadiusComponent {
   @Input() value: string;
   @Input() disabled: boolean;
 
+  upscale: { [key: string]: string };
+  upscaleSubscription: Subscription;
+
   theme = inject(ThemeService);
   setting = inject(SettingsService);
+
+  ngOnInit(): void {
+    // Subscribe to the 'upscale' observable to detect changes
+    this.upscaleSubscription = this.setting.upscale$.subscribe((newUpscale) => {
+      this.setting.upscale = newUpscale;
+    });
+  }
+
+  ngOnDestroy(): void {
+    if (this.upscaleSubscription) {
+      this.upscaleSubscription.unsubscribe();
+    }
+  }
 
   toggle() {
     if (this.disabled) return;
@@ -27,7 +44,7 @@ export class RadiusComponent {
     if (this.themeName) {
       this.theme.changeTheme(this.themeName);
     } else if (this.value) {
-      this.setting.setScale(this.value);
+      this.setting.updateUpscaleProperty('scale', this.value);
     }
   }
 
