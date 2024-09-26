@@ -57,7 +57,7 @@ export class SettingsService {
 
     if (visibility) this.visibility = JSON.parse(visibility);
     if (cardArray) this.cardArray = JSON.parse(cardArray);
-    if (upscale) this.upscale = JSON.parse(upscale);
+    if (upscale) this.setUpscale(JSON.parse(upscale));
   }
 
   setScale(opt: string) {

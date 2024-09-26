@@ -8,6 +8,50 @@
         'width.px': img['width']
       }"
     >
+      <div
+        *ngIf="setting.visibility['customCardDesign']"
+        class="data"
+        [ngStyle]="{
+          'height.px': titleHeight,
+          'padding-left.px': titlePadding,
+          'padding-right.px': titlePadding
+        }"
+      >
+        <span
+          class="name"
+          [class.shrik]="data.name.length > 25"
+          [ngStyle]="{
+            'font-size.rem': titleFontSize
+          }"
+        >
+          {{
+            data.name
+              .replace("Card", "")
+              .replace("カード", "")
+              .replace("카드", "")
+          }}
+          <span
+            class="stroke"
+            [class.shrik]="data.name.length > 25"
+            [ngStyle]="{
+              'font-size.rem': titleFontSize,
+              '-webkit-text-stroke-width.px': titleStroke
+            }"
+          >
+            {{
+              data.name
+                .replace("Card", "")
+                .replace("カード", "")
+                .replace("카드", "")
+            }}
+          </span>
+        </span>
+        <span class="id" [ngStyle]="{ 'font-size.rem': fontSizeID }"
+          >#{{ data.id }}
+          <span class="stroke">#{{ data.id }} </span>
+        </span>
+      </div>
+
       <img
         src="{{ img['url'] }}"
         height="{{ img['height'] }}"

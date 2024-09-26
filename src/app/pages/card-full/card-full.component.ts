@@ -51,6 +51,12 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
   borderRadius: number = 0.25;
   favorited: boolean = false;
   url: string;
+  fontSizeID: number;
+  titleFontSize: number;
+  titleHeight: number;
+  titlePadding: number;
+  titleStroke: number;
+  titleWeight: number;
 
   // Table Info
   infoWidth: number;
@@ -61,8 +67,6 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
   }
 
   ngOnInit() {
-    // this.windowHeight = window.innerHeight;
-
     this.id = this.route.snapshot.paramMap.get('id');
     this.data = card_data[this.id];
 
@@ -76,7 +80,6 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
     this.upscaleSubscription = this.setting.upscale$.subscribe((newUpscale) => {
       this.setting.upscale = newUpscale;
       this.updateImagePath();
-      console.log(this.img['url']);
     });
   }
 
@@ -101,6 +104,12 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
     this.img['height'] = this.componentRoot.nativeElement.offsetHeight - 32;
     this.img['width'] = (this.img['height'] + 2) * 0.75;
     this.borderRadius = this.calcBorderRadius();
+    this.titleHeight = 0.068 * this.img['height'];
+    this.titleFontSize = (0.034 * this.img['height']) / 16;
+    this.fontSizeID = (0.032 * this.img['height']) / 16;
+    this.titlePadding = 0.02 * this.img['height'];
+    this.titleStroke = 0.01 * this.img['height'];
+    this.titleWeight = 1.25 * this.img['height'];
 
     // Calc Info
     this.infoWidth =
