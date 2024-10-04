@@ -2,8 +2,8 @@ import { CardListComponent } from '@/components/card-list/card-list.component';
 import { SearchParametersComponent } from '@/components/search-parameters/search-parameters.component';
 import { SearchComponent } from '@/components/search/search.component';
 import { SortComponent } from '@/components/sort/sort.component';
+import { card_data } from '@/data/card_data';
 import { TooltipDirective } from '@/directives/tooltip.directive';
-import { card_data } from '@/pages/data/card_data';
 import { CardsService } from '@/services/cards.service';
 import { LocalStorageService } from '@/services/local-storage.service';
 import { NavigationService } from '@/services/navigation.service';
@@ -33,7 +33,7 @@ export class CompleteComponent implements OnInit {
   navigationService = inject(NavigationService);
   router = inject(Router);
 
-  searchQuerry: string;
+  searchQuery: string;
 
   album: string[];
   showing_cards: string[];
@@ -54,7 +54,7 @@ export class CompleteComponent implements OnInit {
     this.navigationService.setLastPage(this.router.url);
 
     this.album = this.cards.album['complete'];
-    this.searchQuerry = localStorage.getItem('search_complete') || '';
+    this.searchQuery = localStorage.getItem('search_complete') || '';
     this.show = JSON.parse(localStorage.getItem('completeShow')) || {
       tune: false,
       sort: false,
@@ -63,7 +63,7 @@ export class CompleteComponent implements OnInit {
   }
 
   saveQuerry(value: string) {
-    this.searchQuerry = value;
+    this.searchQuery = value;
     localStorage.setItem('search_complete', value);
   }
 
@@ -87,7 +87,7 @@ export class CompleteComponent implements OnInit {
           const idB = parseInt(card_data[b].id);
           return idA - idB;
         });
-        this.showing_cards = this.search.search(this.searchQuerry, resultID);
+        this.showing_cards = this.search.search(this.searchQuery, resultID);
         localStorage.setItem(
           'complete_showing_cards',
           JSON.stringify(this.showing_cards),
@@ -101,7 +101,7 @@ export class CompleteComponent implements OnInit {
           const nameB = card_data[b].name.toLowerCase();
           return nameA.localeCompare(nameB);
         });
-        this.showing_cards = this.search.search(this.searchQuerry, resultName);
+        this.showing_cards = this.search.search(this.searchQuery, resultName);
         localStorage.setItem(
           'complete_showing_cards',
           JSON.stringify(this.showing_cards),
@@ -115,7 +115,7 @@ export class CompleteComponent implements OnInit {
           const dateB = new Date(card_data[b].dateAdded);
           return dateA.getTime() - dateB.getTime();
         });
-        this.showing_cards = this.search.search(this.searchQuerry, resultDate);
+        this.showing_cards = this.search.search(this.searchQuery, resultDate);
         localStorage.setItem(
           'complete_showing_cards',
           JSON.stringify(this.showing_cards),
@@ -125,7 +125,7 @@ export class CompleteComponent implements OnInit {
       case 'default':
       default:
         localStorage.setItem(`completeSort`, 'default');
-        this.showing_cards = this.search.search(this.searchQuerry, this.album);
+        this.showing_cards = this.search.search(this.searchQuery, this.album);
         localStorage.setItem(
           'complete_showing_cards',
           JSON.stringify(this.showing_cards),

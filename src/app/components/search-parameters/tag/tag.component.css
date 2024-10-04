@@ -1,0 +1,22 @@
+button {
+  padding: 4px 8px;
+  background-color: var(--base-300);
+  border-radius: var(--radius);
+  color: var(--base-dark);
+  border: 1px solid var(--base-light);
+  cursor: pointer;
+  transition-duration: 200ms;
+}
+button:hover {
+  background-color: var(--base-400);
+  border-color: var(--base-dark);
+}
+button.active {
+  color: var(--primary-black);
+  background-color: var(--primary-light);
+  border-color: var(--primary);
+}
+button.active:hover {
+  background-color: var(--primary);
+  border-color: var(--primary-dark);
+}/*# sourceMappingURL=tag.component.css.map */

@@ -1,33 +1,30 @@
 import json
-import os
 
-def update_card_prefix_to_suffix(json_file_path):
-    # Read the existing JSON file
-    if not os.path.exists(json_file_path):
-        raise FileNotFoundError(f"JSON file not found at {json_file_path}")
+# Read the card data
+with open('card_data.json', 'r', encoding='utf-8') as f:
+    card_data = json.load(f)
 
-    with open(json_file_path, 'r', encoding='utf-8') as json_file:
-        data = json.load(json_file)
+# Read the monster data
+with open('monster_data.json', 'r', encoding='utf-8') as f:
+    monster_data = json.load(f)
 
-    # Process each entry
-    for item in data.values():
-        card_prefix = item.get('cardPrefix')
-        if card_prefix:
-            if 'of' in card_prefix:
-                # If "of" is in cardPrefix, keep it as cardPrefix
-                item['cardPrefix'] = card_prefix
-            else:
-                # If "of" is not in cardPrefix, move it to cardSuffix and remove cardPrefix
-                item['cardSuffix'] = card_prefix
-                del item['cardPrefix']
+# Process each card
+for card_id, card_info in card_data.items():
+    monster_elements = set()
+    monster_element_levels = set()
 
-    # Write the updated data back to the JSON file
-    with open(json_file_path, 'w', encoding='utf-8') as json_file:
-        json.dump(data, json_file, ensure_ascii=False, indent=4)
+    for monster_id in card_info.get('dropFrom', []):
+        monster = monster_data.get(monster_id)
+        if monster:
+            monster_elements.add(monster.get('element'))
+            monster_element_levels.add(monster.get('elementLevel'))
 
-    print(f"JSON file updated successfully at {json_file_path}")
+    # Add the new information to the card data
+    card_info['monsterElements'] = list(monster_elements)
+    card_info['monsterElementLevels'] = list(monster_element_levels)
 
-# Example usage
-if __name__ == '__main__':
-    json_file_path = './card_data.json'
-    update_card_prefix_to_suffix(json_file_path)
+# Write the updated card data back to a file
+with open('updated_card_data.json', 'w', encoding='utf-8') as f:
+    json.dump(card_data, f, indent=4, ensure_ascii=False)
+
+print("Processing complete. Updated data written to 'updated_card_data.json'.")

@@ -14,7 +14,7 @@ export class SearchParametersComponent {
 
   @Output() searchEmitter = new EventEmitter<string[]>();
   @Input() album: string[];
-  @Input() searchQuerry: string;
+  @Input() searchQuery: string;
 
   toggle(opt: string) {
     this.search.toggle(opt);
@@ -22,7 +22,7 @@ export class SearchParametersComponent {
   }
 
   makeSearch() {
-    const value = this.searchQuerry;
+    const value = this.searchQuery;
     const result = this.search.search(value, this.album);
 
     this.searchEmitter.emit(result);

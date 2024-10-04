@@ -20,9 +20,11 @@
     "@angular/platform-browser": "^18.0.1",
     "@angular/platform-browser-dynamic": "^18.0.1",
     "@angular/router": "^18.0.1",
+    "fs-extra": "^11.2.0",
     "gsap": "^3.12.5",
     "popmotion": "^11.0.5",
     "rxjs": "~7.8.0",
+    "sharp": "^0.33.5",
     "tslib": "^2.3.0",
     "zone.js": "~0.14.3"
   },

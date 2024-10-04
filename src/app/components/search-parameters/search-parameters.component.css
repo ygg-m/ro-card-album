@@ -1,0 +1,10 @@
+.parameters {
+  font-size: 0.85rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+.parameters span {
+  margin-right: 12px;
+}/*# sourceMappingURL=search-parameters.component.css.map */

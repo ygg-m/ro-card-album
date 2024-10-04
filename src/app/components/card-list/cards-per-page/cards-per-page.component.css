@@ -1,0 +1,117 @@
+section {
+  position: relative;
+  color: var(--base-black);
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  cursor: pointer;
+}
+section span.box {
+  padding: 8px 8px 8px 16px;
+  border: 1px solid var(--base-light);
+  border-radius: var(--radius);
+  transition-duration: 200ms;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+section span.box .text {
+  width: 20px;
+}
+section span.box .icon {
+  transition-duration: 200ms;
+  transform: rotate(-90deg);
+  color: var(--base-light);
+}
+section span.box.open {
+  border-color: var(--base-black);
+}
+section span.box.open .icon {
+  transform: rotate(90deg);
+  color: var(--base-black);
+}
+section .options {
+  position: absolute;
+  z-index: 1000;
+  transition-duration: 200ms;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+section .options.invert {
+  top: none;
+  bottom: 42px;
+}
+section .options li {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 8px 32px;
+  background-color: var(--base-100);
+  transition-duration: 200ms;
+}
+section .options li:hover {
+  background-color: var(--base-200);
+}
+section .options li.active {
+  background-color: var(--base-300);
+}
+
+.custom-select {
+  position: relative;
+  /*style the items (options), including the selected item:*/
+  /*style items (options):*/
+  /*hide the items when the select box is closed:*/
+}
+.custom-select select {
+  display: none;
+}
+.custom-select .select-selected {
+  border: 1px solid var(--base);
+  border-radius: var(--radius);
+  transition-duration: 200ms;
+  /*style the arrow inside the select element:*/
+}
+.custom-select .select-selected:hover {
+  border: 1px solid var(--base-dark);
+}
+.custom-select .select-selected:after {
+  position: absolute;
+  content: "";
+  top: 14px;
+  right: 10px;
+  width: 0;
+  height: 0;
+  border: 6px solid transparent;
+  border-color: var(--base) transparent transparent transparent;
+}
+.custom-select .select-selected.select-arrow-active:after {
+  border-color: transparent transparent var(--base) transparent;
+  top: 7px;
+}
+.custom-select .select-items div,
+.custom-select .select-selected {
+  color: var(--base-black);
+  padding: 8px 16px;
+  cursor: pointer;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+.custom-select .select-items {
+  position: absolute;
+  background-color: var(--base);
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 99;
+}
+.custom-select .select-hide {
+  display: none;
+}
+.custom-select .select-items div:hover,
+.custom-select .same-as-selected {
+  background-color: var(--base-light);
+}/*# sourceMappingURL=cards-per-page.component.css.map */

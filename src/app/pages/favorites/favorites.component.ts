@@ -3,8 +3,8 @@ import { CardComponent } from '@/components/card-list/card/card.component';
 import { SearchParametersComponent } from '@/components/search-parameters/search-parameters.component';
 import { SearchComponent } from '@/components/search/search.component';
 import { SortComponent } from '@/components/sort/sort.component';
+import { card_data } from '@/data/card_data';
 import { TooltipDirective } from '@/directives/tooltip.directive';
-import { card_data } from '@/pages/data/card_data';
 import { CardsService } from '@/services/cards.service';
 import { LocalStorageService } from '@/services/local-storage.service';
 import { SearchService } from '@/services/search.service';
@@ -32,7 +32,7 @@ export class FavoritesComponent implements OnInit, OnDestroy {
   search = inject(SearchService);
   storage = inject(LocalStorageService);
 
-  searchQuerry: string = '';
+  searchQuery: string = '';
 
   album: string[];
   showing_cards: string[];
@@ -52,13 +52,13 @@ export class FavoritesComponent implements OnInit, OnDestroy {
   private subscriptions: Subscription = new Subscription();
 
   ngOnInit() {
-    this.searchQuerry = localStorage.getItem('search_favorites') || '';
+    this.searchQuery = localStorage.getItem('search_favorites') || '';
     this.show = JSON.parse(localStorage.getItem('favoriteShow')) || {
       tune: false,
       sort: false,
     };
     this.sort = localStorage.getItem('completeSort') || 'default';
-
+    console.log(this.searchQuery);
     // -------------------------------
     // Album Subscription
     // -------------------------------
@@ -70,7 +70,7 @@ export class FavoritesComponent implements OnInit, OnDestroy {
           ? JSON.parse(localStorage.getItem('favorites_showing_cards'))
           : album;
 
-        const query = this.searchQuerry;
+        const query = this.searchQuery;
         const searchLength = this.search.search(query, album).length;
         const albumLength = album.length;
 
@@ -94,7 +94,7 @@ export class FavoritesComponent implements OnInit, OnDestroy {
   }
 
   saveQuerry(value: string) {
-    this.searchQuerry = value;
+    this.searchQuery = value;
     localStorage.setItem('search_favorites', value);
   }
 
@@ -122,7 +122,7 @@ export class FavoritesComponent implements OnInit, OnDestroy {
           const idB = parseInt(card_data[b].id);
           return idA - idB;
         });
-        this.showing_cards = this.search.search(this.searchQuerry, resultID);
+        this.showing_cards = this.search.search(this.searchQuery, resultID);
 
         break;
 
@@ -133,7 +133,7 @@ export class FavoritesComponent implements OnInit, OnDestroy {
           const nameB = card_data[b].name.toLowerCase();
           return nameA.localeCompare(nameB);
         });
-        this.showing_cards = this.search.search(this.searchQuerry, resultName);
+        this.showing_cards = this.search.search(this.searchQuery, resultName);
 
         break;
 
@@ -144,13 +144,13 @@ export class FavoritesComponent implements OnInit, OnDestroy {
           const dateB = new Date(card_data[b].dateAdded);
           return dateA.getTime() - dateB.getTime();
         });
-        this.showing_cards = this.search.search(this.searchQuerry, resultDate);
+        this.showing_cards = this.search.search(this.searchQuery, resultDate);
         break;
 
       case 'default':
       default:
         localStorage.setItem(`favoritesSort`, 'default');
-        this.showing_cards = this.search.search(this.searchQuerry, this.album);
+        this.showing_cards = this.search.search(this.searchQuery, this.album);
         break;
     }
   }

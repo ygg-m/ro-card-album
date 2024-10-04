@@ -11,6 +11,9 @@ export interface CardDataItem {
   cardSuffix?: string;
   dropsFromItem: dropFrom[];
   type?: string;
+  elementColor?: string;
+  monsterElements: string[];
+  monsterElementLevels: string[];
 }
 
 type dropFrom = {

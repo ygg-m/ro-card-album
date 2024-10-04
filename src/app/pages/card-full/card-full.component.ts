@@ -1,5 +1,5 @@
+import { card_data } from '@/data/card_data';
 import { TooltipDirective } from '@/directives/tooltip.directive';
-import { card_data } from '@/pages/data/card_data';
 import { CardDescriptionParserPipe } from '@/pipes/card-description-parser.pipe';
 import { CardsService } from '@/services/cards.service';
 import { NavigationService } from '@/services/navigation.service';
@@ -14,10 +14,13 @@ import {
   inject,
   OnDestroy,
   OnInit,
+  Renderer2,
   ViewChild,
 } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { Subscription } from 'rxjs';
+import { CardIdComponent } from './card-id/card-id.component';
+import { CardTitleComponent } from './card-title/card-title.component';
 
 @Component({
   selector: 'app-card-full',
@@ -27,12 +30,13 @@ import { Subscription } from 'rxjs';
     TooltipDirective,
     CardDescriptionParserPipe,
     NgOptimizedImage,
+    CardIdComponent,
+    CardTitleComponent,
   ],
   templateUrl: './card-full.component.html',
   styleUrl: './card-full.component.scss',
 })
 export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
-  upscale: { [key: string]: string };
   upscaleSubscription: Subscription;
 
   navigationService = inject(NavigationService);
@@ -41,8 +45,11 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
   route = inject(ActivatedRoute);
   cards = inject(CardsService);
   setting = inject(SettingsService);
+  renderer = inject(Renderer2);
 
   @ViewChild('componentRoot') componentRoot: ElementRef;
+  @ViewChild('infoContainer') infoContainer: ElementRef;
+  @ViewChild('imageContainer') imageContainer!: ElementRef;
 
   // Card Info
   img: { [key: string]: string | number } = { url: '', width: 0, height: 0 };
@@ -54,9 +61,14 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
   fontSizeID: number;
   titleFontSize: number;
   titleHeight: number;
-  titlePadding: number;
+  titlePaddingX: number;
+  titlePaddingTop: number;
   titleStroke: number;
   titleWeight: number;
+  titleMarginTop: number = 0;
+  idStroke: number;
+  idPosition: string;
+  cardBackground: string;
 
   // Table Info
   infoWidth: number;
@@ -91,6 +103,7 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
 
   ngAfterViewInit(): void {
     this.updateDimensions();
+    this.updateBackgroundPath();
   }
 
   goBack() {
@@ -105,11 +118,18 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
     this.img['width'] = (this.img['height'] + 2) * 0.75;
     this.borderRadius = this.calcBorderRadius();
     this.titleHeight = 0.068 * this.img['height'];
+    this.titlePaddingX = 0.026 * this.img['width'];
     this.titleFontSize = (0.034 * this.img['height']) / 16;
     this.fontSizeID = (0.032 * this.img['height']) / 16;
-    this.titlePadding = 0.02 * this.img['height'];
+    this.titlePaddingTop = 0.02 * this.img['height'];
     this.titleStroke = 0.01 * this.img['height'];
     this.titleWeight = 1.25 * this.img['height'];
+
+    if (this.data.type === 'morocc' || this.data.type === 'essence') {
+      this.titleMarginTop = 0.07 * this.img['height'];
+    }
+
+    console.log(this.titleHeight);
 
     // Calc Info
     this.infoWidth =
@@ -146,6 +166,34 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
         this.img['url'] = `${url}${original}${id}${extension}`;
         break;
     }
+  }
+
+  updateBackgroundPath() {
+    let className = '';
+
+    if (this.data.type === 'morocc' || this.data.type === 'essence') {
+      switch (this.setting.upscale['scale']) {
+        case '2x':
+          className = 'x2';
+          break;
+        case '3x':
+          className = 'x3';
+          break;
+        case '4x':
+          className = 'x4';
+          break;
+        default:
+          className = 'original';
+          break;
+      }
+    }
+
+    // Remove any previous class and add the new one
+    this.renderer.removeClass(this.infoContainer.nativeElement, 'original');
+    this.renderer.removeClass(this.infoContainer.nativeElement, 'x2');
+    this.renderer.removeClass(this.infoContainer.nativeElement, 'x3');
+    this.renderer.removeClass(this.infoContainer.nativeElement, 'x4');
+    this.renderer.addClass(this.infoContainer.nativeElement, className);
   }
 
   calcBorderRadius(): number {

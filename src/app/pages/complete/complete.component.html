@@ -3,7 +3,7 @@
     [album]="album"
     (searchEmitter)="makeSearch($event)"
     (querryEmitter)="saveQuerry($event)"
-    [searchQuerry]="searchQuerry"
+    [searchQuery]="searchQuery"
   />
 
   <div class="show-buttons">
@@ -30,7 +30,7 @@
     *ngIf="show['tune']"
     [album]="showing_cards"
     (searchEmitter)="makeSearch($event)"
-    [searchQuerry]="searchQuerry"
+    [searchQuery]="searchQuery"
   />
 
   <app-sort

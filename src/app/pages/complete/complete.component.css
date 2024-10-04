@@ -1,0 +1,37 @@
+section {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.show-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.show-buttons span {
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+  cursor: pointer;
+  padding: 4px;
+  border-radius: var(--radius);
+  background-color: var(--base-light);
+  border: 1px solid var(--base);
+  transition-duration: 200ms;
+}
+.show-buttons span:hover {
+  background-color: var(--base);
+  border-color: var(--base-dark);
+}
+.show-buttons span.active {
+  background-color: var(--primary-light);
+  color: var(--primary-black);
+  border-color: var(--primary);
+}
+.show-buttons span.active:hover {
+  background-color: var(--primary);
+  color: var(--primary-black);
+  border-color: var(--primary-dark);
+}/*# sourceMappingURL=complete.component.css.map */

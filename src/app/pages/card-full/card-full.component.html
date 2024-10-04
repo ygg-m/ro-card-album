@@ -1,7 +1,8 @@
 <section class="container" #componentRoot>
-  <div class="info-container" [class]="data.type">
+  <div #infoContainer class="info-container" [class]="data.type">
     <div
       class="img-container"
+      #imageContainer
       [ngStyle]="{
         'border-radius.rem': borderRadius,
         'height.px': img['height'],
@@ -13,45 +14,36 @@
         class="data"
         [ngStyle]="{
           'height.px': titleHeight,
-          'padding-left.px': titlePadding,
-          'padding-right.px': titlePadding
+          'padding-left.px': titlePaddingX,
+          'padding-right.px': titlePaddingX,
+          'padding-top.px': titleMarginTop,
+          'border-top-right-radius.rem': borderRadius,
+          'border-top-left-radius.rem': borderRadius
         }"
       >
-        <span
-          class="name"
-          [class.shrik]="data.name.length > 25"
-          [ngStyle]="{
-            'font-size.rem': titleFontSize
-          }"
-        >
-          {{
-            data.name
-              .replace("Card", "")
-              .replace("カード", "")
-              .replace("카드", "")
-          }}
-          <span
-            class="stroke"
-            [class.shrik]="data.name.length > 25"
-            [ngStyle]="{
-              'font-size.rem': titleFontSize,
-              '-webkit-text-stroke-width.px': titleStroke
-            }"
-          >
-            {{
-              data.name
-                .replace("Card", "")
-                .replace("カード", "")
-                .replace("카드", "")
-            }}
-          </span>
-        </span>
-        <span class="id" [ngStyle]="{ 'font-size.rem': fontSizeID }"
-          >#{{ data.id }}
-          <span class="stroke">#{{ data.id }} </span>
-        </span>
+        <!-- NAME -->
+        <app-card-title
+          [fontSize]="titleFontSize"
+          [label]="data.name"
+          [stroke]="titleStroke"
+        />
+
+        <!-- ID -->
+        <div class="wrapper">
+          <app-card-id
+            [fontSize]="fontSizeID"
+            [id]="data.id"
+            [titleStroke]="titleStroke"
+          />
+        </div>
       </div>
 
+      <div
+        *ngIf="setting.visibility['customCardDesign']"
+        class="card-design"
+      ></div>
+
+      <!-- IMAGE -->
       <img
         src="{{ img['url'] }}"
         height="{{ img['height'] }}"
@@ -64,6 +56,7 @@
       />
     </div>
 
+    <!-- INFO -->
     <div
       class="info table"
       [ngStyle]="{

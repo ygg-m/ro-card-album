@@ -30,7 +30,8 @@ def process_card_data(input_file, output_file):
                     "id": monster_info.get("id"),
                     "dbname": monster_info.get("dbname"),
                     "name": monster_info.get("name"),
-                    "mvp": monster_info.get("mvp"),
+                    "mvp": monster_info.get("stats", {}).get("mvp"),
+                    "element": monster_info.get("stats", {}).get("element")
                 }
 
     # Save the enhanced data to a new JSON file with utf-8 encoding

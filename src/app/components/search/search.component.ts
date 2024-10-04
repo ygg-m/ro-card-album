@@ -27,7 +27,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
   @Input() album: string[];
   @Output() searchEmitter = new EventEmitter<string[]>();
   @Output() querryEmitter = new EventEmitter<string>();
-  @Input() searchQuerry: string;
+  @Input() searchQuery: string;
   @ViewChild('searchInput') searchInput: ElementRef;
 
   cards = inject(CardsService);
@@ -43,7 +43,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
 
   ngOnInit(): void {
     this.form = this.fb.group({
-      search: [this.searchQuerry || ''],
+      search: [this.searchQuery || ''],
     });
 
     this.makeSearch();
@@ -52,7 +52,7 @@ export class SearchComponent implements OnInit, AfterViewInit {
       .get('search')
       .valueChanges.pipe(debounceTime(50), distinctUntilChanged())
       .subscribe((value) => {
-        localStorage.setItem(this.searchQuerry, value);
+        localStorage.setItem(`searchQuery`, value);
         this.querryEmitter.emit(value);
         this.makeSearch();
       });

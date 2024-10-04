@@ -18,10 +18,16 @@ export class SettingsService {
     sort: false,
   };
 
+  cardFull: { [key: string]: number | string } = {
+    album: 'complete',
+    id: 0,
+    
+  };
+
   cardArray: { [key: string]: number } = {
     randomCards: 6,
     itemsPerPage: 25,
-    currentPage: 1,
+    currentPage: 0,
   };
 
   upscaleSource = new BehaviorSubject<{ [key: string]: string }>({
@@ -34,6 +40,7 @@ export class SettingsService {
     this.upscaleSource.next(newUpscale);
     this.save();
   }
+
   updateUpscaleProperty(key: string, value: string) {
     const currentUpscale = this.upscaleSource.value;
     this.upscaleSource.next({ ...currentUpscale, [key]: value });
@@ -54,10 +61,12 @@ export class SettingsService {
     const visibility = localStorage.getItem('visibility');
     const cardArray = localStorage.getItem('cardArray');
     const upscale = localStorage.getItem('upscale');
+    const currentAlbum = localStorage.getItem('currentAlbum');
 
     if (visibility) this.visibility = JSON.parse(visibility);
     if (cardArray) this.cardArray = JSON.parse(cardArray);
     if (upscale) this.setUpscale(JSON.parse(upscale));
+    if (currentAlbum) this.setUpscale(JSON.parse(currentAlbum));
   }
 
   setScale(opt: string) {

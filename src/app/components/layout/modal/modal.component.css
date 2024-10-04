@@ -1,0 +1,22 @@
+section {
+  z-index: 99999;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  margin: auto;
+  width: -moz-fit-content;
+  width: fit-content;
+  height: -moz-fit-content;
+  height: fit-content;
+  min-width: 320px;
+  padding: 16px;
+  background-color: var(--base-50);
+  border-radius: calc(var(--radius) * 2);
+  box-shadow: 0 0 46px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}/*# sourceMappingURL=modal.component.css.map */

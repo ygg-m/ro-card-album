@@ -1,0 +1,17 @@
+:host {
+  height: -moz-fit-content;
+  height: fit-content;
+}
+
+.id {
+  position: relative;
+  color: var(--card-id);
+  font-size: 0.85rem;
+  z-index: 0;
+}
+.id .stroke {
+  position: absolute;
+  right: 0;
+  z-index: -1;
+  -webkit-text-stroke-color: var(--card-id-stroke);
+}/*# sourceMappingURL=card-id.component.css.map */

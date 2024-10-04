@@ -9,4 +9,6 @@ export interface Monster {
   name: string | null;
   sprite: string;
   mvp: number;
+  // element: string;
+  // elementLevel: string;
 }

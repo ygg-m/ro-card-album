@@ -1,0 +1,17 @@
+:host {
+  height: fit-content;
+}
+
+.name {
+  color: var(--card-title);
+  font-weight: 951;
+  position: relative;
+  z-index: 0;
+
+  .stroke {
+    position: absolute;
+    left: 0;
+    z-index: -1;
+    -webkit-text-stroke-color: var(--card-title-stroke);
+  }
+}
