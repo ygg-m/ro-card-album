@@ -53,8 +53,8 @@ import { ToggleComponent } from './toggle/toggle.component';
           transform: 'translate(-240px)',
         }),
       ),
-      transition('open => closed', [animate('0.4s')]),
-      transition('closed => open', [animate('0.2s')]),
+      transition('open => closed', [animate('0.2s')]),
+      transition('closed => open', [animate('0.1s')]),
     ]),
   ],
 })

@@ -39,6 +39,7 @@ export class CardComponent implements OnInit {
       );
 
       const randomID = this.cards.album['complete'][randomNum];
+      this.id = randomID;
       this.data = card_data[randomID];
     } else this.data = card_data[this.id];
 
@@ -63,6 +64,12 @@ export class CardComponent implements OnInit {
   }
 
   openCard(id: string) {
+    this.setting.cardFull['album'] = this.getLastUrlSegment();
     this.router.navigate(['/card', id]);
+  }
+
+  getLastUrlSegment(): string {
+    const segments = this.router.url.split('/');
+    return segments[segments.length - 1];
   }
 }

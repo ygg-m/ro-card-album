@@ -129,8 +129,6 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
       this.titleMarginTop = 0.07 * this.img['height'];
     }
 
-    console.log(this.titleHeight);
-
     // Calc Info
     this.infoWidth =
       this.componentRoot.nativeElement.offsetWidth -

@@ -21,7 +21,6 @@ export class SettingsService {
   cardFull: { [key: string]: number | string } = {
     album: 'complete',
     id: 0,
-    
   };
 
   cardArray: { [key: string]: number } = {
@@ -38,12 +37,14 @@ export class SettingsService {
   upscale$ = this.upscaleSource.asObservable();
   setUpscale(newUpscale: { [key: string]: string }) {
     this.upscaleSource.next(newUpscale);
+    this.upscale = newUpscale;
     this.save();
   }
 
   updateUpscaleProperty(key: string, value: string) {
     const currentUpscale = this.upscaleSource.value;
     this.upscaleSource.next({ ...currentUpscale, [key]: value });
+    this.upscale[key] = value;
     this.save();
   }
 
@@ -66,12 +67,8 @@ export class SettingsService {
     if (visibility) this.visibility = JSON.parse(visibility);
     if (cardArray) this.cardArray = JSON.parse(cardArray);
     if (upscale) this.setUpscale(JSON.parse(upscale));
-    if (currentAlbum) this.setUpscale(JSON.parse(currentAlbum));
-  }
-
-  setScale(opt: string) {
-    this.upscale['scale'] = opt;
-    this.save();
+    if (upscale) this.upscale = JSON.parse(upscale);
+    if (currentAlbum) this.cardFull['currentAlbum'] = JSON.parse(currentAlbum);
   }
 
   toggle(key: string) {
@@ -98,5 +95,6 @@ export class SettingsService {
     this.storage.setItem('visibility', JSON.stringify(this.visibility));
     this.storage.setItem('cardArray', JSON.stringify(this.cardArray));
     this.storage.setItem('upscale', JSON.stringify(this.upscale));
+    this.storage.setItem('card full', JSON.stringify(this.cardFull));
   }
 }
