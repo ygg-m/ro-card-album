@@ -1,10 +1,12 @@
 import { card_data } from '@/data/card_data';
+import { monster_data } from '@/data/monster_data';
 import { TooltipDirective } from '@/directives/tooltip.directive';
 import { CardDescriptionParserPipe } from '@/pipes/card-description-parser.pipe';
 import { CardsService } from '@/services/cards.service';
 import { NavigationService } from '@/services/navigation.service';
 import { SettingsService } from '@/services/settings.service';
 import { CardDataItem } from '@/types/cardData';
+import { MonsterData } from '@/types/monsterData';
 import { CommonModule, Location, NgOptimizedImage } from '@angular/common';
 import {
   AfterViewInit,
@@ -59,6 +61,7 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
   favorited: boolean = false;
   url: string;
   fontSizeID: number;
+  // Card Title
   titleFontSize: number;
   titleHeight: number;
   titlePaddingX: number;
@@ -66,9 +69,15 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
   titleStroke: number;
   titleWeight: number;
   titleMarginTop: number = 0;
+  // Card ID
   idStroke: number;
   idPosition: string;
   cardBackground: string;
+  // Info Container
+  infoHeight: number;
+  infoRadius: string;
+  dropFrom: MonsterData[];
+  gap: number;
 
   // Table Info
   infoWidth: number;
@@ -87,6 +96,13 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
     this.img['height'] = 400;
 
     this.favorited = this.cards.isfavorite(this.data.id);
+
+    // Get monsters
+    const dropFrom: MonsterData = Object.fromEntries(
+      Object.entries(monster_data).filter(([id]) =>
+        this.data.dropFrom?.includes(id),
+      ),
+    ) as MonsterData;
 
     // Subscribe to the 'upscale' observable to detect changes
     this.upscaleSubscription = this.setting.upscale$.subscribe((newUpscale) => {
@@ -114,8 +130,25 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
 
   updateDimensions() {
     // Calc Image
-    this.img['height'] = this.componentRoot.nativeElement.offsetHeight - 32;
-    this.img['width'] = (this.img['height'] + 2) * 0.75;
+    const containerWidth = this.componentRoot.nativeElement.offsetWidth;
+    const containerHeight = this.componentRoot.nativeElement.offsetHeight;
+
+    // Calculate dimensions based on width
+    const widthBasedHeight = containerWidth / 0.75;
+
+    // Calculate dimensions based on height
+    const heightBasedWidth = (containerHeight - 32) * 0.75;
+
+    if (widthBasedHeight <= containerHeight - 32) {
+      // Width is the limiting factor
+      this.img['width'] = containerWidth - 32; // Subtracting 32 for padding
+      this.img['height'] = this.img['width'] / 0.75;
+    } else {
+      // Height is the limiting factor
+      this.img['height'] = containerHeight - 32;
+      this.img['width'] = this.img['height'] * 0.75;
+    }
+
     this.borderRadius = this.calcBorderRadius();
     this.titleHeight = 0.068 * this.img['height'];
     this.titlePaddingX = 0.026 * this.img['width'];
@@ -130,11 +163,15 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
     }
 
     // Calc Info
-    this.infoWidth =
-      this.componentRoot.nativeElement.offsetWidth -
-      32 -
-      16 -
-      this.img['width'];
+    this.infoHeight = Number(this.img['height']) - 32;
+
+    if (this.img['width'] * 2 - 32 >= containerWidth) {
+      this.infoRadius = `${this.borderRadius}rem`;
+      this.gap = 16;
+    } else {
+      this.infoRadius = `0 ${this.borderRadius}rem ${this.borderRadius}rem 0`;
+      this.gap = 0;
+    }
   }
 
   updateImagePath() {

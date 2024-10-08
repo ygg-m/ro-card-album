@@ -1,5 +1,13 @@
 <section class="container" #componentRoot>
-  <div #infoContainer class="info-container" [class]="data.type">
+  <div
+    #infoContainer
+    class="info-container"
+    [class]="data.type"
+    [ngStyle]="{
+      'gap.px': gap
+    }"
+  >
+    <!-- CARD -->
     <div
       class="img-container"
       #imageContainer
@@ -47,6 +55,7 @@
       <img
         src="{{ img['url'] }}"
         height="{{ img['height'] }}"
+        width="{{ img['width'] }}"
         priority
         [alt]="data.name"
         class="card-image"
@@ -60,17 +69,21 @@
     <div
       class="info table"
       [ngStyle]="{
-        'width.px': infoWidth
+        'width.px': img['width'],
+        'height.px': infoHeight,
+        'border-radius': infoRadius
       }"
     >
       <div class="item">
-        <span class="head">ID Number</span>
-        <span class="content">{{ data.id }}</span>
+        <span class="head">ID</span>
+        <span class="content" appTooltip="ID Number">{{ data.id }}</span>
       </div>
 
       <div class="item">
-        <span class="head">Name</span>
-        <span class="content">{{ data.name }}</span>
+        <span class="head">Names</span>
+        <span class="content" appTooltip="English Name">{{ data.name }}</span>
+        <span class="content" appTooltip="Korean Name">{{ data.resName }}</span>
+        <span class="content" appTooltip="ID Name">{{ data.aegisName }}</span>
       </div>
 
       <div class="item">
@@ -123,6 +136,15 @@
             let-i="index"
           >
             <span class="content">{{ item.sourceName }}</span>
+          </ng-template>
+        </div>
+      </div>
+
+      <div class="item" *ngIf="data.dropFrom.length > 0">
+        <span class="head">Drop From</span>
+        <div class="list">
+          <ng-template ngFor let-item [ngForOf]="data.dropFrom" let-i="index">
+            <!-- <span class="content">{{ item.name }}</span> -->
           </ng-template>
         </div>
       </div>
