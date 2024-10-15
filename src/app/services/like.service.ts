@@ -1,4 +1,4 @@
-import { Injectable } from '@angular/core';
+import { inject, Injectable } from '@angular/core';
 import { AngularFireAuth } from '@angular/fire/compat/auth';
 import { AngularFirestore } from '@angular/fire/compat/firestore';
 import { map } from 'rxjs/operators';
@@ -8,11 +8,9 @@ import { map } from 'rxjs/operators';
 })
 export class LikeService {
   firestore = inject(AngularFirestore);
+  auth = inject(AngularFireAuth);
 
-  constructor(
-    private firestore: AngularFirestore,
-    private auth: AngularFireAuth,
-  ) {}
+  constructor() {}
 
   async likeItem(itemId: string) {
     const user = await this.auth.currentUser;
@@ -83,4 +81,6 @@ export class LikeService {
       query = query.where('lastLikedAt', '>=', startDate);
     }
 
-    return query
+    return query.valueChanges({ idField: 'id' });
+  }
+}

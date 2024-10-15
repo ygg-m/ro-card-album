@@ -17,6 +17,7 @@ import { CardsFoundComponent } from './cards-found/cards-found.component';
 import { CardsPerPageComponent } from './cards-per-page/cards-per-page.component';
 import { PaginationComponent } from './pagination/pagination.component';
 
+
 @Component({
   selector: 'app-card-list',
   standalone: true,

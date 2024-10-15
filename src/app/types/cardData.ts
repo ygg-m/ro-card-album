@@ -12,6 +12,8 @@ export interface CardDataItem {
   dropsFromItem: dropFrom[];
   type?: string;
   elementColor?: string;
+  htmlDescription: string;
+  parsedDescription: string;
 }
 
 type dropFrom = {

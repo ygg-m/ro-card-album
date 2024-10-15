@@ -5,7 +5,14 @@ import { CardsService } from '@/services/cards.service';
 import { SettingsService } from '@/services/settings.service';
 import { CardDataItem } from '@/types/cardData';
 import { CommonModule, NgOptimizedImage } from '@angular/common';
-import { Component, inject, Input, OnInit } from '@angular/core';
+import {
+  Component,
+  inject,
+  Input,
+  OnInit,
+  ViewEncapsulation,
+} from '@angular/core';
+import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
 import { Router } from '@angular/router';
 
 @Component({
@@ -17,6 +24,7 @@ import { Router } from '@angular/router';
     CardDescriptionParserPipe,
     TooltipDirective,
   ],
+  encapsulation: ViewEncapsulation.None,
   templateUrl: './card.component.html',
   styleUrl: './card.component.scss',
 })
@@ -27,10 +35,12 @@ export class CardComponent implements OnInit {
   setting = inject(SettingsService);
   url: string;
   favorited: boolean;
+  liked: boolean;
   showFront: boolean = false;
   cardInfo: boolean = false;
   divine_pride_url: string = 'https://www.divine-pride.net/database/item/';
   router = inject(Router);
+  sanitizer = inject(DomSanitizer);
 
   async ngOnInit(): Promise<void> {
     if (this.id === 'random') {
@@ -54,6 +64,11 @@ export class CardComponent implements OnInit {
     this.favorited = this.cards.isfavorite(this.data.id);
   }
 
+  toggleLike() {
+    // this.cards.toggleFavorite(this.data.id);
+    this.liked = !this.liked;
+  }
+
   toggleFlip() {
     this.showFront = !this.showFront;
   }
@@ -73,5 +88,9 @@ export class CardComponent implements OnInit {
   getLastUrlSegment(): string {
     const segments = this.router.url.split('/');
     return segments[segments.length - 1];
+  }
+
+  getDescriptionHTML(): SafeHtml {
+    return this.sanitizer.bypassSecurityTrustHtml(this.data.htmlDescription);
   }
 }

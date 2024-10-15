@@ -9,31 +9,53 @@
         src="https://www.google.com/s2/favicons?sz=64&domain_url=https://www.divine-pride.net/"
         alt="Divine Pride Icon"
       />
+      Divine Pride
     </a>
   </div>
 
   <!-- Action Buttons -->
   <div class="buttons" *ngIf="showFront">
-    <button appTooltip="Expand Card" (click)="openCard(id)">
-      <span class="material-symbols-outlined"> expand_content </span>
-    </button>
+    <div class="left">
+      <button
+        *ngIf="!liked"
+        class="button-like"
+        appTooltip="Like"
+        (click)="toggleLike()"
+      >
+        <span class="material-symbols-outlined"> favorite </span>
+      </button>
+      <button
+        *ngIf="liked"
+        class="button-like favorited"
+        appTooltip="Remove Like"
+        (click)="toggleLike()"
+      >
+        <span class="material-symbols-outlined"> favorite </span>
+      </button>
 
-    <button
-      class="favorited"
-      appTooltip="Remove from Favorites"
-      *ngIf="favorited"
-      (click)="toggleFavorite()"
-    >
-      <span class="material-symbols-outlined"> star </span>
-    </button>
+      <button
+        class="favorited"
+        appTooltip="Remove from Favorites"
+        *ngIf="favorited"
+        (click)="toggleFavorite()"
+      >
+        <span class="material-symbols-outlined"> star </span>
+      </button>
 
-    <button
-      *ngIf="!favorited"
-      appTooltip="Add to Favorites"
-      (click)="toggleFavorite()"
-    >
-      <span class="material-symbols-outlined"> star </span>
-    </button>
+      <button
+        *ngIf="!favorited"
+        appTooltip="Add to Favorites"
+        (click)="toggleFavorite()"
+      >
+        <span class="material-symbols-outlined"> star </span>
+      </button>
+    </div>
+
+    <div class="right">
+      <button appTooltip="Expand Card" (click)="openCard(id)">
+        <span class="material-symbols-outlined"> expand_content </span>
+      </button>
+    </div>
   </div>
 
   <div
@@ -78,10 +100,7 @@
         </div>
 
         <div class="description-container">
-          <div
-            class="description"
-            [innerHTML]="data.description | cardDescriptionParser"
-          ></div>
+          <div class="description" [innerHTML]="getDescriptionHTML()"></div>
         </div>
       </div>
 
