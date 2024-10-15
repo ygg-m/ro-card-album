@@ -12,8 +12,6 @@ export interface CardDataItem {
   dropsFromItem: dropFrom[];
   type?: string;
   elementColor?: string;
-  monsterElements: string[];
-  monsterElementLevels: string[];
 }
 
 type dropFrom = {

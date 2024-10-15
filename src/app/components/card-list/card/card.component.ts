@@ -1,4 +1,4 @@
-import { card_data } from '@/data/card_data';
+import card_data from '@/data/card_data.json';
 import { TooltipDirective } from '@/directives/tooltip.directive';
 import { CardDescriptionParserPipe } from '@/pipes/card-description-parser.pipe';
 import { CardsService } from '@/services/cards.service';
@@ -42,6 +42,8 @@ export class CardComponent implements OnInit {
       this.id = randomID;
       this.data = card_data[randomID];
     } else this.data = card_data[this.id];
+
+    console.log(this.data);
 
     this.url = `../../assets/card/original/${this.data.id}.bmp`;
     this.favorited = this.cards.isfavorite(this.data.id);

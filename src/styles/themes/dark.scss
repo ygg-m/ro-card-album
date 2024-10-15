@@ -1,3 +1,13 @@
+@mixin generate-theme-variations($prefix, $color) {
+  #{$prefix}: $color;
+  #{$prefix}-light: lighten($color, 10%);
+  #{$prefix}-dark: darken($color, 10%);
+  #{$prefix}-white: lighten($color, 40%);
+  #{$prefix}-black: darken($color, 40%);
+}
+
+
+
 $dark-theme: (
   // Primary
   primary: #0ea5e9,
@@ -49,3 +59,4 @@ $dark-theme: (
   border: 0,
   radius: 0.25rem
 );
+

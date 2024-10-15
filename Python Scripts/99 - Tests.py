@@ -1,30 +1,32 @@
-import json
+import os
+import shutil
+from pathlib import Path
 
-# Read the card data
-with open('card_data.json', 'r', encoding='utf-8') as f:
-    card_data = json.load(f)
+def compare_and_copy(folder1, folder2, output_folder):
+    # Create output folder if it doesn't exist
+    Path(output_folder).mkdir(parents=True, exist_ok=True)
 
-# Read the monster data
-with open('monster_data.json', 'r', encoding='utf-8') as f:
-    monster_data = json.load(f)
+    # Get sets of filenames from both folders
+    files1 = set(os.listdir(folder1))
+    files2 = set(os.listdir(folder2))
 
-# Process each card
-for card_id, card_info in card_data.items():
-    monster_elements = set()
-    monster_element_levels = set()
+    # Find files unique to each folder
+    unique_to_folder1 = files1 - files2
+    unique_to_folder2 = files2 - files1
 
-    for monster_id in card_info.get('dropFrom', []):
-        monster = monster_data.get(monster_id)
-        if monster:
-            monster_elements.add(monster.get('element'))
-            monster_element_levels.add(monster.get('elementLevel'))
+    # Copy unique files from folder1 to output
+    for file in unique_to_folder1:
+        shutil.copy2(os.path.join(folder1, file), os.path.join(output_folder, file))
+        print(f"Copied {file} from folder1 to output")
 
-    # Add the new information to the card data
-    card_info['monsterElements'] = list(monster_elements)
-    card_info['monsterElementLevels'] = list(monster_element_levels)
+    # Copy unique files from folder2 to output
+    for file in unique_to_folder2:
+        shutil.copy2(os.path.join(folder2, file), os.path.join(output_folder, file))
+        print(f"Copied {file} from folder2 to output")
 
-# Write the updated card data back to a file
-with open('updated_card_data.json', 'w', encoding='utf-8') as f:
-    json.dump(card_data, f, indent=4, ensure_ascii=False)
+# Example usage
+folder1 = "C:/Games/Ragnarök Online/kRO/data/texture/유저인터페이스/cardbmp"
+folder2 = "D:/GitHub/ro-card-viewer/src/assets/card/card_jpg"
+output_folder = "./output_folder"
 
-print("Processing complete. Updated data written to 'updated_card_data.json'.")
+compare_and_copy(folder1, folder2, output_folder)

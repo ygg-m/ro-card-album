@@ -1,4 +1,5 @@
-import { card_data } from '@/data/card_data';
+import card_data from '@/data/card_data.json';
+
 import { imageFiles } from '@/data/image_files';
 import { monster_data } from '@/data/monster_data';
 import { inject, Injectable } from '@angular/core';

@@ -3,7 +3,8 @@ import { CardComponent } from '@/components/card-list/card/card.component';
 import { SearchParametersComponent } from '@/components/search-parameters/search-parameters.component';
 import { SearchComponent } from '@/components/search/search.component';
 import { SortComponent } from '@/components/sort/sort.component';
-import { card_data } from '@/data/card_data';
+import card_data from '@/data/card_data.json';
+
 import { TooltipDirective } from '@/directives/tooltip.directive';
 import { CardsService } from '@/services/cards.service';
 import { LocalStorageService } from '@/services/local-storage.service';

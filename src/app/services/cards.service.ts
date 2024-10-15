@@ -1,4 +1,5 @@
-import { card_data } from '@/data/card_data';
+import card_data from '@/data/card_data.json';
+
 import { inject, Injectable } from '@angular/core';
 import { BehaviorSubject } from 'rxjs';
 import { LocalStorageService } from './local-storage.service';

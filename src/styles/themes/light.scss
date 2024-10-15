@@ -1,16 +1,12 @@
+@mixin generate-theme-variations($prefix, $color) {
+  #{$prefix}: $color;
+  #{$prefix}-light: lighten($color, 10%);
+  #{$prefix}-dark: darken($color, 10%);
+  #{$prefix}-white: lighten($color, 40%);
+  #{$prefix}-black: darken($color, 40%);
+}
+
 $light-theme: (
-  // Primary
-  primary: #0ea5e9,
-  primary-light: #7dd3fc,
-  primary-dark: #0369a1,
-  primary-white: #f0f9ff,
-  primary-black: #082f49,
-  // Secondary
-  secondary: #ec4899,
-  secondary-light: #f472b6,
-  secondary-dark: #db2777,
-  secondary-white: #fdf2f8,
-  secondary-black: #500724,
   // Base
   base: #6b7280,
   base-light: #9ca3af,
