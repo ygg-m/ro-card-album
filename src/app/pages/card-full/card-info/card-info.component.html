@@ -39,7 +39,7 @@
 
   <div class="item">
     <span class="head">Equip</span>
-    <span class="content" appTooltip="Where can you Equip the Card">{{
+    <span class="content" appTooltip="Equipment the card can be inserted">{{
       data.compositionPos
     }}</span>
   </div>
@@ -58,12 +58,34 @@
 
   <div class="item" *ngIf="data.cardSuffix">
     <span class="head">Suffix</span>
-    <span class="content">{{ data.cardSuffix }}</span>
+    <span
+      class="content"
+      appTooltip="{{
+        '&quot;' +
+          data.compositionPos +
+          ' Name' +
+          '&quot;' +
+          ' ' +
+          data.cardSuffix
+      }}"
+      >{{ data.cardSuffix }}</span
+    >
   </div>
 
   <div class="item" *ngIf="data.cardPrefix">
     <span class="head">Prefix</span>
-    <span class="content">{{ data.cardPrefix }}</span>
+    <span
+      class="content"
+      appTooltip="{{
+        data.cardPrefix +
+          ' ' +
+          '&quot;' +
+          data.compositionPos +
+          ' Name' +
+          '&quot;'
+      }}"
+      >{{ data.cardPrefix }}</span
+    >
   </div>
 
   <div class="item" *ngIf="data.dropsFromItem">
@@ -80,17 +102,25 @@
             [alt]="item.sourceName"
             class="icon"
           />
-          {{ item.sourceName }}
+          <span> {{ item.sourceName + " (" + item.chance / 100 + "%)" }}</span>
         </a>
       </ng-template>
     </div>
   </div>
 
-  <div class="item" *ngIf="data.dropFrom?.length > 0">
+  <div class="item" *ngIf="monsters?.length > 0">
     <span class="head">Drop From</span>
     <div class="list">
-      <ng-template ngFor let-item [ngForOf]="data.dropFrom" let-i="index">
-        <!-- <span class="content">{{ item.name }}</span> -->
+      <ng-template ngFor let-monster [ngForOf]="monsters" let-i="index">
+        <div class="content monster">
+          <img
+            [src]="'../../assets/sprites/monster/' + monster.id + '.png'"
+            [alt]="monster.name"
+          />
+          <div class="monster-info">
+            <span [class.mvp]="monster.mvp">{{ monster.name }}</span>
+          </div>
+        </div>
       </ng-template>
     </div>
   </div>

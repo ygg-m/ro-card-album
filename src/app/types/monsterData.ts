@@ -6,9 +6,13 @@ export interface MonsterData {
 export interface Monster {
   id: number;
   dbname: string;
-  name: string | null;
-  sprite: string;
-  mvp: number;
-  // element: string;
-  // elementLevel: string;
+  name: string;
+  level: number;
+  mvp: boolean;
+  element: string;
+  elementLevel: string;
+  spawn: string[];
+  propertyTable: {
+    [key: string]: number;
+  };
 }

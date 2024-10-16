@@ -1,5 +1,5 @@
 import card_data from '@/data/card_data.json';
-import { monster_data } from '@/data/monster_data';
+import monster_data from '@/data/monster_data.json';
 import { TooltipDirective } from '@/directives/tooltip.directive';
 import { CardDescriptionParserPipe } from '@/pipes/card-description-parser.pipe';
 import { CardsService } from '@/services/cards.service';

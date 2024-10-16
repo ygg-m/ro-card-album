@@ -1,7 +1,7 @@
 import card_data from '@/data/card_data.json';
 
 import { imageFiles } from '@/data/image_files';
-import { monster_data } from '@/data/monster_data';
+import monster_data from '@/data/monster_data.json';
 import { inject, Injectable } from '@angular/core';
 import { CardsService } from './cards.service';
 import { LocalStorageService } from './local-storage.service';

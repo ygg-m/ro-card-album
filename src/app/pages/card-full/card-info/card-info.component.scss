@@ -67,7 +67,37 @@
 
     .list {
       display: flex;
-      flex-direction: column;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 4px;
+
+      a {
+        color: var(--primary);
+        text-decoration: none;
+
+        &:hover {
+          background-color: var(--primary);
+          color: var(--primary-white);
+        }
+      }
+    }
+
+    .monster {
+      gap: 8px;
+
+      .monster-info {
+        display: flex;
+        flex-direction: row;
+        width: 100%;
+
+        .mvp {
+          color: ;
+        }
+
+        span:first-child {
+          font-weight: bold;
+        }
+      }
     }
   }
 
