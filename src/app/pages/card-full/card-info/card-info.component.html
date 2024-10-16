@@ -1,0 +1,94 @@
+<!-- INFO -->
+<div
+  class="info table"
+  [ngStyle]="{
+    'width.px': width * 1.5,
+    'padding-left.px': width * 0.5 + 16,
+    'margin-left.px': width * 0.5 - width,
+    'height.px': height,
+    'border-radius.rem': radius
+  }"
+>
+  <div class="item">
+    <span class="head">ID</span>
+    <span class="content" appTooltip="ID Number">{{ data.id }}</span>
+  </div>
+
+  <div class="item">
+    <span class="head">Names</span>
+    <span class="content" appTooltip="English Name">{{ data.name }}</span>
+    <span class="content" appTooltip="Korean Name">{{ data.resName }}</span>
+    <span class="content" appTooltip="ID Name">{{ data.aegisName }}</span>
+  </div>
+
+  <div class="item">
+    <span class="head">ID Name</span>
+    <span class="content">{{ data.aegisName }}</span>
+  </div>
+
+  <div class="item">
+    <span class="head">kRO Name</span>
+    <span class="content">{{ data.resName }}</span>
+  </div>
+
+  <div class="item">
+    <span class="head">Description</span>
+    <span class="content" appTooltip="Description of the Card">{{
+      data.description
+    }}</span>
+  </div>
+
+  <div class="item">
+    <span class="head">Date Added</span>
+    <span class="content" appTooltip="When the card was added to kRO Sakray">{{
+      data.dateAdded
+    }}</span>
+  </div>
+
+  <div class="item">
+    <span class="head">Equip</span>
+    <span class="content" appTooltip="Where can you Equip the Card">{{
+      data.compositionPos
+    }}</span>
+  </div>
+
+  <div class="item">
+    <span class="head">Type</span>
+    <span
+      appTooltip="Card Type"
+      class="content"
+      [ngStyle]="{
+        'text-transform': data.type == 'mvp' ? 'uppercase' : 'capitalize'
+      }"
+      >{{ data.type }}</span
+    >
+  </div>
+
+  <div class="item" *ngIf="data.cardSuffix">
+    <span class="head">Suffix</span>
+    <span class="content">{{ data.cardSuffix }}</span>
+  </div>
+
+  <div class="item" *ngIf="data.cardPrefix">
+    <span class="head">Prefix</span>
+    <span class="content">{{ data.cardPrefix }}</span>
+  </div>
+
+  <div class="item" *ngIf="data.dropsFromItem">
+    <span class="head">Acquired From</span>
+    <div class="list">
+      <ng-template ngFor let-item [ngForOf]="data.dropsFromItem" let-i="index">
+        <span class="content">{{ item.sourceName }}</span>
+      </ng-template>
+    </div>
+  </div>
+
+  <div class="item" *ngIf="data.dropFrom?.length > 0">
+    <span class="head">Drop From</span>
+    <div class="list">
+      <ng-template ngFor let-item [ngForOf]="data.dropFrom" let-i="index">
+        <!-- <span class="content">{{ item.name }}</span> -->
+      </ng-template>
+    </div>
+  </div>
+</div>

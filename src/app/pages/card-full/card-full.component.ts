@@ -22,6 +22,7 @@ import {
 import { ActivatedRoute, Router } from '@angular/router';
 import { Subscription } from 'rxjs';
 import { CardIdComponent } from './card-id/card-id.component';
+import { CardInfoComponent } from './card-info/card-info.component';
 import { CardTitleComponent } from './card-title/card-title.component';
 
 @Component({
@@ -34,6 +35,7 @@ import { CardTitleComponent } from './card-title/card-title.component';
     NgOptimizedImage,
     CardIdComponent,
     CardTitleComponent,
+    CardInfoComponent,
   ],
   templateUrl: './card-full.component.html',
   styleUrl: './card-full.component.scss',
@@ -273,5 +275,9 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
       // If there's an error loading the upscaled image, keep the original
       this.isLoading = false;
     };
+  }
+
+  number(string: string | number): number {
+    return Number(string);
   }
 }

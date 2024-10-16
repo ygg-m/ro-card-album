@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "rocardalbum",
     "public": "dist/ro-card-viewer/browser",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
     "rewrites": [

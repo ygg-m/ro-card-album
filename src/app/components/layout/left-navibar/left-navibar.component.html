@@ -30,87 +30,92 @@
       </div>
     </section>
 
-    <button
+    <!-- <button
       [class.active]="setting.visibility['settings']"
       class="setting-button"
       (click)="toggleSetting()"
     >
       <span class="material-symbols-outlined"> settings </span>
       <span>Settings</span>
-    </button>
+    </button> -->
+
+    <div class="settings">
+      <div class="top">
+        <h3>Settings</h3>
+
+        <button (click)="closeSettings()">
+          <span class="close material-symbols-outlined"> close </span>
+        </button>
+      </div>
+
+      <div class="settings-content">
+        <div class="group">
+          <h3 class="title">
+            <span class="material-symbols-outlined"> visibility </span>
+            Visibility
+          </h3>
+          <section class="items">
+            <div>
+              <app-toggle [value]="'customCardDesign'">
+                Custom Card Design
+              </app-toggle>
+            </div>
+          </section>
+        </div>
+
+        <div class="group">
+          <h3 class="title">
+            <span class="material-symbols-outlined"> fullscreen </span>
+            Upscale
+          </h3>
+          <section class="items">
+            <div>
+              <app-radius
+                [label]="'Original Scale (300x400)'"
+                [value]="'original'"
+              />
+              <app-radius [label]="'Upscale 2x (600x800)'" [value]="'2x'" />
+              <app-radius [label]="'Upscale 3x (900x1200)'" [value]="'3x'" />
+              <app-radius [label]="'Upscale 4x (1200x1600)'" [value]="'4x'" />
+            </div>
+          </section>
+        </div>
+
+        <div class="group">
+          <h3 class="title">
+            <span class="material-symbols-outlined"> palette </span>
+            Theme
+          </h3>
+          <section class="items">
+            <div>
+              <app-radius
+                [iconName]="'light_mode'"
+                [label]="'Light'"
+                [themeName]="'light'"
+              />
+
+              <app-radius
+                [iconName]="'dark_mode'"
+                [label]="'Dark'"
+                [themeName]="'dark'"
+              />
+
+              <app-radius
+                [imgUrl]="'../../../../assets/icons/ro-icon.jpg'"
+                [label]="'Ragnarök UI'"
+                [themeName]="'ro'"
+                [disabled]="true"
+              />
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
   </div>
+
   <app-footer />
 </section>
 
-<app-modal *ngIf="setting.visibility['settings']">
-  <div class="top">
-    <h3>Settings</h3>
-
-    <button (click)="closeSettings()">
-      <span class="close material-symbols-outlined"> close </span>
-    </button>
-  </div>
-
-  <div class="settings-content">
-    <div class="group">
-      <h3 class="title">
-        <span class="material-symbols-outlined"> visibility </span>
-        Visibility
-      </h3>
-      <section class="items">
-        <div>
-          <app-toggle [value]="'customCardDesign'">
-            Custom Card Design
-          </app-toggle>
-        </div>
-      </section>
-    </div>
-
-    <div class="group">
-      <h3 class="title">
-        <span class="material-symbols-outlined"> fullscreen </span>
-        Upscale
-      </h3>
-      <section class="items">
-        <div>
-          <app-radius
-            [label]="'Original Scale (300x400)'"
-            [value]="'original'"
-          />
-          <app-radius [label]="'Upscale 2x (600x800)'" [value]="'2x'" />
-          <app-radius [label]="'Upscale 3x (900x1200)'" [value]="'3x'" />
-          <app-radius [label]="'Upscale 4x (1200x1600)'" [value]="'4x'" />
-        </div>
-      </section>
-    </div>
-
-    <div class="group">
-      <h3 class="title">
-        <span class="material-symbols-outlined"> palette </span>
-        Theme
-      </h3>
-      <section class="items">
-        <div>
-          <app-radius
-            [iconName]="'light_mode'"
-            [label]="'Light'"
-            [themeName]="'light'"
-          />
-
-          <app-radius
-            [iconName]="'dark_mode'"
-            [label]="'Dark'"
-            [themeName]="'dark'"
-          />
-
-          <app-radius
-            [imgUrl]="'../../../../assets/icons/ro-icon.jpg'"
-            [label]="'Ragnarök UI'"
-            [themeName]="'ro'"
-            [disabled]="true"
-          />
-        </div>
-      </section>
-    </div>
-  </div>
-</app-modal>
+<!-- <app-modal *ngIf="setting.visibility['settings']">
+  
+</app-modal> -->
