@@ -1,11 +1,3 @@
-@mixin generate-theme-variations($prefix, $color) {
-  #{$prefix}: $color;
-  #{$prefix}-light: lighten($color, 10%);
-  #{$prefix}-dark: darken($color, 10%);
-  #{$prefix}-white: lighten($color, 40%);
-  #{$prefix}-black: darken($color, 40%);
-}
-
 $light-theme: (
   // Primary
   primary: #0ea5e9,
@@ -26,7 +18,7 @@ $light-theme: (
   base-white: #f9fafb,
   base-black: #030712,
   base-50: #f9fafb,
-  base-50-50: rgb(249, 250, 251, 0.65),
+  base-50-50: rgba(249, 250, 251, 0.65),
   base-100: #f3f4f6,
   base-200: #e5e7eb,
   base-300: #d1d5db,
@@ -54,6 +46,43 @@ $light-theme: (
   neutral-800: #262626,
   neutral-900: #171717,
   neutral-950: #0a0a0a,
+  // Additional colors
+  purple-poison: #5e255e,
+  purple-poison-text: #ffc3ff,
+  cyan: #1c7d7d,
+  cyan-text: #b3ffff,
+  red: #c72e2e,
+  red-text: #ffd9d9,
+  blue: #2a2abd,
+  blue-text: #d9d9ff,
+  purple: #594da4,
+  purple-text: #e6e0ff,
+  green-cyan: #47976a,
+  green-cyan-text: #d1ffe6,
+  orange: #ad813e,
+  orange-text: #fff2d9,
+  gray-light: #d3d3d3,
+  gray-light-text: #000000,
+  red-light: #c72e2e,
+  red-light-text: #ffd9d9,
+  blue-gray: #6996ad,
+  blue-gray-text: #f0f8ff,
+  white: #ffffff,
+  white-text: #000000,
+  lime: #22b722,
+  lime-text: #e6ffe6,
+  gray-dark: #808080,
+  gray-dark-text: #ffffff,
+  black: #000000,
+  black-text: #ffffff,
+  gray: #777777,
+  gray-text: #ffffff,
+  blue-dark: #153369,
+  blue-dark-text: #b3d1ff,
+  blue-purple: #3a3ab4,
+  blue-purple-text: #e0e0ff,
+  green: #47976a,
+  green-text: #d1ffe6,
   border: 0,
   radius: 0.25rem
 );

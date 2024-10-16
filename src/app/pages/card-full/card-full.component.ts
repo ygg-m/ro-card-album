@@ -14,6 +14,7 @@ import {
   ElementRef,
   HostListener,
   inject,
+  NgZone,
   OnDestroy,
   OnInit,
   Renderer2,
@@ -50,6 +51,7 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
   cards = inject(CardsService);
   setting = inject(SettingsService);
   renderer = inject(Renderer2);
+  ngZone = inject(NgZone);
 
   @ViewChild('componentRoot') componentRoot: ElementRef;
   @ViewChild('infoContainer') infoContainer: ElementRef;
@@ -69,6 +71,7 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
   favorited: boolean = false;
   url: string;
   fontSizeID: number;
+  flex: string;
 
   // Card Title
   titleFontSize: number;
@@ -85,6 +88,7 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
   cardBackground: string;
 
   // Info Container
+  resizeObserver: ResizeObserver;
   infoHeight: number;
   infoRadius: string;
   dropFrom: MonsterData[];
@@ -129,9 +133,13 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
     if (this.upscaleSubscription) {
       this.upscaleSubscription.unsubscribe();
     }
+    if (this.resizeObserver) {
+      this.resizeObserver.disconnect();
+    }
   }
 
   ngAfterViewInit(): void {
+    this.setupResizeObserver();
     this.updateDimensions();
     this.updateBackgroundPath();
   }
@@ -141,6 +149,28 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
   }
 
   imgLoad() {}
+
+  setupResizeObserver() {
+    if (!this.infoContainer) {
+      console.error('infoContainer is not available');
+      return;
+    }
+
+    try {
+      this.resizeObserver = new ResizeObserver((entries) => {
+        this.ngZone.run(() => {
+          for (let entry of entries) {
+            this.updateDimensions();
+          }
+        });
+      });
+
+      this.resizeObserver.observe(this.infoContainer.nativeElement);
+      console.log('ResizeObserver set up successfully');
+    } catch (error) {
+      console.error('Error setting up ResizeObserver:', error);
+    }
+  }
 
   updateDimensions() {
     // Calc Image
@@ -171,6 +201,7 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
     this.titlePaddingTop = 0.02 * this.img['height'];
     this.titleStroke = 0.01 * this.img['height'];
     this.titleWeight = 1.25 * this.img['height'];
+    this.flex = containerWidth < this.img['width'] * 2 ? 'column' : 'row';
 
     if (this.data.type === 'morocc' || this.data.type === 'essence') {
       this.titleMarginTop = 0.07 * this.img['height'];

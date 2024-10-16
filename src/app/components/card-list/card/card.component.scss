@@ -692,76 +692,76 @@
             }
 
             .purple-poison {
-              background-color: #5e255e;
-              color: #ffc3ff;
+              background-color: var(--purple-poison);
+              color: var(--purple-poison-text);
             }
             .cyan {
-              background-color: #1c7d7d;
-              color: #b3ffff;
+              background-color: var(--cyan);
+              color: var(--cyan-text);
             }
             .red {
-              background-color: #c72e2e;
-              color: #ffd9d9;
+              background-color: var(--red);
+              color: var(--red-text);
             }
             .blue {
-              background-color: #2a2abd;
-              color: #d9d9ff;
+              background-color: var(--blue);
+              color: var(--blue-text);
             }
             .purple {
-              background-color: #594da4;
-              color: #e6e0ff;
+              background-color: var(--purple);
+              color: var(--purple-text);
             }
             .green-cyan {
-              background-color: #47976a;
-              color: #d1ffe6;
+              background-color: var(--green-cyan);
+              color: var(--green-cyan-text);
             }
             .orange {
-              background-color: #ad813e;
-              color: #fff2d9;
+              background-color: var(--orange);
+              color: var(--orange-text);
             }
             .gray-light {
-              background-color: #d3d3d3;
-              color: #000000;
+              background-color: var(--gray-light);
+              color: var(--gray-light-text);
             }
             .red-light {
-              background-color: #c72e2e;
-              color: #ffd9d9;
+              background-color: var(--red-light);
+              color: var(--red-light-text);
             }
             .blue-gray {
-              background-color: #6996ad;
-              color: #f0f8ff;
+              background-color: var(--blue-gray);
+              color: var(--blue-gray-text);
             }
             .white {
-              background-color: #ffffff;
-              color: #000000;
+              background-color: var(--white);
+              color: var(--white-text);
             }
             .lime {
-              background-color: #22b722;
-              color: #e6ffe6;
+              background-color: var(--lime);
+              color: var(--lime-text);
             }
             .gray-dark {
-              background-color: #808080;
-              color: #ffffff;
+              background-color: var(--gray-dark);
+              color: var(--gray-dark-text);
             }
             .black {
-              background-color: #000000;
-              color: #ffffff;
+              background-color: var(--black);
+              color: var(--black-text);
             }
             .gray {
-              background-color: #777777;
-              color: #ffffff;
+              background-color: var(--gray);
+              color: var(--gray-text);
             }
             .blue-dark {
-              background-color: #153369;
-              color: #b3d1ff;
+              background-color: var(--blue-dark);
+              color: var(--blue-dark-text);
             }
             .blue-purple {
-              background-color: #3a3ab4;
-              color: #e0e0ff;
+              background-color: var(--blue-purple);
+              color: var(--blue-purple-text);
             }
             .green {
-              background-color: #47976a;
-              color: #d1ffe6;
+              background-color: var(--green);
+              color: var(--green-text);
             }
           }
         }

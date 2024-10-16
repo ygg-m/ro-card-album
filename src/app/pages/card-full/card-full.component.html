@@ -4,7 +4,8 @@
     class="info-container"
     [class]="data.type"
     [ngStyle]="{
-      'gap.px': gap
+      'gap.px': gap,
+      'flex-direction': flex
     }"
   >
     <!-- CARD -->
@@ -83,6 +84,7 @@
       [height]="infoHeight"
       [radius]="borderRadius"
       [data]="data"
+      [flex]="flex"
     />
   </div>
 
