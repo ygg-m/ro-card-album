@@ -1,0 +1,17 @@
+<div class="item" *ngIf="suffix">
+  <span class="head">Suffix</span>
+  <span
+    class="content"
+    appTooltip="{{ '&quot;' + equip + ' Name' + '&quot;' + ' ' + suffix }}"
+    >{{ suffix }}</span
+  >
+</div>
+
+<div class="item" *ngIf="prefix">
+  <span class="head">Prefix</span>
+  <span
+    class="content"
+    appTooltip="{{ prefix + ' ' + '&quot;' + equip + ' Name' + '&quot;' }}"
+    >{{ prefix }}</span
+  >
+</div>

@@ -1,5 +1,14 @@
+// Imports
+@use "../../../../styles/mixins" as mix;
+
+// Variables
+:root {
+  --radius: 0.25rem;
+  --transition-duration: 0.25s;
+}
+
+// Main Styles
 .info.table {
-  // Colors
   --bg-color: linear-gradient(var(--base-50) 0%, var(--base-200) 100%);
   --border-color: var(--base-light);
   --bg-item: var(--base-50-50);
@@ -7,129 +16,75 @@
   --id-color: var(--base-50);
 
   position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-
+  @include mix.flex(column, nowrap, flex-start, stretch, 16px);
   padding: 16px;
-  border-top-right-radius: var(--radius);
-  border-bottom-right-radius: var(--radius);
+  @include mix.borderRadius;
   border: 1px solid var(--border-color);
-  background-color: var(--bg-color);
-  background-image: var(--bg-color);
-  overflow: hidden;
+  background: var(--bg-color);
   overflow-y: auto;
-  filter: drop-shadow(0 10px 6px rgb(0, 0, 0, 0.35));
+  filter: drop-shadow(0 10px 6px rgba(0, 0, 0, 0.35));
+}
 
-  .top {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
+hr {
+  width: 100%;
+  border: none;
+  border-top: 1px dashed var(--base-300);
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  translate: 0.25s;
+
+  &:hover {
+    background-color: var(--primary);
+    color: var(--primary-white);
   }
 
-  .item {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    border-radius: var(--radius);
+  &.divine-pride {
+    @include mix.borderRadius;
+    @include mix.flex(row, nowrap, flex-start, center, 4px);
+    padding: 6px;
+    transition: var(--transition-duration);
+    background-color: var(--base-200);
+    border: 1px solid var(--base-300);
 
-    transition: 50ms;
+    img {
+      padding: 0;
+    }
 
     &:hover {
-      .head {
-      }
-
-      .content {
-      }
-    }
-
-    .head,
-    .content {
-      display: flex;
-      align-items: center;
-      justify-items: center;
-      gap: 6px;
-
-      border-radius: var(--radius);
-
-      transition: 50ms;
-    }
-
-    .content {
-      &:hover {
-        background-color: var(--base-200);
-      }
-    }
-
-    .head {
-      font-size: 0.95rem;
-    }
-
-    .list {
-      display: flex;
-      flex-direction: row;
-      flex-wrap: wrap;
-      gap: 4px;
-
-      a {
-        color: var(--primary);
-        text-decoration: none;
-
-        &:hover {
-          background-color: var(--primary);
-          color: var(--primary-white);
-        }
-      }
-    }
-
-    .monster {
-      gap: 8px;
-
-      .monster-info {
-        display: flex;
-        flex-direction: row;
-        width: 100%;
-
-        .mvp {
-          color: ;
-        }
-
-        span:first-child {
-          font-weight: bold;
-        }
-      }
+      background-color: var(--primary);
+      border-color: var(--primary-dark);
+      color: var(--primary-white);
     }
   }
+}
 
-  .description {
-    .content {
-      padding: 8px;
-      display: flex;
-      flex-direction: column;
-      align-items: start;
-      justify-content: start;
+// This can be used as a base style for InfoEquipComponent, InfoSuffixPrefixComponent, etc.
+.item {
+  @include mix.flex($gap: 6px);
+  @include mix.borderRadius;
+  transition: var(--transition-duration);
 
-      overflow-y: auto;
-      line-height: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
+  .head,
+  .content {
+    @include mix.flex(row, nowrap, center, center, 6px);
+    @include mix.borderRadius;
+    transition: var(--transition-duration);
+  }
 
-      width: 100%;
-
-      .description-text-color {
-        padding: 2px 6px;
-        border-radius: var(--radius);
-        font-size: 0.95rem;
-        color: white;
-      }
-    }
+  .head {
+    font-size: 0.95rem;
   }
 
   .content {
     padding: 4px 8px;
     background-color: var(--base-100);
     border: 1px solid var(--base-300);
-    // box-shadow: 0 2px 3px rgb(0, 0, 0, 0.2);
+
+    &:hover {
+      background-color: var(--base-200);
+    }
   }
 }

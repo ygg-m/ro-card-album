@@ -2,14 +2,14 @@
 @use "./styles/themes/dark.scss" as td;
 @use "./styles/themes/ro.scss" as tr;
 @use "./styles/variables" as v;
-@use "./styles/mixin" as mix;
+@use "./styles/mixins" as mix;
 
 // Reset CSS
 @include mix.reset-all;
 
 // Base Mixins
 @include mix.colors;
-@include mix.flex;
+@include mix.flex-utils;
 @include mix.btn;
 
 // Base Styles
@@ -31,6 +31,15 @@ body {
 
 .theme-ro {
   @include mix.generate-custom-properties(tr.$ro-theme);
+}
+
+// Utility Classes
+.flex-row {
+  @include mix.flex($gap: 16px);
+}
+
+.flex-justify-between {
+  @include mix.flex($justify: space-between);
 }
 
 .tooltip {

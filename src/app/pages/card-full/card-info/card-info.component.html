@@ -9,91 +9,53 @@
     'border-radius.rem': radius
   }"
 >
-  <div class="top">
-    <div class="item">
-      <span class="head">ID</span>
-      <span class="content" appTooltip="ID Number">{{ data.id }}</span>
+  <div class="flex-justify-between">
+    <!-- ID / DATE -->
+    <div class="flex-row">
+      <app-info-id [id]="data.id" />
+      <app-info-date-added [date]="data.dateAdded" />
     </div>
 
-    <div class="item">
-      <span class="head">Date Added</span>
-      <span
-        class="content"
-        appTooltip="When the card was added to kRO Sakray"
-        >{{ data.dateAdded }}</span
-      >
-    </div>
-  </div>
-
-  <div class="item">
-    <span class="head">Names</span>
-    <span class="content" appTooltip="English Name">{{ data.name }}</span>
-    <span class="content" appTooltip="Korean Name">{{ data.resName }}</span>
-    <span class="content" appTooltip="ID Name">{{ data.aegisName }}</span>
-  </div>
-
-  <div class="item description">
-    <span class="head">Description</span>
-    <div class="content" [innerHTML]="getDescriptionHTML()"></div>
-  </div>
-
-  <div class="item">
-    <span class="head">Equip</span>
-    <span class="content" appTooltip="Equipment the card can be inserted">{{
-      data.compositionPos
-    }}</span>
-  </div>
-
-  <div class="item">
-    <span class="head">Type</span>
-    <span
-      appTooltip="Card Type"
-      class="content"
-      [ngStyle]="{
-        'text-transform': data.type == 'mvp' ? 'uppercase' : 'capitalize'
-      }"
-      >{{ data.type }}</span
+    <!-- DIVINE PRIDE LINK -->
+    <a
+      class="divine-pride"
+      [href]="'https://www.divine-pride.net/database/item/' + data.id"
     >
+      <img
+        src="https://www.google.com/s2/favicons?sz=64&domain_url=https://www.divine-pride.net/"
+        alt="Divine Pride Icon"
+      />
+      See Card
+    </a>
   </div>
 
-  <div class="item" *ngIf="data.cardSuffix">
-    <span class="head">Suffix</span>
-    <span
-      class="content"
-      appTooltip="{{
-        '&quot;' +
-          data.compositionPos +
-          ' Name' +
-          '&quot;' +
-          ' ' +
-          data.cardSuffix
-      }}"
-      >{{ data.cardSuffix }}</span
-    >
+  <app-info-names
+    [name]="data.name"
+    [resName]="data.resName"
+    [aegisName]="data.aegisName"
+  />
+
+  <app-info-description [description]="data.htmlDescription" />
+
+  <div class="flex-row">
+    <app-info-equip [equip]="data.compositionPos" />
+    <app-info-suffix-prefix
+      [suffix]="data.cardSuffix"
+      [prefix]="data.cardPrefix"
+      [equip]="data.compositionPos"
+    />
+
+    <app-info-type [type]="data.type" />
   </div>
 
-  <div class="item" *ngIf="data.cardPrefix">
-    <span class="head">Prefix</span>
-    <span
-      class="content"
-      appTooltip="{{
-        data.cardPrefix +
-          ' ' +
-          '&quot;' +
-          data.compositionPos +
-          ' Name' +
-          '&quot;'
-      }}"
-      >{{ data.cardPrefix }}</span
-    >
-  </div>
+  <hr *ngIf="data.dropsFromItem.length > 0 || monsters?.length > 0" />
 
-  <div class="item" *ngIf="data.dropsFromItem">
+  <div class="item" *ngIf="data.dropsFromItem.length > 0">
     <span class="head">Acquired From</span>
     <div class="list">
       <ng-template ngFor let-item [ngForOf]="data.dropsFromItem" let-i="index">
         <a
-          appTooltip="See it on Divine-Pride.net"
+          [appTooltip]="'divine-pride.net/database/item/' + item.sourceId"
           class="content"
           [href]="'https://www.divine-pride.net/database/item/' + item.sourceId"
         >
@@ -118,7 +80,36 @@
             [alt]="monster.name"
           />
           <div class="monster-info">
-            <span [class.mvp]="monster.mvp">{{ monster.name }}</span>
+            <div class="info-container">
+              <span>
+                <span class="name" [ngStyle]="{ 'font-weight': 600 }">
+                  {{ monster.name }}
+
+                  <span class="mvp" *ngIf="monster.mvp">MVP</span>
+                </span>
+                <span class="id">#{{ monster.id }}</span>
+              </span>
+
+              <div class="flex-row">
+                <span class="level">Lv{{ monster.level }}</span>
+                <div class="element">
+                  <span class="element-name">{{ monster.element }}</span>
+                  <span class="element-level">{{ monster.elementLevel }}</span>
+                </div>
+              </div>
+            </div>
+            <a
+              class="divine-pride"
+              [href]="
+                'https://www.divine-pride.net/database/monster/' + monster.id
+              "
+            >
+              <img
+                src="https://www.google.com/s2/favicons?sz=64&domain_url=https://www.divine-pride.net/"
+                alt="Divine Pride Icon"
+              />
+              See Monster
+            </a>
           </div>
         </div>
       </ng-template>

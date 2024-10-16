@@ -1,0 +1,43 @@
+@use "../../../../../styles/mixins" as mix;
+// This can be used as a base style for InfoEquipComponent, InfoSuffixPrefixComponent, etc.
+.item {
+  @include mix.flex($gap: 6px);
+  @include mix.borderRadius;
+  transition: var(--transition-duration);
+
+  .head,
+  .content {
+    @include mix.flex(column, wrap, center, center, 8px);
+    @include mix.borderRadius;
+    transition: var(--transition-duration);
+  }
+
+  .head {
+    font-size: 0.95rem;
+  }
+
+  &.description > .content {
+    @include mix.flex(
+      $direction: column,
+      $justify: start,
+      $align: start,
+      $gap: 4px
+    );
+    line-height: 1.5;
+  }
+
+  .content {
+    padding: 4px 8px;
+    background-color: var(--base-100);
+    border: 1px solid var(--base-300);
+
+    &:hover {
+      background-color: var(--base-200);
+    }
+  }
+}
+
+.description-text-color {
+  padding: 2px 8px;
+  border-radius: var(--radius);
+}
