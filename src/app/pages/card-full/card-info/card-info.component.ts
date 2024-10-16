@@ -4,7 +4,6 @@ import { CardDataItem } from '@/types/cardData';
 import { Monster } from '@/types/monsterData';
 import { CommonModule } from '@angular/common';
 import { Component, Input, OnInit } from '@angular/core';
-import { InfoTypeComponent } from '../info-type/info-type.component';
 import { InfoAcquiredFromComponent } from './info-acquired-from/info-acquired-from.component';
 import { InfoDateAddedComponent } from './info-date-added/info-date-added.component';
 import { InfoDescriptionComponent } from './info-description/info-description.component';
@@ -13,6 +12,7 @@ import { InfoEquipComponent } from './info-equip/info-equip.component';
 import { InfoIdComponent } from './info-id/info-id.component';
 import { InfoNamesComponent } from './info-names/info-names.component';
 import { InfoSuffixPrefixComponent } from './info-suffix-prefix/info-suffix-prefix.component';
+import { InfoTypeComponent } from './info-type/info-type.component';
 
 @Component({
   selector: 'app-card-info',

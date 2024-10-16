@@ -1,1 +1,45 @@
-<p>info-drop-from works!</p>
+<div class="item" *ngIf="list?.length > 0">
+  <span class="head">Drop From</span>
+  <div class="list">
+    <ng-template ngFor let-monster [ngForOf]="list" let-i="index">
+      <div class="content monster">
+        <img
+          [src]="'../../assets/sprites/monster/' + monster.id + '.png'"
+          [alt]="monster.name"
+        />
+        <div class="monster-info">
+          <div class="info-container">
+            <span>
+              <span class="name" [ngStyle]="{ 'font-weight': 600 }">
+                {{ monster.name }}
+
+                <span class="mvp" *ngIf="monster.mvp">MVP</span>
+              </span>
+              <span class="id">#{{ monster.id }}</span>
+            </span>
+
+            <div class="flex-row">
+              <span class="level">Lv{{ monster.level }}</span>
+              <div class="element">
+                <span class="element-name">{{ monster.element }}</span>
+                <span class="element-level">{{ monster.elementLevel }}</span>
+              </div>
+            </div>
+          </div>
+          <a
+            class="divine-pride"
+            [href]="
+              'https://www.divine-pride.net/database/monster/' + monster.id
+            "
+          >
+            <img
+              src="https://www.google.com/s2/favicons?sz=64&domain_url=https://www.divine-pride.net/"
+              alt="Divine Pride Icon"
+            />
+            See Monster
+          </a>
+        </div>
+      </div>
+    </ng-template>
+  </div>
+</div>

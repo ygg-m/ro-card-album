@@ -1,1 +1,19 @@
-<p>info-acquired-from works!</p>
+<div class="item" *ngIf="list.length > 0">
+  <span class="head">Acquired From</span>
+  <div class="list">
+    <ng-template ngFor let-item [ngForOf]="list" let-i="index">
+      <a
+        [appTooltip]="'divine-pride.net/database/item/' + item.sourceId"
+        class="content"
+        [href]="'https://www.divine-pride.net/database/item/' + item.sourceId"
+      >
+        <img
+          [src]="'../../../../assets/items/' + item.sourceId + '.png'"
+          [alt]="item.sourceName"
+          class="icon"
+        />
+        <span> {{ item.sourceName + " (" + item.chance / 100 + "%)" }}</span>
+      </a>
+    </ng-template>
+  </div>
+</div>
