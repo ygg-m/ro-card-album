@@ -1,6 +1,6 @@
 import { TooltipDirective } from '@/directives/tooltip.directive';
 import { CommonModule } from '@angular/common';
-import { Component, Input, OnInit } from '@angular/core';
+import { Component, Input } from '@angular/core';
 
 @Component({
   selector: 'app-info-suffix-prefix',
@@ -9,14 +9,8 @@ import { Component, Input, OnInit } from '@angular/core';
   templateUrl: './info-suffix-prefix.component.html',
   styleUrl: './info-suffix-prefix.component.scss',
 })
-export class InfoSuffixPrefixComponent implements OnInit {
+export class InfoSuffixPrefixComponent {
   @Input() equip: string;
   @Input() suffix: string;
   @Input() prefix: string;
-
-  ngOnInit(): void {
-    console.log(this.equip);
-    console.log(this.suffix);
-    console.log(this.prefix);
-  }
 }

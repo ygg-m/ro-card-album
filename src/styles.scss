@@ -8,7 +8,7 @@
 @include mix.reset-all;
 
 // Base Mixins
-@include mix.colors;
+@include mix.tailwind-like-utils;
 @include mix.flex-utils;
 @include mix.btn;
 

@@ -1,0 +1,246 @@
+@use "../../../../../styles/mixins" as mix;
+
+.item {
+  .head {
+  }
+  .list {
+    // Flex
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    //
+    .content {
+      // Flex
+      flex-direction: row;
+      justify-content: start;
+      align-items: start;
+      // Structure
+      position: relative;
+      width: 100%;
+      padding: 8px;
+      //
+
+      // Hover
+      &:hover {
+        .monster-info {
+          .divine-pride {
+            // Style
+            opacity: 100;
+          }
+        }
+      }
+
+      // Childs
+      .image {
+        width: fit-content;
+        flex-shrink: 0; // Prevent the image from shrinking
+      }
+      .monster-info {
+        // Flex
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        justify-content: space-between;
+        flex-grow: 1;
+        // Structure
+        // width: 100%;
+        //
+
+        .divine-pride {
+          // Flex
+          display: flex;
+          justify-content: start;
+          align-items: center;
+          gap: 4px;
+          // Structure
+          position: absolute;
+          right: 8px;
+          bottom: 8px;
+          width: fit-content;
+          // Style
+          transition: 0.25s;
+          opacity: 0;
+          padding: 4px 4px;
+          border-radius: var(--radius);
+          text-decoration: none;
+          color: var(--primary);
+          border: 1px solid var(--primary);
+          //
+
+          &:hover {
+            color: var(--primary-white);
+            background-color: var(--primary);
+            border: 1px solid var(--primary-dark);
+          }
+        }
+
+        .info-container {
+          // Flex
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          align-content: start;
+          gap: 8px;
+          // Structure
+          width: 100%;
+          //
+
+          .top-container {
+            // Flex
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            // flex-wrap: wrap;
+            // Structure
+            width: 100%;
+            //
+
+            .name {
+              // Flex
+              display: flex;
+              gap: 4px;
+              flex-grow: 1;
+              // Structure
+              //
+
+              .mvp {
+                // Flex
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                // Style
+                font-size: 0.8rem;
+                color: #7a4001;
+                background-color: #fbd71b;
+                border: 1px solid #7a4001;
+                padding: 2px 4px;
+                border-radius: var(--radius);
+                //
+              }
+            }
+
+            .id {
+              // Flex
+              flex-shrink: 0; // Prevent ID from shrinking
+              // Structure
+              padding: 2px 6px;
+              // Style
+              font-size: 0.9rem;
+              background-color: var(--base-200);
+              border: 1px solid var(--base-300);
+              border-radius: var(--radius);
+              //
+            }
+          }
+
+          .middle-container {
+            // Flex
+            display: flex;
+            gap: 8px;
+
+            .level {
+              // Style
+              font-size: 0.85rem;
+              padding: 2px 4px;
+              --color: var(--base-300);
+              background-color: var(--base-200);
+              //
+            }
+
+            .element {
+              // Flex
+              display: flex;
+              gap: 4px;
+              // Style
+              font-size: 0.85rem;
+              padding: 2px 4px;
+              background-color: var(--bg-color);
+              color: var(--text-color);
+              border-color: var(--bg-color);
+              //
+
+              .element-name {
+                // Style
+                // padding: 2px 0 2px 4px;
+                //
+              }
+
+              .element-level {
+                // Style
+                // font-weight: bold;
+                // padding: 2px 4px 2px 4px;
+                // background-color: var(--bg-color);
+                // color: var(--text-color);
+                // border-radius: var(--radius);
+                //
+              }
+            }
+
+            .neutral {
+              --bg-color: #e0e0e0;
+              --text-color: #333333;
+            }
+
+            .water {
+              --bg-color: #0066cc;
+              --text-color: #99ccff;
+            }
+
+            .earth {
+              --bg-color: #664422;
+              --text-color: #ddaa77;
+            }
+
+            .fire {
+              --bg-color: #992222;
+              --text-color: #ff9999;
+            }
+
+            .wind {
+              --bg-color: #336622;
+              --text-color: #aaff88;
+            }
+
+            .poison {
+              --bg-color: #006600;
+              --text-color: #66ff66;
+            }
+
+            .holy {
+              --bg-color: #999900;
+              --text-color: #ffffaa;
+            }
+
+            .dark {
+              --bg-color: #330066;
+              --text-color: #cc99ff;
+            }
+
+            .ghost {
+              --bg-color: #555555;
+              --text-color: #eeeeee;
+            }
+
+            .undead {
+              --bg-color: #000000;
+              --text-color: #aaaaaa;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.bullet {
+  // Flex
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  // Style
+  padding: 2px 4px;
+  border-radius: var(--radius);
+  border: 1px solid var(--color);
+  //
+}

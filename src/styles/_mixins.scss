@@ -8,7 +8,287 @@
   }
 }
 
-@mixin colors {
+@mixin tailwind-like-utils {
+  // Flexbox
+  .flex {
+    display: flex;
+  }
+  .inline-flex {
+    display: inline-flex;
+  }
+  .flex-row {
+    flex-direction: row;
+  }
+  .flex-row-reverse {
+    flex-direction: row-reverse;
+  }
+  .flex-col {
+    flex-direction: column;
+  }
+  .flex-col-reverse {
+    flex-direction: column-reverse;
+  }
+  .flex-wrap {
+    flex-wrap: wrap;
+  }
+  .flex-nowrap {
+    flex-wrap: nowrap;
+  }
+  .flex-wrap-reverse {
+    flex-wrap: wrap-reverse;
+  }
+
+  // Flex grow and shrink
+  .flex-1 {
+    flex: 1 1 0%;
+  }
+  .flex-auto {
+    flex: 1 1 auto;
+  }
+  .flex-initial {
+    flex: 0 1 auto;
+  }
+  .flex-none {
+    flex: none;
+  }
+  .flex-grow {
+    flex-grow: 1;
+  }
+  .flex-grow-0 {
+    flex-grow: 0;
+  }
+  .flex-shrink {
+    flex-shrink: 1;
+  }
+  .flex-shrink-0 {
+    flex-shrink: 0;
+  }
+
+  // Justify Content
+  .justify-start {
+    justify-content: flex-start;
+  }
+  .justify-end {
+    justify-content: flex-end;
+  }
+  .justify-center {
+    justify-content: center;
+  }
+  .justify-between {
+    justify-content: space-between;
+  }
+  .justify-around {
+    justify-content: space-around;
+  }
+  .justify-evenly {
+    justify-content: space-evenly;
+  }
+
+  // Align Items
+  .items-start {
+    align-items: flex-start;
+  }
+  .items-end {
+    align-items: flex-end;
+  }
+  .items-center {
+    align-items: center;
+  }
+  .items-baseline {
+    align-items: baseline;
+  }
+  .items-stretch {
+    align-items: stretch;
+  }
+
+  // Align Self
+  .self-auto {
+    align-self: auto;
+  }
+  .self-start {
+    align-self: flex-start;
+  }
+  .self-end {
+    align-self: flex-end;
+  }
+  .self-center {
+    align-self: center;
+  }
+  .self-stretch {
+    align-self: stretch;
+  }
+
+  // Align Content
+  .content-center {
+    align-content: center;
+  }
+  .content-start {
+    align-content: flex-start;
+  }
+  .content-end {
+    align-content: flex-end;
+  }
+  .content-between {
+    align-content: space-between;
+  }
+  .content-around {
+    align-content: space-around;
+  }
+  .content-evenly {
+    align-content: space-evenly;
+  }
+
+  // Gap
+  @for $i from 0 through 8 {
+    .gap-#{$i} {
+      gap: #{$i * 0.25}rem;
+    }
+  }
+
+  // Width and Height
+  @for $i from 0 through 6 {
+    .w-#{$i} {
+      width: #{$i * 25%};
+    }
+    .h-#{$i} {
+      height: #{$i * 25%};
+    }
+  }
+  .w-full {
+    width: 100%;
+  }
+  .h-full {
+    height: 100%;
+  }
+  .w-screen {
+    width: 100vw;
+  }
+  .h-screen {
+    height: 100vh;
+  }
+
+  // Margin and Padding
+  $spaces: (0, 1, 2, 3, 4, 5, 6, 8, 10, 12, 16, 20, 24, 32);
+  @each $space in $spaces {
+    .m-#{$space} {
+      margin: #{$space * 0.25}rem;
+    }
+    .mx-#{$space} {
+      margin-left: #{$space * 0.25}rem;
+      margin-right: #{$space * 0.25}rem;
+    }
+    .my-#{$space} {
+      margin-top: #{$space * 0.25}rem;
+      margin-bottom: #{$space * 0.25}rem;
+    }
+    .mt-#{$space} {
+      margin-top: #{$space * 0.25}rem;
+    }
+    .mr-#{$space} {
+      margin-right: #{$space * 0.25}rem;
+    }
+    .mb-#{$space} {
+      margin-bottom: #{$space * 0.25}rem;
+    }
+    .ml-#{$space} {
+      margin-left: #{$space * 0.25}rem;
+    }
+
+    .p-#{$space} {
+      padding: #{$space * 0.25}rem;
+    }
+    .px-#{$space} {
+      padding-left: #{$space * 0.25}rem;
+      padding-right: #{$space * 0.25}rem;
+    }
+    .py-#{$space} {
+      padding-top: #{$space * 0.25}rem;
+      padding-bottom: #{$space * 0.25}rem;
+    }
+    .pt-#{$space} {
+      padding-top: #{$space * 0.25}rem;
+    }
+    .pr-#{$space} {
+      padding-right: #{$space * 0.25}rem;
+    }
+    .pb-#{$space} {
+      padding-bottom: #{$space * 0.25}rem;
+    }
+    .pl-#{$space} {
+      padding-left: #{$space * 0.25}rem;
+    }
+  }
+
+  // Text alignment
+  .text-left {
+    text-align: left;
+  }
+  .text-center {
+    text-align: center;
+  }
+  .text-right {
+    text-align: right;
+  }
+  .text-justify {
+    text-align: justify;
+  }
+
+  // Font weight
+  .font-thin {
+    font-weight: 100;
+  }
+  .font-light {
+    font-weight: 300;
+  }
+  .font-normal {
+    font-weight: 400;
+  }
+  .font-medium {
+    font-weight: 500;
+  }
+  .font-semibold {
+    font-weight: 600;
+  }
+  .font-bold {
+    font-weight: 700;
+  }
+  .font-extrabold {
+    font-weight: 800;
+  }
+  .font-black {
+    font-weight: 900;
+  }
+
+  // Display
+  .block {
+    display: block;
+  }
+  .inline-block {
+    display: inline-block;
+  }
+  .inline {
+    display: inline;
+  }
+  .hidden {
+    display: none;
+  }
+
+  // Position
+  .static {
+    position: static;
+  }
+  .fixed {
+    position: fixed;
+  }
+  .absolute {
+    position: absolute;
+  }
+  .relative {
+    position: relative;
+  }
+  .sticky {
+    position: sticky;
+  }
 }
 
 @mixin flex-utils {

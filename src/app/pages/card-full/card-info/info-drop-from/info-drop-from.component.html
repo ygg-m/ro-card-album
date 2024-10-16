@@ -1,31 +1,57 @@
 <div class="item" *ngIf="list?.length > 0">
   <span class="head">Drop From</span>
-  <div class="list">
+
+  <div class="list" [ngStyle]="{ 'flex-direction': 'column', width: '100%' }">
     <ng-template ngFor let-monster [ngForOf]="list" let-i="index">
-      <div class="content monster">
+      <div class="content">
+        <!-- IMAGE -->
         <img
+          class="image"
           [src]="'../../assets/sprites/monster/' + monster.id + '.png'"
           [alt]="monster.name"
         />
+
         <div class="monster-info">
+          <!-- DATA -->
           <div class="info-container">
-            <span>
-              <span class="name" [ngStyle]="{ 'font-weight': 600 }">
-                {{ monster.name }}
+            <div class="top-container">
+              <!-- NAME -->
+              <div class="name" [ngStyle]="{ 'font-weight': 600 }">
+                <span>{{ monster.name }}</span>
 
+                <!-- MVP FLAG -->
                 <span class="mvp" *ngIf="monster.mvp">MVP</span>
-              </span>
-              <span class="id">#{{ monster.id }}</span>
-            </span>
-
-            <div class="flex-row">
-              <span class="level">Lv{{ monster.level }}</span>
-              <div class="element">
-                <span class="element-name">{{ monster.element }}</span>
-                <span class="element-level">{{ monster.elementLevel }}</span>
               </div>
+
+              <!-- ID -->
+              <span class="id">#{{ monster.id }}</span>
             </div>
+
+            <!-- LEVEL -->
+            <div class="middle-container">
+              <div class="item">
+                <span class="head">Level</span>
+                <span class="level bullet">{{ monster.level }}</span>
+              </div>
+
+              <!-- ELEMENT -->
+              <div class="item">
+                <span class="head">Element</span>
+                <div
+                  class="element bullet"
+                  [class]="monster.element.toLowerCase()"
+                >
+                  <span class="element-name">{{ monster.element }}</span>
+                  <span class="element-level">{{ monster.elementLevel }}</span>
+                </div>
+              </div>
+              <!--  -->
+            </div>
+            <!--  -->
           </div>
+          <!--  -->
+
+          <!-- DIVINE PRIDE -->
           <a
             class="divine-pride"
             [href]="
