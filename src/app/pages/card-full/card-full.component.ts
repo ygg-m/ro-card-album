@@ -52,6 +52,12 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
   @ViewChild('componentRoot') componentRoot: ElementRef;
   @ViewChild('infoContainer') infoContainer: ElementRef;
   @ViewChild('imageContainer') imageContainer!: ElementRef;
+  @ViewChild('cardImage') cardImage: ElementRef;
+
+  // Card Image
+  isLoading: boolean = true;
+  originalImageUrl: string;
+  upscaledImageUrl: string;
 
   // Card Info
   img: { [key: string]: string | number } = { url: '', width: 0, height: 0 };
@@ -61,6 +67,7 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
   favorited: boolean = false;
   url: string;
   fontSizeID: number;
+
   // Card Title
   titleFontSize: number;
   titleHeight: number;
@@ -69,10 +76,12 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
   titleStroke: number;
   titleWeight: number;
   titleMarginTop: number = 0;
+
   // Card ID
   idStroke: number;
   idPosition: string;
   cardBackground: string;
+
   // Info Container
   infoHeight: number;
   infoRadius: string;
@@ -96,6 +105,9 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
     this.img['height'] = 400;
 
     this.favorited = this.cards.isfavorite(this.data.id);
+
+    this.updateImagePath();
+    this.loadImage();
 
     // Get monsters
     const dropFrom: MonsterData = Object.fromEntries(
@@ -181,24 +193,24 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
     const upscale3x = 'upscale/realesrgan/3x/';
     const upscale4x = 'upscale/realesrgan/4x/';
     const id = this.data.id;
-    const extension =
-      this.setting.upscale['scale'] === 'original' ? '.bmp' : '.jpg';
+
+    const originalExtension = '.bmp';
+    const upscaledExtension = '.jpg';
+
+    this.originalImageUrl = `${url}${original}${id}${originalExtension}`;
 
     switch (this.setting.upscale['scale']) {
-      case 'original':
-        this.img['url'] = `${url}${original}${id}${extension}`;
-        break;
       case '2x':
-        this.img['url'] = `${url}${upscale2x}${id}${extension}`;
+        this.img['url'] = `${url}${upscale2x}${id}${upscaledExtension}`;
         break;
       case '3x':
-        this.img['url'] = `${url}${upscale3x}${id}${extension}`;
+        this.img['url'] = `${url}${upscale3x}${id}${upscaledExtension}`;
         break;
       case '4x':
-        this.img['url'] = `${url}${upscale4x}${id}${extension}`;
+        this.img['url'] = `${url}${upscale4x}${id}${upscaledExtension}`;
         break;
       default:
-        this.img['url'] = `${url}${original}${id}${extension}`;
+        this.img['url'] = this.originalImageUrl;
         break;
     }
   }
@@ -236,5 +248,30 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
     const newBorderRadius = 0.4 * scaling;
 
     return newBorderRadius;
+  }
+
+  loadImage() {
+    // Set the image source to the original image first
+    this.img['url'] = this.originalImageUrl;
+    this.isLoading = true;
+
+    // If the original and upscaled URLs are the same, we don't need to load a second image
+    if (this.originalImageUrl === this.upscaledImageUrl) {
+      this.isLoading = false;
+      return;
+    }
+
+    // Load the upscaled image
+    const upscaledImg = new Image();
+    upscaledImg.src = this.upscaledImageUrl;
+    upscaledImg.onload = () => {
+      // When the upscaled image is loaded, update the src
+      this.img['url'] = this.upscaledImageUrl;
+      this.isLoading = false;
+    };
+    upscaledImg.onerror = () => {
+      // If there's an error loading the upscaled image, keep the original
+      this.isLoading = false;
+    };
   }
 }
