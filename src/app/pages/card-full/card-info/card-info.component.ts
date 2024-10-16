@@ -23,6 +23,4 @@ export class CardInfoComponent {
   getDescriptionHTML(): SafeHtml {
     return this.sanitizer.bypassSecurityTrustHtml(this.data.htmlDescription);
   }
-
-  
 }

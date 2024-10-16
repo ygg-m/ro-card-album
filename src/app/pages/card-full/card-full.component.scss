@@ -322,16 +322,15 @@
   background-repeat: no-repeat;
   border-radius: inherit;
 
-  -webkit-filter: var(--drop-shadow);
-  -moz-filter: var(--drop-shadow);
-  -ms-filter: var(--drop-shadow);
-  -o-filter: var(--drop-shadow);
-
-  filter: drop-shadow(0 8px 6px rgb(0, 0, 0, 0.35));
-
   img {
     border-radius: inherit;
     border: 1px solid var(--base);
+
+    -webkit-filter: var(--drop-shadow);
+    -moz-filter: var(--drop-shadow);
+    -ms-filter: var(--drop-shadow);
+    -o-filter: var(--drop-shadow);
+    filter: var(--drop-shadow);
 
     &.mask {
       -webkit-mask-image: var(--mask);
