@@ -64,11 +64,55 @@ export class LeftNavibarComponent {
   settOpen: boolean = false;
   setting = inject(SettingsService);
   navigation: string;
+  isDarkTheme: boolean = false;
+
+  settingsGroups = [
+    {
+      title: 'Visibility',
+      icon: 'visibility',
+      expanded: false,
+      type: 'toggle',
+      value: 'customCardDesign',
+      label: 'Custom Card Design',
+    },
+    {
+      title: 'Upscale',
+      icon: 'fullscreen',
+      expanded: false,
+      type: 'slider',
+      value: 1,
+      min: 1,
+      max: 4,
+      step: 1,
+      label: 'Upscale Factor',
+    },
+    {
+      title: 'Slider',
+      icon: 'tune',
+      expanded: false,
+      type: 'slider',
+      value: 0,
+      min: 0,
+      max: 1,
+      step: 0.05,
+      label: 'Custom Slider',
+    },
+    {
+      title: 'Theme',
+      icon: 'palette',
+      expanded: false,
+      type: 'theme',
+    },
+  ];
 
   constructor() {
     this.router.events.subscribe((event) => {
       event instanceof NavigationEnd ? (this.navigation = event.url) : null;
     });
+  }
+
+  toggleGroup(index: number) {
+    this.settingsGroups[index].expanded = !this.settingsGroups[index].expanded;
   }
 
   toggleSetting() {
@@ -77,5 +121,10 @@ export class LeftNavibarComponent {
 
   closeSettings() {
     this.setting.toggleToFalse('settings');
+  }
+
+  toggleTheme() {
+    this.isDarkTheme = !this.isDarkTheme;
+    // Implement theme change logic here
   }
 }

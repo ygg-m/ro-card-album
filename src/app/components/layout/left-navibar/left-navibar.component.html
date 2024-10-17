@@ -39,7 +39,7 @@
       <span>Settings</span>
     </button> -->
 
-    <div class="settings">
+    <!-- <div class="settings">
       <div class="top">
         <h3>Settings</h3>
 
@@ -106,6 +106,49 @@
                 [themeName]="'ro'"
                 [disabled]="true"
               />
+            </div>
+          </section>
+        </div>
+      </div>
+    </div> -->
+    <div class="settings" [@sidebar]="menuOpen ? 'open' : 'closed'">
+      <div class="top">
+        <h3>Settings</h3>
+        <button (click)="closeSettings()">
+          <span class="close material-symbols-outlined">close</span>
+        </button>
+      </div>
+
+      <div class="settings-content">
+        <div class="group" *ngFor="let group of settingsGroups; let i = index">
+          <h3 class="title" (click)="toggleGroup(i)">
+            <span class="material-symbols-outlined">{{ group.icon }}</span>
+            {{ group.title }}
+            <span class="material-symbols-outlined">
+              {{ group.expanded ? "expand_less" : "expand_more" }}
+            </span>
+          </h3>
+          <section class="items" *ngIf="group.expanded">
+            <div [ngSwitch]="group.type">
+              <ng-container *ngSwitchCase="'toggle'">
+                <app-toggle [value]="group.value">{{ group.label }}</app-toggle>
+              </ng-container>
+              <ng-container *ngSwitchCase="'slider'">
+                <label>{{ group.label }}</label>
+                <input
+                  type="range"
+                  [min]="group.min"
+                  [max]="group.max"
+                  [step]="group.step"
+                  [(ngModel)]="group.value"
+                />
+                <span>{{ group.value }}</span>
+              </ng-container>
+              <ng-container *ngSwitchCase="'theme'">
+                <app-toggle [value]="isDarkTheme" (valueChange)="toggleTheme()">
+                  {{ isDarkTheme ? "Dark" : "Light" }} Theme
+                </app-toggle>
+              </ng-container>
             </div>
           </section>
         </div>
