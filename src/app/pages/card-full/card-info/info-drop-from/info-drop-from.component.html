@@ -1,4 +1,4 @@
-<div class="item" *ngIf="list?.length > 0">
+<div class="item" *ngIf="list?.length > 0" [ngStyle]="{ width: '100%' }">
   <span class="head">Drop From</span>
 
   <div class="list" [ngStyle]="{ 'flex-direction': 'column', width: '100%' }">
@@ -27,8 +27,8 @@
               <span class="id">#{{ monster.id }}</span>
             </div>
 
-            <!-- LEVEL -->
             <div class="middle-container">
+              <!-- LEVEL -->
               <div class="item">
                 <span class="head">Level</span>
                 <span class="level bullet">{{ monster.level }}</span>

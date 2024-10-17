@@ -88,7 +88,30 @@
     />
   </div>
 
-  <button class="back" (click)="goBack()">
+  <button class="back" (click)="exit()">
     <span class="material-symbols-outlined"> close </span>
+  </button>
+
+  <button
+    class="material-symbols-outlined previous-card"
+    (click)="previousCard()"
+    [ngStyle]="{
+      'border-top-right-radius.rem': borderRadius,
+      'border-bottom-right-radius.rem': borderRadius,
+      opacity: navigationOpacity
+    }"
+  >
+    arrow_back_ios
+  </button>
+  <button
+    class="material-symbols-outlined next-card"
+    (click)="nextCard()"
+    [ngStyle]="{
+      'border-top-left-radius.rem': borderRadius,
+      'border-bottom-left-radius.rem': borderRadius,
+      opacity: navigationOpacity
+    }"
+  >
+    arrow_forward_ios
   </button>
 </section>

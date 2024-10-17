@@ -63,6 +63,9 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
   originalImageUrl: string;
   upscaledImageUrl: string;
 
+  // Navigation
+  navigationOpacity: number = 0.1;
+
   // Card Info
   img: { [key: string]: string | number } = { url: '', width: 0, height: 0 };
   id: string;
@@ -97,6 +100,10 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
   // Table Info
   infoWidth: number;
 
+  // Card Navigation
+  navigationButtonOpacity: number = 0.5;
+  navigationOpacitySubscription: Subscription;
+
   @HostListener('window:resize', ['$event'])
   onResize(event: Event) {
     this.updateDimensions();
@@ -127,6 +134,12 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
       this.setting.upscale = newUpscale;
       this.updateImagePath();
     });
+
+    // Navigation
+    this.navigationOpacitySubscription =
+      this.setting.navigationOpacity$.subscribe((opacity) => {
+        this.navigationOpacity = opacity;
+      });
   }
 
   ngOnDestroy(): void {
@@ -136,6 +149,9 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
     if (this.resizeObserver) {
       this.resizeObserver.disconnect();
     }
+    if (this.navigationOpacitySubscription) {
+      this.navigationOpacitySubscription.unsubscribe();
+    }
   }
 
   ngAfterViewInit(): void {
@@ -144,7 +160,7 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
     this.updateBackgroundPath();
   }
 
-  goBack() {
+  exit() {
     this.location.back();
   }
 
@@ -310,5 +326,15 @@ export class CardFullComponent implements OnInit, AfterViewInit, OnDestroy {
 
   number(string: string | number): number {
     return Number(string);
+  }
+
+  nextCard() {
+    // Implement next card logic
+    console.log('Next card');
+  }
+
+  previousCard() {
+    // Implement previous card logic
+    console.log('Previous card');
   }
 }

@@ -29,6 +29,14 @@ export class SettingsService {
     currentPage: 0,
   };
 
+  navigationOpacitySource = new BehaviorSubject<number>(0.1);
+  navigationOpacity$ = this.navigationOpacitySource.asObservable();
+
+  setNavigationOpacity(opacity: number) {
+    this.navigationOpacitySource.next(opacity);
+    this.save();
+  }
+
   upscaleSource = new BehaviorSubject<{ [key: string]: string }>({
     model: 'realesrgan',
     scale: 'original',
@@ -96,5 +104,9 @@ export class SettingsService {
     this.storage.setItem('cardArray', JSON.stringify(this.cardArray));
     this.storage.setItem('upscale', JSON.stringify(this.upscale));
     this.storage.setItem('card full', JSON.stringify(this.cardFull));
+    this.storage.setItem(
+      'navigationOpacity',
+      this.navigationOpacitySource.value.toString(),
+    );
   }
 }
