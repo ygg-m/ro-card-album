@@ -24,6 +24,8 @@ import { ModalComponent } from '../modal/modal.component';
 import { FooterComponent } from './footer/footer.component';
 import { RadiusComponent } from './radius/radius.component';
 import { ToggleComponent } from './toggle/toggle.component';
+import { SliderNavigationOpacityComponent } from "./slider-navigation-opacity/slider-navigation-opacity.component";
+import { ToggleCustomCardDesignComponent } from "./settings/toggle-custom-card-design/toggle-custom-card-design.component";
 
 @Component({
   selector: 'app-left-navibar',
@@ -36,7 +38,9 @@ import { ToggleComponent } from './toggle/toggle.component';
     RouterLinkActive,
     ModalComponent,
     CommonModule,
-  ],
+    SliderNavigationOpacityComponent,
+    ToggleCustomCardDesignComponent
+],
   templateUrl: './left-navibar.component.html',
   styleUrl: './left-navibar.component.scss',
   animations: [

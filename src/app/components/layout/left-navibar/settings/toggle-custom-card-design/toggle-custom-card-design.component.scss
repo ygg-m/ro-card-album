@@ -1,0 +1,92 @@
+@use "../../../../../../styles/variables" as v;
+@use "sass:map";
+
+:host {
+  width: 100%;
+  padding: 4px 0;
+}
+
+div.container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition-duration: 200ms;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+
+  &:hover > label.switch > input:checked + .slider {
+    background-color: var(--primary-dark);
+  }
+
+  &:hover > label.switch > .slider {
+    background-color: var(--base);
+  }
+}
+
+label.switch {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 24px;
+  gap: 8px;
+
+  .label {
+    margin-left: 22px;
+    padding-left: 16px;
+    color: var(--base);
+    transition-duration: 200ms;
+  }
+
+  input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+
+    &:checked {
+      background-color: var(--primary);
+    }
+
+    &:checked + .slider {
+      background-color: var(--primary);
+    }
+
+    &:checked + .slider:before {
+      translate: 20px;
+      opacity: 100%;
+      background-color: var(--primary-white);
+    }
+
+    &:checked ~ .label {
+      color: var(--primary);
+    }
+  }
+
+  .slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    width: 45px;
+    height: 24px;
+    background-color: var(--base-light);
+    border-radius: v.$radius;
+    transition-duration: 200ms;
+
+    &:before {
+      position: absolute;
+      content: "";
+      height: 16px;
+      width: 16px;
+      left: 4px;
+      bottom: 4px;
+      background-color: var(--base-white);
+      opacity: 50%;
+      border-radius: calc(v.$radius * 0.75);
+      transition-duration: 200ms;
+    }
+  }
+}
