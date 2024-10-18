@@ -6,11 +6,11 @@
 
 <div class="buttons">
   <button appTooltip="First Page" (click)="changePage('first')">
-    <span class="material-symbols-outlined"> first_page </span>
+    <app-icon id="first_page" />
   </button>
 
   <button appTooltip="Previous Page" (click)="changePage('prev')">
-    <span class="material-symbols-outlined"> chevron_left </span>
+    <app-icon id="chevron_left" />
   </button>
 
   <input
@@ -22,10 +22,10 @@
   />
 
   <button appTooltip="Next Page" (click)="changePage('next')">
-    <span class="material-symbols-outlined"> chevron_right </span>
+    <app-icon id="chevron_right" />
   </button>
 
   <button appTooltip="Last Page" (click)="changePage('last')">
-    <span class="material-symbols-outlined"> last_page </span>
+    <app-icon id="last_page" />
   </button>
 </div>

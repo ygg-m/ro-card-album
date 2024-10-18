@@ -14,6 +14,7 @@ import {
 } from '@angular/core';
 import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
 import { Router } from '@angular/router';
+import { IconComponent } from "../../icon/icon.component";
 
 @Component({
   selector: 'app-card',
@@ -23,7 +24,8 @@ import { Router } from '@angular/router';
     CommonModule,
     CardDescriptionParserPipe,
     TooltipDirective,
-  ],
+    IconComponent
+],
   encapsulation: ViewEncapsulation.None,
   templateUrl: './card.component.html',
   styleUrl: './card.component.scss',

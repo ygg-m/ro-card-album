@@ -26,6 +26,7 @@ import { RadiusComponent } from './radius/radius.component';
 import { ToggleComponent } from './toggle/toggle.component';
 import { SliderNavigationOpacityComponent } from "./slider-navigation-opacity/slider-navigation-opacity.component";
 import { ToggleCustomCardDesignComponent } from "./settings/toggle-custom-card-design/toggle-custom-card-design.component";
+import { IconComponent } from "../../icon/icon.component";
 
 @Component({
   selector: 'app-left-navibar',
@@ -39,7 +40,8 @@ import { ToggleCustomCardDesignComponent } from "./settings/toggle-custom-card-d
     ModalComponent,
     CommonModule,
     SliderNavigationOpacityComponent,
-    ToggleCustomCardDesignComponent
+    ToggleCustomCardDesignComponent,
+    IconComponent
 ],
   templateUrl: './left-navibar.component.html',
   styleUrl: './left-navibar.component.scss',

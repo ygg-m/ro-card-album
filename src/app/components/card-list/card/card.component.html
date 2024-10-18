@@ -22,7 +22,7 @@
         appTooltip="Like"
         (click)="toggleLike()"
       >
-        <span class="material-symbols-outlined"> favorite </span>
+        <app-icon id="favorite" />
       </button>
       <button
         *ngIf="liked"
@@ -30,7 +30,7 @@
         appTooltip="Remove Like"
         (click)="toggleLike()"
       >
-        <span class="material-symbols-outlined"> favorite </span>
+        <app-icon id="favorite" />
       </button>
 
       <button
@@ -39,7 +39,7 @@
         *ngIf="favorited"
         (click)="toggleFavorite()"
       >
-        <span class="material-symbols-outlined"> star </span>
+        <app-icon id="star" />
       </button>
 
       <button
@@ -47,13 +47,13 @@
         appTooltip="Add to Favorites"
         (click)="toggleFavorite()"
       >
-        <span class="material-symbols-outlined"> star </span>
+        <app-icon id="star" />
       </button>
     </div>
 
     <div class="right">
       <button appTooltip="Expand Card" (click)="openCard(id)">
-        <span class="material-symbols-outlined"> expand_content </span>
+        <app-icon id="expand_content" />
       </button>
     </div>
   </div>

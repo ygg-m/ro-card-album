@@ -12,6 +12,7 @@ import { SearchService } from '@/services/search.service';
 import { CommonModule } from '@angular/common';
 import { Component, inject, OnDestroy, OnInit } from '@angular/core';
 import { Subscription } from 'rxjs';
+import { IconComponent } from "../../components/icon/icon.component";
 
 @Component({
   selector: 'app-favorites',
@@ -24,7 +25,8 @@ import { Subscription } from 'rxjs';
     SortComponent,
     SearchParametersComponent,
     TooltipDirective,
-  ],
+    IconComponent
+],
   templateUrl: './favorites.component.html',
   styleUrl: './favorites.component.scss',
 })

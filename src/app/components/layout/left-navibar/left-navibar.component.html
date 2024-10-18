@@ -6,46 +6,39 @@
           [routerLink]="'complete'"
           [class.active]="navigation === '/complete'"
         >
-          <span class="material-symbols-outlined"> grid_view </span>
+          <app-icon id="grid_view" />
           Complete
         </a>
         <a
           [routerLink]="'favorites'"
           [class.active]="navigation === '/favorites'"
         >
-          <span class="material-symbols-outlined"> star </span>
+          <app-icon id="star" />
           Favorites
         </a>
         <!-- <a [routerLink]="'random'" [class.active]="navigation === '/random'">
-          <span class="material-symbols-outlined"> casino </span>
+         <app-icon id="casino" />
+
           Random
         </a> -->
         <!-- <a
           [routerLink]="'memory-game'"
           [class.active]="navigation === '/memory-game'"
         >
-          <span class="material-symbols-outlined"> extension </span>
+    <app-icon id="extension" />
+
           Memory Game
         </a> -->
       </div>
     </section>
 
-    <!-- <button
-      [class.active]="setting.visibility['settings']"
-      class="setting-button"
-      (click)="toggleSetting()"
-    >
-      <span class="material-symbols-outlined"> settings </span>
-      <span>Settings</span>
-    </button> -->
-
     <div class="settings">
       <button class="top">
         <h3>
-          <span class="material-symbols-outlined"> settings </span>Settings
+          <app-icon id="settings" />
+          <span> Settings </span>
         </h3>
-
-        <span class="material-symbols-outlined"> chevron_backward </span>
+        <app-icon id="chevron_backward" />
 
         <!-- <button (click)="closeSettings()">
           <span class="close material-symbols-outlined"> close </span>
@@ -55,7 +48,7 @@
       <div class="settings-content">
         <div class="group">
           <h3 class="title">
-            <span class="material-symbols-outlined"> visibility </span>
+            <app-icon id="visibility" />
             Visibility
           </h3>
           <section class="items">
@@ -68,7 +61,7 @@
 
         <div class="group">
           <h3 class="title">
-            <span class="material-symbols-outlined"> fullscreen </span>
+            <app-icon id="fullscreen" />
             Upscale
           </h3>
           <section class="items">
@@ -86,7 +79,7 @@
 
         <div class="group">
           <h3 class="title">
-            <span class="material-symbols-outlined"> palette </span>
+            <app-icon id="palette" />
             Theme
           </h3>
           <section class="items">

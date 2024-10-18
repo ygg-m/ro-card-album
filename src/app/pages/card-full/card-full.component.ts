@@ -25,6 +25,7 @@ import { Subscription } from 'rxjs';
 import { CardIdComponent } from './card-id/card-id.component';
 import { CardInfoComponent } from './card-info/card-info.component';
 import { CardTitleComponent } from './card-title/card-title.component';
+import { IconComponent } from "../../components/icon/icon.component";
 
 @Component({
   selector: 'app-card-full',
@@ -37,7 +38,8 @@ import { CardTitleComponent } from './card-title/card-title.component';
     CardIdComponent,
     CardTitleComponent,
     CardInfoComponent,
-  ],
+    IconComponent
+],
   templateUrl: './card-full.component.html',
   styleUrl: './card-full.component.scss',
 })

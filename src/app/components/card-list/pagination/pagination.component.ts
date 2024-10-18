@@ -10,11 +10,12 @@ import {
   Output,
 } from '@angular/core';
 import { FormsModule } from '@angular/forms';
+import { IconComponent } from "../../icon/icon.component";
 
 @Component({
   selector: 'app-pagination',
   standalone: true,
-  imports: [CommonModule, FormsModule, TooltipDirective],
+  imports: [CommonModule, FormsModule, TooltipDirective, IconComponent],
   templateUrl: './pagination.component.html',
   styleUrl: './pagination.component.scss',
 })
