@@ -1,8 +1,8 @@
 import card_data from '@/data/card_data.json';
-
 import { imageFiles } from '@/data/image_files';
 import monster_data from '@/data/monster_data.json';
 import { inject, Injectable } from '@angular/core';
+import { BehaviorSubject, Observable } from 'rxjs';
 import { CardsService } from './cards.service';
 import { LocalStorageService } from './local-storage.service';
 
@@ -10,11 +10,16 @@ import { LocalStorageService } from './local-storage.service';
   providedIn: 'root',
 })
 export class SearchService {
-  cards = inject(CardsService);
-  storage = inject(LocalStorageService);
+  private cardsService = inject(CardsService);
+  private storage = inject(LocalStorageService);
+
   imageFiles = imageFiles;
 
-  include: { [key: string]: boolean } = {
+  private searchResultsSubject = new BehaviorSubject<string[]>([]);
+  searchResults$: Observable<string[]> =
+    this.searchResultsSubject.asObservable();
+
+  private includeSubject = new BehaviorSubject<{ [key: string]: boolean }>({
     name: true,
     idName: true,
     idNumber: true,
@@ -27,44 +32,55 @@ export class SearchService {
     itemSpawn: true,
     whoDrops: true,
     all: true,
-  };
+  });
+
+  include$: Observable<{ [key: string]: boolean }> =
+    this.includeSubject.asObservable();
+
+  constructor() {
+    this.loadFromLocalStorage();
+  }
+
+  private loadFromLocalStorage() {
+    const storedInclude = this.storage.getItem('include');
+    if (storedInclude) {
+      this.includeSubject.next(JSON.parse(storedInclude));
+    }
+  }
 
   toggle(option: string) {
+    const currentInclude = this.includeSubject.value;
     if (option === 'all') {
-      const toggleValue = !this.include[option];
-      for (const key in this.include) {
-        if (Object.prototype.hasOwnProperty.call(this.include, key)) {
-          this.include[key] = toggleValue;
-        }
-      }
+      const toggleValue = !currentInclude[option];
+      const updatedInclude = Object.keys(currentInclude).reduce(
+        (acc, key) => {
+          acc[key] = toggleValue;
+          return acc;
+        },
+        {} as { [key: string]: boolean },
+      );
+      this.includeSubject.next(updatedInclude);
     } else {
-      this.include[option] = !this.include[option];
+      this.includeSubject.next({
+        ...currentInclude,
+        [option]: !currentInclude[option],
+      });
     }
-
     this.saveIncludeState();
   }
 
   private saveIncludeState() {
-    localStorage.setItem('include', JSON.stringify(this.include));
-  }
-
-  constructor() {
-    const storedInclude = localStorage.getItem('include');
-    if (storedInclude) {
-      this.include = JSON.parse(storedInclude);
-    }
+    localStorage.setItem('include', JSON.stringify(this.includeSubject.value));
   }
 
   search(query: string, album: string[]): string[] {
     if (query.length < 1) return album;
 
     const lowerQuery = query.toLowerCase();
-    const result: string[] = [];
+    const currentInclude = this.includeSubject.value;
 
-    for (let i = 0; i < album.length; i++) {
-      const card_id = album[i];
+    const results = album.filter((card_id) => {
       const card = card_data[card_id];
-
       const check: { [key: string]: boolean } = {
         name: card.name?.toLowerCase().includes(lowerQuery),
         idName: card.resName?.toLowerCase().includes(lowerQuery),
@@ -83,23 +99,13 @@ export class SearchService {
         ),
       };
 
-      if (
-        (this.include['name'] && check['name']) ||
-        (this.include['idName'] && check['idName']) ||
-        (this.include['idNumber'] && check['idNumber']) ||
-        (this.include['description'] && check['description']) ||
-        (this.include['composition'] && check['composition']) ||
-        (this.include['type'] && check['type']) ||
-        (this.include['prefix'] && check['prefix']) ||
-        (this.include['suffix'] && check['suffix']) ||
-        (this.include['dateAdded'] && check['dateAdded']) ||
-        (this.include['itemSpawn'] && check['itemSpawn']) ||
-        (this.include['whoDrops'] && check['whoDrops'])
-      ) {
-        result.push(card.id);
-      }
-    }
+      return Object.keys(check).some(
+        (key) => currentInclude[key] && check[key],
+      );
+    });
 
-    return result;
+    this.searchResultsSubject.next(results);
+
+    return results;
   }
 }

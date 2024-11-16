@@ -1,0 +1,45 @@
+:host {
+  backface-visibility: hidden;
+  border-radius: inherit;
+}
+
+.back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  padding: 4px;
+  border-radius: inherit;
+  outline: 1px solid var(--border-color);
+
+  .data {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    padding: 8px;
+    border-radius: inherit;
+    color: var(--txt-data);
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    gap: 8px;
+
+    &:before {
+      content: "";
+      position: absolute;
+      height: 100%;
+      width: 100%;
+      z-index: -1;
+      top: 0;
+      left: 0;
+      background: var(--bg-color);
+      border-radius: inherit;
+    }
+  }
+
+  .card-back {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}

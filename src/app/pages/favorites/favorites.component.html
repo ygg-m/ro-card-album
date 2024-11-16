@@ -1,60 +1,50 @@
-<section *ngIf="album.length > 0">
-  <app-search
-    [album]="album"
-    (searchEmitter)="makeSearch($event)"
-    (querryEmitter)="saveQuerry($event)"
-    [searchQuery]="searchQuery"
-  />
-  <div class="show-buttons">
-    <span
-      (click)="toggle('tune')"
-      appTooltip="Search Controls"
-      class="material-symbols-outlined"
-      [class.active]="show['tune']"
-    >
-      tune
-    </span>
-
-    <span
-      (click)="toggle('sort')"
-      appTooltip="Sort Controls"
-      class="material-symbols-outlined"
-      [class.active]="show['sort']"
-    >
-      sort
-    </span>
-  </div>
+<ng-container *ngIf="(album$ | async)?.length > 0; else emptyAlbum">
+  <section>
+    <div class="show-buttons">
+      <span
+        class="material-symbols-outlined"
+        (click)="toggle('tune')"
+        apptooltip="Search Controls"
+        [class.active]="(show$ | async)?.['tune']"
+      >
+        tune
+      </span>
+      <span
+        class="material-symbols-outlined"
+        (click)="toggle('sort')"
+        apptooltip="Sort Controls"
+        [class.active]="(show$ | async)?.['sort']"
+      >
+        sort
+      </span>
+    </div>
+  </section>
 
   <app-search-parameters
-    *ngIf="show['tune']"
-    [album]="album"
-    (searchEmitter)="makeSearch($event)"
-    [searchQuery]="searchQuery"
-  />
-
+    *ngIf="(show$ | async)?.['tune']"
+  ></app-search-parameters>
   <app-sort
-    *ngIf="show['sort']"
-    [active]="sort"
-    (sortEmitter)="sortAlbum($event)"
-  />
+    *ngIf="(show$ | async)?.['sort']"
+    (sortChange)="sortAlbum($event)"
+  ></app-sort>
+  <app-search
+    [initial]="searchQuery$ | async"
+    (queryChange)="saveQuery($event)"
+  ></app-search>
 
-  <app-card-list [card_id_list]="showing_cards" />
-</section>
+  <app-card-list />
+</ng-container>
 
-<!-- Empty List -->
-<section class="empty" *ngIf="album.length < 1">
-  <img src="../../../assets/icons/whisp.gif" alt="Whisp Emote" />
-  <p>
-    <span>Oops, the list is empty... </span>
-    <span
-      >Try adding cards to your Favorites using the
-      <app-icon id="star" />
-      button on the bottom right of a card.</span
-    >
-    <span>Here's a sugestion from my personal album.</span>
-  </p>
-</section>
-
-<section *ngIf="album.length < 1" class="card-list">
-  <app-card [id]="'random'" />
-</section>
+<ng-template #emptyAlbum>
+  <section class="empty">
+    <img src="../../../assets/icons/whisp.gif" alt="Whisp Emote" />
+    <p>
+      Oops, the list is empty... Try adding cards to your Favorites using the
+      button on the bottom right of a card. Here's a suggestion from my personal
+      album.
+    </p>
+  </section>
+  <section class="card-list">
+    <app-card />
+  </section>
+</ng-template>

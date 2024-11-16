@@ -1,5 +1,5 @@
 import { Pipe, PipeTransform } from '@angular/core';
-import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
+import { DomSanitizer } from '@angular/platform-browser';
 
 @Pipe({
   name: 'cardDescriptionParser',
@@ -8,7 +8,7 @@ import { DomSanitizer, SafeHtml } from '@angular/platform-browser';
 export class CardDescriptionParserPipe implements PipeTransform {
   constructor(private sanitizer: DomSanitizer) {}
 
-  transform(value: string): SafeHtml {
+  transform(value: string): string {
     if (!value) {
       return value;
     }
@@ -66,6 +66,6 @@ export class CardDescriptionParserPipe implements PipeTransform {
     const htmlString = htmlParts.join('\n');
 
     // Use the sanitizer to bypass security and return a safe HTML string
-    return this.sanitizer.bypassSecurityTrustHtml(htmlString);
+    return htmlString;
   }
 }

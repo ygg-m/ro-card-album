@@ -1,64 +1,125 @@
-import { TooltipDirective } from '@/directives/tooltip.directive';
-import { SettingsService } from '@/services/settings.service';
 import { CommonModule } from '@angular/common';
 import {
   Component,
   EventEmitter,
-  inject,
   Input,
-  OnChanges,
+  OnDestroy,
+  OnInit,
   Output,
 } from '@angular/core';
 import { FormsModule } from '@angular/forms';
-import { IconComponent } from "../../icon/icon.component";
+import { BehaviorSubject, combineLatest, Observable, Subscription } from 'rxjs';
+import { distinctUntilChanged, map } from 'rxjs/operators';
+
+import { TooltipDirective } from '@/directives/tooltip.directive';
+import { SettingsService } from '@/services/settings.service';
+import { IconComponent } from '../../icon/icon.component';
 
 @Component({
   selector: 'app-pagination',
   standalone: true,
   imports: [CommonModule, FormsModule, TooltipDirective, IconComponent],
   templateUrl: './pagination.component.html',
-  styleUrl: './pagination.component.scss',
+  styleUrls: ['./pagination.component.scss'],
 })
-export class PaginationComponent implements OnChanges {
-  @Input() currentPage: number;
-  @Input() itemsPerPage: number;
-  @Input() totalItems: number;
-  @Input() cardsShowing: number;
-
-  settings = inject(SettingsService);
+export class PaginationComponent implements OnInit, OnDestroy {
+  @Input() set currentPage(value: number) {
+    this.currentPageSubject.next(value);
+  }
+  @Input() set itemsPerPage(value: number) {
+    this.itemsPerPageSubject.next(value);
+  }
+  @Input() set totalItems(value: number) {
+    this.totalItemsSubject.next(value);
+  }
+  @Input() set cardsShowing(value: number) {
+    this.cardsShowingSubject.next(value);
+  }
+  @Input() set totalPages(value: number) {
+    this.totalPagesSubject.next(value);
+  }
 
   @Output() pageChange = new EventEmitter<string | number>();
 
-  pageInput: number;
+  private currentPageSubject = new BehaviorSubject<number>(0);
+  private itemsPerPageSubject = new BehaviorSubject<number>(25);
+  private totalItemsSubject = new BehaviorSubject<number>(0);
+  private cardsShowingSubject = new BehaviorSubject<number>(0);
+  private totalPagesSubject = new BehaviorSubject<number>(1);
 
-  ngOnChanges(): void {
-    this.pageInput = this.currentPage + 1;
+  pageInput$: Observable<number>;
+  startItem$: Observable<number>;
+  endItem$: Observable<number>;
+  totalPages$: Observable<number>;
+  totalItems$: Observable<number>;
+  currentPage$: Observable<number>;
+
+  private subscription: Subscription;
+
+  constructor(private settingsService: SettingsService) {}
+
+  ngOnInit(): void {
+    this.initializeObservables();
   }
 
-  get startItem(): number {
-    return this.currentPage * this.itemsPerPage + 1;
+  ngOnDestroy(): void {
+    if (this.subscription) {
+      this.subscription.unsubscribe();
+    }
   }
 
-  get endItem(): number {
-    return this.currentPage * this.itemsPerPage + this.cardsShowing;
+  private initializeObservables(): void {
+    this.pageInput$ = this.currentPageSubject.pipe(
+      map((page) => page + 1),
+      distinctUntilChanged(),
+    );
+
+    this.startItem$ = combineLatest([
+      this.currentPageSubject,
+      this.itemsPerPageSubject,
+    ]).pipe(
+      map(([currentPage, itemsPerPage]) => currentPage * itemsPerPage + 1),
+    );
+
+    this.endItem$ = combineLatest([
+      this.currentPageSubject,
+      this.itemsPerPageSubject,
+      this.cardsShowingSubject,
+    ]).pipe(
+      map(
+        ([currentPage, itemsPerPage, cardsShowing]) =>
+          currentPage * itemsPerPage + cardsShowing,
+      ),
+    );
+
+    this.totalPages$ = this.totalPagesSubject.asObservable();
+    this.totalItems$ = this.totalItemsSubject.asObservable();
+    this.currentPage$ = this.currentPageSubject.asObservable();
+
+    this.subscription = this.pageInput$.subscribe((pageInput) => {
+      this.settingsService.setCardArray({ currentPage: pageInput - 1 });
+    });
   }
 
-  changePage(action: string | number) {
+  changePage(action: string | number): void {
     this.pageChange.emit(action);
   }
 
-  onPageInputChange() {
-    let page = this.pageInput - 1;
-    if (page < 0) {
-      page = 0;
-    } else if (page > this.totalPages() - 1) {
-      page = this.totalPages() - 1;
-    }
-
-    this.pageChange.emit(page);
-  }
-
-  totalPages(): number {
-    return Math.ceil(this.totalItems / this.itemsPerPage);
+  onPageInputChange(pageInput: number): void {
+    this.totalPages$
+      .pipe(
+        map((totalPages) => {
+          let page = pageInput - 1;
+          if (page < 0) {
+            page = 0;
+          } else if (page >= totalPages) {
+            page = totalPages - 1;
+          }
+          return page;
+        }),
+      )
+      .subscribe((page) => {
+        this.pageChange.emit(page);
+      });
   }
 }

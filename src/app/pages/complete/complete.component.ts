@@ -1,17 +1,19 @@
+import { CommonModule } from '@angular/common';
+import { Component, OnDestroy, OnInit } from '@angular/core';
+import { Router } from '@angular/router';
+import { BehaviorSubject, Observable, Subject } from 'rxjs';
+import { map, takeUntil } from 'rxjs/operators';
+
 import { CardListComponent } from '@/components/card-list/card-list.component';
 import { SearchParametersComponent } from '@/components/search-parameters/search-parameters.component';
 import { SearchComponent } from '@/components/search/search.component';
 import { SortComponent } from '@/components/sort/sort.component';
-import card_data from '@/data/card_data.json';
-
 import { TooltipDirective } from '@/directives/tooltip.directive';
+import { CardDescriptionParserPipe } from '@/pipes/card-description-parser.pipe';
 import { CardsService } from '@/services/cards.service';
 import { LocalStorageService } from '@/services/local-storage.service';
 import { NavigationService } from '@/services/navigation.service';
 import { SearchService } from '@/services/search.service';
-import { CommonModule } from '@angular/common';
-import { Component, inject, OnInit } from '@angular/core';
-import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-complete',
@@ -23,115 +25,87 @@ import { Router } from '@angular/router';
     SortComponent,
     SearchParametersComponent,
     TooltipDirective,
+    CardDescriptionParserPipe,
   ],
   templateUrl: './complete.component.html',
-  styleUrl: './complete.component.scss',
+  styleUrls: ['./complete.component.scss'],
 })
-export class CompleteComponent implements OnInit {
-  cards = inject(CardsService);
-  search = inject(SearchService);
-  storage = inject(LocalStorageService);
-  navigationService = inject(NavigationService);
-  router = inject(Router);
+export class CompleteComponent implements OnInit, OnDestroy {
+  private destroy$ = new Subject<void>();
 
-  searchQuery: string;
+  searchQuery$: BehaviorSubject<string>;
+  album$: Observable<string[]>;
+  showingCards$: Observable<string[]>;
+  show$: BehaviorSubject<{ [key: string]: boolean }>;
+  sort$: BehaviorSubject<string>;
 
-  album: string[];
-  showing_cards: string[];
+  constructor(
+    private cardsService: CardsService,
+    private searchService: SearchService,
+    private storageService: LocalStorageService,
+    private navigationService: NavigationService,
+    private router: Router,
+  ) {
+    // Initialize BehaviorSubjects
+    this.searchQuery$ = new BehaviorSubject<string>(
+      this.storageService.getItem('search_complete') || '',
+    );
 
-  show: { [key: string]: boolean } = {
-    tune: false,
-    sort: false,
-  };
+    this.show$ = new BehaviorSubject<{ [key: string]: boolean }>(
+      JSON.parse(
+        this.storageService.getItem('completeShow') ||
+          '{"tune":false,"sort":false}',
+      ),
+    );
 
-  sort: string = 'default';
-
-  toggle(option: string) {
-    this.show[option] = !this.show[option];
-    localStorage.setItem('completeShow', JSON.stringify(this.show));
+    this.sort$ = new BehaviorSubject<string>(
+      this.storageService.getItem('completeSort') || 'default',
+    );
   }
 
   ngOnInit() {
     this.navigationService.setLastPage(this.router.url);
-
-    this.album = this.cards.album['complete'];
-    this.searchQuery = localStorage.getItem('search_complete') || '';
-    this.show = JSON.parse(localStorage.getItem('completeShow')) || {
-      tune: false,
-      sort: false,
-    };
-    this.sort = localStorage.getItem('completeSort') || 'default';
+    this.initializeObservables();
   }
 
-  saveQuerry(value: string) {
-    this.searchQuery = value;
-    localStorage.setItem('search_complete', value);
+  ngOnDestroy() {
+    this.destroy$.next();
+    this.destroy$.complete();
   }
 
-  makeSearch(result: string[]) {
-    this.showing_cards = result;
-    this.sortAlbum(this.sort);
+  private initializeObservables() {
+    // Use the album$ observable from CardsService
+    this.album$ = this.cardsService.album$.pipe(
+      takeUntil(this.destroy$),
+      map((album) => album.complete),
+    );
 
-    localStorage.setItem(
-      'complete_showing_cards',
-      JSON.stringify(this.showing_cards),
+    // Set up showingCards$ based on album$ and sort$
+    this.showingCards$ = this.album$.pipe(
+      takeUntil(this.destroy$),
+      map((cards) => {
+        const sortOption = this.sort$.value;
+        return sortOption === 'default'
+          ? cards
+          : this.cardsService.sortCards(cards, sortOption);
+      }),
     );
   }
 
+  toggle(option: string) {
+    const currentShow = this.show$.value;
+    const newShow = { ...currentShow, [option]: !currentShow[option] };
+    this.storageService.setItem('completeShow', JSON.stringify(newShow));
+    this.show$.next(newShow);
+  }
+
+  saveQuery(value: string) {
+    this.storageService.setItem('search_complete', value);
+    this.searchQuery$.next(value);
+  }
+
   sortAlbum(option: string) {
-    const sortedAlbum = [...this.album];
-    switch (option) {
-      case 'id':
-        localStorage.setItem(`completeSort`, 'id');
-        const resultID = sortedAlbum.sort((a, b) => {
-          const idA = parseInt(card_data[a].id);
-          const idB = parseInt(card_data[b].id);
-          return idA - idB;
-        });
-        this.showing_cards = this.search.search(this.searchQuery, resultID);
-        localStorage.setItem(
-          'complete_showing_cards',
-          JSON.stringify(this.showing_cards),
-        );
-        break;
-
-      case 'name':
-        localStorage.setItem(`completeSort`, 'name');
-        const resultName = sortedAlbum.sort((a, b) => {
-          const nameA = card_data[a].name.toLowerCase();
-          const nameB = card_data[b].name.toLowerCase();
-          return nameA.localeCompare(nameB);
-        });
-        this.showing_cards = this.search.search(this.searchQuery, resultName);
-        localStorage.setItem(
-          'complete_showing_cards',
-          JSON.stringify(this.showing_cards),
-        );
-        break;
-
-      case 'dateAdded':
-        localStorage.setItem(`completeSort`, 'dateAdded');
-        const resultDate = sortedAlbum.sort((a, b) => {
-          const dateA = new Date(card_data[a].dateAdded);
-          const dateB = new Date(card_data[b].dateAdded);
-          return dateA.getTime() - dateB.getTime();
-        });
-        this.showing_cards = this.search.search(this.searchQuery, resultDate);
-        localStorage.setItem(
-          'complete_showing_cards',
-          JSON.stringify(this.showing_cards),
-        );
-        break;
-
-      case 'default':
-      default:
-        localStorage.setItem(`completeSort`, 'default');
-        this.showing_cards = this.search.search(this.searchQuery, this.album);
-        localStorage.setItem(
-          'complete_showing_cards',
-          JSON.stringify(this.showing_cards),
-        );
-        break;
-    }
+    this.storageService.setItem('completeSort', option);
+    this.sort$.next(option);
   }
 }

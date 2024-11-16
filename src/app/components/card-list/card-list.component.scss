@@ -1,62 +1,59 @@
-section {
+.card-list-container {
   display: flex;
   flex-direction: column;
   gap: 16px;
   color: var(--base-black);
+}
 
-  &.empty {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    gap: 16px;
-    background-color: var(--secondary-light);
-    padding: 16px;
-    border-radius: var(--radius);
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
 
-    img {
-      width: 72px;
-      height: 72px;
+.empty {
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background-color: var(--secondary-light);
+  padding: 16px;
+  border-radius: var(--radius);
+}
 
-      // Remove anti-alising
-      image-rendering: optimizeSpeed; /* STOP SMOOTHING, GIVE ME SPEED  */
-      image-rendering: -moz-crisp-edges; /* Firefox                        */
-      image-rendering: -o-crisp-edges; /* Opera                          */
-      image-rendering: -webkit-optimize-contrast; /* Chrome (and eventually Safari) */
-      image-rendering: pixelated; /* Universal support since 2021   */
-      image-rendering: optimize-contrast; /* CSS3 Proposed                  */
-      -ms-interpolation-mode: nearest-neighbor; /* IE8+                           */
-    }
+.empty img {
+  width: 72px;
+  height: 72px;
+  image-rendering: pixelated;
+}
 
-    p {
-      font-size: 1.5rem;
-      display: flex;
-      flex-direction: column;
-      color: var(--secondary-black);
-      line-height: 1.8rem;
-    }
-  }
+.empty p {
+  font-size: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  color: var(--secondary-black);
+  line-height: 1.8rem;
+}
 
-  &.card-list {
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: row;
-    gap: 16px;
-    align-items: center;
-    justify-content: center;
-  }
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+}
 
-  .pagination {
-    display: flex;
-    align-items: center;
-    gap: 16px;
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
 
-    .select-label {
-      font-size: 0.85rem;
-    }
-  }
+.pagination .select-label {
+  font-size: 0.85rem;
+}
 
-  .bottom {
-    margin-top: 16px;
-  }
+.bottom {
+  margin-top: 16px;
 }

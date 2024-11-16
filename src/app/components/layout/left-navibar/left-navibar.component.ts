@@ -20,20 +20,16 @@ import {
   RouterLink,
   RouterLinkActive,
 } from '@angular/router';
+import { IconComponent } from '../../icon/icon.component';
 import { ModalComponent } from '../modal/modal.component';
 import { FooterComponent } from './footer/footer.component';
-import { RadiusComponent } from './radius/radius.component';
-import { ToggleComponent } from './toggle/toggle.component';
-import { SliderNavigationOpacityComponent } from "./slider-navigation-opacity/slider-navigation-opacity.component";
-import { ToggleCustomCardDesignComponent } from "./settings/toggle-custom-card-design/toggle-custom-card-design.component";
-import { IconComponent } from "../../icon/icon.component";
+import { SliderNavigationOpacityComponent } from './settings/slider-navigation-opacity/slider-navigation-opacity.component';
+import { ToggleCustomCardDesignComponent } from './settings/toggle-custom-card-design/toggle-custom-card-design.component';
 
 @Component({
   selector: 'app-left-navibar',
   standalone: true,
   imports: [
-    ToggleComponent,
-    RadiusComponent,
     FooterComponent,
     RouterLink,
     RouterLinkActive,
@@ -41,8 +37,8 @@ import { IconComponent } from "../../icon/icon.component";
     CommonModule,
     SliderNavigationOpacityComponent,
     ToggleCustomCardDesignComponent,
-    IconComponent
-],
+    IconComponent,
+  ],
   templateUrl: './left-navibar.component.html',
   styleUrl: './left-navibar.component.scss',
   animations: [
@@ -122,11 +118,11 @@ export class LeftNavibarComponent {
   }
 
   toggleSetting() {
-    this.setting.toggle('settings');
+    this.setting.toggleVisibility('settings');
   }
 
   closeSettings() {
-    this.setting.toggleToFalse('settings');
+    this.setting.setVisibilityItem('settings', false);
   }
 
   toggleTheme() {

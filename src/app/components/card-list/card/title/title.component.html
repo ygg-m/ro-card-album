@@ -1,0 +1,13 @@
+<div class="title" [class.front]="show === 'front'">
+  <span class="name" [class.shrink]="data.name.length > 25">
+    {{ formatName(data.name) }}
+    <span *ngIf="show === 'front'" class="stroke">{{
+      formatName(data.name)
+    }}</span>
+  </span>
+
+  <span class="id" appTooltip="Card ID">
+    #{{ data.id }}
+    <span *ngIf="show === 'front'" class="stroke">#{{ data.id }}</span>
+  </span>
+</div>

@@ -1,133 +1,252 @@
 import card_data from '@/data/card_data.json';
-
 import { inject, Injectable } from '@angular/core';
-import { BehaviorSubject } from 'rxjs';
+import { BehaviorSubject, combineLatest, Observable } from 'rxjs';
+import { distinctUntilChanged, map, shareReplay, tap } from 'rxjs/operators';
 import { LocalStorageService } from './local-storage.service';
 import { SettingsService } from './settings.service';
 import { UtilService } from './util.service';
+
+// Types
+interface Album {
+  complete: string[];
+  favorites: string[];
+  random: string[];
+}
+
+interface ImagePaths {
+  basePath: string;
+  extension: string;
+}
 
 @Injectable({
   providedIn: 'root',
 })
 export class CardsService {
-  storage = inject(LocalStorageService);
-  // util = inject(UtilService);
-  setting = inject(SettingsService);
+  private storage = inject(LocalStorageService);
+  private settingsService = inject(SettingsService);
+  private utilService = inject(UtilService);
 
-  album: { [key: string]: string[] } = {
+  // Album Subject
+  private albumSubject = new BehaviorSubject<Album>({
     complete: [],
     favorites: [],
     random: [],
-  };
-
-  // -------------------------------
-  // Favorites Album Subscription
-  // -------------------------------
-  albumFavoritesSub = new BehaviorSubject<string[]>(this.loadAlbumFavorites());
-  albumFavorites$ = this.albumFavoritesSub.asObservable();
-
-  showingCardsFavoritesSub = new BehaviorSubject<string[]>(
-    this.loadShowingCards(),
+  });
+  album$ = this.albumSubject.pipe(
+    distinctUntilChanged(
+      (prev, curr) => JSON.stringify(prev) === JSON.stringify(curr),
+    ),
+    shareReplay(1),
   );
-  showingCards$ = this.showingCardsFavoritesSub.asObservable();
 
-  // -------------------------------
-  // Constructor
-  // -------------------------------
+  // Favorites Subject
+  private favoritesSubject = new BehaviorSubject<string[]>(
+    this.loadFromStorage('favorites_album', []),
+  );
+  favorites$ = this.favoritesSubject.asObservable();
+
+  // Showing Cards Subject
+  private showingCardsSubject = new BehaviorSubject<string[]>(
+    this.loadFromStorage('favorites_showing_cards', []),
+  );
+  showingCards$ = this.showingCardsSubject.asObservable();
+
   constructor() {
-    const complete = Object.values(card_data)
+    this.initializeAlbum();
+    this.setupSubscriptions();
+  }
+
+  // Album Methods
+  getAlbum(): Album {
+    return this.albumSubject.value;
+  }
+
+  setAlbum(album: Partial<Album>): void {
+    this.albumSubject.next({
+      ...this.albumSubject.value,
+      ...album,
+    });
+  }
+
+  private initializeAlbum(): void {
+    const completeCards = Object.values(card_data)
       .map((e) => e.id)
       .filter((e) => card_data[e].name !== null);
-    // const random = this.util.getRandomItems(
-    //   complete,
-    //   this.setting.cardArray['randomCards'],
-    // );
 
-    this.album['complete'] = complete;
-    // this.album['random'] = random;
-
-    // -------------------------------
-    // Favorites Album Init
-
-    this.albumFavorites$.subscribe((album) => {
-      this.album['favorites'] = album;
-      localStorage.setItem('favorites_album', JSON.stringify(album));
-    });
-
-    this.showingCards$.subscribe((showingCards) => {
-      localStorage.setItem(
-        'favorites_showing_cards',
-        JSON.stringify(showingCards),
-      );
+    this.setAlbum({
+      complete: completeCards,
+      favorites: [],
+      random: this.getRandomItems(completeCards, 6),
     });
   }
 
-  // -------------------------------
-  // Gets
-  // -------------------------------
-  getImagePath(): string {
-    const base_path: string = '../../assets/card';
-    const scale: string = this.setting.upscale['scale'];
-    const model: string = this.setting.upscale['model'];
-
-    if (scale == 'original') return `${base_path}/original`;
-
-    const full_path: string = `${base_path}/${scale}/${model}`;
-
-    return full_path;
+  // Favorites Methods
+  getFavorites(): string[] {
+    return this.favoritesSubject.value;
   }
 
-  getImageUrl(id: string): string {
-    const path = this.getImagePath();
-    const ext = this.setting.upscale['scale'] === 'original' ? 'bmp' : 'jpg';
-
-    return `${path}/${id}.${ext}`;
+  setFavorites(favorites: string[]): void {
+    this.favoritesSubject.next(favorites);
+    this.storage.setItem('favorites_album', JSON.stringify(favorites));
+    this.setAlbum({ favorites });
   }
 
-  // -------------------------------
-  // Favorites Album
-  // -------------------------------
-
-  loadAlbumFavorites(): string[] {
-    return JSON.parse(localStorage.getItem('favorites_album')) || [];
-  }
-
-  loadShowingCards(): string[] {
-    const storedShowingCards = localStorage.getItem('favorites_showing_cards');
-    return storedShowingCards
-      ? JSON.parse(storedShowingCards)
-      : this.loadAlbumFavorites();
-  }
-
-  addToAlbumFavorites(cardId: string) {
-    const album = [...this.albumFavoritesSub.value, cardId];
-    this.albumFavoritesSub.next(album);
-
-    this.updateShowingCardsFavorites(album);
-  }
-
-  removeFromAlbumFavorites(cardId: string) {
-    const album = this.albumFavoritesSub.value.filter((id) => id !== cardId);
-    this.albumFavoritesSub.next(album);
-  }
-
-  updateShowingCardsFavorites(album: string[]) {
-    const showingCards = album;
-
-    this.showingCardsFavoritesSub.next(showingCards);
-  }
-
-  toggleFavorite(id: string) {
-    const index = this.albumFavoritesSub.value.indexOf(id);
-
-    if (index === -1) {
-      this.addToAlbumFavorites(id);
-    } else {
-      this.removeFromAlbumFavorites(id);
+  addToFavorites(cardId: string): void {
+    const currentFavorites = this.getFavorites();
+    if (!currentFavorites.includes(cardId)) {
+      const updatedFavorites = [...currentFavorites, cardId];
+      this.setFavorites(updatedFavorites);
+      this.setShowingCards(updatedFavorites);
     }
   }
 
-  isfavorite(id: string) {
-    return this.albumFavoritesSub.value.includes(id);
+  removeFromFavorites(cardId: string): void {
+    const currentFavorites = this.getFavorites();
+    const updatedFavorites = currentFavorites.filter((id) => id !== cardId);
+    this.setFavorites(updatedFavorites);
+    this.setShowingCards(updatedFavorites);
+  }
+
+  toggleFavorite(cardId: string): void {
+    const currentFavorites = this.getFavorites();
+    if (currentFavorites.includes(cardId)) {
+      this.removeFromFavorites(cardId);
+    } else {
+      this.addToFavorites(cardId);
+    }
+  }
+
+  isFavorite(cardId: string): boolean {
+    return this.favoritesSubject.value.includes(cardId);
+  }
+
+  // Showing Cards Methods
+  getShowingCards(): string[] {
+    return this.showingCardsSubject.value;
+  }
+
+  setShowingCards(cards: string[]): void {
+    this.showingCardsSubject.next(cards);
+    this.storage.setItem('favorites_showing_cards', JSON.stringify(cards));
+  }
+
+  // Random Cards Methods
+  getRandomItems(arr: any[], count: number): any[] {
+    const shuffled = [...arr].sort(() => 0.5 - Math.random());
+    return shuffled.slice(0, count);
+  }
+
+  updateRandomCards(count: number): void {
+    const completeCards = this.getAlbum().complete;
+    const randomCards = this.getRandomItems(completeCards, count);
+    this.setAlbum({ random: randomCards });
+  }
+
+  getRandomCardId(): Observable<string> {
+    return this.album$.pipe(
+      map((album) => {
+        const allCards = album.complete;
+        return allCards[Math.floor(Math.random() * allCards.length)];
+      }),
+    );
+  }
+
+  // Image Methods
+  getImagePath(): Observable<string> {
+    return this.settingsService.upscale$.pipe(
+      map((upscale) => {
+        const basePath = '../../assets/card';
+        return upscale.scale === 'original'
+          ? `${basePath}/original`
+          : `${basePath}/${upscale.scale}/${upscale.model}`;
+      }),
+    );
+  }
+
+  getOriginalImageUrl(id: string): Observable<string> {
+    return combineLatest([
+      this.getImagePath(),
+      this.settingsService.upscale$,
+    ]).pipe(
+      map(([path, upscale]) => {
+        const ext = 'bmp';
+        return `../../assets/card/original/${id}.bmp`;
+      }),
+    );
+  }
+
+  getImageUrl(id: string): Observable<string> {
+    return combineLatest([
+      this.getImagePath(),
+      this.settingsService.upscale$,
+    ]).pipe(
+      map(([path, upscale]) => {
+        const ext = upscale.scale === 'original' ? 'bmp' : 'jpg';
+        return `${path}/${id}.${ext}`;
+      }),
+    );
+  }
+
+  // Card Data Methods
+  getCardData(id: string): any {
+    return card_data[id];
+  }
+
+  // Sort Methods
+  sortCards(cards: string[], sortOption: string): string[] {
+    switch (sortOption) {
+      case 'id':
+        return [...cards].sort(
+          (a, b) => parseInt(card_data[a].id) - parseInt(card_data[b].id),
+        );
+      case 'name':
+        return [...cards].sort((a, b) =>
+          card_data[a].name
+            .toLowerCase()
+            .localeCompare(card_data[b].name.toLowerCase()),
+        );
+      case 'dateAdded':
+        return [...cards].sort(
+          (a, b) =>
+            new Date(card_data[a].dateAdded).getTime() -
+            new Date(card_data[b].dateAdded).getTime(),
+        );
+      default:
+        return [...cards];
+    }
+  }
+
+  // Private Helper Methods
+  private setupSubscriptions(): void {
+    this.favorites$
+      .pipe(
+        tap((favorites) => {
+          this.storage.setItem('favorites_album', JSON.stringify(favorites));
+          this.setAlbum({ favorites });
+        }),
+      )
+      .subscribe();
+
+    this.showingCards$
+      .pipe(
+        tap((showingCards) => {
+          this.storage.setItem(
+            'favorites_showing_cards',
+            JSON.stringify(showingCards),
+          );
+        }),
+      )
+      .subscribe();
+  }
+
+  private loadFromStorage<T>(key: string, defaultValue: T): T {
+    const item = this.storage.getItem(key);
+    if (!item) return defaultValue;
+    try {
+      return JSON.parse(item);
+    } catch (e) {
+      console.error(`Error parsing ${key} from localStorage:`, e);
+      return defaultValue;
+    }
   }
 }

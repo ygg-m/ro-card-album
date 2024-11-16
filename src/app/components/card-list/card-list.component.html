@@ -1,59 +1,50 @@
-<section>
-  <!-- Pagination -->
-  <div
-    class="pagination"
-    *ngIf="card_id_list.length > setting.cardArray['itemsPerPage']"
-  >
-    <span class="select-label"> Cards per page:</span>
-    <app-cards-per-page (selectedValueChange)="onSelectedValueChange($event)" />
+<section class="card-list-container">
+  <ng-container *ngIf="(cardIdList$ | async)?.length > 0; else emptyList">
+    <div
+      class="pagination"
+      *ngIf="(cardIdList$ | async)?.length > (itemsPerPage$ | async)"
+    >
+      <span class="select-label">Cards per page:</span>
+      <app-cards-per-page
+        (selectedValueChange)="changeNumPerPage($event)"
+      ></app-cards-per-page>
+    </div>
 
-    <app-pagination
-      [currentPage]="currentPage"
-      [itemsPerPage]="setting.cardArray['itemsPerPage']"
-      [totalItems]="card_id_list.length"
-      [cardsShowing]="cards_showing.length"
-      (pageChange)="changePage($event)"
-    />
-  </div>
+    <div class="section card-list">
+      <app-card
+        *ngFor="let cardId of cardsToDisplay$ | async"
+        [id]="cardId"
+      ></app-card>
+    </div>
 
-  <!-- Card List -->
-  <section class="card-list">
-    <ng-template ngFor let-id let-i="index" [ngForOf]="cards_showing">
-      <app-card [id]="id" />
-    </ng-template>
-  </section>
+    <div
+      class="pagination bottom"
+      *ngIf="(cardIdList$ | async)?.length > (itemsPerPage$ | async)"
+    >
+      <span class="select-label">Cards per page:</span>
+      <app-cards-per-page
+        (selectedValueChange)="changeNumPerPage($event)"
+      ></app-cards-per-page>
+      <app-pagination
+        [currentPage]="currentPage$ | async"
+        [totalPages]="totalPages$ | async"
+        (pageChange)="changePage($event)"
+      ></app-pagination>
+    </div>
+  </ng-container>
 
-  <!-- Empty List -->
-  <section class="empty" *ngIf="pages_array.length < 1">
-    <img src="../../../assets/icons/whisp.gif" alt="Whisp Emote" />
-    <p>
-      <span>Oops, couldn't find any card like this... </span>
-      <span>Take this random card. </span>
-      <span>It's from my personal album.</span>
-    </p>
-  </section>
-
-  <section *ngIf="pages_array.length < 1" class="card-list">
-    <app-card [id]="'random'" />
-  </section>
-
-  <!-- Pagination -->
-  <div
-    class="pagination bottom"
-    *ngIf="card_id_list.length > setting.cardArray['itemsPerPage']"
-  >
-    <span class="select-label"> Cards per page:</span>
-    <app-cards-per-page
-      [invert]="true"
-      (selectedValueChange)="onSelectedValueChange($event)"
-    />
-
-    <app-pagination
-      [currentPage]="currentPage"
-      [itemsPerPage]="setting.cardArray['itemsPerPage']"
-      [totalItems]="card_id_list.length"
-      [cardsShowing]="cards_showing.length"
-      (pageChange)="changePage($event)"
-    />
-  </div>
+  <ng-template #emptyList>
+    <div class="section empty">
+      <img src="../../../assets/icons/whisp.gif" alt="Whisp Emote" />
+      <p>
+        Oops, couldn't find any card like this... Take this random card. It's
+        from my personal album.
+      </p>
+    </div>
+    <div class="section card-list">
+      <ng-container *ngIf="cardsService.getRandomCardId() | async as randomId">
+        <app-card [id]="randomId" />
+      </ng-container>
+    </div>
+  </ng-template>
 </section>

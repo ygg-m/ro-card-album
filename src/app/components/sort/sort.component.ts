@@ -1,18 +1,36 @@
-import { Component, EventEmitter, inject, Input, Output } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { Component, EventEmitter, Input, OnInit, Output } from '@angular/core';
+import { BehaviorSubject } from 'rxjs';
 
 @Component({
   selector: 'app-sort',
   standalone: true,
-  imports: [],
+  imports: [CommonModule],
   templateUrl: './sort.component.html',
-  styleUrl: './sort.component.scss',
+  styleUrls: ['./sort.component.scss'],
 })
-export class SortComponent {
-  @Input() active: string = 'default';
-  @Output() sortEmitter = new EventEmitter<string>();
+export class SortComponent implements OnInit {
+  @Input() set current(value: string) {
+    this.activeSort$.next(value || 'default');
+  }
+  @Output() sortChange = new EventEmitter<string>();
+
+  activeSort$ = new BehaviorSubject<string>('default');
+
+  sortOptions = [
+    { value: 'default', label: 'Default' },
+    { value: 'id', label: 'ID Number' },
+    { value: 'name', label: 'Name' },
+    { value: 'dateAdded', label: 'Date Added' },
+  ];
+
+  ngOnInit() {
+    this.activeSort$.subscribe((sort) => {
+      this.sortChange.emit(sort);
+    });
+  }
 
   sortAlbum(option: string) {
-    this.active = option;
-    this.sortEmitter.emit(option);
+    this.activeSort$.next(option);
   }
 }

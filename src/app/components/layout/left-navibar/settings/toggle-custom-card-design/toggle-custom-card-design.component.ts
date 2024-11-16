@@ -1,17 +1,35 @@
 import { SettingsService } from '@/services/settings.service';
-import { Component, inject } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { Component, inject, OnDestroy, OnInit } from '@angular/core';
+import { Observable, Subscription } from 'rxjs';
+import { map } from 'rxjs/operators';
 
 @Component({
   selector: 'app-toggle-custom-card-design',
   standalone: true,
-  imports: [],
+  imports: [CommonModule],
   templateUrl: './toggle-custom-card-design.component.html',
-  styleUrl: './toggle-custom-card-design.component.scss',
+  styleUrls: ['./toggle-custom-card-design.component.scss'],
 })
-export class ToggleCustomCardDesignComponent {
-  settingsService = inject(SettingsService);
+export class ToggleCustomCardDesignComponent implements OnInit, OnDestroy {
+  private settingsService = inject(SettingsService);
+
+  customCardDesign$: Observable<boolean>;
+  private subscription: Subscription;
+
+  ngOnInit() {
+    this.customCardDesign$ = this.settingsService.visibility$.pipe(
+      map((visibility) => visibility['customCardDesign']),
+    );
+  }
+
+  ngOnDestroy() {
+    if (this.subscription) {
+      this.subscription.unsubscribe();
+    }
+  }
 
   toggleCustomCardDesign() {
-    this.settingsService.toggle('customCardDesign');
+    this.settingsService.toggleVisibility('customCardDesign');
   }
 }

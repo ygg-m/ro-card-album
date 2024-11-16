@@ -1,0 +1,23 @@
+:host {
+  transform: rotateY(180deg);
+  background-color: var(--base-50);
+  background-image: var(--bg-image), var(--bg-color);
+  background-repeat: no-repeat;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: inherit;
+  outline: 1px solid var(--border-color);
+}
+
+.front {
+  border-radius: inherit;
+}
+
+.name {
+  color: var(--txt-data-title);
+}
+.id {
+  color: var(--base-dark);
+}

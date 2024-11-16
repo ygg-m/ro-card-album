@@ -1,3 +1,7 @@
+<section class="navbar">
+  <app-navbar></app-navbar>
+</section>
+
 <section class="container" #componentRoot>
   <div
     #infoContainer
@@ -8,110 +12,102 @@
       'flex-direction': flex
     }"
   >
-    <!-- CARD -->
+    <!--* CARD *-->
     <div
       class="img-container"
       #imageContainer
       [ngStyle]="{
         'border-radius.rem': borderRadius,
-        'height.px': img['height'],
-        'width.px': img['width']
+        'height.px': img.height,
+        'width.px': img.width
       }"
     >
-      <div
-        *ngIf="setting.visibility['customCardDesign']"
-        class="data"
-        [ngStyle]="{
-          'height.px': titleHeight,
-          'padding-left.px': titlePaddingX,
-          'padding-right.px': titlePaddingX,
-          'padding-top.px': titleMarginTop,
-          'border-top-right-radius.rem': borderRadius,
-          'border-top-left-radius.rem': borderRadius
-        }"
-      >
-        <!-- NAME -->
-        <app-card-title
-          [fontSize]="titleFontSize"
-          [label]="data.name"
-          [stroke]="titleStroke"
-        />
-
-        <!-- ID -->
-        <div class="wrapper">
-          <app-card-id
-            [fontSize]="fontSizeID"
-            [id]="data.id"
-            [titleStroke]="titleStroke"
-          />
+      <ng-container *ngIf="visibility$ | async as visibility">
+        <div
+          *ngIf="visibility['customCardDesign']"
+          class="data"
+          [ngStyle]="{
+            'height.px': titleStyles.height,
+            'padding-left.px': titleStyles.paddingX,
+            'padding-right.px': titleStyles.paddingX,
+            'padding-top.px': titleStyles.marginTop,
+            'border-top-right-radius.rem': borderRadius,
+            'border-top-left-radius.rem': borderRadius
+          }"
+        >
+          <!--* NAME *-->
+          <app-card-title
+            [fontSize]="titleStyles.fontSize"
+            [label]="data.name"
+            [stroke]="titleStyles.stroke"
+          ></app-card-title>
+          <!--* ID *-->
+          <div class="wrapper">
+            <app-card-id
+              [fontSize]="fontSizeID"
+              [id]="data.id"
+              [titleStroke]="titleStyles.stroke"
+            ></app-card-id>
+          </div>
         </div>
-      </div>
-
-      <div
-        *ngIf="setting.visibility['customCardDesign']"
-        class="card-design"
-      ></div>
-
-      <!-- IMAGE -->
-      <img
-        #cardImage
-        src="{{ img['url'] }}"
-        height="{{ img['height'] }}"
-        width="{{ img['width'] }}"
-        priority
-        [alt]="data.name"
-        class="card-image"
-        [class.mask]="setting.visibility['customCardDesign']"
-        (load)="imgLoad()"
-        [style.border-radius]="borderRadius"
-      />
-
+        <div *ngIf="visibility['customCardDesign']" class="card-design"></div>
+        <!--* IMAGE *-->
+        <img
+          #cardImage
+          [src]="img.url"
+          [height]="img.height"
+          [width]="img.width"
+          [alt]="data.name"
+          class="card-image"
+          [class.mask]="visibility['customCardDesign']"
+          [style.border-radius.rem]="borderRadius"
+          priority
+        />
+      </ng-container>
       <div
         *ngIf="isLoading"
         class="loading-overlay"
         [ngStyle]="{
           'border-radius.rem': borderRadius,
-          'height.px': img['height'],
-          'width.px': img['width']
+          'height.px': img.height,
+          'width.px': img.width
         }"
       >
         <div class="spinner"></div>
       </div>
     </div>
-
     <app-card-info
-      [width]="number(img['width'])"
-      [height]="infoHeight"
+      [width]="img.width"
+      [height]="infoStyles.height"
       [radius]="borderRadius"
       [data]="data"
       [flex]="flex"
-    />
+    ></app-card-info>
   </div>
-
   <button class="back" (click)="exit()">
-    <app-icon id="close" />
+    <app-icon id="arrow_back"></app-icon>
   </button>
-
-  <button
-    class="material-symbols-outlined previous-card"
-    (click)="previousCard()"
-    [ngStyle]="{
-      'border-top-right-radius.rem': borderRadius,
-      'border-bottom-right-radius.rem': borderRadius,
-      opacity: navigationOpacity
-    }"
-  >
-    arrow_back_ios
+  <button class="previous-card" (click)="previousCard()">
+    <app-icon class="icon" id="arrow_back_ios"></app-icon>
+    <div
+      class="background"
+      [ngStyle]="{
+        'margin-left': '-1px',
+        'border-top-right-radius.rem': borderRadius,
+        'border-bottom-right-radius.rem': borderRadius,
+        opacity: navigationOpacity
+      }"
+    ></div>
   </button>
-  <button
-    class="material-symbols-outlined next-card"
-    (click)="nextCard()"
-    [ngStyle]="{
-      'border-top-left-radius.rem': borderRadius,
-      'border-bottom-left-radius.rem': borderRadius,
-      opacity: navigationOpacity
-    }"
-  >
-    arrow_forward_ios
+  <button class="next-card" (click)="nextCard()">
+    <app-icon class="icon" id="arrow_forward_ios"></app-icon>
+    <div
+      class="background"
+      [ngStyle]="{
+        'border-top-left-radius.rem': borderRadius,
+        'border-bottom-left-radius.rem': borderRadius,
+        opacity: navigationOpacity
+      }"
+    ></div>
   </button>
 </section>

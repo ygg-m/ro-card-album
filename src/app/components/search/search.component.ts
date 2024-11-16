@@ -1,77 +1,96 @@
-import { CardsService } from '@/services/cards.service';
-import { SearchService } from '@/services/search.service';
+import { CommonModule } from '@angular/common';
 import {
   AfterViewInit,
   Component,
   ElementRef,
   EventEmitter,
-  inject,
   Input,
+  OnDestroy,
   OnInit,
   Output,
-  Renderer2,
   ViewChild,
 } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
-import { debounceTime, distinctUntilChanged } from 'rxjs';
+import { BehaviorSubject, Observable, combineLatest } from 'rxjs';
+import {
+  debounceTime,
+  distinctUntilChanged,
+  map,
+  takeUntil,
+} from 'rxjs/operators';
+
+import { CardsService } from '@/services/cards.service';
+import { LocalStorageService } from '@/services/local-storage.service';
+import { SearchService } from '@/services/search.service';
 import { TagComponent } from '../search-parameters/tag/tag.component';
 
 @Component({
   selector: 'app-search',
   standalone: true,
-  imports: [ReactiveFormsModule, TagComponent],
+  imports: [ReactiveFormsModule, TagComponent, CommonModule],
   templateUrl: './search.component.html',
-  styleUrl: './search.component.scss',
+  styleUrls: ['./search.component.scss'],
 })
-export class SearchComponent implements OnInit, AfterViewInit {
-  @Input() album: string[];
-  @Output() searchEmitter = new EventEmitter<string[]>();
-  @Output() querryEmitter = new EventEmitter<string>();
-  @Input() searchQuery: string;
+export class SearchComponent implements OnInit, OnDestroy, AfterViewInit {
+  @Input() set initial(value: string) {
+    this.searchQuery$.next(value || '');
+  }
+  @Output() queryChange = new EventEmitter<string>();
   @ViewChild('searchInput') searchInput: ElementRef;
 
-  cards = inject(CardsService);
-  search = inject(SearchService);
-  renderer = inject(Renderer2);
+  private destroy$ = new BehaviorSubject<boolean>(false);
+  private searchQuery$ = new BehaviorSubject<string>('');
 
-  private fb = inject(FormBuilder);
-  includeDescription: boolean = false;
-
-  form = this.fb.nonNullable.group({
+  form = this.fb.group({
     search: ['', Validators.required],
   });
 
+  constructor(
+    private fb: FormBuilder,
+    private cardsService: CardsService,
+    private searchService: SearchService,
+    private storageService: LocalStorageService,
+  ) {}
+
   ngOnInit(): void {
-    this.form = this.fb.group({
-      search: [this.searchQuery || ''],
-    });
-
-    this.makeSearch();
-
-    this.form
-      .get('search')
-      .valueChanges.pipe(debounceTime(50), distinctUntilChanged())
-      .subscribe((value) => {
-        localStorage.setItem(`searchQuery`, value);
-        this.querryEmitter.emit(value);
-        this.makeSearch();
-      });
+    this.initializeForm();
+    this.setupSearchSubscription();
   }
 
   ngAfterViewInit() {
     this.focusSearchInput();
   }
 
-  focusSearchInput() {
+  ngOnDestroy() {
+    this.destroy$.next(true);
+    this.destroy$.complete();
+  }
+
+  private initializeForm(): void {
+    this.searchQuery$.pipe(takeUntil(this.destroy$)).subscribe((query) => {
+      this.form.patchValue({ search: query }, { emitEvent: false });
+    });
+  }
+
+  private setupSearchSubscription(): void {
+    this.form
+      .get('search')
+      .valueChanges.pipe(
+        debounceTime(300),
+        distinctUntilChanged(),
+        takeUntil(this.destroy$),
+      )
+      .subscribe((value) => {
+        const searchValue = value || '';
+        this.storageService.setItem('search_complete', searchValue);
+        this.searchQuery$.next(searchValue);
+        this.queryChange.emit(searchValue);
+      });
+  }
+
+  private focusSearchInput(): void {
     setTimeout(() => {
       this.searchInput.nativeElement.focus();
     }, 0);
-  }
-
-  makeSearch() {
-    const value = this.form.value.search;
-    const result = this.search.search(value, this.album);
-
-    this.searchEmitter.emit(result);
   }
 }

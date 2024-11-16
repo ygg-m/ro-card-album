@@ -1,0 +1,28 @@
+<div class="buttons">
+  <div class="left">
+    <a
+      class="divine-pride"
+      [href]="divinePrideUrl + data.id"
+      appTooltip="Divine Pride"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <img
+        src="https://www.google.com/s2/favicons?sz=64&domain_url=https://www.divine-pride.net/"
+        alt="Divine Pride Icon"
+      />
+      Divine Pride
+    </a>
+  </div>
+  <div class="right">
+    <button
+      class="favorite-button"
+      (click)="onToggleFavorite()"
+      appTooltip="{{
+        favorited ? 'Remove from Favorites' : 'Add to Favorites'
+      }}"
+    >
+      <app-icon [id]="favorited ? 'heart-filled' : 'heart'"></app-icon>
+    </button>
+  </div>
+</div>

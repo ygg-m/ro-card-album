@@ -1,0 +1,18 @@
+:host {
+  display: block;
+  z-index: 0;
+}
+.img-container {
+  -webkit-mask-image: var(--mask);
+  mask-image: var(--mask);
+  mask-repeat: no-repeat;
+  width: 300px;
+  height: 400px;
+  background-size: 100%;
+  border-radius: inherit;
+}
+img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}

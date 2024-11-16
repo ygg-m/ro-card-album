@@ -7,25 +7,45 @@ import {
   HostListener,
   inject,
   Input,
+  OnDestroy,
+  OnInit,
   Output,
 } from '@angular/core';
+import { Observable, Subscription } from 'rxjs';
+import { map } from 'rxjs/operators';
 
 @Component({
   selector: 'app-cards-per-page',
   standalone: true,
   imports: [CommonModule],
   templateUrl: './cards-per-page.component.html',
-  styleUrl: './cards-per-page.component.scss',
+  styleUrls: ['./cards-per-page.component.scss'],
 })
-export class CardsPerPageComponent {
+export class CardsPerPageComponent implements OnInit, OnDestroy {
   @Output() selectedValueChange = new EventEmitter<number>();
   @Input() invert: boolean;
-  setting = inject(SettingsService);
-  open: boolean = false;
 
-  elementRef = inject(ElementRef);
+  private settingsService = inject(SettingsService);
+  private elementRef = inject(ElementRef);
+
+  itemsPerPage$: Observable<number>;
+  open: boolean = false;
+  private subscription: Subscription;
+
+  ngOnInit() {
+    this.itemsPerPage$ = this.settingsService.cardArray$.pipe(
+      map((cardArray) => cardArray['itemsPerPage']),
+    );
+  }
+
+  ngOnDestroy() {
+    if (this.subscription) {
+      this.subscription.unsubscribe();
+    }
+  }
 
   select(opt: number) {
+    this.settingsService.setCardArray({ currentPage: opt });
     this.selectedValueChange.emit(opt);
     this.open = false;
   }
@@ -41,11 +61,5 @@ export class CardsPerPageComponent {
     }
   }
 
-  matchItemsPerPage(num: number) {
-    return this.setting.cardArray['itemsPerPage'] === num;
-  }
-
-  currentItemsPerPage() {
-    return this.setting.cardArray['itemsPerPage'];
-  }
+  options: number[] = [5, 10, 15, 25, 50, 75, 100];
 }

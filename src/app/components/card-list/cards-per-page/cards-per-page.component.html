@@ -1,16 +1,16 @@
-<section>
-  <span class="box" [class.open]="open" (click)="toggleMenu()">
-    <span class="text">{{ currentItemsPerPage() }}</span>
-    <span class="icon material-symbols-outlined"> chevron_left </span>
-  </span>
+<section class="cards-per-page">
+  <div class="box" [class.open]="open" (click)="toggleMenu()">
+    <span class="text">{{ itemsPerPage$ | async }}</span>
+    <span class="icon material-symbols-outlined">chevron_left</span>
+  </div>
 
   <div class="options" [class.invert]="invert" *ngIf="open">
-    <li [class.active]="matchItemsPerPage(5)" (click)="select(5)">5</li>
-    <li [class.active]="matchItemsPerPage(10)" (click)="select(10)">10</li>
-    <li [class.active]="matchItemsPerPage(15)" (click)="select(15)">15</li>
-    <li [class.active]="matchItemsPerPage(25)" (click)="select(25)">25</li>
-    <li [class.active]="matchItemsPerPage(50)" (click)="select(50)">50</li>
-    <li [class.active]="matchItemsPerPage(75)" (click)="select(75)">75</li>
-    <li [class.active]="matchItemsPerPage(100)" (click)="select(100)">100</li>
+    <div
+      *ngFor="let option of options"
+      (click)="select(option)"
+      [class.selected]="(itemsPerPage$ | async) === option"
+    >
+      {{ option }}
+    </div>
   </div>
 </section>

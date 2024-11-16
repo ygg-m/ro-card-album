@@ -1,12 +1,8 @@
-<form [formGroup]="form" (ngSubmit)="makeSearch()">
+<form [formGroup]="form">
   <input
     #searchInput
-    type="search"
+    type="text"
     formControlName="search"
-    placeholder="Search Card..."
-    (keydown.enter)="makeSearch()"
+    placeholder="Search cards..."
   />
-  <!-- <button (click)="makeSearch()">
-    <app-icon id="search" />
-  </button> -->
 </form>

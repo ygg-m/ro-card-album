@@ -17,5 +17,6 @@ nav.navibar {
     background-color: var(--base-100);
     transition: background-color 200ms;
     overflow: auto;
+    overflow-x: hidden;
   }
 }

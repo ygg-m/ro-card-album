@@ -1,23 +1,36 @@
 import { SettingsService } from '@/services/settings.service';
-import { Component, inject, Input } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { Component, inject, Input, OnDestroy, OnInit } from '@angular/core';
+import { Observable, Subscription } from 'rxjs';
+import { map } from 'rxjs/operators';
 
 @Component({
   selector: 'app-toggle',
   standalone: true,
-  imports: [],
+  imports: [CommonModule],
   templateUrl: './toggle.component.html',
-  styleUrl: './toggle.component.scss',
+  styleUrls: ['./toggle.component.scss'],
 })
-export class ToggleComponent {
+export class ToggleComponent implements OnInit, OnDestroy {
   @Input() value: string;
-  setting = inject(SettingsService);
+  private settingsService = inject(SettingsService);
 
-  toggle() {
-    this.setting.toggle(this.value);
-    this.getValue();
+  visibility$: Observable<boolean>;
+  private subscription: Subscription;
+
+  ngOnInit() {
+    this.visibility$ = this.settingsService.visibility$.pipe(
+      map((visibility) => visibility[this.value]),
+    );
   }
 
-  getValue(): boolean {
-    return this.setting.visibility[this.value];
+  ngOnDestroy() {
+    if (this.subscription) {
+      this.subscription.unsubscribe();
+    }
+  }
+
+  toggle() {
+    this.settingsService.toggle(this.value);
   }
 }

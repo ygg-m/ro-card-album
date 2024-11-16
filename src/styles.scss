@@ -108,6 +108,146 @@ body {
 }
 
 // Card Styles
+// Card type-specific styles
+.normal {
+  --border-color: var(--normal-border-color);
+  --bg-image: var(--normal-bg-image);
+  --bg-image-large: var(--normal-bg-image-large);
+  --bg-color: var(--normal-bg-color);
+  --bg-item: var(--normal-bg-item);
+  --shadow-color: var(--normal-shadow-color);
+  --txt-stroke: var(--normal-card-title-stroke);
+  --txt-data: var(--normal-card-id);
+  --txt-data-title: var(--normal-card-title);
+}
+
+.old {
+  --border-color: var(--old-border-color);
+  --bg-image: var(--old-bg-image);
+  --bg-image-large: var(--old-bg-image-large);
+  --bg-color: var(--old-bg-color);
+  --bg-item: var(--old-bg-item);
+  --shadow-color: var(--old-shadow-color);
+  --txt-stroke: var(--old-card-title-stroke);
+  --txt-data: var(--old-card-id);
+  --txt-data-title: var(--old-card-title);
+}
+
+.book {
+  --border-color: var(--book-border-color);
+  --bg-image: var(--book-bg-image);
+  --bg-image-large: var(--book-bg-image-large);
+  --bg-color: var(--book-bg-color);
+  --bg-item: var(--book-bg-item);
+  --shadow-color: var(--book-shadow-color);
+  --txt-stroke: var(--book-card-title-stroke);
+  --txt-data: var(--book-card-id);
+  --txt-data-title: var(--book-card-title);
+  --mask: none;
+
+  .top {
+    background-color: rgb(249, 250, 251, 0.5);
+  }
+}
+
+.mvp {
+  --border-color: var(--mvp-border-color);
+  --bg-image: var(--mvp-bg-image);
+  --bg-image-large: var(--mvp-bg-image-large);
+  --bg-color: var(--mvp-bg-color);
+  --bg-item: var(--mvp-bg-item);
+  --shadow-color: var(--mvp-shadow-color);
+  --txt-stroke: var(--mvp-card-title-stroke);
+  --txt-data: var(--mvp-card-id);
+  --txt-data-title: var(--mvp-card-title);
+}
+
+.boss {
+  --border-color: var(--boss-border-color);
+  --bg-image: var(--boss-bg-image);
+  --bg-image-large: var(--boss-bg-image-large);
+  --bg-color: var(--boss-bg-color);
+  --bg-item: var(--boss-bg-item);
+  --shadow-color: var(--boss-shadow-color);
+  --txt-stroke: var(--boss-card-title-stroke);
+  --txt-data: var(--boss-card-id);
+  --txt-data-title: var(--boss-card-title);
+}
+
+.event {
+  --border-color: var(--event-border-color);
+  --bg-image: var(--event-bg-image);
+  --bg-image-large: var(--event-bg-image-large);
+  --bg-color: var(--event-bg-color);
+  --bg-item: var(--event-bg-item);
+  --shadow-color: var(--event-shadow-color);
+  --txt-stroke: var(--event-card-title-stroke);
+  --txt-data: var(--event-card-id);
+  --txt-data-title: var(--event-card-title);
+}
+
+.sealed {
+  --border-color: var(--sealed-border-color);
+  --bg-image: var(--sealed-bg-image);
+  --bg-image-large: var(--sealed-bg-image-large);
+  --bg-color: var(--sealed-bg-color);
+  --bg-item: var(--sealed-bg-item);
+  --shadow-color: var(--sealed-shadow-color);
+  --txt-stroke: var(--sealed-card-title-stroke);
+  --txt-data: var(--sealed-card-id);
+  --txt-data-title: var(--sealed-card-title);
+}
+
+.enhanced {
+  --border-color: var(--enhanced-border-color);
+  --bg-image: var(--enhanced-bg-image);
+  --bg-image-large: var(--enhanced-bg-image-large);
+  --bg-color: var(--enhanced-bg-color);
+  --bg-item: var(--enhanced-bg-item);
+  --shadow-color: var(--enhanced-shadow-color);
+  --txt-stroke: var(--enhanced-card-title-stroke);
+  --txt-data: var(--enhanced-card-id);
+  --txt-data-title: var(--enhanced-card-title);
+}
+
+.collab {
+  --border-color: var(--collab-border-color);
+  --bg-image: var(--collab-bg-image);
+  --bg-image-large: var(--collab-bg-image-large);
+  --bg-color: var(--collab-bg-color);
+  --bg-item: var(--collab-bg-item);
+  --shadow-color: var(--collab-shadow-color);
+  --txt-stroke: var(--collab-card-title-stroke);
+  --txt-data: var(--collab-card-id);
+  --txt-data-title: var(--collab-card-title);
+}
+
+.morocc {
+  --border-color: var(--morocc-border-color);
+  --bg-image: var(--morocc-bg-image);
+  --bg-image-x2: var(--morocc-bg-image-x2);
+  --bg-image-x3: var(--morocc-bg-image-x3);
+  --bg-image-x4: var(--morocc-bg-image-x4);
+  --bg-color: var(--morocc-bg-color);
+  --bg-item: var(--morocc-bg-item);
+  --shadow-color: var(--morocc-shadow-color);
+  --txt-stroke: var(--morocc-card-title-stroke);
+  --txt-data: var(--morocc-card-id);
+  --txt-data-title: var(--morocc-card-title);
+}
+
+.essence {
+  --border-color: var(--essence-border-color);
+  --bg-image: var(--essence-bg-image);
+  --bg-image-large: var(--essence-bg-image-large);
+  --bg-color: var(--essence-bg-color);
+  --bg-item: var(--essence-bg-item);
+  --shadow-color: var(--essence-shadow-color);
+  --txt-stroke: var(--essence-card-title-stroke);
+  --txt-data: var(--essence-card-id);
+  --txt-data-title: var(--essence-card-title);
+}
+
 .purple-poison {
   background-color: var(--purple-poison);
   color: var(--purple-poison-text);

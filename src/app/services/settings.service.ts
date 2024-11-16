@@ -1,3 +1,10 @@
+import {
+  CardArray,
+  CardFull,
+  Sort,
+  Upscale,
+  Visibility,
+} from '@/types/settings';
 import { inject, Injectable } from '@angular/core';
 import { BehaviorSubject } from 'rxjs';
 import { LocalStorageService } from './local-storage.service';
@@ -6,9 +13,10 @@ import { LocalStorageService } from './local-storage.service';
   providedIn: 'root',
 })
 export class SettingsService {
-  storage = inject(LocalStorageService);
+  private storage = inject(LocalStorageService);
 
-  visibility: { [key: string]: boolean } = {
+  // Visibility Settings
+  private visibilitySubject = new BehaviorSubject<Visibility>({
     menu: true,
     settings: false,
     customCardDesign: true,
@@ -16,97 +24,169 @@ export class SettingsService {
     searchBar: true,
     searchParameters: false,
     sort: false,
-  };
+  });
+  visibility$ = this.visibilitySubject.asObservable();
 
-  cardFull: { [key: string]: number | string } = {
+  // Card Full Settings
+  private cardFullSubject = new BehaviorSubject<CardFull>({
     album: 'complete',
     id: 0,
-  };
+  });
+  cardFull$ = this.cardFullSubject.asObservable();
 
-  cardArray: { [key: string]: number } = {
+  // Card Array Settings
+  private cardArraySubject = new BehaviorSubject<CardArray>({
     randomCards: 6,
     itemsPerPage: 25,
     currentPage: 0,
-  };
+  });
+  cardArray$ = this.cardArraySubject.asObservable();
 
-  navigationOpacitySource = new BehaviorSubject<number>(0.1);
-  navigationOpacity$ = this.navigationOpacitySource.asObservable();
+  // Navigation Settings
+  private navigationOpacitySubject = new BehaviorSubject<number>(0.65);
+  navigationOpacity$ = this.navigationOpacitySubject.asObservable();
 
-  setNavigationOpacity(opacity: number) {
-    this.navigationOpacitySource.next(opacity);
-    this.save();
-  }
-
-  upscaleSource = new BehaviorSubject<{ [key: string]: string }>({
+  // Upscale Settings
+  private upscaleSubject = new BehaviorSubject<Upscale>({
     model: 'realesrgan',
     scale: 'original',
   });
+  upscale$ = this.upscaleSubject.asObservable();
 
-  upscale$ = this.upscaleSource.asObservable();
-  setUpscale(newUpscale: { [key: string]: string }) {
-    this.upscaleSource.next(newUpscale);
-    this.upscale = newUpscale;
-    this.save();
-  }
-
-  updateUpscaleProperty(key: string, value: string) {
-    const currentUpscale = this.upscaleSource.value;
-    this.upscaleSource.next({ ...currentUpscale, [key]: value });
-    this.upscale[key] = value;
-    this.save();
-  }
-
-  upscale: { [key: string]: string } = {
-    model: 'realesrgan',
-    scale: 'original',
-  };
-
-  sort: { [key: string]: string } = {
+  // Sort Settings
+  private sortSubject = new BehaviorSubject<Sort>({
     complete: 'default',
     favorites: 'default',
-  };
+  });
+  sort$ = this.sortSubject.asObservable();
 
   constructor() {
-    const visibility = localStorage.getItem('visibility');
-    const cardArray = localStorage.getItem('cardArray');
-    const upscale = localStorage.getItem('upscale');
-    const currentAlbum = localStorage.getItem('currentAlbum');
-
-    if (visibility) this.visibility = JSON.parse(visibility);
-    if (cardArray) this.cardArray = JSON.parse(cardArray);
-    if (upscale) this.setUpscale(JSON.parse(upscale));
-    if (upscale) this.upscale = JSON.parse(upscale);
-    if (currentAlbum) this.cardFull['currentAlbum'] = JSON.parse(currentAlbum);
+    this.loadFromLocalStorage();
   }
 
-  toggle(key: string) {
-    this.visibility[key] = !this.visibility[key];
+  // Visibility Methods
+  getVisibility(): Visibility {
+    return this.visibilitySubject.value;
+  }
+
+  getVisibilityItem(key: keyof Visibility): boolean {
+    return this.visibilitySubject.value[key];
+  }
+
+  setVisibilityItem(key: keyof Visibility, value: boolean): void {
+    this.visibilitySubject.next({
+      ...this.visibilitySubject.value,
+      [key]: value,
+    });
     this.save();
   }
 
-  toggleToFalse(key: string) {
-    this.visibility[key] = false;
+  toggleVisibility(key: keyof Visibility): void {
+    const currentValue = this.visibilitySubject.value[key];
+    this.setVisibilityItem(key, !currentValue);
+  }
+
+  // Card Full Methods
+  getCardFull(): CardFull {
+    return this.cardFullSubject.value;
+  }
+
+  setCardFull(cardFull: Partial<CardFull>): void {
+    this.cardFullSubject.next({
+      ...this.cardFullSubject.value,
+      ...cardFull,
+    });
     this.save();
   }
 
-  changeNumPerPage(opt: number) {
-    this.cardArray['itemsPerPage'] = opt;
+  // Card Array Methods
+  getCardArray(): CardArray {
+    return this.cardArraySubject.value;
+  }
+
+  setCardArray(cardArray: Partial<CardArray>): void {
+    this.cardArraySubject.next({
+      ...this.cardArraySubject.value,
+      ...cardArray,
+    });
     this.save();
   }
 
-  changeCurrentPage(opt: number) {
-    this.cardArray['currentPage'] = opt;
+  // Navigation Methods
+  getNavigationOpacity(): number {
+    return this.navigationOpacitySubject.value;
+  }
+
+  setNavigationOpacity(opacity: number): void {
+    this.navigationOpacitySubject.next(opacity);
     this.save();
   }
 
-  private save() {
-    this.storage.setItem('visibility', JSON.stringify(this.visibility));
-    this.storage.setItem('cardArray', JSON.stringify(this.cardArray));
-    this.storage.setItem('upscale', JSON.stringify(this.upscale));
-    this.storage.setItem('card full', JSON.stringify(this.cardFull));
+  // Upscale Methods
+  getUpscale(): Upscale {
+    return this.upscaleSubject.value;
+  }
+
+  setUpscale(upscale: Partial<Upscale>): void {
+    this.upscaleSubject.next({
+      ...this.upscaleSubject.value,
+      ...upscale,
+    });
+    this.save();
+  }
+
+  // Sort Methods
+  getSort(): Sort {
+    return this.sortSubject.value;
+  }
+
+  setSort(sort: Partial<Sort>): void {
+    this.sortSubject.next({
+      ...this.sortSubject.value,
+      ...sort,
+    });
+    this.save();
+  }
+
+  // Storage Methods
+  private loadFromLocalStorage(): void {
+    const loadItem = <T>(key: string, subject: BehaviorSubject<T>): void => {
+      const item = this.storage.getItem(key);
+      if (item) {
+        try {
+          const parsedItem = JSON.parse(item);
+          subject.next(parsedItem);
+        } catch (e) {
+          console.error(`Error parsing ${key} from localStorage:`, e);
+        }
+      }
+    };
+
+    loadItem('visibility', this.visibilitySubject);
+    loadItem('cardArray', this.cardArraySubject);
+    loadItem('upscale', this.upscaleSubject);
+    loadItem('cardFull', this.cardFullSubject);
+    loadItem('sort', this.sortSubject);
+
+    const navigationOpacity = this.storage.getItem('navigationOpacity');
+    if (navigationOpacity) {
+      this.navigationOpacitySubject.next(parseFloat(navigationOpacity));
+    }
+  }
+
+  private save(): void {
+    const saveItem = <T>(key: string, value: T): void => {
+      this.storage.setItem(key, JSON.stringify(value));
+    };
+
+    saveItem('visibility', this.visibilitySubject.value);
+    saveItem('cardArray', this.cardArraySubject.value);
+    saveItem('upscale', this.upscaleSubject.value);
+    saveItem('cardFull', this.cardFullSubject.value);
+    saveItem('sort', this.sortSubject.value);
     this.storage.setItem(
       'navigationOpacity',
-      this.navigationOpacitySource.value.toString(),
+      this.navigationOpacitySubject.value.toString(),
     );
   }
 }

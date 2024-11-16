@@ -4,7 +4,7 @@ import { inject, Injectable } from '@angular/core';
   providedIn: 'root',
 })
 export class UtilService {
-  setting = inject(UtilService);
+  // setting = inject(UtilService);
   constructor() {}
 
   getRandomItem(arr: any[]) {

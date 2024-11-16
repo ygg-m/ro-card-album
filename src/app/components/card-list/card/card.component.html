@@ -1,193 +1,26 @@
-<div class="card" [class]="data.type">
-  <div class="buttons" *ngIf="!showFront && cardInfo">
-    <a
-      class="divine-pride"
-      appTooltip="Divine Pride"
-      [href]="divine_pride_url + data.id"
-    >
-      <img
-        src="https://www.google.com/s2/favicons?sz=64&domain_url=https://www.divine-pride.net/"
-        alt="Divine Pride Icon"
-      />
-      Divine Pride
-    </a>
-  </div>
-
-  <!-- Action Buttons -->
-  <div class="buttons" *ngIf="showFront">
-    <div class="left">
-      <button
-        *ngIf="!liked"
-        class="button-like"
-        appTooltip="Like"
-        (click)="toggleLike()"
-      >
-        <app-icon id="favorite" />
-      </button>
-      <button
-        *ngIf="liked"
-        class="button-like favorited"
-        appTooltip="Remove Like"
-        (click)="toggleLike()"
-      >
-        <app-icon id="favorite" />
-      </button>
-
-      <button
-        class="favorited"
-        appTooltip="Remove from Favorites"
-        *ngIf="favorited"
-        (click)="toggleFavorite()"
-      >
-        <app-icon id="star" />
-      </button>
-
-      <button
-        *ngIf="!favorited"
-        appTooltip="Add to Favorites"
-        (click)="toggleFavorite()"
-      >
-        <app-icon id="star" />
-      </button>
-    </div>
-
-    <div class="right">
-      <button appTooltip="Expand Card" (click)="openCard(id)">
-        <app-icon id="expand_content" />
-      </button>
-    </div>
-  </div>
-
+<div class="card" *ngIf="data" [appCardTypeStyle]="data.type">
   <div
     class="content"
-    height="400"
-    width="300"
-    [class.showFront]="showFront"
-    (click)="toggleFlip()"
-    (dblclick)="openCard(id)"
+    [class]="showing"
+    (click)="flipCard()"
+    (dblclick)="openCard(data.id)"
   >
-    <!-- Back Card -->
-    <div class="back">
-      <div *ngIf="cardInfo" class="data">
-        <div class="title">
-          <span class="name" [class.shrik]="data.name.length > 25">{{
-            data.name
-              .replace("Card", "")
-              .replace("カード", "")
-              .replace("카드", "")
-          }}</span>
-          <span class="id" appTooltip="Card ID">#{{ data.id }}</span>
-        </div>
-
-        <div class="equip-prefix">
-          <span
-            class="item suffix"
-            appTooltip="Card Suffix"
-            *ngIf="data.cardSuffix"
-          >
-            {{ data.cardSuffix }}
-          </span>
-
-          <!-- <span *ngIf="data.cardSuffix">-</span> -->
-
-          <span class="item" appTooltip="Equip">{{ data.compositionPos }}</span>
-
-          <!-- <span *ngIf="data.cardPrefix">-</span> -->
-
-          <span class="item suffix" appTooltip="Card Prefix">
-            {{ data.cardPrefix }}
-          </span>
-        </div>
-
-        <div class="description-container">
-          <div class="description" [innerHTML]="getDescriptionHTML()"></div>
-        </div>
-      </div>
-
-      <!-- Card Back Image -->
-      <img
-        *ngIf="!cardInfo"
-        src="../../../../assets/icons/card_back.png"
-        alt="Card Back"
-        class="card-back"
-        priority
-        width="300"
-        height="400"
-      />
-
-      <!-- Card Back Image -->
-      <!-- <img
-        *ngIf="setting.no_back_card || cardInfo"
-        ngSrc="{{ url }}"
-        alt="Card Back"
-        class="card-back"
-        priority
-        width="300"
-        height="400"
-      /> -->
-    </div>
-
-    <!-- Front Card -->
-
-    <div class="front">
-      <div *ngIf="setting.visibility['customCardDesign']" class="data">
-        <div class="top">
-          <span class="name" [class.shrik]="data.name.length > 25">
-            {{
-              data.name
-                .replace("Card", "")
-                .replace("カード", "")
-                .replace("카드", "")
-            }}
-            <span class="stroke" [class.shrik]="data.name.length > 25">
-              {{
-                data.name
-                  .replace("Card", "")
-                  .replace("カード", "")
-                  .replace("카드", "")
-              }}
-            </span>
-          </span>
-          <span class="id"
-            >#{{ data.id }}
-            <span class="stroke">#{{ data.id }} </span>
-          </span>
-          <!-- <div class="element" [class]="data.monsterElements[0]">
-            <div
-              class="icon"
-              [ngStyle]="{
-                'background-color': 'black'
-              }"
-            ></div>
-            <span class="level"
-              >{{ data.monsterElementLevels[0] }}
-
-              <span class="stroke">
-                {{ data.monsterElementLevels[0] }}
-              </span>
-            </span>
-          </div> -->
-        </div>
-      </div>
-
-      <!-- Blur effect -->
-      <div
-        *ngIf="cardInfo && !showFront"
-        class="absolute h-[400px] w-[300px] rounded-card-sm backdrop-blur-md"
-      ></div>
-
-      <!-- Card Image -->
-      <div class="img-container">
-        <img
-          ngSrc="{{ url }}"
-          width="300"
-          height="400"
-          priority
-          [alt]="data.name"
-          [class.mask]="setting.visibility['customCardDesign']"
-          (load)="imgLoad()"
-        />
-      </div>
-    </div>
+    <app-front
+      class="front"
+      [data]="data"
+      [show]="showing"
+      (loaded)="onImageLoad()"
+    />
+    <app-back
+      class="back"
+      [show]="reveal"
+      [data]="data"
+      (toggleFavorite)="onToggleFavorite()"
+    />
   </div>
+  <app-buttons
+    *ngIf="!showFront"
+    [data]="data"
+    (toggleFavorite)="onToggleFavorite()"
+  />
 </div>

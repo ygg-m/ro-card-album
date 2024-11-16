@@ -1,43 +1,36 @@
 <section>
-  <app-search
-    [album]="album"
-    (searchEmitter)="makeSearch($event)"
-    (querryEmitter)="saveQuerry($event)"
-    [searchQuery]="searchQuery"
-  />
-
   <div class="show-buttons">
     <span
-      (click)="toggle('tune')"
-      appTooltip="Search Controls"
       class="material-symbols-outlined"
-      [class.active]="show['tune']"
+      (click)="toggle('tune')"
+      apptooltip="Search Controls"
+      [class.active]="(show$ | async)?.['tune']"
     >
       tune
     </span>
-
     <span
-      (click)="toggle('sort')"
-      appTooltip="Sort Controls"
       class="material-symbols-outlined"
-      [class.active]="show['sort']"
+      (click)="toggle('sort')"
+      apptooltip="Sort Controls"
+      [class.active]="(show$ | async)?.['sort']"
     >
       sort
     </span>
   </div>
-
-  <app-search-parameters
-    *ngIf="show['tune']"
-    [album]="showing_cards"
-    (searchEmitter)="makeSearch($event)"
-    [searchQuery]="searchQuery"
-  />
-
-  <app-sort
-    *ngIf="show['sort']"
-    [active]="sort"
-    (sortEmitter)="sortAlbum($event)"
-  />
-
-  <app-card-list [card_id_list]="showing_cards" />
 </section>
+
+<app-search
+  [initial]="searchQuery$ | async"
+  (queryChange)="saveQuery($event)"
+></app-search>
+<app-search-parameters
+  *ngIf="(show$ | async)?.['tune']"
+></app-search-parameters>
+
+<app-sort
+  *ngIf="(show$ | async)?.['sort']"
+  [current]="sort$ | async"
+  (sortChange)="sortAlbum($event)"
+></app-sort>
+
+<app-card-list [cardIds]="showingCards$ | async" />

@@ -1,0 +1,9 @@
+<div class="equip-prefix">
+  <span *ngIf="data.cardSuffix" class="item suffix" appTooltip="Card Suffix">
+    {{ data.cardSuffix }}
+  </span>
+  <span class="item" appTooltip="Equip">{{ data.compositionPos }}</span>
+  <span *ngIf="data.cardPrefix" class="item prefix" appTooltip="Card Prefix">
+    {{ data.cardPrefix }}
+  </span>
+</div>

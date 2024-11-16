@@ -1,0 +1,20 @@
+<nav
+  [class.collapsed]="isCollapsed"
+  [ngStyle]="{ 'border-bottom-right-radius': borderRadius }"
+>
+  <div class="nav-content">
+    <button class="back-to-album">
+      <app-icon id="arrow_back" [size]="1.5" />
+    </button>
+
+    <div class="card-info" [class.hidden]="isCollapsed">
+      <span class="card-name">{{ cardName }}</span>
+      <span class="card-id">ID: {{ cardId }}</span>
+      <span class="card-type">Type: {{ cardType }}</span>
+    </div>
+  </div>
+
+  <button class="collapse-button" (click)="toggleCollapse()">
+    <app-icon [id]="isCollapsed ? 'expand_more' : 'expand_less'" />
+  </button>
+</nav>

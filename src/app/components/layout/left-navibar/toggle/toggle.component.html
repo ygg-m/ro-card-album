@@ -1,14 +1,8 @@
 <div
   class="container"
-  [class]="{ 'txt-primary-500': getValue(), 'txt-base-500': !getValue() }"
+  [class.txt-primary-500]="visibility$ | async"
+  [class.txt-base-500]="!(visibility$ | async)"
   (click)="toggle()"
 >
-  <label class="switch">
-    <input type="checkbox" [checked]="getValue()" (click)="toggle()" />
-    <span class="slider"></span>
-  </label>
-
-  <span>
-    <ng-content />
-  </span>
+  <div class="slider"></div>
 </div>

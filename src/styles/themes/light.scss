@@ -46,8 +46,13 @@ $light-theme: (
   neutral-800: #262626,
   neutral-900: #171717,
   neutral-950: #0a0a0a,
+  // Mask
+  mask: url(../../assets/icons/card_mask.png),
+  mask-large: url(../../assets/icons/card_mask_large.png),
   // Card type variables
-  normal-bg-image: url(../../assets/icons/bg_normal_large.png),
+  // Normal
+  normal-bg-image: url(../../assets/icons/bg_normal.png),
+  normal-bg-image-large: url(../../assets/icons/bg_normal_large.png),
   normal-bg-color: linear-gradient(var(--base-50) 0%, var(--base-200) 100%),
   normal-border-color: var(--base-light),
   normal-bg-item: var(--base-50-50),
@@ -56,7 +61,9 @@ $light-theme: (
   normal-card-title-stroke: var(--base-50),
   normal-card-id: var(--base),
   normal-card-id-stroke: var(--base-50),
-  old-bg-image: url(../../assets/icons/bg_normal_large.png),
+  // Old
+  old-bg-image: url(../../assets/icons/bg_normal.png),
+  old-bg-image-large: url(../../assets/icons/bg_normal_large.png),
   old-bg-color: linear-gradient(var(--base-50) 0%, var(--base-200) 100%),
   old-border-color: var(--base-light),
   old-bg-item: var(--base-50-50),
@@ -65,7 +72,7 @@ $light-theme: (
   old-card-title-stroke: var(--base-50),
   old-card-id: var(--base),
   old-card-id-stroke: var(--base-50),
-  book-bg-image: url(../../assets/icons/bg_normal_large.png),
+  // Book
   book-bg-color: linear-gradient(var(--base-50) 0%, var(--base-200) 100%),
   book-border-color: var(--base-light),
   book-bg-item: var(--base-50-50),
@@ -75,7 +82,9 @@ $light-theme: (
   book-card-id: #4b5563,
   book-card-id-stroke: #f9fafb,
   book-top-bg: rgba(249, 250, 251, 0.5),
-  mvp-bg-image: url(../../assets/icons/bg_mvp_large.png),
+  // MVP
+  mvp-bg-image: url(../../assets/icons/bg_mvp.png),
+  mvp-bg-image-large: url(../../assets/icons/bg_mvp_large.png),
   mvp-bg-color:
     linear-gradient(150.64deg, #ffe155 0%, #eca418 24.04%, #ffe155 100%),
   mvp-border-color: #eca418,
@@ -85,7 +94,9 @@ $light-theme: (
   mvp-card-title-stroke: #fffc8e,
   mvp-card-id: #7a6401,
   mvp-card-id-stroke: #fbd71b,
-  boss-bg-image: url(../../assets/icons/bg_boss_large.png),
+  // Boss
+  boss-bg-image: url(../../assets/icons/bg_boss.png),
+  boss-bg-image-large: url(../../assets/icons/bg_boss_large.png),
   boss-bg-color: linear-gradient(180deg, #c21414 0%, #6b0c0c 100%),
   boss-border-color: #6b0c0c,
   boss-bg-item: rgba(255, 203, 203, 0.65),
@@ -94,8 +105,9 @@ $light-theme: (
   boss-card-title-stroke: #a50000,
   boss-card-id: #eeb3b3,
   boss-card-id-stroke: #a50000,
-
-  event-bg-image: url(../../assets/icons/bg_event_large.png),
+  // Event
+  event-bg-image: url(../../assets/icons/bg_event.png),
+  event-bg-image-large: url(../../assets/icons/bg_event_large.png),
   event-bg-color: linear-gradient(180deg, #289728 0%, #086708 100%),
   event-border-color: #086708,
   event-bg-item: rgba(133, 230, 133, 0.65),
@@ -104,8 +116,9 @@ $light-theme: (
   event-card-title-stroke: #289728,
   event-card-id: #9efd9e,
   event-card-id-stroke: #289728,
-
-  sealed-bg-image: url(../../assets/icons/bg_sealed_large.png),
+  // Sealed
+  sealed-bg-image: url(../../assets/icons/bg_sealed.png),
+  sealed-bg-image-large: url(../../assets/icons/bg_sealed_large.png),
   sealed-bg-color:
     linear-gradient(
       150.64deg,
@@ -121,8 +134,9 @@ $light-theme: (
   sealed-card-title-stroke: #b0703c,
   sealed-card-id: #34281a,
   sealed-card-id-stroke: #edb348,
-
-  enhanced-bg-image: url(../../assets/icons/bg_enhanced_large.png),
+  // Enhanced
+  enhanced-bg-image: url(../../assets/icons/bg_enhanced.png),
+  enhanced-bg-image-large: url(../../assets/icons/bg_enhanced_large.png),
   enhanced-bg-color:
     linear-gradient(
       150.64deg,
@@ -138,8 +152,9 @@ $light-theme: (
   enhanced-card-title-stroke: #b0703c,
   enhanced-card-id: #34281a,
   enhanced-card-id-stroke: #e6b454,
-
-  collab-bg-image: url(../../assets/icons/bg_collab_large.png),
+  // Collab
+  collab-bg-image: url(../../assets/icons/bg_collab.png),
+  collab-bg-image-large: url(../../assets/icons/bg_collab_large.png),
   collab-bg-color: linear-gradient(#0d42c4 0%, #0c1d77 100%),
   collab-border-color: #000e54,
   collab-bg-item: rgba(163, 188, 250, 0.65),
@@ -148,7 +163,11 @@ $light-theme: (
   collab-card-title-stroke: #092a7c,
   collab-card-id: #a3bcfa,
   collab-card-id-stroke: #092a7c,
-
+  // Morocc
+  morocc-bg-image: url(../../assets/icons/bg_morocc.png),
+  morocc-bg-image-x2: url(../../assets/icons/bg_morocc_x2.png),
+  morocc-bg-image-x3: url(../../assets/icons/bg_morocc_x3.png),
+  morocc-bg-image-x4: url(../../assets/icons/bg_morocc_x4.png),
   morocc-bg-color: linear-gradient(#5e5064 0%, #1d1a2a 100%),
   morocc-border-color: #1d1a2a,
   morocc-shadow-color: #5e5064,
@@ -157,7 +176,11 @@ $light-theme: (
   morocc-card-title-stroke: #1d1a2a,
   morocc-card-id: #d6c5dd,
   morocc-card-id-stroke: #1d1a2a,
-
+  // Essence
+  essence-bg-image: url(../../assets/icons/bg_essence.png),
+  essence-bg-image-x2: url(../../assets/icons/bg_essence_x2.png),
+  essence-bg-image-x3: url(../../assets/icons/bg_essence_x3.png),
+  essence-bg-image-x4: url(../../assets/icons/bg_essence_x4.png),
   essence-bg-color: linear-gradient(#5e5064 0%, #1d1a2a 100%),
   essence-border-color: #1d1a2a,
   essence-shadow-color: #5e5064,

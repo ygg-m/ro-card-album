@@ -1,11 +1,4 @@
-<div class="container">
-  <label class="switch">
-    <input
-      type="checkbox"
-      [checked]="settingsService.visibility['customCardDesign']"
-      (change)="toggleCustomCardDesign()"
-    />
-    <span class="slider"></span>
-    <span class="label">Custom Card Design</span>
-  </label>
+<div class="container" (click)="toggleCustomCardDesign()">
+  <div class="slider" [class.active]="customCardDesign$ | async"></div>
+  <span class="label">Custom Card Design</span>
 </div>

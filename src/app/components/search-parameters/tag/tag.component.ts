@@ -4,11 +4,11 @@ import {
   EventEmitter,
   inject,
   Input,
-  OnChanges,
+  OnDestroy,
   OnInit,
   Output,
-  SimpleChanges,
 } from '@angular/core';
+import { Subscription } from 'rxjs';
 
 @Component({
   selector: 'app-tag',
@@ -17,29 +17,29 @@ import {
   templateUrl: './tag.component.html',
   styleUrl: './tag.component.scss',
 })
-export class TagComponent implements OnChanges, OnInit {
+export class TagComponent implements OnInit, OnDestroy {
   @Input() label: string;
   @Input() var: string;
-  @Input() value: boolean;
-  @Output() toggleEmitter = new EventEmitter<string[]>();
+  @Output() toggleEmitter = new EventEmitter<void>();
 
   search = inject(SearchService);
-  active: boolean;
+  active: boolean = false;
+  private subscription: Subscription;
 
   ngOnInit(): void {
-    this.active = this.search.include[this.var];
+    this.subscription = this.search.include$.subscribe((include) => {
+      this.active = include[this.var];
+    });
   }
 
-  ngOnChanges(changes: SimpleChanges): void {
-    if ('value' in changes) {
-      this.active = this.search.include[this.var];
+  ngOnDestroy(): void {
+    if (this.subscription) {
+      this.subscription.unsubscribe();
     }
   }
 
   toggle() {
     this.search.toggle(this.var);
-    this.active = this.search.include[this.var];
-    
     this.toggleEmitter.emit();
   }
 }

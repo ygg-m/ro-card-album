@@ -1,0 +1,45 @@
+.buttons {
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+  right: 0;
+  padding: 6px;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  transition-duration: 200ms;
+  opacity: 0;
+
+  .left,
+  .right {
+    display: flex;
+    gap: 4px;
+  }
+
+  .divine-pride {
+    padding: 8px;
+    border-radius: var(--radius);
+    background-color: var(--base-50);
+    transition-duration: 200ms;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    outline: 1px solid var(--base-light);
+    gap: 8px;
+    color: var(--base);
+    text-decoration: none;
+
+    img {
+      width: 24px;
+      border-radius: var(--radius);
+    }
+
+    &:hover {
+      background-color: var(--primary);
+      color: var(--primary-black);
+      outline-color: var(--primary-dark);
+    }
+  }
+}
