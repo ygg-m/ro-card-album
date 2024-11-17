@@ -4,18 +4,24 @@
     [class]="showing"
     (click)="flipCard()"
     (dblclick)="openCard(data.id)"
+    (mouseenter)="isHovered = true"
+    (mouseleave)="isHovered = false"
   >
+    >
     <app-front
       class="front"
       [data]="data"
       [show]="showing"
       (loaded)="onImageLoad()"
+      [@shadowState]="isHovered ? 'hover' : 'normal'"
     />
     <app-back
       class="back"
-      [show]="reveal"
+      [reveal]="reveal"
+      [show]="showing"
       [data]="data"
       (toggleFavorite)="onToggleFavorite()"
+      [@shadowState]="isHovered ? 'hover' : 'normal'"
     />
   </div>
   <app-buttons

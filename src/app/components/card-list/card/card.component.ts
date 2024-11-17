@@ -18,6 +18,13 @@ import { CardDescriptionParserPipe } from '@/pipes/card-description-parser.pipe'
 import { CardsService } from '@/services/cards.service';
 import { SettingsService } from '@/services/settings.service';
 import { CardDataItem } from '@/types/cardData';
+import {
+  animate,
+  state,
+  style,
+  transition,
+  trigger,
+} from '@angular/animations';
 import { IconComponent } from '../../icon/icon.component';
 import { BackComponent } from './back/back.component';
 import { ButtonsComponent } from './buttons/buttons.component';
@@ -41,6 +48,23 @@ import { CardTypeStyleDirective } from './type-style.directive';
   encapsulation: ViewEncapsulation.None,
   templateUrl: './card.component.html',
   styleUrls: ['./card.component.scss'],
+  animations: [
+    trigger('shadowState', [
+      state(
+        'normal',
+        style({
+          boxShadow: '0 2px 3px 0 rgba(0, 0, 0, 0.25)',
+        }),
+      ),
+      state(
+        'hover',
+        style({
+          boxShadow: '0 16px 32px 0 rgba(0, 0, 0, 0.4)',
+        }),
+      ),
+      transition('normal <=> hover', [animate('0.25s')]),
+    ]),
+  ],
 })
 export class CardComponent implements OnInit {
   @Input() id: string;
@@ -54,6 +78,7 @@ export class CardComponent implements OnInit {
   showing: 'front' | 'back' = 'back';
   showFront: boolean = false;
   reveal: boolean = false;
+  isHovered: boolean = false;
 
   isFavorited$: Observable<boolean>;
 

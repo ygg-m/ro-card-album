@@ -4,20 +4,25 @@
   background-image: var(--bg-image), var(--bg-color);
   background-repeat: no-repeat;
   position: absolute;
-  width: 100%;
+  top: 0;
+  left: 0;
+  width: inherit;
+
   height: 100%;
   backface-visibility: hidden;
   border-radius: inherit;
   outline: 1px solid var(--border-color);
 }
 
-.front {
-  border-radius: inherit;
-}
+// .front {
+//   border-radius: inherit;
+//   width: 100%;
+// }
 
-.name {
-  color: var(--txt-data-title);
-}
-.id {
-  color: var(--base-dark);
-}
+// .name {
+//   color: var(--txt-data-title);
+// }
+
+// .id {
+//   color: var(--base-dark);
+// }

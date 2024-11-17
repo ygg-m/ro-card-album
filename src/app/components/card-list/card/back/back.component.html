@@ -1,6 +1,6 @@
-<div class="back">
-  <ng-container *ngIf="show; else cardBackImage">
-    <app-title [data]="data" />
+<div class="back" [class.hover]="isHovered">
+  <ng-container *ngIf="reveal; else cardBackImage">
+    <app-title [data]="data" [show]="'back'" />
 
     <app-equip-prefix [data]="data" />
 

@@ -73,45 +73,6 @@ $neutral: (
   950: #0a0a0a,
 );
 
-$card: (
-  // Card : Small
-  sm-mask: url("../assets/icons/card_mask.png"),
-  // Card : Large
-  lg-mask: url(),
-  // Style : MVP
-  mvp-bg-image: url(../../../../assets/icons/bg_mvp.png),
-  mvp-bg-color:
-    linear-gradient(150.64deg, #ffe155 0%, #eca418 24.04%, #ffe155 100%),
-  mvp-border-color: #eca418,
-  mvp-bg-item: rgba(255, 233, 136, 0.65),
-  mvp-shadow-color: #ffe155,
-  mvp-data-general: #030712,
-  mvp-data-title: #030712,
-  mvp-title-color: #7a4001,
-  mvp-title-stroke: #fffc8e,
-  mvp-id-color: #7a6401,
-  mvp-id-stroke: #fbd71b,
-  // Style : Boss
-  boss-shadow-color: #a50000,
-  boss-bg-image: url(../../../../assets/icons/bg_boss.png),
-  boss-bg-color: linear-gradient(180deg, #c21414 0%, #6b0c0c 100%),
-  boss-border-color: #6b0c0c,
-  boss-data-title: #eeb3b3,
-  boss-data-general: #030712,
-  boss-data-bg: rgba(255, 203, 203, 0.65),
-  boss-title: #f2f2f2,
-  boss-title-stroke: #a50000,
-  boss-id: #eeb3b3,
-  boss-id-stroke: #a50000,
-
-  // Style : Event
-  // Style : Sealed
-  // Style : Enhanced
-  // Style : Collab
-  // Style : Morocc
-  // Style : Essence
-);
-
 // Other
 //  ---------------------
 // Border Radius

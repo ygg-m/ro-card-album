@@ -1,4 +1,8 @@
 <div class="front">
-  <app-title [data]="data" [show]="show"></app-title>
+  <app-title
+    [data]="data"
+    [show]="'front'"
+    [class.hover]="isHovered"
+  ></app-title>
   <app-image [id]="data.id" (loaded)="onImageLoad()"></app-image>
 </div>

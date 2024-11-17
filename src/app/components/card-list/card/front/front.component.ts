@@ -15,6 +15,7 @@ export class FrontComponent implements OnInit {
   @Input() data: CardDataItem;
   @Output() loaded = new EventEmitter<void>();
   @Input() show: 'front' | 'back';
+  @Input() isHovered: boolean;
 
   ngOnInit(): void {
     // this.show = this.show === 'front' ? true : false;

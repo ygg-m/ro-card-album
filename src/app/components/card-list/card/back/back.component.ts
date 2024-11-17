@@ -19,7 +19,9 @@ import { TitleComponent } from '../title/title.component';
 })
 export class BackComponent implements OnInit {
   @Input() data: CardDataItem;
-  @Input() show: boolean;
+  @Input() show: string;
+  @Input() reveal: boolean;
+  @Input() isHovered: boolean;
 
   ngOnInit(): void {}
 }

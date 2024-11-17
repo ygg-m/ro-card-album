@@ -109,7 +109,8 @@ body {
 
 // Card Styles
 // Card type-specific styles
-.normal {
+.normal,
+.rune {
   --border-color: var(--normal-border-color);
   --bg-image: var(--normal-bg-image);
   --bg-image-large: var(--normal-bg-image-large);
@@ -117,8 +118,18 @@ body {
   --bg-item: var(--normal-bg-item);
   --shadow-color: var(--normal-shadow-color);
   --txt-stroke: var(--normal-card-title-stroke);
+
+  --title-color: var(--normal-card-title);
+  --title-stroke: var(--normal-card-title-stroke);
+  --id-color: var(--normal-card-id);
+  --id-stroke: var(--normal-card-id-stroke);
+
   --txt-data: var(--normal-card-id);
   --txt-data-title: var(--normal-card-title);
+}
+
+.rune {
+  --bg-image: transparent;
 }
 
 .old {
@@ -129,6 +140,12 @@ body {
   --bg-item: var(--old-bg-item);
   --shadow-color: var(--old-shadow-color);
   --txt-stroke: var(--old-card-title-stroke);
+
+  --title-color: var(--old-card-title);
+  --title-stroke: var(--old-card-title-stroke);
+  --id-color: var(--old-card-id);
+  --id-stroke: var(--old-card-id-stroke);
+
   --txt-data: var(--old-card-id);
   --txt-data-title: var(--old-card-title);
 }
@@ -141,6 +158,12 @@ body {
   --bg-item: var(--book-bg-item);
   --shadow-color: var(--book-shadow-color);
   --txt-stroke: var(--book-card-title-stroke);
+
+  --title-color: var(--book-card-title);
+  --title-stroke: var(--book-card-title-stroke);
+  --id-color: var(--book-card-id);
+  --id-stroke: var(--book-card-id-stroke);
+
   --txt-data: var(--book-card-id);
   --txt-data-title: var(--book-card-title);
   --mask: none;
@@ -157,7 +180,12 @@ body {
   --bg-color: var(--mvp-bg-color);
   --bg-item: var(--mvp-bg-item);
   --shadow-color: var(--mvp-shadow-color);
-  --txt-stroke: var(--mvp-card-title-stroke);
+
+  --title-color: var(--mvp-card-title);
+  --title-stroke: var(--mvp-card-title-stroke);
+  --id-color: var(--mvp-card-id);
+  --id-stroke: var(--mvp-card-id-stroke);
+
   --txt-data: var(--mvp-card-id);
   --txt-data-title: var(--mvp-card-title);
 }
@@ -170,6 +198,12 @@ body {
   --bg-item: var(--boss-bg-item);
   --shadow-color: var(--boss-shadow-color);
   --txt-stroke: var(--boss-card-title-stroke);
+
+  --title-color: var(--boss-card-title);
+  --title-stroke: var(--boss-card-title-stroke);
+  --id-color: var(--boss-card-id);
+  --id-stroke: var(--boss-card-id-stroke);
+
   --txt-data: var(--boss-card-id);
   --txt-data-title: var(--boss-card-title);
 }
@@ -182,6 +216,12 @@ body {
   --bg-item: var(--event-bg-item);
   --shadow-color: var(--event-shadow-color);
   --txt-stroke: var(--event-card-title-stroke);
+
+  --title-color: var(--event-card-title);
+  --title-stroke: var(--event-card-title-stroke);
+  --id-color: var(--event-card-id);
+  --id-stroke: var(--event-card-id-stroke);
+
   --txt-data: var(--event-card-id);
   --txt-data-title: var(--event-card-title);
 }
@@ -194,6 +234,12 @@ body {
   --bg-item: var(--sealed-bg-item);
   --shadow-color: var(--sealed-shadow-color);
   --txt-stroke: var(--sealed-card-title-stroke);
+
+  --title-color: var(--sealed-card-title);
+  --title-stroke: var(--sealed-card-title-stroke);
+  --id-color: var(--sealed-card-id);
+  --id-stroke: var(--sealed-card-id-stroke);
+
   --txt-data: var(--sealed-card-id);
   --txt-data-title: var(--sealed-card-title);
 }
@@ -206,6 +252,12 @@ body {
   --bg-item: var(--enhanced-bg-item);
   --shadow-color: var(--enhanced-shadow-color);
   --txt-stroke: var(--enhanced-card-title-stroke);
+
+  --title-color: var(--enhanced-card-title);
+  --title-stroke: var(--enhanced-card-title-stroke);
+  --id-color: var(--enhanced-card-id);
+  --id-stroke: var(--enhanced-card-id-stroke);
+
   --txt-data: var(--enhanced-card-id);
   --txt-data-title: var(--enhanced-card-title);
 }
@@ -218,6 +270,12 @@ body {
   --bg-item: var(--collab-bg-item);
   --shadow-color: var(--collab-shadow-color);
   --txt-stroke: var(--collab-card-title-stroke);
+
+  --title-color: var(--collab-card-title);
+  --title-stroke: var(--collab-card-title-stroke);
+  --id-color: var(--collab-card-id);
+  --id-stroke: var(--collab-card-id-stroke);
+
   --txt-data: var(--collab-card-id);
   --txt-data-title: var(--collab-card-title);
 }
@@ -232,6 +290,12 @@ body {
   --bg-item: var(--morocc-bg-item);
   --shadow-color: var(--morocc-shadow-color);
   --txt-stroke: var(--morocc-card-title-stroke);
+
+  --title-color: var(--morocc-card-title);
+  --title-stroke: var(--morocc-card-title-stroke);
+  --id-color: var(--morocc-card-id);
+  --id-stroke: var(--morocc-card-id-stroke);
+
   --txt-data: var(--morocc-card-id);
   --txt-data-title: var(--morocc-card-title);
 }
@@ -244,6 +308,12 @@ body {
   --bg-item: var(--essence-bg-item);
   --shadow-color: var(--essence-shadow-color);
   --txt-stroke: var(--essence-card-title-stroke);
+
+  --title-color: var(--essence-card-title);
+  --title-stroke: var(--essence-card-title-stroke);
+  --id-color: var(--essence-card-id);
+  --id-stroke: var(--essence-card-id-stroke);
+
   --txt-data: var(--essence-card-id);
   --txt-data-title: var(--essence-card-title);
 }

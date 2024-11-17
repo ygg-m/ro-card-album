@@ -7,294 +7,308 @@
   width: 300px;
   height: 400px;
   cursor: pointer;
+  transition: 0.25s;
 
-  &:hover .buttons {
-    opacity: 1;
-  }
+  border-radius: 6px;
 
-  .content {
-    position: relative;
-    width: 100%;
-    height: 100%;
-    transition: transform 0.6s;
-    transform-style: preserve-3d;
-    backface-visibility: hidden;
-    border-radius: 6px;
-    box-shadow: 0 2px 3px 0 rgba(0, 0, 0, 0.25);
+  &:hover {
+    z-index: 100;
+    scale: 1.2;
+    transition: 0.5s;
 
-    &.front {
-      transform: rotateY(180deg);
+    .buttons {
+      opacity: 1;
+    }
+
+    .content {
+      box-shadow: var(--shadow-hover);
     }
   }
 }
 
-// Card type-specific styles
-.card {
-  &.normal .content,
-  &.old .content,
-  &.book .content {
-    --border-color: var(--base-light);
-    --bg-image: url(../../../../assets/icons/bg_normal.png);
-    --bg-color: linear-gradient(var(--base-50) 0%, var(--base-200) 100%);
-    --bg-item: var(--base-50-50);
-    --shadow-color: var(--base-50);
-    --txt-stroke: var(--base-50);
-    --txt-data: var(--base-black);
-    --txt-data-title: var(--base-black);
+.content {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+  backface-visibility: hidden;
+  border-radius: 6px;
 
-    .front .data .top {
-      .name {
-        color: var(--base-black);
-      }
-      .id {
-        color: var(--base-dark);
-      }
-    }
-  }
+  box-shadow: 0 2px 3px 0 rgba(0, 0, 0, 0.25);
 
-  &.book .content {
-    --txt-stroke: #f9fafb;
-
-    .front .img-container {
-      --mask: none;
-    }
-    .front .data {
-      z-index: 1;
-      .top {
-        background-color: rgb(249, 250, 251, 0.5);
-      }
-    }
-    .front .data .top {
-      .name {
-        color: #030712;
-        .stroke {
-          opacity: 75%;
-        }
-      }
-      .id {
-        color: #4b5563;
-        .stroke {
-          opacity: 75%;
-        }
-      }
-    }
-  }
-
-  &.mvp .content {
-    --bg-image: url(../../../../assets/icons/bg_mvp.png);
-    --bg-color: linear-gradient(
-      150.64deg,
-      #ffe155 0%,
-      #eca418 24.04%,
-      #ffe155 100%
-    );
-    --border-color: #eca418;
-    --bg-item: rgba(255, 233, 136, 0.65);
-    --shadow-color: #ffe155;
-    --txt-data: #030712;
-    --txt-data-title: #030712;
-
-    .front .data .top {
-      .name {
-        --txt-stroke: #fffc8e;
-        color: #7a4001;
-      }
-      .id {
-        color: #7a6401;
-        --txt-stroke: #fbd71b;
-      }
-    }
-  }
-
-  &.boss .content {
-    --bg-image: url(../../../../assets/icons/bg_boss.png);
-    --bg-color: linear-gradient(180deg, #c21414 0%, #6b0c0c 100%);
-    --border-color: #6b0c0c;
-    --bg-item: rgba(255, 203, 203, 0.65);
-    --shadow-color: #a50000;
-    --txt-stroke: #a50000;
-    --txt-data: #030712;
-    --txt-data-title: #eeb3b3;
-
-    .front .data .top {
-      .name {
-        color: #f2f2f2;
-      }
-      .id {
-        color: #eeb3b3;
-      }
-    }
-  }
-
-  &.event .content {
-    --bg-image: url(../../../../assets/icons/bg_event.png);
-    --bg-color: linear-gradient(180deg, #289728 0%, #086708 100%);
-    --border-color: #086708;
-    --shadow-color: #289728;
-    --bg-item: rgba(133, 230, 133, 0.65);
-    --txt-stroke: #289728;
-    --txt-data: #030712;
-    --txt-data-title: #f9fafb;
-
-    .front .data .top {
-      .name {
-        color: #f2f2f2;
-      }
-      .id {
-        color: #9efd9e;
-      }
-    }
-  }
-
-  &.sealed .content,
-  &.enhanced .content {
-    --bg-image: url(../../../../assets/icons/bg_sealed.png);
-    --bg-color: linear-gradient(
-      150.64deg,
-      #633729 13.04%,
-      #d9a954 34.54%,
-      #dc9d3b 79.54%,
-      #b25a25 100%
-    );
-    --border-color: #673e08;
-    --shadow-color: #40241b;
-    --bg-item: rgba(255, 224, 170, 0.65);
-    --txt-data: #030712;
-    --txt-data-title: #f9fafb;
-
-    .front .data .top {
-      .name {
-        --txt-stroke: #b0703c;
-        color: #272018;
-      }
-      .id {
-        --txt-stroke: #edb348;
-        color: #34281a;
-      }
-    }
-  }
-
-  &.enhanced .content {
-    --bg-image: url(../../../../assets/icons/bg_enhanced.png);
-    --bg-item: rgb(216, 191, 149, 0.65);
-
-    .front .data .top .id {
-      --txt-stroke: #e6b454;
-    }
-  }
-
-  &.collab .content {
-    --bg-image: url(../../../../assets/icons/bg_collab.png);
-    --bg-color: linear-gradient(#0d42c4 0%, #0c1d77 100%);
-    --border-color: #000e54;
-    --shadow-color: #0d42c4;
-    --bg-item: rgb(163, 188, 250, 0.65);
-    --txt-stroke: #092a7c;
-    --txt-data: #030712;
-    --txt-data-title: #f9fafb;
-
-    .front .data .top {
-      .name {
-        color: #f2f2f2;
-      }
-      .id {
-        color: #a3bcfa;
-      }
-    }
-  }
-
-  &.morocc .content,
-  &.essence .content {
-    --bg-image: url(../../../../assets/icons/bg_morocc.png);
-    --bg-color: linear-gradient(#5e5064 0%, #1d1a2a 100%);
-    --border-color: #1d1a2a;
-    --shadow-color: #5e5064;
-    --bg-item: rgba(164, 146, 172, 0.65);
-    --txt-stroke: #1d1a2a;
-    --txt-data: #030712;
-    --txt-data-title: #f9fafb;
-
-    .front .img-container {
-      --mask: none;
-      --drop-shadow: drop-shadow(0 0 0 black);
-    }
-
-    .front .data {
-      z-index: 1;
-
-      .top {
-        flex-direction: column;
-        padding: 0;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        height: 36px;
-        width: 200px;
-        margin: 21px auto 0 auto;
-        background-image: var(--bg-image);
-        background-position: center;
-        background-repeat: no-repeat;
-
-        .name {
-          order: 1;
-          color: #f2f2f2;
-          text-align: center;
-        }
-        .id {
-          position: absolute;
-          right: 8px;
-          top: 8px;
-          order: 0;
-          color: #d6c5dd;
-        }
-      }
-    }
-  }
-
-  &.essence .content {
-    --bg-image: url(../../../../assets/icons/bg_essence.png);
-  }
-
-  &.rune .content {
-    --border-color: var(--base-light);
-    --bg-color: linear-gradient(var(--base-50) 0%, var(--base-200) 100%);
-    --bg-item: var(--base-50-50);
-    --shadow-color: var(--base-50);
-    --txt-stroke: #fff;
-    --txt-data: var(--base-black);
-    --txt-data-title: var(--base-black);
-    height: 400px;
-
-    .front .img-container {
-      --mask: none;
-      --drop-shadow: drop-shadow(0 0 0 black);
-    }
-
-    .front .data {
-      z-index: 1;
-
-      .top {
-        flex-direction: column;
-        padding: 8px;
-        margin-top: 16px;
-        display: flex;
-        gap: 4px;
-        align-items: center;
-        justify-content: center;
-        width: 100%;
-
-        .name {
-          margin: auto;
-          order: 1;
-          color: #030712;
-          text-align: center;
-        }
-        .id {
-          margin: auto;
-          order: 0;
-          color: #4b5563;
-        }
-      }
-    }
+  &.front {
+    transform: rotateY(180deg);
   }
 }
+
+// // Card type-specific styles
+// .card {
+//   &.normal .content,
+//   &.old .content,
+//   &.book .content {
+//     --border-color: var(--base-light);
+//     --bg-image: url(../../../../assets/icons/bg_normal.png);
+//     --bg-color: linear-gradient(var(--base-50) 0%, var(--base-200) 100%);
+//     --bg-item: var(--base-50-50);
+//     --shadow-color: var(--base-50);
+//     --txt-stroke: var(--base-50);
+//     --txt-data: var(--base-black);
+//     --txt-data-title: var(--base-black);
+
+//     .front .data .top {
+//       .name {
+//         color: var(--base-black);
+//       }
+//       .id {
+//         color: var(--base-dark);
+//       }
+//     }
+//   }
+
+//   &.book .content {
+//     --txt-stroke: #f9fafb;
+
+//     .front .img-container {
+//       --mask: none;
+//     }
+//     .front .data {
+//       z-index: 1;
+//       .top {
+//         background-color: rgb(249, 250, 251, 0.5);
+//       }
+//     }
+//     .front .data .top {
+//       .name {
+//         color: #030712;
+//         .stroke {
+//           opacity: 75%;
+//         }
+//       }
+//       .id {
+//         color: #4b5563;
+//         .stroke {
+//           opacity: 75%;
+//         }
+//       }
+//     }
+//   }
+
+//   &.mvp .content {
+//     --bg-image: url(../../../../assets/icons/bg_mvp.png);
+//     --bg-color: linear-gradient(
+//       150.64deg,
+//       #ffe155 0%,
+//       #eca418 24.04%,
+//       #ffe155 100%
+//     );
+//     --border-color: #eca418;
+//     --bg-item: rgba(255, 233, 136, 0.65);
+//     --shadow-color: #ffe155;
+//     --txt-data: #030712;
+//     --txt-data-title: #030712;
+
+//     .front .data .top {
+//       .name {
+//         --txt-stroke: #fffc8e;
+//         color: #7a4001;
+//       }
+//       .id {
+//         color: #7a6401;
+//         --txt-stroke: #fbd71b;
+//       }
+//     }
+//   }
+
+//   &.boss .content {
+//     --bg-image: url(../../../../assets/icons/bg_boss.png);
+//     --bg-color: linear-gradient(180deg, #c21414 0%, #6b0c0c 100%);
+//     --border-color: #6b0c0c;
+//     --bg-item: rgba(255, 203, 203, 0.65);
+//     --shadow-color: #a50000;
+//     --txt-stroke: #a50000;
+//     --txt-data: #030712;
+//     --txt-data-title: #eeb3b3;
+
+//     .front .data .top {
+//       .name {
+//         color: #f2f2f2;
+//       }
+//       .id {
+//         color: #eeb3b3;
+//       }
+//     }
+//   }
+
+//   &.event .content {
+//     --bg-image: url(../../../../assets/icons/bg_event.png);
+//     --bg-color: linear-gradient(180deg, #289728 0%, #086708 100%);
+//     --border-color: #086708;
+//     --shadow-color: #289728;
+//     --bg-item: rgba(133, 230, 133, 0.65);
+//     --txt-stroke: #289728;
+//     --txt-data: #030712;
+//     --txt-data-title: #f9fafb;
+
+//     .front .data .top {
+//       .name {
+//         color: #f2f2f2;
+//       }
+//       .id {
+//         color: #9efd9e;
+//       }
+//     }
+//   }
+
+//   &.sealed .content,
+//   &.enhanced .content {
+//     --bg-image: url(../../../../assets/icons/bg_sealed.png);
+//     --bg-color: linear-gradient(
+//       150.64deg,
+//       #633729 13.04%,
+//       #d9a954 34.54%,
+//       #dc9d3b 79.54%,
+//       #b25a25 100%
+//     );
+//     --border-color: #673e08;
+//     --shadow-color: #40241b;
+//     --bg-item: rgba(255, 224, 170, 0.65);
+//     --txt-data: #030712;
+//     --txt-data-title: #f9fafb;
+
+//     .front .data .top {
+//       .name {
+//         --txt-stroke: #b0703c;
+//         color: #272018;
+//       }
+//       .id {
+//         --txt-stroke: #edb348;
+//         color: #34281a;
+//       }
+//     }
+//   }
+
+//   &.enhanced .content {
+//     --bg-image: url(../../../../assets/icons/bg_enhanced.png);
+//     --bg-item: rgb(216, 191, 149, 0.65);
+
+//     .front .data .top .id {
+//       --txt-stroke: #e6b454;
+//     }
+//   }
+
+//   &.collab .content {
+//     --bg-image: url(../../../../assets/icons/bg_collab.png);
+//     --bg-color: linear-gradient(#0d42c4 0%, #0c1d77 100%);
+//     --border-color: #000e54;
+//     --shadow-color: #0d42c4;
+//     --bg-item: rgb(163, 188, 250, 0.65);
+//     --txt-stroke: #092a7c;
+//     --txt-data: #030712;
+//     --txt-data-title: #f9fafb;
+
+//     .front .data .top {
+//       .name {
+//         color: #f2f2f2;
+//       }
+//       .id {
+//         color: #a3bcfa;
+//       }
+//     }
+//   }
+
+//   &.morocc .content,
+//   &.essence .content {
+//     --bg-image: url(../../../../assets/icons/bg_morocc.png);
+//     --bg-color: linear-gradient(#5e5064 0%, #1d1a2a 100%);
+//     --border-color: #1d1a2a;
+//     --shadow-color: #5e5064;
+//     --bg-item: rgba(164, 146, 172, 0.65);
+//     --txt-stroke: #1d1a2a;
+//     --txt-data: #030712;
+//     --txt-data-title: #f9fafb;
+
+//     .front .img-container {
+//       --mask: none;
+//       --drop-shadow: drop-shadow(0 0 0 black);
+//     }
+
+//     .front .data {
+//       z-index: 1;
+
+//       .top {
+//         flex-direction: column;
+//         padding: 0;
+//         display: flex;
+//         align-items: center;
+//         justify-content: center;
+//         height: 36px;
+//         width: 200px;
+//         margin: 21px auto 0 auto;
+//         background-image: var(--bg-image);
+//         background-position: center;
+//         background-repeat: no-repeat;
+
+//         .name {
+//           order: 1;
+//           color: #f2f2f2;
+//           text-align: center;
+//         }
+//         .id {
+//           position: absolute;
+//           right: 8px;
+//           top: 8px;
+//           order: 0;
+//           color: #d6c5dd;
+//         }
+//       }
+//     }
+//   }
+
+//   &.essence .content {
+//     --bg-image: url(../../../../assets/icons/bg_essence.png);
+//   }
+
+//   &.rune .content {
+//     --border-color: var(--base-light);
+//     --bg-color: linear-gradient(var(--base-50) 0%, var(--base-200) 100%);
+//     --bg-item: var(--base-50-50);
+//     --shadow-color: var(--base-50);
+//     --txt-stroke: #fff;
+//     --txt-data: var(--base-black);
+//     --txt-data-title: var(--base-black);
+//     height: 400px;
+
+//     .front .img-container {
+//       --mask: none;
+//       --drop-shadow: drop-shadow(0 0 0 black);
+//     }
+
+//     .front .data {
+//       z-index: 1;
+
+//       .top {
+//         flex-direction: column;
+//         padding: 8px;
+//         margin-top: 16px;
+//         display: flex;
+//         gap: 4px;
+//         align-items: center;
+//         justify-content: center;
+//         width: 100%;
+
+//         .name {
+//           margin: auto;
+//           order: 1;
+//           color: #030712;
+//           text-align: center;
+//         }
+//         .id {
+//           margin: auto;
+//           order: 0;
+//           color: #4b5563;
+//         }
+//       }
+//     }
+//   }
+// }
