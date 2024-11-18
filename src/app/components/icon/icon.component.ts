@@ -11,4 +11,5 @@ import { Component, Input } from '@angular/core';
 export class IconComponent {
   @Input() id: string;
   @Input() size: number;
+  @Input() style: 'outlined' | 'fill';
 }

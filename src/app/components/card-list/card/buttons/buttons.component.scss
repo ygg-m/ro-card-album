@@ -1,45 +1,230 @@
-.buttons {
+.control {
   position: absolute;
-  width: 100%;
-  bottom: 0;
-  right: 0;
-  padding: 6px;
-  z-index: 10;
+  z-index: -1;
+  cursor: default;
+  transition: 0.25s;
+
   display: flex;
-  justify-content: space-between;
-  gap: 4px;
-  transition-duration: 200ms;
+  gap: 0px;
+  align-items: center;
+  justify-content: center;
+
+  width: fit-content;
+  right: 0;
+  left: 0;
+  margin: 0 auto;
   opacity: 0;
 
-  .left,
-  .right {
-    display: flex;
-    gap: 4px;
+  &.hover,
+  &:focus {
+    opacity: 100;
   }
 
-  .divine-pride {
-    padding: 8px;
-    border-radius: var(--radius);
-    background-color: var(--base-50);
-    transition-duration: 200ms;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    outline: 1px solid var(--base-light);
-    gap: 8px;
-    color: var(--base);
-    text-decoration: none;
+  &.bottom {
+    bottom: 0;
+    transform: translateY(-50%);
+
+    &.hover,
+    &:focus {
+      transform: translateY(99%);
+    }
+
+    .buttons-container {
+      border-bottom-right-radius: calc(var(--radius) * 2);
+      border-bottom-left-radius: calc(var(--radius) * 2);
+
+      &:first-child {
+        border-bottom-left-radius: calc(var(--radius) * 10);
+        a,
+        button {
+          border-bottom-left-radius: calc(var(--radius) * 8);
+          width: 52px;
+        }
+      }
+      &:last-child {
+        border-bottom-right-radius: calc(var(--radius) * 10);
+        a,
+        button {
+          border-bottom-right-radius: calc(var(--radius) * 8);
+          width: 52px;
+        }
+      }
+    }
+  }
+
+  &.top {
+    top: 0;
+    transform: translateY(100%);
+
+    &.hover,
+    &:focus {
+      transform: translateY(-99%);
+    }
+
+    .buttons-container {
+      border-top-right-radius: calc(var(--radius) * 2);
+      border-top-left-radius: calc(var(--radius) * 2);
+
+      &:first-child {
+        border-top-left-radius: calc(var(--radius) * 10);
+        a,
+        button {
+          border-top-left-radius: calc(var(--radius) * 8);
+          width: 52px;
+        }
+      }
+      &:last-child {
+        border-top-right-radius: calc(var(--radius) * 10);
+        a,
+        button {
+          border-top-right-radius: calc(var(--radius) * 8);
+          width: 52px;
+        }
+      }
+    }
+  }
+}
+
+.divider {
+  width: 4px;
+  height: 32px;
+  background-color: var(--base-dark);
+}
+
+.buttons-container {
+  padding: 6px;
+  border: 1px solid var(--normal-border-color);
+  background: var(--normal-bg-color);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  transition: 0.2s;
+
+  box-shadow: 0 2px 3px 0 rgba(0, 0, 0, 0.25);
+
+  &:hover {
+    box-shadow: 0 2px 9px 0 rgba(0, 0, 0, 0.25);
+  }
+}
+
+a,
+button {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  cursor: pointer;
+
+  color: var(--base-500);
+  background-color: var(--base-100);
+  border: 1px solid var(--base-light);
+  border-radius: calc(var(--radius) * 1.5);
+
+  transition: 0.2s;
+
+  &:hover {
+    background-color: var(--primary-light);
+    color: var(--primary-black);
+    border-color: var(--primary-dark);
+
+    &.divine-pride {
+      img {
+        border-color: var(--primary-light);
+      }
+      .tab-move-icon {
+        // opacity: 100;
+      }
+    }
+  }
+
+  &.favorite-button {
+    // border-bottom-left-radius: calc(var(--radius) * 8);
+    // width: 52px;
+
+    &:hover {
+      background-color: var(--favorite-light);
+      color: var(--favorite-black);
+      border-color: var(--favorite-dark);
+    }
+
+    &.favorited {
+      background-color: var(--favorite-light);
+      color: var(--favorite-black);
+      border-color: var(--favorite-dark);
+
+      &:hover {
+        background-color: var(--favorite);
+        color: var(--favorite-black);
+        border-color: var(--favorite-dark);
+      }
+    }
+  }
+
+  &.like-button {
+    // border-bottom-right-radius: calc(var(--radius) * 8);
+    // width: 52px;
+
+    &:hover {
+      background-color: var(--secondary-light);
+      color: var(--secondary-black);
+      border-color: var(--secondary-dark);
+    }
+
+    &.liked {
+      background-color: var(--secondary-light);
+      color: var(--secondary-black);
+      border-color: var(--secondary-dark);
+
+      &:hover {
+        background-color: var(--secondary);
+        color: var(--secondary-black);
+        border-color: var(--secondary-dark);
+      }
+    }
+  }
+
+  &.divine-pride {
+    z-index: 0;
+    position: relative;
 
     img {
       width: 24px;
+      height: 24px;
+
+      transition: 0.2s;
+
       border-radius: var(--radius);
+
+      border: 1px solid var(--base-light);
+      box-shadow: 0px 1px 2px var(--primary-black);
     }
 
+    .tab-move-icon {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transition: 0.25s;
+      opacity: 0;
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      padding: 0px 4px;
+
+      background: var(--base-50);
+    }
+  }
+
+  &.expand-button {
     &:hover {
-      background-color: var(--primary);
-      color: var(--primary-black);
-      outline-color: var(--primary-dark);
+      background-color: var(--base-light);
+      color: var(--base-black);
+      border-color: var(--base-dark);
     }
   }
 }

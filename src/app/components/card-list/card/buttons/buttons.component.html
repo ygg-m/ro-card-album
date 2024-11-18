@@ -1,20 +1,10 @@
-<div class="buttons">
-  <div class="left">
-    <a
-      class="divine-pride"
-      [href]="divinePrideUrl + data.id"
-      appTooltip="Divine Pride"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      <img
-        src="https://www.google.com/s2/favicons?sz=64&domain_url=https://www.divine-pride.net/"
-        alt="Divine Pride Icon"
-      />
-      Divine Pride
-    </a>
-  </div>
-  <div class="right">
+<div
+  class="control"
+  [class]="{ hover: isHovered, top: showAtTop, bottom: !showAtTop }"
+  (mouseenter)="onControlMouseEnter()"
+  (mouseleave)="onControlMouseLeave()"
+>
+  <div class="buttons-container">
     <button
       class="favorite-button"
       (click)="onToggleFavorite()"
@@ -22,7 +12,47 @@
         favorited ? 'Remove from Favorites' : 'Add to Favorites'
       }}"
     >
-      <app-icon [id]="favorited ? 'heart-filled' : 'heart'"></app-icon>
+      <app-icon [size]="1.5" [id]="'Star'"></app-icon>
+    </button>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="buttons-container">
+    <button
+      class="expand-button"
+      (click)="onToggleFavorite()"
+      appTooltip="Expand Card"
+    >
+      <app-icon [size]="1.5" [id]="'expand_content'"></app-icon>
+    </button>
+
+    <a
+      class="divine-pride"
+      [href]="divinePrideUrl + data.id"
+      appTooltip="See Card on Divine Pride"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <!-- <app-icon [size]="1.5" class="tab-move-icon" [id]="'Tab_Move'"></app-icon> -->
+
+      <img
+        src="https://www.google.com/s2/favicons?sz=64&domain_url=https://www.divine-pride.net/"
+        alt="Divine Pride Icon"
+      />
+      <!-- Divine Pride -->
+    </a>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="buttons-container">
+    <button
+      class="like-button"
+      (click)="onToggleFavorite()"
+      appTooltip="{{ favorited ? 'Unlike' : 'Like' }}"
+    >
+      <app-icon [size]="1.5" [id]="'Favorite'"></app-icon>
     </button>
   </div>
 </div>

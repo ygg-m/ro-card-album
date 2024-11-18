@@ -24,8 +24,9 @@
     />
   </div>
   <app-buttons
-    *ngIf="!showFront"
+    *ngIf="reveal"
     [data]="data"
     (toggleFavorite)="onToggleFavorite()"
+    [isHovered]="isHovered"
   />
 </div>

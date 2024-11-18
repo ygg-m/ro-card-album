@@ -12,6 +12,10 @@
   outline: 1px solid var(--border-color);
   transition: 0.5s;
 
+  background-color: var(--base-50);
+  background-image: var(--bg-color);
+  background-repeat: no-repeat;
+
   .data {
     position: absolute;
     width: 100%;

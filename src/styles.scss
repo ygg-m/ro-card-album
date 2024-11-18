@@ -390,3 +390,29 @@ body {
   background-color: var(--green);
   color: var(--green-text);
 }
+
+.btn-grad {
+  background-image: linear-gradient(
+    to right,
+    var(--primary) 0%,
+    var(--primary-light) 51%,
+    var(--primary-black) 100%
+  );
+}
+
+.btn-grad {
+  text-align: center;
+  transition: 0.25s;
+  background-size: 200% auto;
+  color: var(--primary-white);
+  border-radius: var(--radius);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn-grad:hover {
+  background-position: right center; /* change the direction of the change here */
+  color: #fff;
+  text-decoration: none;
+}

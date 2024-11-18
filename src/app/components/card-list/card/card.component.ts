@@ -59,7 +59,7 @@ import { CardTypeStyleDirective } from './type-style.directive';
       state(
         'hover',
         style({
-          boxShadow: '0 16px 32px 0 rgba(0, 0, 0, 0.4)',
+          boxShadow: '0 2px 9px 0 rgba(0, 0, 0, 0.25)',
         }),
       ),
       transition('normal <=> hover', [animate('0.25s')]),
