@@ -1,4 +1,5 @@
 export const environment = {
+  production: false,
   firebase: {
     apiKey: 'AIzaSyA_zn_I-FOrhker2ASrlHgplw9fNNU1jFw',
     authDomain: 'ro-card-album.firebaseapp.com',

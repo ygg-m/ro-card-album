@@ -1,4 +1,4 @@
-import { CommonModule, NgOptimizedImage } from '@angular/common';
+import { CommonModule } from '@angular/common';
 import {
   Component,
   EventEmitter,
@@ -13,8 +13,6 @@ import { Observable } from 'rxjs';
 import { map } from 'rxjs/operators';
 
 import card_data from '@/data/card_data.json';
-import { TooltipDirective } from '@/directives/tooltip.directive';
-import { CardDescriptionParserPipe } from '@/pipes/card-description-parser.pipe';
 import { CardsService } from '@/services/cards.service';
 import { SettingsService } from '@/services/settings.service';
 import { CardDataItem } from '@/types/cardData';
@@ -35,15 +33,12 @@ import { CardTypeStyleDirective } from './type-style.directive';
   selector: 'app-card',
   standalone: true,
   imports: [
-    NgOptimizedImage,
     CommonModule,
-    CardDescriptionParserPipe,
-    TooltipDirective,
-    IconComponent,
     ButtonsComponent,
     BackComponent,
     FrontComponent,
     CardTypeStyleDirective,
+    IconComponent,
   ],
   encapsulation: ViewEncapsulation.None,
   templateUrl: './card.component.html',
@@ -81,6 +76,8 @@ export class CardComponent implements OnInit {
   isHovered: boolean = false;
 
   isFavorited$: Observable<boolean>;
+  favoriteAdded = false;
+  favoriteRemoved = false;
 
   ngOnInit(): void {
     this.data = card_data[this.id];
@@ -93,8 +90,6 @@ export class CardComponent implements OnInit {
   flipCard(): void {
     if (this.showing == 'front') this.showing = 'back';
     else this.showing = 'front';
-
-    console.log('Showing: ', this.showing);
   }
 
   openCard(id: string): void {
@@ -105,6 +100,13 @@ export class CardComponent implements OnInit {
 
   onToggleFavorite(): void {
     this.cardsService.toggleFavorite(this.id);
+    if (this.cardsService.getFavorites().includes(this.id)) {
+      this.favoriteAdded = true;
+      this.favoriteRemoved = false;
+    } else {
+      this.favoriteAdded = false;
+      this.favoriteRemoved = true;
+    }
   }
 
   private getLastUrlSegment(): string {
@@ -115,5 +117,10 @@ export class CardComponent implements OnInit {
   onImageLoad(): void {
     this.flipCard();
     this.reveal = true;
+  }
+
+  onAnimationEnd() {
+    this.favoriteAdded = false;
+    this.favoriteRemoved = false;
   }
 }

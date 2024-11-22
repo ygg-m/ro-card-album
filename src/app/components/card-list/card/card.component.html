@@ -13,6 +13,7 @@
       [show]="showing"
       (loaded)="onImageLoad()"
       [@shadowState]="isHovered ? 'hover' : 'normal'"
+      [favorited]="isFavorited$ | async"
     />
     <app-back
       class="back"
@@ -28,5 +29,6 @@
     [data]="data"
     (toggleFavorite)="onToggleFavorite()"
     [isHovered]="isHovered"
+    [favorited]="isFavorited$ | async"
   />
 </div>

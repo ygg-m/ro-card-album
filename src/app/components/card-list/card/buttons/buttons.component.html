@@ -6,11 +6,21 @@
 >
   <div class="buttons-container">
     <button
+      *ngIf="favorited"
       class="favorite-button"
+      [class.favorited]="favorited"
       (click)="onToggleFavorite()"
-      appTooltip="{{
-        favorited ? 'Remove from Favorites' : 'Add to Favorites'
-      }}"
+      appTooltip="Remove from Favorites"
+    >
+      <app-icon [size]="1.5" [id]="'Star'"></app-icon>
+    </button>
+
+    <button
+      *ngIf="!favorited"
+      class="favorite-button"
+      [class.favorited]="favorited"
+      (click)="onToggleFavorite()"
+      appTooltip="Add to Favorites"
     >
       <app-icon [size]="1.5" [id]="'Star'"></app-icon>
     </button>
@@ -21,7 +31,7 @@
   <div class="buttons-container">
     <button
       class="expand-button"
-      (click)="onToggleFavorite()"
+      (click)="openCard(data.id)"
       appTooltip="Expand Card"
     >
       <app-icon [size]="1.5" [id]="'expand_content'"></app-icon>
@@ -47,12 +57,6 @@
   <div class="divider"></div>
 
   <div class="buttons-container">
-    <button
-      class="like-button"
-      (click)="onToggleFavorite()"
-      appTooltip="{{ favorited ? 'Unlike' : 'Like' }}"
-    >
-      <app-icon [size]="1.5" [id]="'Favorite'"></app-icon>
-    </button>
+    <app-button-like [showAtTop]="showAtTop" [itemId]="data.id" />
   </div>
 </div>

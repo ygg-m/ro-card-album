@@ -1,0 +1,49 @@
+a,
+button {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  cursor: pointer;
+
+  color: var(--base-500);
+  background-color: var(--base-100);
+  border: 1px solid var(--base-light);
+  border-radius: calc(var(--radius) * 1.5);
+
+  transition: 0.2s;
+}
+
+.like-button {
+  &.bottom {
+    border-bottom-right-radius: calc(var(--radius) * 8);
+    width: 52px;
+    padding-right: 4px;
+  }
+
+  &.top {
+    border-top-right-radius: calc(var(--radius) * 8);
+    width: 52px;
+    padding-right: 4px;
+  }
+
+  &:hover {
+    background-color: var(--secondary-light);
+    color: var(--secondary-black);
+    border-color: var(--secondary-dark);
+  }
+
+  &.liked {
+    background-color: var(--secondary-light);
+    color: var(--secondary-black);
+    border-color: var(--secondary-dark);
+
+    &:hover {
+      background-color: var(--secondary);
+      color: var(--secondary-black);
+      border-color: var(--secondary-dark);
+    }
+  }
+}

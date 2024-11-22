@@ -1,5 +1,7 @@
 import { IconComponent } from '@/components/icon/icon.component';
 import { TooltipDirective } from '@/directives/tooltip.directive';
+import { LikeService } from '@/services/like.service';
+import { SettingsService } from '@/services/settings.service';
 import { CardDataItem } from '@/types/cardData';
 import { CommonModule } from '@angular/common';
 import {
@@ -14,11 +16,14 @@ import {
   OnInit,
   Output,
 } from '@angular/core';
+import { Router } from '@angular/router';
+import { Observable } from 'rxjs';
+import { ButtonLikeComponent } from "./button-like/button-like.component";
 
 @Component({
   selector: 'app-buttons',
   standalone: true,
-  imports: [CommonModule, TooltipDirective, IconComponent],
+  imports: [CommonModule, TooltipDirective, IconComponent, ButtonLikeComponent],
   templateUrl: './buttons.component.html',
   styleUrl: './buttons.component.scss',
 })
@@ -30,6 +35,12 @@ export class ButtonsComponent implements OnInit, OnDestroy {
 
   readonly divinePrideUrl = 'https://www.divine-pride.net/database/item/';
   showAtTop = false;
+  SettingsService = inject(SettingsService);
+  LikeService = inject(LikeService);
+  router = inject(Router);
+
+  isLiked$: Observable<boolean>;
+  likeCount$: Observable<number>;
 
   elementRef = inject(ElementRef);
   private ngZone = inject(NgZone);
@@ -60,6 +71,9 @@ export class ButtonsComponent implements OnInit, OnDestroy {
         { passive: true },
       );
     });
+
+    this.isLiked$ = this.LikeService.isLiked(this.data.id);
+    this.likeCount$ = this.LikeService.getLikeCount(this.data.id);
   }
 
   private setupIntersectionObserver() {
@@ -132,5 +146,20 @@ export class ButtonsComponent implements OnInit, OnDestroy {
 
   onToggleFavorite(): void {
     this.toggleFavorite.emit();
+  }
+
+  openCard(id: string): void {
+    const currentAlbum = this.getLastUrlSegment();
+    this.SettingsService.setCardFull({ album: currentAlbum });
+    this.router.navigate(['/card', id]);
+  }
+
+  private getLastUrlSegment(): string {
+    const segments = this.router.url.split('/');
+    return segments[segments.length - 1];
+  }
+
+  toggleLike() {
+    this.LikeService.likeItem(this.data.id).subscribe();
   }
 }

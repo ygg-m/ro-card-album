@@ -1,8 +1,9 @@
 import { inject, Injectable } from '@angular/core';
 import { AngularFireAuth } from '@angular/fire/compat/auth';
 import { AngularFirestore } from '@angular/fire/compat/firestore';
-import { BehaviorSubject, from, Observable, of } from 'rxjs';
-import { map, switchMap, tap } from 'rxjs/operators';
+import firebase from 'firebase/compat/app';
+import { BehaviorSubject, catchError, from, Observable, of } from 'rxjs';
+import { map, tap } from 'rxjs/operators';
 
 @Injectable({
   providedIn: 'root',
@@ -11,109 +12,138 @@ export class LikeService {
   private firestore = inject(AngularFirestore);
   private auth = inject(AngularFireAuth);
 
+  private readonly STORAGE_KEY = 'user_likes';
+  private readonly COUNTS_KEY = 'item_counts';
+
   private likeCountSubject = new BehaviorSubject<{ [key: string]: number }>({});
   likeCount$: Observable<{ [key: string]: number }> =
     this.likeCountSubject.asObservable();
 
-  constructor() {}
+  private likedItemsSubject = new BehaviorSubject<string[]>(
+    this.getUserLikes(),
+  );
+  likedItems$ = this.likedItemsSubject.asObservable();
+
+  constructor() {
+    this.initializeFromStorage();
+  }
+
+  private initializeFromStorage(): void {
+    const counts = localStorage.getItem(this.COUNTS_KEY);
+    if (counts) {
+      this.likeCountSubject.next(JSON.parse(counts));
+    }
+  }
+
+  private getUserIdentifier(): string {
+    let userId = localStorage.getItem('anonymous_user_id');
+    if (!userId) {
+      userId = 'anon_' + Math.random().toString(36).substr(2, 9);
+      localStorage.setItem('anonymous_user_id', userId);
+    }
+    return userId;
+  }
+
+  private getUserLikes(): string[] {
+    const stored = localStorage.getItem(this.STORAGE_KEY);
+    return stored ? JSON.parse(stored) : [];
+  }
+
+  private updateStorageLikes(itemId: string, isLiking: boolean): void {
+    let userLikes = this.getUserLikes();
+
+    if (isLiking) {
+      if (!userLikes.includes(itemId)) {
+        userLikes.push(itemId);
+      }
+    } else {
+      userLikes = userLikes.filter((id) => id !== itemId);
+    }
+
+    localStorage.setItem(this.STORAGE_KEY, JSON.stringify(userLikes));
+    this.likedItemsSubject.next(userLikes);
+
+    // Update local counts
+    const currentCounts = this.likeCountSubject.value;
+    const newCount = (currentCounts[itemId] || 0) + (isLiking ? 1 : -1);
+    const newCounts = { ...currentCounts, [itemId]: Math.max(0, newCount) };
+
+    this.likeCountSubject.next(newCounts);
+    localStorage.setItem(this.COUNTS_KEY, JSON.stringify(newCounts));
+  }
 
   likeItem(itemId: string): Observable<void> {
-    return this.auth.user.pipe(
-      switchMap((user) => {
-        if (!user) {
-          throw new Error('User must be logged in to like an item');
-        }
-        const likeRef = this.firestore
-          .collection('likes')
-          .doc(`${itemId}_${user.uid}`);
-        return from(likeRef.get());
-      }),
-      switchMap((likeDoc) => {
-        if (likeDoc.exists) {
-          return from(likeDoc.ref.delete()).pipe(
-            tap(() => this.updateLikeCount(itemId, -1)),
-          );
-        } else {
-          return from(
-            likeDoc.ref.set({
-              userId: likeDoc.id.split('_')[1],
-              itemId: itemId,
-              timestamp: new Date(),
-            }),
-          ).pipe(tap(() => this.updateLikeCount(itemId, 1)));
-        }
-      }),
+    const isCurrentlyLiked = this.hasUserLiked(itemId);
+
+    // Update local storage and UI immediately
+    this.updateStorageLikes(itemId, !isCurrentlyLiked);
+
+    // Try to update Firebase in the background
+    try {
+      return from(
+        this.firestore
+          .collection('items')
+          .doc(itemId)
+          .update({
+            likeCount: firebase.firestore.FieldValue.increment(
+              isCurrentlyLiked ? -1 : 1,
+            ),
+            lastLikedAt: firebase.firestore.FieldValue.serverTimestamp(),
+          }),
+      ).pipe(
+        catchError((error) => {
+          console.error('Failed to update Firebase:', error);
+          // Revert local changes if Firebase update fails
+          this.updateStorageLikes(itemId, isCurrentlyLiked);
+          return of(undefined);
+        }),
+      );
+    } catch (error) {
+      console.error('Failed to update Firebase:', error);
+      // Revert local changes if Firebase operation fails
+      this.updateStorageLikes(itemId, isCurrentlyLiked);
+      return of(undefined);
+    }
+  }
+
+  isLiked(itemId: string): Observable<boolean> {
+    return this.likedItems$.pipe(
+      map((likedItems) => likedItems.includes(itemId)),
     );
   }
 
-  private updateLikeCount(itemId: string, increment: number): void {
-    const currentLikeCount = this.likeCountSubject.value[itemId] || 0;
-    this.likeCountSubject.next({
-      ...this.likeCountSubject.value,
-      [itemId]: currentLikeCount + increment,
-    });
+  isLikedSync(itemId: string): boolean {
+    return this.getUserLikes().includes(itemId);
+  }
 
-    this.firestore
-      .collection('items')
-      .doc(itemId)
-      .update({
-        // TODO : increment firebase
-        // likeCount: this.firestore.FieldValue.increment(increment),
-      });
+  private hasUserLiked(itemId: string): boolean {
+    return this.getUserLikes().includes(itemId);
   }
 
   getLikeCount(itemId: string): Observable<number> {
-    return this.likeCount$.pipe(
-      map((counts) => counts[itemId] || 0),
-      switchMap((count) => {
-        if (count === 0) {
-          return this.firestore
-            .collection('items')
-            .doc(itemId)
-            .valueChanges()
-            .pipe(
-              map((item: any) => item?.likeCount || 0),
-              tap((firebaseCount) => {
-                this.likeCountSubject.next({
-                  ...this.likeCountSubject.value,
-                  [itemId]: firebaseCount,
-                });
-              }),
-            );
-        }
-        return of(count);
-      }),
-    );
-  }
+    const localCount = this.likeCountSubject.value[itemId] || 0;
 
-  getMostLikedItems(
-    limit: number = 10,
-    timeRange: 'allTime' | 'day' | 'week' | 'month' = 'allTime',
-  ): Observable<any[]> {
-    let query = this.firestore
-      .collection('items')
-      .orderBy('likeCount', 'desc')
-      .limit(limit);
-
-    if (timeRange !== 'allTime') {
-      const now = new Date();
-      let startDate: Date;
-
-      switch (timeRange) {
-        case 'day':
-          startDate = new Date(now.setDate(now.getDate() - 1));
-          break;
-        case 'week':
-          startDate = new Date(now.setDate(now.getDate() - 7));
-          break;
-        case 'month':
-          startDate = new Date(now.setMonth(now.getMonth() - 1));
-          break;
-      }
-
-      query = query.where('lastLikedAt', '>=', startDate);
+    // First return local count
+    if (localCount > 0) {
+      return of(localCount);
     }
 
-    return query.valueChanges({ idField: 'id' });
+    // If no local count, try to get from Firebase
+    return this.firestore
+      .collection('items')
+      .doc(itemId)
+      .valueChanges()
+      .pipe(
+        map((item: any) => item?.likeCount || 0),
+        tap((count) => {
+          const newCounts = {
+            ...this.likeCountSubject.value,
+            [itemId]: count,
+          };
+          this.likeCountSubject.next(newCounts);
+          localStorage.setItem(this.COUNTS_KEY, JSON.stringify(newCounts));
+        }),
+        catchError(() => of(localCount)),
+      );
   }
 }
