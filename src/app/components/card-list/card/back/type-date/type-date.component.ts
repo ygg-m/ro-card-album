@@ -1,5 +1,5 @@
 import { TooltipDirective } from '@/directives/tooltip.directive';
-import { MonthYearFormatPipe } from '@/pipes/monthyearformat.pipe';
+import { MonthYearFormatPipe } from '@/pipes/monthYearFormat.pipe';
 import { CardDataItem } from '@/types/cardData';
 import { Component, Input, OnInit } from '@angular/core';
 

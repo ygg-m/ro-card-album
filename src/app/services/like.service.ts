@@ -1,23 +1,27 @@
-import { inject, Injectable } from '@angular/core';
-import { AngularFireAuth } from '@angular/fire/compat/auth';
-import { AngularFirestore } from '@angular/fire/compat/firestore';
-import firebase from 'firebase/compat/app';
-import { BehaviorSubject, catchError, from, Observable, of } from 'rxjs';
-import { map, tap } from 'rxjs/operators';
+import { Injectable, inject } from '@angular/core';
+import {
+  Firestore,
+  collection,
+  doc,
+  getDoc,
+  increment,
+  serverTimestamp,
+  updateDoc,
+} from '@angular/fire/firestore';
+import { BehaviorSubject, Observable, from, of } from 'rxjs';
+import { catchError, map, tap } from 'rxjs/operators';
 
 @Injectable({
   providedIn: 'root',
 })
 export class LikeService {
-  private firestore = inject(AngularFirestore);
-  private auth = inject(AngularFireAuth);
+  private firestore = inject(Firestore);
 
   private readonly STORAGE_KEY = 'user_likes';
   private readonly COUNTS_KEY = 'item_counts';
 
   private likeCountSubject = new BehaviorSubject<{ [key: string]: number }>({});
-  likeCount$: Observable<{ [key: string]: number }> =
-    this.likeCountSubject.asObservable();
+  likeCount$ = this.likeCountSubject.asObservable();
 
   private likedItemsSubject = new BehaviorSubject<string[]>(
     this.getUserLikes(),
@@ -63,7 +67,6 @@ export class LikeService {
     localStorage.setItem(this.STORAGE_KEY, JSON.stringify(userLikes));
     this.likedItemsSubject.next(userLikes);
 
-    // Update local counts
     const currentCounts = this.likeCountSubject.value;
     const newCount = (currentCounts[itemId] || 0) + (isLiking ? 1 : -1);
     const newCounts = { ...currentCounts, [itemId]: Math.max(0, newCount) };
@@ -74,33 +77,24 @@ export class LikeService {
 
   likeItem(itemId: string): Observable<void> {
     const isCurrentlyLiked = this.hasUserLiked(itemId);
-
-    // Update local storage and UI immediately
     this.updateStorageLikes(itemId, !isCurrentlyLiked);
 
-    // Try to update Firebase in the background
     try {
+      const itemDoc = doc(collection(this.firestore, 'items'), itemId);
       return from(
-        this.firestore
-          .collection('items')
-          .doc(itemId)
-          .update({
-            likeCount: firebase.firestore.FieldValue.increment(
-              isCurrentlyLiked ? -1 : 1,
-            ),
-            lastLikedAt: firebase.firestore.FieldValue.serverTimestamp(),
-          }),
+        updateDoc(itemDoc, {
+          likeCount: increment(isCurrentlyLiked ? -1 : 1),
+          lastLikedAt: serverTimestamp(),
+        }),
       ).pipe(
         catchError((error) => {
           console.error('Failed to update Firebase:', error);
-          // Revert local changes if Firebase update fails
           this.updateStorageLikes(itemId, isCurrentlyLiked);
           return of(undefined);
         }),
       );
     } catch (error) {
       console.error('Failed to update Firebase:', error);
-      // Revert local changes if Firebase operation fails
       this.updateStorageLikes(itemId, isCurrentlyLiked);
       return of(undefined);
     }
@@ -123,27 +117,22 @@ export class LikeService {
   getLikeCount(itemId: string): Observable<number> {
     const localCount = this.likeCountSubject.value[itemId] || 0;
 
-    // First return local count
     if (localCount > 0) {
       return of(localCount);
     }
 
-    // If no local count, try to get from Firebase
-    return this.firestore
-      .collection('items')
-      .doc(itemId)
-      .valueChanges()
-      .pipe(
-        map((item: any) => item?.likeCount || 0),
-        tap((count) => {
-          const newCounts = {
-            ...this.likeCountSubject.value,
-            [itemId]: count,
-          };
-          this.likeCountSubject.next(newCounts);
-          localStorage.setItem(this.COUNTS_KEY, JSON.stringify(newCounts));
-        }),
-        catchError(() => of(localCount)),
-      );
+    const itemDoc = doc(collection(this.firestore, 'items'), itemId);
+    return from(getDoc(itemDoc)).pipe(
+      map((doc) => doc.data()?.['likeCount'] || 0),
+      tap((count) => {
+        const newCounts = {
+          ...this.likeCountSubject.value,
+          [itemId]: count,
+        };
+        this.likeCountSubject.next(newCounts);
+        localStorage.setItem(this.COUNTS_KEY, JSON.stringify(newCounts));
+      }),
+      catchError(() => of(localCount)),
+    );
   }
 }

@@ -4,7 +4,7 @@
 // Mixin to generate CSS custom theme properties
 @mixin generate-custom-properties($theme-map) {
   @each $category, $values in $theme-map {
-    --#{$category}: #{$values};
+    --#{"" + $category}: #{$values};
   }
 }
 
