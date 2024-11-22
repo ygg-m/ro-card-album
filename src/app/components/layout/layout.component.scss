@@ -15,12 +15,9 @@ nav.navibar {
     border-radius: calc(var(--radius) * 2);
     border: 1px solid var(--base-500);
     background-color: var(--base-100);
-    background: radial-gradient(
-      50% 50% at 50% 50%,
-      var(--base-200) 0%,
-      var(--base-100) 100%
-    );
-    box-shadow: inset 0px 0px 200px var(--base-400);
+    background: var(--grad-gray);
+    box-shadow: 0 2px 3px rgb(0, 0, 0, 0.2);
+    box-shadow: inset 0px 0px 48px rgb(0, 0, 0, 0.2);
     transition: background-color 200ms;
     overflow: auto;
     overflow-x: hidden;
