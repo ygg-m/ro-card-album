@@ -1,5 +1,9 @@
 <div class="title" [class]="show">
-  <span class="name" [class]="data.name.length >= 25 ? shrinkName() : ''">
+  <span
+    class="name"
+    appTooltip="Card Name"
+    [class]="data.name.length >= 25 ? shrinkName() : ''"
+  >
     {{ cardName }}
     <span *ngIf="show === 'front'" class="stroke">{{ cardName }}</span>
   </span>

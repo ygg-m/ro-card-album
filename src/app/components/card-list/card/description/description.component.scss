@@ -1,5 +1,5 @@
 .description {
-  height: 328px;
+  height: 318px;
   padding: 8px;
   overflow-y: auto;
   line-height: 20px;
@@ -10,10 +10,5 @@
   background-color: var(--bg-item);
   border: 1px solid var(--border-color);
 
-  .description-text-color {
-    padding: 2px 6px;
-    border-radius: var(--radius);
-    font-size: 0.95rem;
-    color: white;
-  }
+  
 }

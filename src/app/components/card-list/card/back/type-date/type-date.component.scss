@@ -1,0 +1,17 @@
+:host {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+
+  font-size: 0.9rem;
+  text-transform: capitalize;
+  color: var(--txt-outside-bg);
+}
+
+div {
+  padding: 0 4px;
+
+  &:hover {
+    font-style: italic;
+  }
+}

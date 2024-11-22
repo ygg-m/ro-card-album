@@ -126,6 +126,7 @@ body {
 
   --txt-data: var(--normal-card-id);
   --txt-data-title: var(--normal-card-title);
+  --txt-outside-bg: var(--normal-outside-bg-item);
 }
 
 .rune {
@@ -148,6 +149,7 @@ body {
 
   --txt-data: var(--old-card-id);
   --txt-data-title: var(--old-card-title);
+  --txt-outside-bg: var(--old-outside-bg-item);
 }
 
 .book {
@@ -167,6 +169,7 @@ body {
   --txt-data: var(--book-card-id);
   --txt-data-title: var(--book-card-title);
   --mask: none;
+  --txt-outside-bg: var(--book-outside-bg-item);
 
   .top {
     background-color: rgb(249, 250, 251, 0.5);
@@ -188,6 +191,11 @@ body {
 
   --txt-data: var(--mvp-card-id);
   --txt-data-title: var(--mvp-card-title);
+  --txt-outside-bg: var(--mvp-outside-bg-item);
+
+  .card-type {
+    text-transform: uppercase;
+  }
 }
 
 .boss {
@@ -206,6 +214,7 @@ body {
 
   --txt-data: var(--boss-card-id);
   --txt-data-title: var(--boss-card-title);
+  --txt-outside-bg: var(--boss-outside-bg-item);
 }
 
 .event {
@@ -224,6 +233,7 @@ body {
 
   --txt-data: var(--event-card-id);
   --txt-data-title: var(--event-card-title);
+  --txt-outside-bg: var(--event-outside-bg-item);
 }
 
 .sealed {
@@ -242,6 +252,7 @@ body {
 
   --txt-data: var(--sealed-card-id);
   --txt-data-title: var(--sealed-card-title);
+  --txt-outside-bg: var(--sealed-outside-bg-item);
 }
 
 .enhanced {
@@ -260,6 +271,7 @@ body {
 
   --txt-data: var(--enhanced-card-id);
   --txt-data-title: var(--enhanced-card-title);
+  --txt-outside-bg: var(--enhanced-outside-bg-item);
 }
 
 .collab {
@@ -278,6 +290,7 @@ body {
 
   --txt-data: var(--collab-card-id);
   --txt-data-title: var(--collab-card-title);
+  --txt-outside-bg: var(--collab-outside-bg-item);
 }
 
 .morocc {
@@ -298,6 +311,7 @@ body {
 
   --txt-data: var(--morocc-card-id);
   --txt-data-title: var(--morocc-card-title);
+  --txt-outside-bg: var(--morocc-outside-bg-item);
 }
 
 .essence {
@@ -316,6 +330,14 @@ body {
 
   --txt-data: var(--essence-card-id);
   --txt-data-title: var(--essence-card-title);
+  --txt-outside-bg: var(--essence-outside-bg-item);
+}
+
+.description-text-color {
+  padding: 2px 6px;
+  border-radius: var(--radius);
+  font-size: 0.95rem;
+  color: white;
 }
 
 .purple-poison {

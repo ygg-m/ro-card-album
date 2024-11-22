@@ -11,6 +11,9 @@
   border-radius: inherit;
   outline: 1px solid var(--border-color);
   transition: 0.5s;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
 
   background-color: var(--base-50);
   background-image: var(--bg-color);

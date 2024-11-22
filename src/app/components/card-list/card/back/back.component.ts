@@ -4,6 +4,7 @@ import { Component, Input, OnInit } from '@angular/core';
 import { DescriptionComponent } from '../description/description.component';
 import { EquipPrefixComponent } from '../equip-prefix/equip-prefix.component';
 import { TitleComponent } from '../title/title.component';
+import { TypeDateComponent } from "./type-date/type-date.component";
 
 @Component({
   selector: 'app-back',
@@ -13,7 +14,8 @@ import { TitleComponent } from '../title/title.component';
     TitleComponent,
     EquipPrefixComponent,
     DescriptionComponent,
-  ],
+    TypeDateComponent
+],
   templateUrl: './back.component.html',
   styleUrl: './back.component.scss',
 })

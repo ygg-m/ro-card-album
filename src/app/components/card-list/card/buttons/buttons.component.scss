@@ -39,6 +39,7 @@
         button {
           border-bottom-left-radius: calc(var(--radius) * 8);
           width: 52px;
+          padding-left: 4px;
         }
       }
       &:last-child {
@@ -47,6 +48,7 @@
         button {
           border-bottom-right-radius: calc(var(--radius) * 8);
           width: 52px;
+          padding-right: 4px;
         }
       }
     }
@@ -71,6 +73,7 @@
         button {
           border-top-left-radius: calc(var(--radius) * 8);
           width: 52px;
+          padding-left: 4px;
         }
       }
       &:last-child {
@@ -79,6 +82,7 @@
         button {
           border-top-right-radius: calc(var(--radius) * 8);
           width: 52px;
+          padding-right: 4px;
         }
       }
     }

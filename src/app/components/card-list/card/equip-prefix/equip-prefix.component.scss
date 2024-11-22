@@ -1,0 +1,18 @@
+:host {
+  display: flex;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: var(--txt-outside-bg);
+  min-height: 14.4px;
+}
+
+.item {
+  padding: 0 4px;
+  // border-radius: var(--radius);
+
+  &:hover {
+    font-style: italic;
+    // outline: solid 1px var(--border-color);
+    // background-color: var(--bg-item);
+  }
+}

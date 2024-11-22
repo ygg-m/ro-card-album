@@ -1,12 +1,13 @@
 :host {
   z-index: 1;
-  width: 300px;
 
   &.is-front {
     position: absolute;
+    width: 300px;
   }
   &.is-back {
     position: relative;
+    width: 100%;
   }
 }
 
@@ -60,11 +61,12 @@
 }
 
 .title.back {
+  width: 100%;
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 4px;
-  font-size: 0.85rem;
+  font-size: 0.9rem;
 
   .name,
   .id {
@@ -76,11 +78,13 @@
   }
 
   .name {
-    font-weight: 500;
+    font-weight: bold;
     width: 100%;
     &.shrink {
-      font-size: 0.9em;
     }
+  }
+
+  .id {
   }
 }
 
