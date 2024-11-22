@@ -7,22 +7,11 @@ import {
   trigger,
 } from '@angular/animations';
 import { CommonModule } from '@angular/common';
-import {
-  Component,
-  ElementRef,
-  HostListener,
-  inject,
-  Input,
-} from '@angular/core';
-import {
-  NavigationEnd,
-  Router,
-  RouterLink,
-  RouterLinkActive,
-} from '@angular/router';
+import { Component, inject, Input } from '@angular/core';
+import { NavigationEnd, Router } from '@angular/router';
 import { IconComponent } from '../../icon/icon.component';
-import { ModalComponent } from '../modal/modal.component';
 import { FooterComponent } from './footer/footer.component';
+import { NavigationComponent } from './navigation/navigation.component';
 import { SliderNavigationOpacityComponent } from './settings/slider-navigation-opacity/slider-navigation-opacity.component';
 import { ToggleCustomCardDesignComponent } from './settings/toggle-custom-card-design/toggle-custom-card-design.component';
 
@@ -31,13 +20,11 @@ import { ToggleCustomCardDesignComponent } from './settings/toggle-custom-card-d
   standalone: true,
   imports: [
     FooterComponent,
-    RouterLink,
-    RouterLinkActive,
-    ModalComponent,
     CommonModule,
     SliderNavigationOpacityComponent,
     ToggleCustomCardDesignComponent,
     IconComponent,
+    NavigationComponent,
   ],
   templateUrl: './left-navibar.component.html',
   styleUrl: './left-navibar.component.scss',

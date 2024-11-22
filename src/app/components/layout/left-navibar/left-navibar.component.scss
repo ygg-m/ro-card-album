@@ -10,15 +10,27 @@
   flex-direction: column;
   justify-content: space-between;
 
+  padding: 16px 0 16px 16px;
+
   .sidenav {
-    padding: 16px 0 16px 16px;
-    height: 100%;
+    padding: 8px;
+    width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 16px;
     overflow-y: auto;
-    overflow-x: hidden;
+    // overflow-x: hidden;
+
+    border-radius: calc(var(--radius) * 2);
+    border: 1px solid var(--base-800);
+    background-color: var(--base-300);
+    background: var(--grad-gray-dark);
+    // box-shadow: 0 2px 3px rgb(0, 0, 0, 0.2);
+    box-shadow:
+      inset 0px 4px 32px rgb(0, 0, 0, 0.1),
+      inset 0px 2px 8px rgb(0, 0, 0, 0.2);
+    transition: background-color 200ms;
 
     .setting-button {
       cursor: pointer;
@@ -55,9 +67,12 @@
     }
 
     h2.title {
-      font-size: 1.5rem;
-      color: var(--base-light);
+      font-size: 2rem;
+      font-style: italic;
+      font-weight: 200;
+      color: var(--base-300);
       transition-duration: 200ms;
+      text-shadow: 0 3px 2px rgb(0, 0, 0, 0.2);
 
       display: flex;
       align-items: center;
@@ -93,57 +108,6 @@
         display: flex;
         flex-direction: column;
         gap: 16px;
-      }
-    }
-  }
-}
-
-section.items {
-  display: flex;
-  flex-direction: column;
-  padding: 8px;
-  border-radius: calc(var(--radius) * 2);
-  background-color: var(--base-100);
-  transition-duration: 200ms;
-  width: 100%;
-
-  &:hover {
-    background-color: var(--base-200);
-  }
-
-  div {
-    display: flex;
-    flex-direction: column;
-
-    a {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      margin: 2px 0;
-      text-decoration: none;
-      padding: 4px 8px;
-      border-radius: var(--radius);
-
-      color: var(--base);
-      transition-duration: 200ms;
-
-      border: 1px solid transparent;
-
-      &:hover {
-        color: var(--primary-black);
-        background-color: var(--primary-light);
-        border-color: var(--primary);
-      }
-
-      &.active {
-        color: var(--primary-black);
-        background-color: var(--primary);
-        border-color: var(--primary-dark);
-
-        &:hover {
-          background-color: var(--primary-light);
-          border-color: var(--primary);
-        }
       }
     }
   }

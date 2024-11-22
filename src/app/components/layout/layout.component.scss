@@ -16,8 +16,10 @@ nav.navibar {
     border: 1px solid var(--base-500);
     background-color: var(--base-100);
     background: var(--grad-gray);
-    box-shadow: 0 2px 3px rgb(0, 0, 0, 0.2);
-    box-shadow: inset 0px 0px 48px rgb(0, 0, 0, 0.2);
+    // box-shadow: 0 2px 3px rgb(0, 0, 0, 0.2);
+    box-shadow:
+      inset 0px 4px 32px rgb(0, 0, 0, 0.1),
+      inset 0px 2px 8px rgb(0, 0, 0, 0.2);
     transition: background-color 200ms;
     overflow: auto;
     overflow-x: hidden;
