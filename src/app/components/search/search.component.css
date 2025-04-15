@@ -1,16 +1,16 @@
 :host {
   display: grid;
-  gap: 8px;
+  gap: 0.5rem;
 }
 
 form {
   display: flex;
-  gap: 4px;
+  gap: 0.25rem;
   flex-wrap: wrap;
 }
 form input {
   width: 240px;
-  padding: 8px 16px;
+  padding: 8px 1rem;
   font-size: 1.5rem;
   border-radius: var(--radius);
   border: none;
@@ -44,4 +44,4 @@ form button:hover {
   background-color: var(--primary);
   color: var(--primary-black);
   border-color: var(--primary-dark);
-}/*# sourceMappingURL=search.component.css.map */
+} /*# sourceMappingURL=search.component.css.map */

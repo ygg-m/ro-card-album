@@ -1,5 +1,5 @@
 .container {
-  padding: 16px;
+  padding: 1rem;
   height: 100%;
   position: relative;
 }
@@ -221,8 +221,8 @@
 .morocc .data .wrapper,
 .essence .data .wrapper {
   position: absolute;
-  right: 16px;
-  top: 16px;
+  right: 1rem;
+  top: 1rem;
 }
 .morocc .data .wrapper .id,
 .essence .data .wrapper .id {
@@ -319,7 +319,7 @@
   -webkit-mask-repeat: no-repeat;
   mask-repeat: no-repeat;
   -webkit-mask-size: cover;
-          mask-size: cover;
+  mask-size: cover;
 }
 .img-container .data {
   position: absolute;
@@ -341,7 +341,7 @@
   top: 0;
   left: 0;
   z-index: -1;
-  -webkit-text-stroke-width: 4px;
+  -webkit-text-stroke-width: 0.25rem;
   -webkit-text-stroke-color: var(--txt-stroke);
 }
 .img-container .data .wrapper {
@@ -364,16 +364,16 @@
 .info-container {
   display: flex;
   flex-wrap: wrap;
-  gap: 16px;
+  gap: 1rem;
 }
 .info-container .info.table {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 0.25rem;
 }
 .info-container .info.table .item {
   display: flex;
-  gap: 4px;
+  gap: 0.25rem;
   border-radius: var(--radius);
   transition: 50ms;
 }
@@ -395,7 +395,7 @@
 .info-container .info.table .item .head {
   font-size: 0.75rem;
   background-color: var(--base-300);
-  padding: 4px 8px;
+  padding: 0.25rem 0.5rem;
 }
 .info-container .info.table .item .list {
   display: flex;
@@ -403,11 +403,11 @@
 }
 button.back {
   position: fixed;
-  right: 16px;
-  top: 16px;
+  right: 1rem;
+  top: 1rem;
   cursor: pointer;
-  width: 32px;
-  height: 32px;
+  width: 2rem;
+  height: 2rem;
   background-color: var(--base-light);
   border-radius: var(--radius);
   border: 1px solid var(--base);
@@ -418,4 +418,4 @@ button.back:hover {
   background-color: var(--base);
   border-color: var(--base-dark);
   color: var(--base-black);
-}/*# sourceMappingURL=card-full.component.css.map */
+} /*# sourceMappingURL=card-full.component.css.map */

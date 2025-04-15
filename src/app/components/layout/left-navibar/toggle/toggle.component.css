@@ -552,14 +552,14 @@
 
 :host {
   width: 100%;
-  padding: 4px 0;
+  padding: 0.25rem 0;
 }
 
 div.container {
   width: 100%;
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 0.5rem;
   cursor: pointer;
   transition-duration: 200ms;
   -webkit-user-select: none;
@@ -612,12 +612,12 @@ label.switch .slider {
 label.switch .slider:before {
   position: absolute;
   content: "";
-  height: 16px;
-  width: 16px;
-  left: 4px;
-  bottom: 4px;
+  height: 1rem;
+  width: 1rem;
+  left: 0.25rem;
+  bottom: 0.25rem;
   background-color: var(--base-white);
   opacity: 50%;
   border-radius: 0.1875rem;
   transition-duration: 200ms;
-}/*# sourceMappingURL=toggle.component.css.map */
+} /*# sourceMappingURL=toggle.component.css.map */

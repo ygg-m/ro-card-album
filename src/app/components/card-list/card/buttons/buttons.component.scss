@@ -40,7 +40,7 @@
         button {
           border-bottom-left-radius: calc(var(--radius) * 8);
           width: 52px;
-          padding-left: 4px;
+          padding-left: 0.25rem;
         }
       }
 
@@ -51,7 +51,7 @@
         button {
           border-bottom-right-radius: calc(var(--radius) * 8);
           width: 52px;
-          padding-right: 4px;
+          padding-right: 0.25rem;
         }
       }
     }
@@ -76,7 +76,7 @@
         button {
           border-top-left-radius: calc(var(--radius) * 8);
           width: 52px;
-          padding-left: 4px;
+          padding-left: 0.25rem;
         }
       }
       &:last-child {
@@ -85,7 +85,7 @@
         button {
           border-top-right-radius: calc(var(--radius) * 8);
           width: 52px;
-          padding-right: 4px;
+          padding-right: 0.25rem;
         }
       }
     }
@@ -93,7 +93,7 @@
 }
 
 .divider {
-  width: 4px;
+  width: 0.25rem;
   height: 32px;
   background-color: var(--base-dark);
 }
@@ -215,7 +215,7 @@ button {
       position: absolute;
       bottom: 0;
       right: 0;
-      padding: 0px 4px;
+      padding: 0px 0.25rem;
 
       background: var(--base-50);
     }

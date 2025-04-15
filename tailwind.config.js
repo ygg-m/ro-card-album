@@ -66,7 +66,7 @@ module.exports = {
       borderRadius: {
         none: "0",
         btn: "var(--rounded-btn)",
-        "card-sm": "4px 4px 8px 8px",
+        "card-sm": "0.25rem 0.25rem 0.5rem 0.5rem",
       },
     },
   },

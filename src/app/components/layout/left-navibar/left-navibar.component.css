@@ -559,12 +559,12 @@
   justify-content: space-between;
 }
 .sidenav-container .sidenav {
-  padding: 16px 0 16px 16px;
+  padding: 16px 0 16px 1rem;
   height: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 16px;
+  gap: 1rem;
   overflow-y: auto;
   overflow-x: hidden;
 }
@@ -573,14 +573,14 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
+  gap: 0.5rem;
   margin: 2px 0;
   text-decoration: none;
-  padding: 4px 16px;
+  padding: 0.25rem 1rem;
   border-radius: var(--radius);
   background-color: var(--base-300);
   border: 1px solid var(--base-light);
-  width: 158px;
+  width: 150.5rem;
   color: var(--base-dark);
   transition-duration: 200ms;
 }
@@ -629,13 +629,13 @@
 .sidenav-container .sidenav .settings-content .options {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 1rem;
 }
 
 section.items {
   display: flex;
   flex-direction: column;
-  padding: 8px;
+  padding: 0.5rem;
   border-radius: calc(var(--radius) * 2);
   background-color: var(--base-100);
   transition-duration: 200ms;
@@ -651,10 +651,10 @@ section.items div {
 section.items div a {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 0.5rem;
   margin: 2px 0;
   text-decoration: none;
-  padding: 4px 8px;
+  padding: 0.25rem 0.5rem;
   border-radius: var(--radius);
   color: var(--base);
   transition-duration: 200ms;
@@ -683,7 +683,7 @@ app-modal .top {
   justify-content: space-between;
   align-items: center;
   width: 100%;
-  margin-bottom: 16px;
+  margin-bottom: 1rem;
 }
 app-modal .top h3 {
   width: -moz-fit-content;
@@ -693,7 +693,7 @@ app-modal .top h3 {
 }
 app-modal .top .close {
   cursor: pointer;
-  padding: 4px;
+  padding: 0.25rem;
   background-color: var(--base-light);
   border-radius: var(--radius);
   border: 1px solid var(--base);
@@ -706,18 +706,18 @@ app-modal .settings-content {
   display: flex;
   flex-direction: column;
   width: 100%;
-  gap: 16px;
+  gap: 1rem;
 }
 app-modal .settings-content .group {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 0.25rem;
 }
 app-modal .settings-content h3.title {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 0.5rem;
   color: var(--base-light);
   font-size: 1.25rem;
   transition-duration: 200ms;
-}/*# sourceMappingURL=left-navibar.component.css.map */
+} /*# sourceMappingURL=left-navibar.component.css.map */

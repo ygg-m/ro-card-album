@@ -2,10 +2,17 @@ import {
   CardArray,
   CardFull,
   Sort,
+  Style,
   Upscale,
   Visibility,
 } from '@/types/settings';
-import { inject, Injectable } from '@angular/core';
+import {
+  effect,
+  inject,
+  Injectable,
+  signal,
+  WritableSignal,
+} from '@angular/core';
 import { BehaviorSubject } from 'rxjs';
 import { LocalStorageService } from './local-storage.service';
 
@@ -16,8 +23,43 @@ export class SettingsService {
   private storage = inject(LocalStorageService);
 
   // Visibility Settings
-  private visibilitySubject = new BehaviorSubject<Visibility>({
-    menu: true,
+  visibilityConfig = signal<Visibility>({
+    // Boolean
+    menu: false,
+    settings: false,
+    customCardDesign: true,
+    disableFlip: false,
+    searchBar: true,
+    searchParameters: false,
+    sort: false,
+
+    // Number
+    uiBackgroundOpacity: 0.3,
+    cardsPerPage: 25,
+  });
+
+  styleConfig = signal<Style>({
+    theme: 'light',
+    uiBackgroundOpacity: 0.3,
+  });
+
+  constructor() {
+    this.loadFromLocalStorage();
+
+    effect(() => {
+      localStorage.setItem(
+        'visibility',
+        JSON.stringify(this.visibilityConfig()),
+      );
+    });
+  }
+
+  //
+  // BEHAVIOR SUBJECTS
+  //
+  // Visibility Settings
+  private visibilitySubject = new BehaviorSubject<any>({
+    menu: false,
     settings: false,
     customCardDesign: true,
     disableFlip: false,
@@ -59,10 +101,6 @@ export class SettingsService {
     favorites: 'default',
   });
   sort$ = this.sortSubject.asObservable();
-
-  constructor() {
-    this.loadFromLocalStorage();
-  }
 
   // Visibility Methods
   getVisibility(): Visibility {
@@ -150,23 +188,40 @@ export class SettingsService {
 
   // Storage Methods
   private loadFromLocalStorage(): void {
-    const loadItem = <T>(key: string, subject: BehaviorSubject<T>): void => {
-      const item = this.storage.getItem(key);
+    const loadItem = <T>(key: string, signal: WritableSignal<T>): void => {
+      const item = localStorage.getItem(key);
+
       if (item) {
         try {
           const parsedItem = JSON.parse(item);
-          subject.next(parsedItem);
+          signal.set(parsedItem);
         } catch (e) {
           console.error(`Error parsing ${key} from localStorage:`, e);
         }
       }
     };
 
-    loadItem('visibility', this.visibilitySubject);
-    loadItem('cardArray', this.cardArraySubject);
-    loadItem('upscale', this.upscaleSubject);
-    loadItem('cardFull', this.cardFullSubject);
-    loadItem('sort', this.sortSubject);
+    loadItem('visibility', this.visibilityConfig);
+
+    // console.log(this.visibilityConfig());
+
+    // const loadItem = <T>(key: string, subject: BehaviorSubject<T>): void => {
+    //   const item = this.storage.getItem(key);
+    //   if (item) {
+    //     try {
+    //       const parsedItem = JSON.parse(item);
+    //       subject.next(parsedItem);
+    //     } catch (e) {
+    //       console.error(`Error parsing ${key} from localStorage:`, e);
+    //     }
+    //   }
+    // };
+
+    // loadItem('visibility', this.visibilitySubject);
+    // loadItem('cardArray', this.cardArraySubject);
+    // loadItem('upscale', this.upscaleSubject);
+    // loadItem('cardFull', this.cardFullSubject);
+    // loadItem('sort', this.sortSubject);
 
     const navigationOpacity = this.storage.getItem('navigationOpacity');
     if (navigationOpacity) {
@@ -175,18 +230,22 @@ export class SettingsService {
   }
 
   private save(): void {
-    const saveItem = <T>(key: string, value: T): void => {
-      this.storage.setItem(key, JSON.stringify(value));
-    };
-
-    saveItem('visibility', this.visibilitySubject.value);
-    saveItem('cardArray', this.cardArraySubject.value);
-    saveItem('upscale', this.upscaleSubject.value);
-    saveItem('cardFull', this.cardFullSubject.value);
-    saveItem('sort', this.sortSubject.value);
-    this.storage.setItem(
-      'navigationOpacity',
-      this.navigationOpacitySubject.value.toString(),
-    );
+    // const saveItem = <T>(key: string, signal: Signal<T>) => {
+    //   localStorage.setItem(key, JSON.stringify(signal()));
+    // };
+    // saveItem('visibility', this.visibilityConfig);
+    // console.log(this.visibilityConfig());
+    // const saveItem = <T>(key: string, value: T): void => {
+    //   this.storage.setItem(key, JSON.stringify(value));
+    // };
+    // saveItem('visibility', this.visibilitySubject.value);
+    // saveItem('cardArray', this.cardArraySubject.value);
+    // saveItem('upscale', this.upscaleSubject.value);
+    // saveItem('cardFull', this.cardFullSubject.value);
+    // saveItem('sort', this.sortSubject.value);
+    // this.storage.setItem(
+    //   'navigationOpacity',
+    //   this.navigationOpacitySubject.value.toString(),
+    // );
   }
 }

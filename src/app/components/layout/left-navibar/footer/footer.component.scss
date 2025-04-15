@@ -2,10 +2,10 @@
 @use "sass:map";
 
 :host {
-  padding: 16px 0 16px 16px;
+  padding: 16px 0 16px 1rem;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 1rem;
 
   font-size: 0.85rem;
 

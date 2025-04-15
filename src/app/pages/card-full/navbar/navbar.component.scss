@@ -28,13 +28,13 @@ nav.collapsed {
 .nav-content {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 0.5rem;
 }
 
 .back-to-album {
   display: flex;
   align-items: center;
-  padding: 8px 16px;
+  padding: 8px 1rem;
   border-right: 1px solid var(--base-300);
   cursor: pointer;
 

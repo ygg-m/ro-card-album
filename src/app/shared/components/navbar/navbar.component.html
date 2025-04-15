@@ -1,0 +1,40 @@
+<nav [class.scrolled]="pageIsScrolled">
+  <!-- TITLE -->
+  <section class="title">
+    <img src="../../../assets/icons/card_album.png" />
+    <h1>RO Card Album</h1>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu">
+    <a routerLink="/full" routerLinkActive="active">Full Album</a>
+    <a routerLink="/your" routerLinkActive="active">Your Album</a>
+    <a routerLink="/about" routerLinkActive="active">About</a>
+  </section>
+</nav>
+
+<!-- BUTTONS -->
+<section class="buttons" [class.isDrawerOpen]="isDrawerOpen()">
+  <button class="theme" (click)="toggleTheme()">
+    <div
+      class="icon-wrapper"
+      [@themeSpin]="currentTheme() == 'light' ? 'light' : 'dark'"
+    >
+      <app-icon
+        [id]="currentTheme() == 'light' ? 'light_mode' : 'dark_mode'"
+        class="icon"
+        [size]="1.5"
+      />
+    </div>
+  </button>
+
+  <button class="settings" (click)="toggleDrawer()">
+    <div class="icon-wrapper" [@iconSpin]="isDrawerOpen() ? 'open' : 'closed'">
+      <app-icon
+        [id]="isDrawerOpen() ? 'close' : 'settings'"
+        class="icon"
+        [size]="1.5"
+      />
+    </div>
+  </button>
+</section>

@@ -315,7 +315,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 4px;
+  gap: 0.25rem;
   border-radius: v.$radius;
   transition-duration: 200ms;
   cursor: pointer;
@@ -324,7 +324,7 @@
 @mixin btn {
   .btn {
     @include btn-base;
-    padding: 2px 4px;
+    padding: 2px 0.25rem;
   }
 
   .btn-sqr {
@@ -333,7 +333,7 @@
   }
 
   .btn-lg {
-    padding: 4px;
+    padding: 0.25rem;
     font-size: 2rem;
   }
 }

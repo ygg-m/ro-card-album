@@ -8,7 +8,7 @@
     // Flex
     display: flex;
     flex-direction: column;
-    gap: 4px;
+    gap: 0.25rem;
     //
     .content {
       // Flex
@@ -18,7 +18,7 @@
       // Structure
       position: relative;
       width: 100%;
-      padding: 8px;
+      padding: 0.5rem;
       //
 
       // Hover
@@ -40,7 +40,7 @@
         // Flex
         display: flex;
         flex-direction: column;
-        gap: 16px;
+        gap: 1rem;
         justify-content: space-between;
         flex-grow: 1;
         // Structure
@@ -52,16 +52,16 @@
           display: flex;
           justify-content: start;
           align-items: center;
-          gap: 4px;
+          gap: 0.25rem;
           // Structure
           position: absolute;
-          right: 8px;
-          bottom: 8px;
+          right: 0.5rem;
+          bottom: 0.5rem;
           width: fit-content;
           // Style
           transition: 0.25s;
           opacity: 0;
-          padding: 4px 4px;
+          padding: 0.25rem 0.25rem;
           border-radius: var(--radius);
           text-decoration: none;
           color: var(--primary);
@@ -81,7 +81,7 @@
           flex-direction: column;
           justify-content: space-between;
           align-content: start;
-          gap: 8px;
+          gap: 0.5rem;
           // Structure
           width: 100%;
           //
@@ -91,7 +91,7 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            gap: 16px;
+            gap: 1rem;
             // flex-wrap: wrap;
             // Structure
             width: 100%;
@@ -100,7 +100,7 @@
             .name {
               // Flex
               display: flex;
-              gap: 4px;
+              gap: 0.25rem;
               flex-grow: 1;
               // Structure
               //
@@ -115,7 +115,7 @@
                 color: #7a4001;
                 background-color: #fbd71b;
                 border: 1px solid #7a4001;
-                padding: 2px 4px;
+                padding: 2px 0.25rem;
                 border-radius: var(--radius);
                 //
               }
@@ -138,12 +138,12 @@
           .middle-container {
             // Flex
             display: flex;
-            gap: 8px;
+            gap: 0.5rem;
 
             .level {
               // Style
               font-size: 0.85rem;
-              padding: 2px 4px;
+              padding: 2px 0.25rem;
               --color: var(--base-300);
               background-color: var(--base-200);
               //
@@ -152,10 +152,10 @@
             .element {
               // Flex
               display: flex;
-              gap: 4px;
+              gap: 0.25rem;
               // Style
               font-size: 0.85rem;
-              padding: 2px 4px;
+              padding: 2px 0.25rem;
               background-color: var(--bg-color);
               color: var(--text-color);
               border-color: var(--bg-color);
@@ -163,14 +163,14 @@
 
               .element-name {
                 // Style
-                // padding: 2px 0 2px 4px;
+                // padding: 2px 0 2px 0.25rem;
                 //
               }
 
               .element-level {
                 // Style
                 // font-weight: bold;
-                // padding: 2px 4px 2px 4px;
+                // padding: 2px 0.25rem 2px 0.25rem;
                 // background-color: var(--bg-color);
                 // color: var(--text-color);
                 // border-radius: var(--radius);
@@ -240,7 +240,7 @@
   justify-content: center;
   align-items: center;
   // Style
-  padding: 2px 4px;
+  padding: 2px 0.25rem;
   border-radius: var(--radius);
   border: 1px solid var(--color);
   //

@@ -554,7 +554,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 4px;
+  gap: 0.25rem;
   border-radius: 0.25rem;
   transition-duration: 200ms;
   cursor: pointer;
@@ -576,4 +576,4 @@
 .rotate0 {
   transform: rotate(0deg);
   transition: transform 500ms;
-}/*# sourceMappingURL=btn-menu.component.css.map */
+} /*# sourceMappingURL=btn-menu.component.css.map */

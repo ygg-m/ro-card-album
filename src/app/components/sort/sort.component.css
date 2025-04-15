@@ -1,14 +1,14 @@
 section {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 0.25rem;
   font-size: 0.85rem;
 }
 section span {
   margin-right: 12px;
 }
 section button {
-  padding: 4px 8px;
+  padding: 0.25rem 0.5rem;
   background-color: var(--base-300);
   border-radius: var(--radius);
   color: var(--base-dark);
@@ -28,4 +28,4 @@ section button.active {
 section button.active:hover {
   background-color: var(--primary);
   border-color: var(--primary-dark);
-}/*# sourceMappingURL=sort.component.css.map */
+} /*# sourceMappingURL=sort.component.css.map */

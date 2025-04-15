@@ -65,12 +65,12 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 4px;
+  gap: 0.25rem;
   font-size: 0.9rem;
 
   .name,
   .id {
-    padding: 4px 6px;
+    padding: 0.25rem 6px;
     border-radius: var(--radius);
     background-color: var(--bg-item);
     border: 1px solid var(--border-color);

@@ -6,6 +6,13 @@ export interface Visibility {
   searchBar: boolean;
   searchParameters: boolean;
   sort: boolean;
+  uiBackgroundOpacity: number;
+  cardsPerPage: number;
+}
+
+export interface Style {
+  theme: string;
+  uiBackgroundOpacity: number;
 }
 
 export interface CardFull {

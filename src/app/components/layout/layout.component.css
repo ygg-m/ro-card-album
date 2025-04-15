@@ -557,7 +557,7 @@ nav.navibar {
 .scroll-wrapper {
   height: calc(100dvh - 64px - 16px);
   overflow: auto;
-  padding: 0 16px;
+  padding: 0 1rem;
 }
 .scroll-wrapper div.content {
   height: 100%;
@@ -566,4 +566,4 @@ nav.navibar {
   background-color: var(--base-200);
   transition: background-color 200ms;
   overflow: auto;
-}/*# sourceMappingURL=layout.component.css.map */
+} /*# sourceMappingURL=layout.component.css.map */

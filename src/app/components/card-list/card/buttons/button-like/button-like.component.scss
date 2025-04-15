@@ -1,7 +1,7 @@
 a,
 button {
-  width: 48px;
-  height: 48px;
+  width: 40.5rem;
+  height: 40.5rem;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -20,13 +20,13 @@ button {
   &.bottom {
     border-bottom-right-radius: calc(var(--radius) * 8);
     width: 52px;
-    padding-right: 4px;
+    padding-right: 0.25rem;
   }
 
   &.top {
     border-top-right-radius: calc(var(--radius) * 8);
     width: 52px;
-    padding-right: 4px;
+    padding-right: 0.25rem;
   }
 
   &:hover {

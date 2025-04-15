@@ -552,7 +552,7 @@
 
 .container {
   position: relative;
-  padding: 4px 0 4px 32px;
+  padding: 0.25rem 0 0.25rem 2rem;
   cursor: pointer;
   -webkit-user-select: none;
   -moz-user-select: none;
@@ -589,7 +589,7 @@
   min-height: 24px;
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 0.5rem;
   transition-duration: 200ms;
 }
 .container .label img {
@@ -625,4 +625,4 @@
   transition-duration: 200ms;
   border-radius: 0.1875rem;
   background: var(--primary-white);
-}/*# sourceMappingURL=radius.component.css.map */
+} /*# sourceMappingURL=radius.component.css.map */

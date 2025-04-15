@@ -1,23 +1,23 @@
 .card-list-container {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 1rem;
   color: var(--base-black);
 }
 
 .section {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 1rem;
 }
 
 .empty {
   flex-direction: row;
   align-items: center;
   justify-content: center;
-  gap: 16px;
+  gap: 1rem;
   background-color: var(--secondary-light);
-  padding: 16px;
+  padding: 1rem;
   border-radius: var(--radius);
 }
 
@@ -39,7 +39,7 @@
   display: flex;
   flex-wrap: wrap;
   flex-direction: row;
-  gap: 16px;
+  gap: 1rem;
   align-items: center;
   justify-content: center;
 }
@@ -47,7 +47,7 @@
 .pagination {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 1rem;
 }
 
 .pagination .select-label {
@@ -55,5 +55,5 @@
 }
 
 .bottom {
-  margin-top: 16px;
+  margin-top: 1rem;
 }

@@ -28,7 +28,7 @@
     flex-direction: column;
     justify-content: start;
     align-items: start;
-    gap: 4px;
+    gap: 0.25rem;
     // Structure
     width: 100%;
     // Style
@@ -36,7 +36,7 @@
   }
 
   .content {
-    padding: 4px 8px;
+    padding: 0.25rem 0.5rem;
     background-color: var(--base-100);
     border: 1px solid var(--base-300);
 
@@ -47,6 +47,6 @@
 }
 
 .description-text-color {
-  padding: 2px 8px;
+  padding: 2px 0.5rem;
   border-radius: var(--radius);
 }

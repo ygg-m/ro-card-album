@@ -1,7 +1,7 @@
 section {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 1rem;
   color: var(--base-black);
 }
 section.empty {
@@ -9,9 +9,9 @@ section.empty {
   flex-direction: row;
   align-items: center;
   justify-content: center;
-  gap: 16px;
+  gap: 1rem;
   background-color: var(--secondary-light);
-  padding: 16px;
+  padding: 1rem;
   border-radius: var(--radius);
 }
 section.empty img {
@@ -34,18 +34,18 @@ section.card-list {
   display: flex;
   flex-wrap: wrap;
   flex-direction: row;
-  gap: 16px;
+  gap: 1rem;
   align-items: center;
   justify-content: center;
 }
 section .pagination {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 1rem;
 }
 section .pagination .select-label {
   font-size: 0.85rem;
 }
 section .bottom {
-  margin-top: 16px;
-}/*# sourceMappingURL=card-list.component.css.map */
+  margin-top: 1rem;
+} /*# sourceMappingURL=card-list.component.css.map */

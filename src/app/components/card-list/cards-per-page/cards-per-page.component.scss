@@ -5,7 +5,7 @@ section {
   cursor: pointer;
 
   span.box {
-    padding: 8px 8px 8px 16px;
+    padding: 8px 8px 8px 1rem;
     border: 1px solid var(--base-light);
     border-radius: var(--radius);
     transition-duration: 200ms;
@@ -42,7 +42,7 @@ section {
     border-radius: var(--radius);
     overflow: hidden;
 
-    box-shadow: 0 4px 16px rgb(0, 0, 0, 0.25);
+    box-shadow: 0 0.25rem 16px rgb(0, 0, 0, 0.25);
 
     &.invert {
       top: none;
@@ -56,7 +56,7 @@ section {
       justify-content: center;
 
       cursor: pointer;
-      padding: 8px 32px;
+      padding: 8px 2rem;
       background-color: var(--base-100);
 
       transition-duration: 200ms;
@@ -110,7 +110,7 @@ section {
   .select-items div,
   .select-selected {
     color: var(--base-black);
-    padding: 8px 16px;
+    padding: 8px 1rem;
     cursor: pointer;
     user-select: none;
   }

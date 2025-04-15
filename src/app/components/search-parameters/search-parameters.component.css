@@ -3,8 +3,8 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 4px;
+  gap: 0.25rem;
 }
 .parameters span {
   margin-right: 12px;
-}/*# sourceMappingURL=search-parameters.component.css.map */
+} /*# sourceMappingURL=search-parameters.component.css.map */

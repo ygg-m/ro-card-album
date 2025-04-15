@@ -1,23 +1,23 @@
 section {
-  padding: 16px;
+  padding: 1rem;
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 1rem;
 }
 section.empty {
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-content: center;
-  gap: 16px;
+  gap: 1rem;
   background-color: var(--secondary-light);
-  padding: 16px;
+  padding: 1rem;
   border-radius: var(--radius);
 }
 section.empty img {
   width: 72px;
   height: 72px;
-  filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.25));
+  filter: drop-shadow(2px 2px 0.25rem rgba(0, 0, 0, 0.25));
   image-rendering: optimizeSpeed; /* STOP SMOOTHING, GIVE ME SPEED  */ /* Firefox                        */
   image-rendering: -o-crisp-edges; /* Opera                          */ /* Chrome (and eventually Safari) */
   image-rendering: pixelated; /* Universal support since 2021   */
@@ -34,7 +34,7 @@ section.empty p {
 section.empty p span {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 0.5rem;
 }
 section.card-list {
   display: flex;
@@ -45,14 +45,14 @@ section.card-list {
 .show-buttons {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 0.5rem;
 }
 .show-buttons span {
   -webkit-user-select: none;
-     -moz-user-select: none;
-          user-select: none;
+  -moz-user-select: none;
+  user-select: none;
   cursor: pointer;
-  padding: 4px;
+  padding: 0.25rem;
   border-radius: var(--radius);
   background-color: var(--base-light);
   border: 1px solid var(--base);
@@ -71,4 +71,4 @@ section.card-list {
   background-color: var(--primary);
   color: var(--primary-black);
   border-color: var(--primary-dark);
-}/*# sourceMappingURL=favorites.component.css.map */
+} /*# sourceMappingURL=favorites.component.css.map */

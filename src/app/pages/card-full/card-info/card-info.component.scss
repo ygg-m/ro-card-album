@@ -31,7 +31,7 @@
 
   position: relative;
   @include mix.flex(column, nowrap, flex-start, stretch, 16px);
-  padding: 16px;
+  padding: 1rem;
   @include mix.borderRadius;
   border: 1px solid var(--border-color);
   background: var(--bg-color);
@@ -59,7 +59,7 @@ a.divine-pride {
 
   &.divine-pride {
     @include mix.borderRadius;
-    @include mix.flex(row, nowrap, flex-start, center, 4px);
+    @include mix.flex(row, nowrap, flex-start, center, 0.25rem);
     padding: 6px;
     transition: var(--transition-duration);
     background-color: var(--base-200);
@@ -95,7 +95,7 @@ a.divine-pride {
   }
 
   .content {
-    padding: 4px 8px;
+    padding: 0.25rem 0.5rem;
     background-color: var(--base-100);
     border: 1px solid var(--base-300);
 

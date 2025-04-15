@@ -1,5 +1,4 @@
 import { effect, inject, Injectable, signal } from '@angular/core';
-import { DomSanitizer } from '@angular/platform-browser';
 import { LocalStorageService } from './local-storage.service';
 
 @Injectable({
@@ -7,7 +6,6 @@ import { LocalStorageService } from './local-storage.service';
 })
 export class ThemeService {
   storage = inject(LocalStorageService);
-  sanitizer = inject(DomSanitizer);
 
   theme = signal<string>(this.storage.getItem('theme') ?? 'light');
 
@@ -17,6 +15,10 @@ export class ThemeService {
     effect(() => {
       this.storage.setItem('theme', this.theme());
     });
+  }
+
+  toggleTheme() {
+    this.theme.update((theme) => (theme === 'light' ? 'dark' : 'light'));
   }
 
   changeTheme(theme: string) {

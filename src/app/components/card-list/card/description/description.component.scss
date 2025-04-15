@@ -1,14 +1,12 @@
 .description {
-  height: 318px;
-  padding: 8px;
+  height: 310.5rem;
+  padding: 0.5rem;
   overflow-y: auto;
   line-height: 20px;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 0.5rem;
   border-radius: var(--radius);
   background-color: var(--bg-item);
   border: 1px solid var(--border-color);
-
-  
 }

@@ -23,10 +23,176 @@ body {
 
 .theme-light {
   @include mix.generate-custom-properties(tl.$light-theme);
+
+  --white: #f9fafb;
+  --black: #030712;
+  --yellow: #ffde4d;
+
+  --primary: #4d45c0;
+  --primary-light: #b6b4d3;
+  --primary-dark: #292553;
+  --primary-black: #1b192b;
+  --primary-white: #e9e6ff;
+
+  --primary-90: hsla(244, 49%, 51%, 0.9);
+  --primary-75: hsla(244, 49%, 51%, 0.75);
+  --primary-50: hsla(244, 49%, 51%, 0.5);
+  --primary-25: hsla(244, 49%, 51%, 0.25);
+  --primary-10: hsla(244, 49%, 51%, 0.1);
+
+  --white-90: rgb(249, 250, 251, 0.9);
+  --white-75: rgb(249, 250, 251, 0.75);
+  --white-50: rgb(249, 250, 251, 0.5);
+  --white-25: rgb(249, 250, 251, 0.25);
+  --white-10: rgb(249, 250, 251, 0.1);
+
+  --black-90: rgb(3, 7, 18, 0.9);
+  --black-75: rgb(3, 7, 18, 0.75);
+  --black-50: rgb(3, 7, 18, 0.5);
+  --black-25: rgb(3, 7, 18, 0.25);
+  --black-10: rgb(3, 7, 18, 0.1);
+
+  --bg: radial-gradient(74.27% 70.51% at 50% 0%, #2e405a 0%, #1f2937 100%);
+  --bg-opacity: 0.85;
+  --bg-grad-to-transparent: linear-gradient(
+    90deg,
+    rgba(249, 250, 251, 0.85) 0%,
+    rgba(249, 250, 251, 0) 100%
+  );
+  --border-color: var(--white);
+  --boder: solid 3px var(--border-color);
+
+  --bg-grad: linear-gradient(
+    270deg,
+    rgba(249, 250, 251, 1) 0%,
+    rgba(243, 244, 246, 1) 100%
+  );
+  --bg-grad-90: linear-gradient(
+    270deg,
+    rgba(249, 250, 251, 0.9) 0%,
+    rgba(243, 244, 246, 0.9) 100%
+  );
+  --bg-grad-75: linear-gradient(
+    270deg,
+    rgba(249, 250, 251, 0.75) 0%,
+    rgba(243, 244, 246, 0.75) 100%
+  );
+  --bg-grad-50: linear-gradient(
+    270deg,
+    rgba(249, 250, 251, 0.5) 0%,
+    rgba(243, 244, 246, 0.5) 100%
+  );
+  --bg-grad-25: linear-gradient(
+    270deg,
+    rgba(249, 250, 251, 0.25) 0%,
+    rgba(243, 244, 246, 0.25) 100%
+  );
+  --bg-grad-10: linear-gradient(
+    270deg,
+    rgba(249, 250, 251, 0.1) 0%,
+    rgba(243, 244, 246, 0.1) 100%
+  );
+  --bg-grad-0: linear-gradient(
+    270deg,
+    rgba(249, 250, 251, 0) 0%,
+    rgba(243, 244, 246, 0) 100%
+  );
+  --bg-variable: 249, 250, 251;
+
+  --shadow-opacity: 0.1;
+  --shadow-size: 250px;
+  --bg-shadow-inset: inset 0px 0px var(--shadow-size)
+    rgba(0, 0, 0, var(--shadow-opacity));
+  --bg-settings-shadow-inset: inset 0px 0.25rem 200px rgba(0, 0, 0, 0.5);
+  --shadow: 0 0.25rem 0.25rem rgba(0, 0, 0, var(--shadow-opacity));
+  --no-shadow: 0 0 0 rgba(0, 0, 0, 0);
 }
 
 .theme-dark {
-  @include mix.generate-custom-properties(td.$dark-theme);
+  @include mix.generate-custom-properties(tl.$light-theme);
+
+  --white: #f9fafb;
+  --black: #030712;
+  --yellow: #ffde4d;
+
+  --primary: #4d45c0;
+  --primary-light: #b6b4d3;
+  --primary-dark: #292553;
+  --primary-black: #1b192b;
+  --primary-white: #e9e6ff;
+
+  --primary-90: hsla(244, 49%, 51%, 0.9);
+  --primary-75: hsla(244, 49%, 51%, 0.75);
+  --primary-50: hsla(244, 49%, 51%, 0.5);
+  --primary-25: hsla(244, 49%, 51%, 0.25);
+  --primary-10: hsla(244, 49%, 51%, 0.1);
+
+  --white-90: rgb(249, 250, 251, 0.9);
+  --white-75: rgb(249, 250, 251, 0.75);
+  --white-50: rgb(249, 250, 251, 0.5);
+  --white-25: rgb(249, 250, 251, 0.25);
+  --white-10: rgb(249, 250, 251, 0.1);
+
+  --black-90: rgb(3, 7, 18, 0.9);
+  --black-75: rgb(3, 7, 18, 0.75);
+  --black-50: rgb(3, 7, 18, 0.5);
+  --black-25: rgb(3, 7, 18, 0.25);
+  --black-10: rgb(3, 7, 18, 0.1);
+
+  --bg: radial-gradient(74.27% 70.51% at 50% 0%, #2e405a 0%, #1f2937 100%);
+  --bg-opacity: 0.85;
+  --bg-grad-to-transparent: linear-gradient(
+    90deg,
+    rgba(249, 250, 251, 0.85) 0%,
+    rgba(249, 250, 251, 0) 100%
+  );
+  --border-color: var(--white);
+  --boder: solid 3px var(--border-color);
+
+  --bg-grad: linear-gradient(
+    270deg,
+    rgba(249, 250, 251, 1) 0%,
+    rgba(243, 244, 246, 1) 100%
+  );
+  --bg-grad-90: linear-gradient(
+    270deg,
+    rgba(249, 250, 251, 0.9) 0%,
+    rgba(243, 244, 246, 0.9) 100%
+  );
+  --bg-grad-75: linear-gradient(
+    270deg,
+    rgba(249, 250, 251, 0.75) 0%,
+    rgba(243, 244, 246, 0.75) 100%
+  );
+  --bg-grad-50: linear-gradient(
+    270deg,
+    rgba(249, 250, 251, 0.5) 0%,
+    rgba(243, 244, 246, 0.5) 100%
+  );
+  --bg-grad-25: linear-gradient(
+    270deg,
+    rgba(249, 250, 251, 0.25) 0%,
+    rgba(243, 244, 246, 0.25) 100%
+  );
+  --bg-grad-10: linear-gradient(
+    270deg,
+    rgba(249, 250, 251, 0.1) 0%,
+    rgba(243, 244, 246, 0.1) 100%
+  );
+  --bg-grad-0: linear-gradient(
+    270deg,
+    rgba(249, 250, 251, 0) 0%,
+    rgba(243, 244, 246, 0) 100%
+  );
+  --bg-variable: 249, 250, 251;
+
+  --shadow-opacity: 0.1;
+  --shadow-size: 250px;
+  --bg-shadow-inset: inset 0px 0px var(--shadow-size)
+    rgba(0, 0, 0, var(--shadow-opacity));
+  --bg-settings-shadow-inset: inset 0px 0.25rem 200px rgba(0, 0, 0, 0.5);
+  --shadow: 0 0.25rem 0.25rem rgba(0, 0, 0, var(--shadow-opacity));
+  --no-shadow: 0 0 0 rgba(0, 0, 0, 0);
 }
 
 .theme-ro {
@@ -46,7 +212,7 @@ body {
   position: absolute;
   background-color: var(--base-black);
   color: var(--base-white);
-  padding: 4px 8px;
+  padding: 0.25rem 0.5rem;
   border-radius: var(--radius);
   font-size: 0.85rem;
 
@@ -63,7 +229,7 @@ body {
 /* Scrollbar */
 /* width */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 0.5rem;
 }
 
 /* Track */
