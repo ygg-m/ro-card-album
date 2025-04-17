@@ -4,7 +4,7 @@ export const routes: Routes = [
   {
     path: '',
     pathMatch: 'full',
-    redirectTo: 'complete',
+    redirectTo: 'complete-album',
   },
   {
     path: 'card/:id',
@@ -14,7 +14,7 @@ export const routes: Routes = [
       ),
   },
   {
-    path: 'complete',
+    path: 'complete-album',
     loadComponent: () =>
       import('./pages/complete/complete.component').then(
         (c) => c.CompleteComponent,
@@ -31,7 +31,7 @@ export const routes: Routes = [
     ],
   },
   {
-    path: 'favorites',
+    path: 'your-album',
     loadComponent: () =>
       import('./pages/favorites/favorites.component').then(
         (c) => c.FavoritesComponent,

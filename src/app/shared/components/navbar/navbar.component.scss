@@ -1,42 +1,39 @@
 nav {
   position: sticky;
   top: 0;
-  z-index: 1000;
+  z-index: 90;
 
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
+  gap: 1rem;
 
   width: 100%;
-  padding: 1rem;
+  padding: 1rem 2rem;
 
   color: var(--white);
+  background-color: var(--black-50);
+  border-bottom: 1px solid var(--black);
+  backdrop-filter: blur(0.25rem);
 
-  &::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: -1;
+  transition: 0.25s;
 
-    background: linear-gradient(
-      0deg,
-      rgba(0, 0, 0, 0) 0%,
-      rgba(0, 0, 0, 0.75) 100%
-    );
-    opacity: 0;
-    transition: opacity 200ms;
-    pointer-events: none;
+  &:hover {
+    background-color: var(--black-90);
   }
 
-  section.title {
+  .left {
+    display: flex;
+    gap: 1rem;
+  }
+
+  button.title {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 0.5rem;
 
+    color: inherit;
     --shadow-opacity: 0.3;
     --shadow: 0 0.25rem 0.25rem rgb(0, 0, 0, var(--shadow-opacity));
     cursor: pointer;
@@ -46,7 +43,6 @@ nav {
     transition: 0.2s;
 
     &:hover {
-      transform: translateY(-2px);
       background: var(--white-25);
       box-shadow: 0 0.25rem 0.25rem rgb(0, 0, 0, var(--shadow-opacity));
       border: 1px solid var(--white);
@@ -75,7 +71,10 @@ nav {
 }
 
 nav.scrolled {
-  section.title {
+  display: flex;
+  padding: 0.5rem 1rem;
+
+  button.title {
     padding: 0.25rem 0.5rem;
 
     h1 {
@@ -86,23 +85,44 @@ nav.scrolled {
   &::before {
     opacity: 1;
   }
+
+  div.right {
+    button.settings {
+      width: 34px;
+      height: 34px;
+    }
+  }
 }
 
-section.buttons {
-  z-index: 9999;
-  position: absolute;
-  top: 1rem;
-  right: 1rem;
+section.menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
 
+  a {
+    &.active {
+      background: var(--white-10);
+      border: 1px solid var(--white-50);
+
+      &:hover {
+        background: var(--white-25);
+        border: 1px solid var(--white);
+      }
+    }
+  }
+}
+
+div.right {
   display: flex;
   gap: 0.5rem;
 
-  button {
+  button.settings {
     width: 48px;
     height: 48px;
     cursor: pointer;
+    font-size: 0.5rem;
 
-    transform: translateY(0);
     background: transparent;
     box-shadow: var(--no-shadow);
     border: 1px solid transparent;
@@ -111,7 +131,6 @@ section.buttons {
     --shadow-opacity: 0.3;
 
     &:hover {
-      transform: translateY(-2px);
       background: var(--white-25);
       box-shadow: 0 0.25rem 0.25rem rgb(0, 0, 0, var(--shadow-opacity));
       border: 1px solid var(--white);

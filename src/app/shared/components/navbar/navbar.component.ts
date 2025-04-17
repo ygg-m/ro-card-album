@@ -1,12 +1,6 @@
 import { SettingsService } from '@/services/settings.service';
 import { ThemeService } from '@/services/theme.service';
-import {
-  animate,
-  state,
-  style,
-  transition,
-  trigger,
-} from '@angular/animations';
+import { ViewportScroller } from '@angular/common';
 import {
   Component,
   computed,
@@ -15,40 +9,20 @@ import {
   OnInit,
   Signal,
 } from '@angular/core';
+import { RouterModule } from '@angular/router';
 import { IconComponent } from '../icon.component';
 
 @Component({
   selector: 'app-navbar',
   standalone: true,
-  imports: [IconComponent],
-  animations: [
-    trigger('iconSpin', [
-      state('closed', style({ transform: 'rotate(0)' })),
-      state('open', style({ transform: 'rotate(360deg)' })),
-      transition('closed => open', [
-        animate('600ms cubic-bezier(0.4, 0, 0.2, 1)'),
-      ]),
-      transition('open => closed', [
-        animate('600ms cubic-bezier(0.4, 0, 0.2, 1)'),
-      ]),
-    ]),
-    trigger('themeSpin', [
-      state('dark', style({ transform: 'rotate(0)' })),
-      state('light', style({ transform: 'rotate(360deg)' })),
-      transition('dark => light', [
-        animate('600ms cubic-bezier(0.4, 0, 0.2, 1)'),
-      ]),
-      transition('light => dark', [
-        animate('600ms cubic-bezier(0.4, 0, 0.2, 1)'),
-      ]),
-    ]),
-  ],
+  imports: [IconComponent, RouterModule],
   templateUrl: './navbar.component.html',
   styleUrl: './navbar.component.scss',
 })
 export class NavbarComponent implements OnInit {
   pageIsScrolled = false;
 
+  viewportScroller: ViewportScroller = inject(ViewportScroller);
   themeService = inject(ThemeService);
   settingsService = inject(SettingsService);
 
@@ -64,7 +38,8 @@ export class NavbarComponent implements OnInit {
 
   @HostListener('window:scroll', [])
   onWindowScroll() {
-    this.checkScrollPosition();
+    const pageIsScrolled = window.scrollY !== 0;
+    this.pageIsScrolled = pageIsScrolled;
   }
 
   private checkScrollPosition() {
@@ -88,5 +63,13 @@ export class NavbarComponent implements OnInit {
     } else {
       document.body.style.overflow = 'auto';
     }
+  }
+
+  backToTop(): void {
+    // scroll instantly
+    // this.viewportScroller.scrollToPosition([0, 0]);
+
+    // —or for a smooth scroll (native API)—
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 }

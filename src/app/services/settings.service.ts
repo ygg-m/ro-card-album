@@ -43,6 +43,15 @@ export class SettingsService {
     uiBackgroundOpacity: 0.3,
   });
 
+  toggleVisibilityConfig(key: keyof Visibility): void {
+    this.visibilityConfig.update((current) => ({
+      ...current,
+      [key]: !current[key],
+    }));
+
+    this.saveToLocalStorage(key, this.visibilityConfig);
+  }
+
   constructor() {
     this.loadFromLocalStorage();
 
@@ -51,6 +60,8 @@ export class SettingsService {
         'visibility',
         JSON.stringify(this.visibilityConfig()),
       );
+
+      localStorage.setItem('style', JSON.stringify(this.styleConfig()));
     });
   }
 
@@ -187,6 +198,16 @@ export class SettingsService {
   }
 
   // Storage Methods
+  private saveToLocalStorage<T>(key: string, signal: WritableSignal<T>): void {
+    try {
+      const value = signal();
+      const serializedValue = JSON.stringify(value);
+      localStorage.setItem(key, serializedValue);
+    } catch (e) {
+      console.error(`Error saving ${key} to localStorage:`, e);
+    }
+  }
+
   private loadFromLocalStorage(): void {
     const loadItem = <T>(key: string, signal: WritableSignal<T>): void => {
       const item = localStorage.getItem(key);
@@ -202,6 +223,7 @@ export class SettingsService {
     };
 
     loadItem('visibility', this.visibilityConfig);
+    loadItem('style', this.styleConfig);
 
     // console.log(this.visibilityConfig());
 

@@ -45,6 +45,7 @@ body {
   --white-50: rgb(249, 250, 251, 0.5);
   --white-25: rgb(249, 250, 251, 0.25);
   --white-10: rgb(249, 250, 251, 0.1);
+  --white-5: rgb(249, 250, 251, 0.05);
 
   --black-90: rgb(3, 7, 18, 0.9);
   --black-75: rgb(3, 7, 18, 0.75);
@@ -603,4 +604,22 @@ body {
   background-position: right center; /* change the direction of the change here */
   color: #fff;
   text-decoration: none;
+}
+
+a {
+  padding: 0.5rem 1rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: 0.2s;
+
+  text-decoration: inherit;
+  color: var(--white-90);
+
+  &:hover,
+  &.active:hover {
+    color: var(--white);
+    background: var(--white-25);
+    box-shadow: 0 0.25rem 0.25rem rgb(0, 0, 0, var(--shadow-opacity));
+    border: 1px solid var(--white);
+  }
 }

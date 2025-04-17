@@ -26,7 +26,7 @@
   width: 100%;
   max-width: 600px;
   // box-shadow: -2px 0 8px rgba(0, 0, 0, 0.15);
-  z-index: 99;
+  z-index: 100;
   backdrop-filter: blur(8px);
   color: var(--black);
   background: var(--white-90);
@@ -47,6 +47,28 @@
       font-weight: 100;
       color: var(--primary);
       // text-shadow: var(--shadow);
+    }
+
+    button.close {
+      width: 48px;
+      height: 48px;
+
+      cursor: pointer;
+      color: var(--primary);
+      background: transparent;
+      box-shadow: var(--no-shadow);
+      border: 1px solid transparent;
+      transition: 0.2s;
+
+      &:hover {
+        background: var(--primary-25);
+        box-shadow: 0 0.25rem 0.25rem rgb(0, 0, 0, var(--shadow-opacity));
+        border: 1px solid var(--primary);
+
+        .icon-wrapper > .icon {
+          text-shadow: 0 0.25rem 0.25rem rgb(0, 0, 0, 0);
+        }
+      }
     }
   }
 
