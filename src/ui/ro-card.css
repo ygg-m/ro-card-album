@@ -1,0 +1,249 @@
+:host {
+  display: inline-block;
+  width: calc(300px * var(--s, 1));
+  height: calc(400px * var(--s, 1));
+  contain: layout;
+  user-select: none;
+}
+
+.card {
+  position: relative;
+  width: 300px;
+  height: 400px;
+  transform: scale(var(--s, 1));
+  transform-origin: 0 0;
+  border-radius: 6px;
+  outline: 1px solid var(--border);
+  background-color: #f9fafb;
+  background-image: var(--bg-image), var(--bg-color);
+  background-repeat: no-repeat;
+  background-size:
+    100% auto,
+    100% 100%;
+  box-shadow: 0 2px 3px rgb(0 0 0 / 25%);
+  overflow: hidden;
+  font-family: system-ui, sans-serif;
+  --mask: url(../assets/icons/card_mask.png);
+}
+
+:host([size='md']) .card,
+:host([size='lg']) .card,
+:host(:not([size])) .card {
+  --mask: url(../assets/icons/card_mask_large.png);
+}
+
+.art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  -webkit-mask: var(--mask) no-repeat 0 0 / 100% 100%;
+  mask: var(--mask) no-repeat 0 0 / 100% 100%;
+}
+
+.unmasked .art {
+  -webkit-mask: none;
+  mask: none;
+}
+
+.title {
+  position: absolute;
+  inset: 0 0 auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 5px 7px;
+  font-size: 16px;
+  line-height: 1.2;
+  color: var(--title);
+  paint-order: stroke fill;
+  -webkit-text-stroke: 5px var(--stroke);
+}
+
+.name {
+  font-weight: 700;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.id {
+  font-size: 14px;
+  color: var(--id);
+  flex: none;
+}
+
+.banner .title {
+  inset: 21px 0 auto 50%;
+  width: 200px;
+  height: 36px;
+  margin-left: -100px;
+  padding: 0;
+  flex-direction: column;
+  justify-content: center;
+  background: var(--banner) center / contain no-repeat;
+  -webkit-text-stroke: 0;
+  color: #f2f2f2;
+  text-align: center;
+}
+
+.banner .id {
+  position: absolute;
+  top: -16px;
+  right: 0;
+  padding: 0 6px;
+  border-radius: 999px;
+  font-size: 12px;
+  color: #f2e9f6;
+  background: rgb(29 26 42 / 80%);
+}
+
+.badges {
+  position: absolute;
+  top: 34px;
+  left: 7px;
+  display: flex;
+  gap: 4px;
+}
+
+.banner .badges {
+  top: 66px;
+}
+
+.badge {
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #030712;
+  background: var(--chip);
+  border: 1px solid var(--border);
+}
+
+.effect {
+  position: absolute;
+  inset: auto 8px 8px 8px;
+  padding: 6px 8px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: var(--chip);
+  color: #030712;
+  font-size: 12px;
+  line-height: 1.3;
+  white-space: pre-line;
+  /* Long effects scroll instead of covering the Art. */
+  max-height: 120px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+
+:host([size='sm']) .effect {
+  display: none;
+}
+
+.missing {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  color: #6b7280;
+}
+
+/* Class themes. Colours are carried over from the Angular app's card.component.css. */
+.f-normal {
+  --border: #d1d5db;
+  --bg-image: url(../assets/icons/bg_normal.png);
+  --bg-color: linear-gradient(#f9fafb 0%, #e5e7eb 100%);
+  --chip: rgb(249 250 251 / 65%);
+  --title: #030712;
+  --id: #030712;
+  --stroke: #f9fafb;
+}
+
+.f-mvp {
+  --border: #eca418;
+  --bg-image: url(../assets/icons/bg_mvp.png);
+  --bg-color: linear-gradient(150.64deg, #ffe155 0%, #eca418 24.04%, #ffe155 100%);
+  --chip: rgb(255 233 136 / 65%);
+  --title: #7a4001;
+  --id: #7a6401;
+  --stroke: #fffc8e;
+}
+
+.f-boss {
+  --border: #6b0c0c;
+  --bg-image: url(../assets/icons/bg_boss.png);
+  --bg-color: linear-gradient(180deg, #c21414 0%, #6b0c0c 100%);
+  --chip: rgb(255 203 203 / 65%);
+  --title: #eeb3b3;
+  --id: #eeb3b3;
+  --stroke: #a50000;
+}
+
+.f-event {
+  --border: #086708;
+  --bg-image: url(../assets/icons/bg_event.png);
+  --bg-color: linear-gradient(180deg, #289728 0%, #086708 100%);
+  --chip: rgb(133 230 133 / 65%);
+  --title: #f9fafb;
+  --id: #f9fafb;
+  --stroke: #289728;
+}
+
+.f-sealed,
+.f-enhanced {
+  --border: #673e08;
+  --bg-color: linear-gradient(
+    150.64deg,
+    #633729 13.04%,
+    #d9a954 34.54%,
+    #dc9d3b 79.54%,
+    #b25a25 100%
+  );
+  --chip: rgb(255 224 170 / 65%);
+  --title: #f9fafb;
+  --id: #f9fafb;
+  --stroke: #b0703c;
+}
+
+.f-sealed {
+  --bg-image: url(../assets/icons/bg_sealed.png);
+}
+
+.f-enhanced {
+  --bg-image: url(../assets/icons/bg_enhanced.png);
+}
+
+.f-collab {
+  --border: #000e54;
+  --bg-image: url(../assets/icons/bg_collab.png);
+  --bg-color: linear-gradient(#0d42c4 0%, #0c1d77 100%);
+  --chip: rgb(163 188 250 / 65%);
+  --title: #f9fafb;
+  --id: #f9fafb;
+  --stroke: #092a7c;
+}
+
+.f-essence,
+.f-morocc {
+  --border: #1d1a2a;
+  --bg-image: none;
+  --bg-color: linear-gradient(#5e5064 0%, #1d1a2a 100%);
+  --chip: rgb(214 197 221 / 65%);
+}
+
+.f-essence {
+  --banner: url(../assets/icons/bg_essence.png);
+}
+
+/* The essence banner is light, unlike the morocc one. */
+.f-essence .title {
+  color: #1d1a2a;
+}
+
+.f-morocc {
+  --banner: url(../assets/icons/bg_morocc.png);
+}

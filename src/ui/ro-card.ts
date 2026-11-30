@@ -1,0 +1,91 @@
+import {
+  CARD_SIZE_SCALE,
+  cardFrame,
+  isCardSize,
+  parseEffect,
+  socketLabel,
+} from '../model/card-view';
+import type { CardSize } from '../model/card-view';
+import { getArtUrl, getCard, getCardText } from './card-store';
+import styles from './ro-card.css?inline';
+
+function el<K extends keyof HTMLElementTagNameMap>(tag: K, className: string, text?: string) {
+  const node = document.createElement(tag);
+  node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+/**
+ * `<ro-card card-id="4001" size="sm|md|lg">`: one Card, framed per Card Class.
+ * Layers: class background, masked Art, title, Socket Position badge, effect text.
+ */
+export class RoCard extends HTMLElement {
+  static observedAttributes = ['card-id', 'size'];
+
+  readonly #root = this.attachShadow({ mode: 'open' });
+  #renderToken = 0;
+
+  get size(): CardSize {
+    const value = this.getAttribute('size');
+    return isCardSize(value) ? value : 'md';
+  }
+
+  connectedCallback(): void {
+    this.#render();
+  }
+
+  attributeChangedCallback(): void {
+    if (this.isConnected) this.#render();
+  }
+
+  #render(): void {
+    const token = ++this.#renderToken;
+    this.style.setProperty('--s', String(CARD_SIZE_SCALE[this.size]));
+
+    const style = document.createElement('style');
+    style.textContent = styles;
+    const card = getCard(Number(this.getAttribute('card-id')));
+    const text = card && getCardText(card.id);
+    const frame = el('div', 'card');
+
+    if (!card || !text) {
+      frame.append(el('div', 'missing', 'Unknown card'));
+      this.#root.replaceChildren(style, frame);
+      return;
+    }
+
+    const design = cardFrame(card.class);
+    frame.classList.add(`f-${design.frame}`, design.titleLayout);
+    if (!design.masked) frame.classList.add('unmasked');
+
+    const title = el('div', 'title');
+    title.append(el('span', 'name', text.name), el('span', 'id', `#${card.id}`));
+
+    const badges = el('div', 'badges');
+    badges.append(el('span', 'badge', socketLabel(card.socketPosition)));
+    if (design.badge) badges.append(el('span', 'badge', design.badge));
+
+    const art = el('img', 'art');
+    art.alt = '';
+    art.decoding = 'async';
+
+    frame.append(art, title, badges);
+    if (text.description) {
+      const effect = el('div', 'effect');
+      for (const { text: part, color } of parseEffect(text.description)) {
+        const span = el('span', 'part', part);
+        if (color) span.style.color = color;
+        effect.append(span);
+      }
+      frame.append(effect);
+    }
+    this.#root.replaceChildren(style, frame);
+
+    void getArtUrl(card).then((url) => {
+      if (url && token === this.#renderToken) art.src = url;
+    });
+  }
+}
+
+if (!customElements.get('ro-card')) customElements.define('ro-card', RoCard);
