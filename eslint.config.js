@@ -9,5 +9,5 @@ export default tseslint.config(
   ...tseslint.configs.recommended,
   prettier,
   { languageOptions: { globals: globals.browser } },
-  { files: ['*.config.{js,ts}'], languageOptions: { globals: globals.node } },
+  { files: ['*.config.{js,ts}', 'scripts/**/*.ts'], languageOptions: { globals: globals.node } },
 );

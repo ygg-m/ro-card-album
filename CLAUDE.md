@@ -5,12 +5,14 @@ Static vanilla TypeScript app (Vite) that browses Ragnarök Online cards. Read [
 ## Commands
 
 - `npm run dev` — Vite dev server
+- `npm run data` — rebuild `src/data/` from the raw JSON in `Python Scripts/` (then read `src/data/report.json`)
 - `npm run build` — typecheck + production build to `dist/` (Firebase Hosting serves it)
 - `npm run lint` / `npm run format:check` / `npm run typecheck` / `npm test` — all run in CI
 
 ## Layout
 
 - `src/model/` — pure logic (filters, sorting, data types); unit-tested with Vitest (`*.test.ts` beside the source)
+- `src/data/` — generated app data (cards, monsters, albums, maps, locales); never edit by hand
 - `src/ui/` — DOM and the `<ro-card>` custom element
 - `src/assets/` — game assets (committed on purpose; `card/original/*.bmp` is the Art source of truth)
 - `Python Scripts/` — offline data refresh tool (Divine Pride + kRO GRF); not ported to TS

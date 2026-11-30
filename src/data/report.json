@@ -1,0 +1,274 @@
+{
+ "excludedCards": [
+  {
+   "id": 4611,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 4612,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 4613,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 4614,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 4615,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 4616,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 4617,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 4618,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 4619,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 4620,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 4621,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 4622,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 27153,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 27154,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 27206,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 27207,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 27208,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 27266,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 27267,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 27268,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 27269,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 27270,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 27271,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 27272,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 27273,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  },
+  {
+   "id": 27274,
+   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+  }
+ ],
+ "unknownSocketPosition": [
+  4536,
+  27163,
+  27165,
+  27166,
+  27168,
+  27169,
+  27170,
+  27171,
+  27172,
+  27173,
+  27174,
+  27175,
+  27176,
+  27177,
+  27180,
+  27182,
+  27183,
+  27184,
+  27220,
+  27249,
+  27250,
+  27251,
+  27252,
+  27253,
+  27254,
+  27255,
+  27256,
+  27257,
+  27258,
+  27259,
+  27260,
+  27261,
+  27262,
+  27264,
+  27265,
+  101522,
+  101523,
+  101524,
+  101525,
+  101705,
+  101706,
+  101834,
+  101835,
+  101837,
+  300006,
+  300019,
+  300020,
+  1001592,
+  1001595
+ ],
+ "cardNamesNotLatin": [
+  4478,
+  4479,
+  4546,
+  27021,
+  27022,
+  27023,
+  27024,
+  27032,
+  27050,
+  27051,
+  27052,
+  27053,
+  27054,
+  27127,
+  27128,
+  27129,
+  27130,
+  27131,
+  27132,
+  27133,
+  27134,
+  27135,
+  27136,
+  27137,
+  27138,
+  27139,
+  27140,
+  27301,
+  27344,
+  27345,
+  29230,
+  31000,
+  31001,
+  31002,
+  31003,
+  31004,
+  31005,
+  31006,
+  31007,
+  31008,
+  31009,
+  31010,
+  31011,
+  31012,
+  31013,
+  31014,
+  31015,
+  101522,
+  101523,
+  101524,
+  101525,
+  101705,
+  101706,
+  101834,
+  101835,
+  101837,
+  300482
+ ],
+ "monstersNamedFromDbname": [
+  3639,
+  3640,
+  3641,
+  3642,
+  3645,
+  3646,
+  3647,
+  3648,
+  3651,
+  3652,
+  3653,
+  3721,
+  3722,
+  3723,
+  3724,
+  3725,
+  3726,
+  3727,
+  3728,
+  3766,
+  3767,
+  3768,
+  3769,
+  3770,
+  3771,
+  3772,
+  3900,
+  20389,
+  20390,
+  20391,
+  20521,
+  20523,
+  20544,
+  20545,
+  20546,
+  20547,
+  20577,
+  20578,
+  20620,
+  20631,
+  20845,
+  21950,
+  21974,
+  21975,
+  21976,
+  21977,
+  21978,
+  22359
+ ],
+ "monstersWithoutDropRate": 1566,
+ "duplicateAlbumEntriesMerged": 405,
+ "ptBrCoverage": {
+  "have": 1263,
+  "total": 1266
+ }
+}
