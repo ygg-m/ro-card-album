@@ -5,6 +5,7 @@ import { socketLabel } from '../model/card-view';
 import { CARD_CLASSES, SOCKET_POSITIONS } from '../model/schema';
 import type { Card } from '../model/schema';
 import { getAllCards, getCardTexts, getMonsterName, getMonsters } from './card-store';
+import { h } from './dom';
 import './ro-card';
 
 const SORT_LABELS: Record<SortKey, string> = {
@@ -19,18 +20,6 @@ const SOURCE_OPTIONS = [
 ] as const;
 
 const capitalize = (s: string) => (s === 'mvp' ? 'MVP' : s.charAt(0).toUpperCase() + s.slice(1));
-
-function h<K extends keyof HTMLElementTagNameMap>(
-  tag: K,
-  props: Partial<HTMLElementTagNameMap[K]> & { class?: string } = {},
-  ...children: (Node | string)[]
-): HTMLElementTagNameMap[K] {
-  const { class: className, ...rest } = props;
-  const node = Object.assign(document.createElement(tag), rest);
-  if (className) node.className = className;
-  node.append(...children);
-  return node;
-}
 
 type ChipKey = 'classes' | 'positions' | 'elements' | 'sourceKinds' | 'keywords';
 
