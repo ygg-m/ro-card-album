@@ -1,7 +1,7 @@
 {
   "hosting": {
     "site": "rocardalbum",
-    "public": "dist/ro-card-viewer/browser",
+    "public": "dist",
     "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
     "rewrites": [
       {
@@ -9,6 +9,6 @@
         "destination": "/index.html"
       }
     ],
-    "predeploy": ["ng build --configuration production"]
+    "predeploy": ["npm run build"]
   }
 }

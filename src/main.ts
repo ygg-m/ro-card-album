@@ -1,6 +1,4 @@
-import { bootstrapApplication } from '@angular/platform-browser';
-import { appConfig } from './app/app.config';
-import { AppComponent } from './app/app.component';
+import { appTitle } from './model/app';
 
-bootstrapApplication(AppComponent, appConfig)
-  .catch((err) => console.error(err));
+const root = document.querySelector<HTMLDivElement>('#app');
+if (root) root.textContent = appTitle;

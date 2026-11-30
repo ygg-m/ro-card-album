@@ -5,6 +5,7 @@ Rebuild of the existing Angular 18 card viewer as a static vanilla TypeScript ap
 ## 1. Goals and non-goals
 
 **Goals**
+
 - Browse every card (1,292 today) as a grid; filter and search instantly.
 - Card detail: effect, Socket Position, Class, Suffix, Sources (Source Monsters with maps/spawns, Card Albums), links to external databases.
 - Consistent card design: Art cropped by the card mask, framed per Card Class.
@@ -12,33 +13,34 @@ Rebuild of the existing Angular 18 card viewer as a static vanilla TypeScript ap
 - Static site on Firebase Hosting. No backend.
 
 **Non-goals (for now)**
+
 - Accounts, collection tracking, prices.
 - Per-Server card availability or drop rates (Locale only).
 - Frameworks (Angular/React/Vue).
 
 ## 2. What already exists (reused, not rebuilt)
 
-| Asset | Where | Notes |
-|---|---|---|
-| Data pipeline | `Python Scripts/` | Divine Pride API + page scrape + kRO GRF extraction. Becomes an offline "refresh data" tool, not ported to TS |
-| Card data | `Python Scripts/card_data.json` | 1,292 cards: name, description, class, socket position, suffix, element, sources |
-| Monster / map / element data | `monster_data.json`, `map_data.json`, `element_map.json` | |
-| Art | `src/assets/card/{original,jpg,upscale}` | ~6,500 files |
-| Card design | `src/assets/icons/card_mask*.png`, `bg_*.png` | Backgrounds for 9 classes |
-| Hosting | `firebase.json`, `.firebaserc`, `.github/` | Site `rocardalbum` |
-| Angular app | `src/app/` | Reference for design and CSS until the new app reaches parity |
+| Asset                        | Where                                                    | Notes                                                                                                         |
+| ---------------------------- | -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| Data pipeline                | `Python Scripts/`                                        | Divine Pride API + page scrape + kRO GRF extraction. Becomes an offline "refresh data" tool, not ported to TS |
+| Card data                    | `Python Scripts/card_data.json`                          | 1,292 cards: name, description, class, socket position, suffix, element, sources                              |
+| Monster / map / element data | `monster_data.json`, `map_data.json`, `element_map.json` |                                                                                                               |
+| Art                          | `src/assets/card/{original,jpg,upscale}`                 | ~6,500 files                                                                                                  |
+| Card design                  | `src/assets/icons/card_mask*.png`, `bg_*.png`            | Backgrounds for 9 classes                                                                                     |
+| Hosting                      | `firebase.json`, `.firebaserc`, `.github/`               | Site `rocardalbum`                                                                                            |
+| Angular app                  | `src/app/`                                               | Reference for design and CSS until the new app reaches parity                                                 |
 
 ## 3. Stack decisions
 
-| Area | Choice |
-|---|---|
-| Language | TypeScript, `strict: true` |
-| Build/dev | Vite (vanilla-ts) |
-| UI | Plain DOM + `<ro-card>` custom element + CSS custom properties |
-| Data | Committed JSON, validated with zod at build time |
-| Tests | Vitest for logic, a few Playwright smoke tests |
-| Lint/format | ESLint + Prettier |
-| Hosting | Firebase Hosting (output path changes to Vite's `dist`) |
+| Area        | Choice                                                         |
+| ----------- | -------------------------------------------------------------- |
+| Language    | TypeScript, `strict: true`                                     |
+| Build/dev   | Vite (vanilla-ts)                                              |
+| UI          | Plain DOM + `<ro-card>` custom element + CSS custom properties |
+| Data        | Committed JSON, validated with zod at build time               |
+| Tests       | Vitest for logic, a few Playwright smoke tests                 |
+| Lint/format | ESLint + Prettier                                              |
+| Hosting     | Firebase Hosting (output path changes to Vite's `dist`)        |
 
 Work happens on a new branch. Angular stays on `main` until parity. Game assets stay committed (they are the product); the project is fan-made and non-commercial, with credits in the README. Unused assets get pruned.
 
@@ -50,8 +52,18 @@ Work happens on a new branch. Angular stays on `main` until parity. Game assets 
 - Monsters and maps are also language-neutral JSON with their own locale files.
 
 ```ts
-type CardClass = 'normal' | 'mvp' | 'boss' | 'sealed' | 'essence' | 'book'
-  | 'event' | 'collab' | 'old' | 'enhanced' | 'morocc';
+type CardClass =
+  | 'normal'
+  | 'mvp'
+  | 'boss'
+  | 'sealed'
+  | 'essence'
+  | 'book'
+  | 'event'
+  | 'collab'
+  | 'old'
+  | 'enhanced'
+  | 'morocc';
 
 interface Card {
   id: number;
@@ -64,11 +76,11 @@ interface Card {
   dateAdded: string;
 }
 type Source =
-  | { kind: 'monster'; monsterId: number }
-  | { kind: 'item'; itemId: number; chance: number }; // Card Album
+  { kind: 'monster'; monsterId: number } | { kind: 'item'; itemId: number; chance: number }; // Card Album
 ```
 
 **Known data gaps (to settle in M1)**
+
 - `book` cards (9) have untranslated Korean names, and `old` cards are ordinary-looking cards. Neither class has a background (only 9 of 11 classes do). Both get a normal frame with a badge for now.
 - No monster drop rate appears in `monster_data.json` or `card_data.json`. Rates need to come from the Divine Pride monster API or page scrape. If unavailable, the "Dropped by" list ships without rates.
 - Current text language comes from default API calls (no language/server header), and appears to be English.
@@ -85,6 +97,7 @@ type Source =
 **M0 — Foundation**: new branch, strip Angular, scaffold Vite + TS strict, ESLint, Prettier, Vitest, CI (lint, typecheck, test), `CLAUDE.md`, Firebase config updated.
 
 **M1 — Data audit and Locales**
+
 - Spike: fetch 20 cards with the pt-BR language header from Divine Pride. Confirm names and descriptions are usable.
 - Write the zod schema and a normalizer from `card_data.json` to `cards.json` + `locales/en.json`. Add `pt-BR`.
 - Tests: counts, no missing names, all Source Monster ids resolve, every card has Art.

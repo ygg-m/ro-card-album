@@ -1,8 +1,0 @@
-<div
-  class="container"
-  [class.txt-primary-500]="visibility$ | async"
-  [class.txt-base-500]="!(visibility$ | async)"
-  (click)="toggle()"
->
-  <div class="slider"></div>
-</div>

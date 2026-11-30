@@ -53,3 +53,6 @@ Python Scripts/
 # Unused card assets (BMP originals in src/assets/card/original are the source)
 /src/assets/card/jpg/
 /src/assets/card/upscale/
+
+# Firebase
+.firebase/
