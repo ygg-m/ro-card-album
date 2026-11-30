@@ -1,6 +1,8 @@
 import { EMPTY_QUERY, KEYWORDS, SORT_KEYS, buildIndex, queryAlbum } from '../model/album';
 import type { AlbumQuery, SortKey } from '../model/album';
 import { parseQuery, serializeQuery } from '../model/album-url';
+import { CARD_HEIGHT, CARD_SIZE_SCALE, CARD_WIDTH } from '../model/card-view';
+import { resolveAlbumCardSize, resolveFiltersOpen } from '../model/config';
 import { CARD_CLASSES, SOCKET_POSITIONS } from '../model/schema';
 import type { Card } from '../model/schema';
 import {
@@ -10,6 +12,8 @@ import {
   getMonsterName,
   getMonsters,
 } from './card-store';
+import { setActiveCardList } from './card-list';
+import { getConfig, onConfigChange } from './config';
 import { h } from './dom';
 import { t } from './locale';
 import { isNarrow, onNarrowChange } from './viewport';
@@ -95,7 +99,7 @@ export function mountAlbum(root: HTMLElement): { refresh: () => void } {
     filters,
     h('div', { class: 'row' }, count, clear),
   );
-  filters.open = !isNarrow();
+  filters.open = resolveFiltersOpen(getConfig().filters, isNarrow());
   filters.append(
     h('summary', { textContent: t('filters.toggle') }),
     chipGroup(
@@ -130,14 +134,25 @@ export function mountAlbum(root: HTMLElement): { refresh: () => void } {
   const empty = h('p', { class: 'empty', textContent: t('album.empty') });
 
   // Cells are placeholders until they are near the viewport and the page is not being flung.
-  const loader = createCellLoader({ cardSize: () => (isNarrow() ? 'xs' : 'sm') });
+  const cardSize = () => resolveAlbumCardSize(getConfig().albumCardSize, isNarrow());
+  const loader = createCellLoader({ cardSize });
 
-  // Phones get smaller cards; resize the ones already mounted.
-  onNarrowChange((narrow) => {
-    for (const card of grid.querySelectorAll('ro-card')) {
-      card.setAttribute('size', narrow ? 'xs' : 'sm');
-    }
+  // Phones get smaller cards, and the Config can pick a size; resize the ones already mounted.
+  const resizeCards = (): void => {
+    // Cells are the card's size, so a bigger card is not cropped.
+    const scale = CARD_SIZE_SCALE[cardSize()];
+    grid.style.setProperty('--cell-w', `${CARD_WIDTH * scale}px`);
+    grid.style.setProperty('--cell-h', `${CARD_HEIGHT * scale}px`);
+    grid.style.setProperty('--cell-gap', scale < 0.55 ? '8px' : '12px');
+    for (const card of grid.querySelectorAll('ro-card')) card.setAttribute('size', cardSize());
+  };
+  onNarrowChange(resizeCards);
+  onConfigChange((config) => {
+    resizeCards();
+    filters.open = resolveFiltersOpen(config.filters, isNarrow());
   });
+
+  resizeCards();
 
   function renderGrid(): void {
     loader.reset();
@@ -203,6 +218,7 @@ export function mountAlbum(root: HTMLElement): { refresh: () => void } {
 
   function apply(): void {
     results = queryAlbum(index, query);
+    setActiveCardList(results.map((card) => card.id));
     count.textContent = t('album.count', {
       shown: results.length,
       total: index.entries.length,

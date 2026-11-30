@@ -9,8 +9,20 @@
   --on-accent: #082f49;
 }
 
+/* Explicit dark, for elements (the Settings preview) inside a page that is in the other theme. */
+[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #111827;
+  --panel: #1f2937;
+  --line: #374151;
+  --text: #f9fafb;
+  --muted: #9ca3af;
+  --accent: #38bdf8;
+  --on-accent: #082f49;
+}
+
 /* Light tokens: used for an explicit choice and, under "auto", when the system is light. */
-:root[data-theme='light'] {
+[data-theme='light'] {
   color-scheme: light;
   --bg: #f3f4f6;
   --panel: #ffffff;
@@ -136,22 +148,22 @@ input[type='search'][aria-label='Search cards'] {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, 180px);
+  grid-template-columns: repeat(auto-fill, var(--cell-w, 180px));
   justify-content: center;
-  gap: 12px;
+  gap: var(--cell-gap, 12px);
 }
 
 .cell {
   position: relative;
   display: block;
-  width: 180px;
-  height: 240px;
+  width: var(--cell-w, 180px);
+  height: var(--cell-h, 240px);
   border-radius: 6px;
   /* Placeholder until the card's Art has loaded: the card back, shown at any size. */
   background: var(--panel) url('../assets/icons/card_back.png') center / 100% 100% no-repeat;
   /* Skip layout and paint for cells far from the viewport. */
   content-visibility: auto;
-  contain-intrinsic-size: 180px 240px;
+  contain-intrinsic-size: var(--cell-w, 180px) var(--cell-h, 240px);
 }
 
 .cell:focus-visible {
@@ -245,17 +257,6 @@ input[type='search'][aria-label='Search cards'] {
 
   .chips-title {
     min-width: 100%;
-  }
-
-  .grid {
-    grid-template-columns: repeat(auto-fill, 150px);
-    gap: 8px;
-  }
-
-  .cell {
-    width: 150px;
-    height: 200px;
-    contain-intrinsic-size: 150px 200px;
   }
 }
 

@@ -1,8 +1,10 @@
 import './ui/album.css';
+import './ui/config.css';
 import './ui/pages.css';
 import { parseRoute } from './model/route';
 import { mountAlbum } from './ui/album';
 import { initLocale, t } from './ui/locale';
+import { renderSettingsPage } from './ui/config-page';
 import { renderCardPage, renderMonsterPage } from './ui/pages';
 import { renderHeader } from './ui/shell';
 import { applyTheme, getTheme } from './ui/theme';
@@ -38,7 +40,11 @@ async function main(): Promise<void> {
     showingAlbum = false;
     albumRoot.hidden = true;
     pageRoot.replaceChildren(
-      route.page === 'card' ? renderCardPage(route.id) : renderMonsterPage(route.id),
+      route.page === 'settings'
+        ? renderSettingsPage()
+        : route.page === 'card'
+          ? renderCardPage(route.id)
+          : renderMonsterPage(route.id),
     );
     const heading = pageRoot.querySelector('h1')?.textContent;
     document.title = heading ? `${heading} — ${t('app.title')}` : t('app.title');

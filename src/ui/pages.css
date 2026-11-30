@@ -12,6 +12,24 @@ a {
   text-decoration: none;
 }
 
+.page-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.stepper {
+  display: flex;
+  gap: 16px;
+  margin-inline-start: auto;
+}
+
+.stepper .step {
+  text-decoration: none;
+}
+
 .detail {
   display: flex;
   flex-wrap: wrap;

@@ -18,6 +18,13 @@ export function applyTheme(theme: Theme): void {
   else document.documentElement.dataset.theme = theme;
 }
 
+const listeners = new Set<(theme: Theme) => void>();
+
+/** Lets other controls (the header switcher) follow a change made elsewhere. */
+export function onThemeChange(listener: (theme: Theme) => void): void {
+  listeners.add(listener);
+}
+
 export function setTheme(theme: Theme): void {
   try {
     localStorage.setItem(STORAGE_KEY, theme);
@@ -25,4 +32,5 @@ export function setTheme(theme: Theme): void {
     // Remembering is a convenience only.
   }
   applyTheme(theme);
+  for (const listener of listeners) listener(theme);
 }

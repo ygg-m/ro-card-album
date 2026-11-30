@@ -1,4 +1,6 @@
 import { cardSources, formatDropRate, formatDuration, groupSpawns } from '../model/detail';
+import { neighbors } from '../model/card-list';
+import { resolveDetailCardSize } from '../model/config';
 import { divinePrideItemUrl, divinePrideMonsterUrl, routeHref } from '../model/route';
 import {
   getAlbumName,
@@ -13,6 +15,8 @@ import {
   getReverseIndex,
   getSpriteUrl,
 } from './card-store';
+import { getActiveCardList } from './card-list';
+import { getConfig } from './config';
 import { effectNodes, h, loadImage } from './dom';
 import { t } from './locale';
 import { isNarrow } from './viewport';
@@ -20,6 +24,29 @@ import './ro-card';
 
 const back = () =>
   h('a', { class: 'back', href: routeHref({ page: 'album' }), textContent: t('page.back') });
+
+/** Previous / next links along the active Card List; a side with no target is not rendered. */
+function cardStepper(id: number): HTMLElement | undefined {
+  const { previous, next } = neighbors(getActiveCardList(), id);
+  if (previous === undefined && next === undefined) return undefined;
+  const step = (target: number | undefined, className: string, label: string) =>
+    target === undefined
+      ? []
+      : [
+          h('a', {
+            class: `step ${className}`,
+            href: routeHref({ page: 'card', id: target }),
+            rel: className === 'prev' ? 'prev' : 'next',
+            textContent: label,
+          }),
+        ];
+  return h(
+    'nav',
+    { class: 'stepper', ariaLabel: t('page.stepLabel') },
+    ...step(previous, 'prev', t('page.previous')),
+    ...step(next, 'next', t('page.next')),
+  );
+}
 
 function externalLink(href: string, label: string): HTMLAnchorElement {
   return h('a', {
@@ -71,7 +98,7 @@ export function renderCardPage(id: number): HTMLElement {
 
   const big = document.createElement('ro-card');
   big.setAttribute('card-id', String(id));
-  big.setAttribute('size', isNarrow() ? 'md' : 'lg');
+  big.setAttribute('size', resolveDetailCardSize(getConfig().detailCardSize, isNarrow()));
 
   const properties = h('dl', { class: 'props' });
   properties.append(
@@ -164,7 +191,7 @@ export function renderCardPage(id: number): HTMLElement {
   return h(
     'section',
     { class: 'page' },
-    back(),
+    h('div', { class: 'page-nav' }, back(), ...[cardStepper(id)].flatMap((s) => (s ? [s] : []))),
     h(
       'div',
       { class: 'detail' },

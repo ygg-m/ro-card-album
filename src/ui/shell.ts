@@ -1,8 +1,9 @@
 import { LOCALES, LOCALE_NAMES } from '../model/i18n';
 import type { LocaleId } from '../model/i18n';
+import { routeHref } from '../model/route';
 import { h } from './dom';
 import { getLocale, setLocale, t } from './locale';
-import { THEMES, getTheme, setTheme } from './theme';
+import { THEMES, getTheme, onThemeChange, setTheme } from './theme';
 import type { Theme } from './theme';
 
 function labelled(text: string, control: HTMLElement): HTMLLabelElement {
@@ -26,6 +27,7 @@ export function renderHeader(): HTMLElement {
   );
   theme.value = getTheme();
   theme.addEventListener('change', () => setTheme(theme.value as Theme));
+  onThemeChange((next) => (theme.value = next));
 
   const skip = h('a', { class: 'skip', href: '#/', textContent: t('skip.toCards') });
   skip.addEventListener('click', (event) => {
@@ -43,6 +45,11 @@ export function renderHeader(): HTMLElement {
       { class: 'settings' },
       labelled(t('lang.label'), language),
       labelled(t('theme.label'), theme),
+      h('a', {
+        class: 'setting',
+        href: routeHref({ page: 'settings' }),
+        textContent: t('settings.link'),
+      }),
     ),
   );
 }
