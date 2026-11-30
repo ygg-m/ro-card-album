@@ -56,3 +56,6 @@ Python Scripts/
 
 # Firebase
 .firebase/
+
+# Claude
+CLAUDE.md
