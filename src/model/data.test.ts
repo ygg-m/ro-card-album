@@ -2,6 +2,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { z } from 'zod';
+import { webArtPath } from './card-view';
 import { AlbumSchema, CardSchema, GameMapSchema, LocaleSchema, MonsterSchema } from './schema';
 
 /**
@@ -34,6 +35,20 @@ describe('cards.json', () => {
 
   it('has Art on disk for every card', () => {
     const missing = cards.filter((c) => !existsSync(join(ASSETS, c.art))).map((c) => c.id);
+    expect(missing).toEqual([]);
+  });
+
+  it('has a WebP (npm run art) for every Card, which is what the app shows', () => {
+    const missing = cards
+      .filter((c) => !existsSync(join(ASSETS, webArtPath(c.art))))
+      .map((c) => c.id);
+    expect(missing).toEqual([]);
+  });
+
+  it('has a map image for every map a Source Monster spawns on', () => {
+    const missing = maps
+      .map((m) => m.id)
+      .filter((id) => !existsSync(join(ASSETS, 'maps', 'original', `${id}.png`)));
     expect(missing).toEqual([]);
   });
 

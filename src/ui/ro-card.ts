@@ -20,6 +20,7 @@ export class RoCard extends HTMLElement {
 
   readonly #root = this.attachShadow({ mode: 'open' });
   #renderToken = 0;
+  #art: HTMLImageElement | undefined;
 
   get size(): CardSize {
     const value = this.getAttribute('size');
@@ -77,10 +78,36 @@ export class RoCard extends HTMLElement {
     }
     this.#root.replaceChildren(style, frame);
 
-    void getArtUrl(card).then((url) => {
-      if (url && token === this.#renderToken) art.src = url;
-    });
+    this.#art = art;
+    const url = getArtUrl(card);
+    if (!url) {
+      this.#signalReady(token);
+      return;
+    }
+    art.src = url;
+    // Decode first, so the Art appears fully drawn instead of painting in row by row.
+    art.decode().then(
+      () => this.#signalReady(token),
+      () => this.#signalReady(token), // a broken file still shows the frame
+    );
+  }
+
+  /** Stop loading the Art (used when a grid cell scrolls away before it finished). */
+  cancel(): void {
+    this.#renderToken++;
+    this.#art?.removeAttribute('src');
+  }
+
+  #signalReady(token: number): void {
+    if (token !== this.#renderToken) return;
+    this.dispatchEvent(new CustomEvent('art-ready', { bubbles: true, composed: true }));
   }
 }
 
 if (!customElements.get('ro-card')) customElements.define('ro-card', RoCard);
+
+declare global {
+  interface HTMLElementTagNameMap {
+    'ro-card': RoCard;
+  }
+}

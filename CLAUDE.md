@@ -6,6 +6,7 @@ Static vanilla TypeScript app (Vite) that browses Ragnarök Online cards. Read [
 
 - `npm run dev` — Vite dev server
 - `npm run data` — rebuild `src/data/` from the raw JSON in `Python Scripts/` (then read `src/data/report.json`)
+- `npm run art` — rebuild `src/assets/card/webp/` from the BMPs (needs Python + Pillow); run after adding Art
 - `npm run build` — typecheck + production build to `dist/` (Firebase Hosting serves it)
 - `npm run lint` / `npm run format:check` / `npm run typecheck` / `npm test` — all run in CI
 

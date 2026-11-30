@@ -27,6 +27,14 @@ export function cardFrame(cardClass: CardClass): CardFrame {
   }
 }
 
+/**
+ * The app shows the WebP made from each Card's Art (`npm run art`); the BMP named in
+ * `card.art` stays the source of truth. "card/original/4001.bmp" -> "card/webp/4001.webp".
+ */
+export function webArtPath(art: string): string {
+  return art.replace(/^card\/original\/(.+)\.bmp$/i, 'card/webp/$1.webp');
+}
+
 export const CARD_SIZES = ['xs', 'sm', 'md', 'lg'] as const;
 export type CardSize = (typeof CARD_SIZES)[number];
 

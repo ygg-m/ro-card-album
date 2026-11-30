@@ -142,11 +142,13 @@ input[type='search'][aria-label='Search cards'] {
 }
 
 .cell {
+  position: relative;
   display: block;
   width: 180px;
   height: 240px;
   border-radius: 6px;
-  background: var(--panel);
+  /* Placeholder until the card's Art has loaded: the card back, shown at any size. */
+  background: var(--panel) url('../assets/icons/card_back.png') center / 100% 100% no-repeat;
   /* Skip layout and paint for cells far from the viewport. */
   content-visibility: auto;
   contain-intrinsic-size: 180px 240px;
@@ -263,4 +265,16 @@ input[type='search'][aria-label='Search cards'] {
     transition: none !important;
     animation: none !important;
   }
+}
+
+/* The card fades in over the placeholder once its Art has decoded. */
+.cell ro-card {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.2s ease-out;
+}
+
+.cell.ready ro-card {
+  opacity: 1;
 }

@@ -4,8 +4,9 @@
 /src/environments/environment.ts
 /src/environments/environment.prod.ts
 
-# Images
-assets/
+# Derived or unused Art (PLAN.md section 10); card/original and card/webp are committed
+src/assets/card/jpg/
+src/assets/card/upscale/
 
 # Compiled output
 /dist

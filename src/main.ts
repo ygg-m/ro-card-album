@@ -18,7 +18,7 @@ async function main(): Promise<void> {
   const albumRoot = document.createElement('div');
   const pageRoot = document.createElement('main');
   root.append(renderHeader(), albumRoot, pageRoot);
-  mountAlbum(albumRoot);
+  const album = mountAlbum(albumRoot);
 
   let albumScroll = 0;
   let showingAlbum = true;
@@ -30,6 +30,7 @@ async function main(): Promise<void> {
       albumRoot.hidden = false;
       if (!showingAlbum) window.scrollTo(0, albumScroll);
       showingAlbum = true;
+      album.refresh();
       document.title = t('app.title');
       return;
     }

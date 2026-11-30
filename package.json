@@ -12,7 +12,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "test": "vitest run",
-    "data": "tsx scripts/build-data.ts"
+    "data": "tsx scripts/build-data.ts",
+    "art": "python scripts/make-art-webp.py"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

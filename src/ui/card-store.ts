@@ -1,5 +1,6 @@
 import { buildReverseIndex } from '../model/detail';
 import type { ReverseIndex } from '../model/detail';
+import { webArtPath } from '../model/card-view';
 import type { Card, Monster } from '../model/schema';
 import cardsJson from '../data/cards.json';
 import monstersJson from '../data/monsters.json';
@@ -66,31 +67,36 @@ export function getCardText(id: number): CardText | undefined {
   return getCardTexts()[String(id)];
 }
 
-const artLoaders = import.meta.glob<string>('../assets/card/original/*.bmp', {
+// Eager: one chunk of plain URL strings, so showing a Card needs no extra module request.
+const artUrls = import.meta.glob<string>('../assets/card/webp/*.webp', {
   query: '?url',
   import: 'default',
+  eager: true,
 });
 
-/** Resolves to the Art URL, or undefined when the file is not part of the build. */
-export async function getArtUrl(card: Card): Promise<string | undefined> {
-  return artLoaders[`../assets/${card.art}`]?.();
+/** The Art URL, or undefined when the file is not part of the build. */
+export function getArtUrl(card: Card): string | undefined {
+  return artUrls[`../assets/${webArtPath(card.art)}`];
 }
 
-const spriteLoaders = import.meta.glob<string>('../assets/sprites/monster/*.png', {
+// Eager URL lookups: a lazy glob would emit one tiny JS chunk per file.
+const spriteUrls = import.meta.glob<string>('../assets/sprites/monster/*.png', {
   query: '?url',
   import: 'default',
+  eager: true,
 });
-const iconLoaders = import.meta.glob<string>('../assets/items/*.png', {
+const iconUrls = import.meta.glob<string>('../assets/items/*.png', {
   query: '?url',
   import: 'default',
+  eager: true,
 });
-const mapLoaders = import.meta.glob<string>('../assets/maps/original/*.png', {
+const mapUrls = import.meta.glob<string>('../assets/maps/original/*.png', {
   query: '?url',
   import: 'default',
+  eager: true,
 });
 
 export const getSpriteUrl = (monsterId: number) =>
-  spriteLoaders[`../assets/sprites/monster/${monsterId}.png`]?.();
-export const getItemIconUrl = (itemId: number) => iconLoaders[`../assets/items/${itemId}.png`]?.();
-export const getMapImageUrl = (mapId: string) =>
-  mapLoaders[`../assets/maps/original/${mapId}.png`]?.();
+  spriteUrls[`../assets/sprites/monster/${monsterId}.png`];
+export const getItemIconUrl = (itemId: number) => iconUrls[`../assets/items/${itemId}.png`];
+export const getMapImageUrl = (mapId: string) => mapUrls[`../assets/maps/original/${mapId}.png`];

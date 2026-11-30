@@ -13,13 +13,14 @@ import {
 import { h } from './dom';
 import { t } from './locale';
 import { isNarrow, onNarrowChange } from './viewport';
-import './ro-card';
+import { createCellLoader } from './cell-loader';
 
 const SOURCE_KINDS = ['monster', 'item'] as const;
 
 type ChipKey = 'classes' | 'positions' | 'elements' | 'sourceKinds' | 'keywords';
 
-export function mountAlbum(root: HTMLElement): void {
+/** Mount the Album. `refresh` re-checks which cards to load after the Album is un-hidden. */
+export function mountAlbum(root: HTMLElement): { refresh: () => void } {
   const index = buildIndex(getAllCards(), getCardTexts(), getMonsters(), getBaseCardTexts());
   let query = parseQuery(new URLSearchParams(location.search));
   let results: Card[] = [];
@@ -128,21 +129,8 @@ export function mountAlbum(root: HTMLElement): void {
   const grid = h('div', { class: 'grid', role: 'list' });
   const empty = h('p', { class: 'empty', textContent: t('album.empty') });
 
-  // Cards are mounted when their cell nears the viewport, so 1,200+ cells stay cheap.
-  const observer = new IntersectionObserver(
-    (entries) => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue;
-        const cell = entry.target as HTMLElement;
-        observer.unobserve(cell);
-        const card = document.createElement('ro-card');
-        card.setAttribute('card-id', cell.dataset.id ?? '');
-        card.setAttribute('size', isNarrow() ? 'xs' : 'sm');
-        cell.append(card);
-      }
-    },
-    { rootMargin: '600px 0px' },
-  );
+  // Cells are placeholders until they are near the viewport and the page is not being flung.
+  const loader = createCellLoader({ cardSize: () => (isNarrow() ? 'xs' : 'sm') });
 
   // Phones get smaller cards; resize the ones already mounted.
   onNarrowChange((narrow) => {
@@ -152,14 +140,14 @@ export function mountAlbum(root: HTMLElement): void {
   });
 
   function renderGrid(): void {
-    observer.disconnect();
+    loader.reset();
     const cells = results.map((card, i) => {
       const cell = h('a', { class: 'cell', href: `#/card/${card.id}`, tabIndex: i === 0 ? 0 : -1 });
       cell.dataset.id = String(card.id);
       cell.setAttribute('role', 'listitem');
       const name = getCardTexts()[String(card.id)]?.name;
       cell.ariaLabel = name ? `${name} (#${card.id})` : t('album.cellLabel', { id: card.id });
-      observer.observe(cell);
+      loader.observe(cell);
       return cell;
     });
     grid.replaceChildren(...cells);
@@ -234,6 +222,7 @@ export function mountAlbum(root: HTMLElement): void {
       '',
       `${location.pathname}${params ? `?${params}` : ''}${location.hash}`,
     );
+    appliedSearch = location.search;
     if (syncInputs) sync();
     else {
       clear.hidden = serializeQuery(query).size === 0;
@@ -241,6 +230,7 @@ export function mountAlbum(root: HTMLElement): void {
     apply();
   }
 
+  let appliedSearch = location.search;
   let timer: number | undefined;
   search.addEventListener('input', () => {
     window.clearTimeout(timer);
@@ -268,6 +258,9 @@ export function mountAlbum(root: HTMLElement): void {
   });
   clear.addEventListener('click', () => update({ ...EMPTY_QUERY }));
   window.addEventListener('popstate', () => {
+    // Opening a card or going back also fires popstate; only rebuild when the query changed.
+    if (location.search === appliedSearch) return;
+    appliedSearch = location.search;
     query = parseQuery(new URLSearchParams(location.search));
     sync();
     apply();
@@ -281,4 +274,5 @@ export function mountAlbum(root: HTMLElement): void {
   );
   sync();
   apply();
+  return { refresh: () => loader.refresh() };
 }

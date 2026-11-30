@@ -22,16 +22,11 @@ export function effectNodes(description: string): HTMLSpanElement[] {
   });
 }
 
-/** Fill an <img> from an async URL; hide it when there is no such asset. */
-export function loadImage(img: HTMLImageElement, url: Promise<string> | undefined): void {
+/** Point an <img> at an asset URL; hide it (keeping its space) when there is no such asset. */
+export function loadImage(img: HTMLImageElement, url: string | undefined): void {
   img.loading = 'lazy';
   img.decoding = 'async';
-  if (!url) {
-    // Keep the space so rows of sprites stay aligned.
-    img.style.visibility = 'hidden';
-    return;
-  }
-  void url.then((src) => {
-    img.src = src;
-  });
+  if (url) img.src = url;
+  // Keep the space so rows of sprites stay aligned.
+  else img.style.visibility = 'hidden';
 }

@@ -1,12 +1,8 @@
-import { resolve } from 'node:path';
 import { defineConfig } from 'vitest/config';
 
+// lab.html (the M2 card prototype) is served by `npm run dev` but is not part of the build.
 export default defineConfig({
-  build: {
-    outDir: 'dist',
-    rollupOptions: {
-      input: { main: resolve(__dirname, 'index.html'), lab: resolve(__dirname, 'lab.html') },
-    },
-  },
+  // 0 = never inline assets as base64: sprites and icons stay real, cacheable files.
+  build: { outDir: 'dist', assetsInlineLimit: 0 },
   test: { include: ['src/**/*.test.ts'] },
 });
