@@ -1,0 +1,5 @@
+<h2>{{ album | titlecase }} Album ({{ albumCards.length }} cards)</h2>
+
+<section class="album">
+  <app-card *ngFor="let id of albumCards" [cardID]="id" />
+</section>

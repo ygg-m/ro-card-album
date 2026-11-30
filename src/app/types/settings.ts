@@ -10,6 +10,25 @@ export interface Visibility {
   cardsPerPage: number;
 }
 
+export interface Albums {
+  complete: Album;
+  your: Album;
+}
+
+interface Album {
+  searchQuery: string;
+  searchInclude: string[];
+  cardListSort: string;
+  cardListSortDirection: string;
+  albumCards: string[];
+  currentPage: 1;
+}
+
+export interface searchInclude {
+  id: string;
+  label: string;
+}
+
 export interface Style {
   theme: string;
   uiBackgroundOpacity: number;

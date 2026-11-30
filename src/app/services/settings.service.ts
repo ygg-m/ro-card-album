@@ -1,6 +1,12 @@
 import {
+  SEARCH_INCLUDE_IDS,
+  SEARCH_INCLUDE_OPTIONS,
+} from '@/data/album-options';
+import {
+  Albums,
   CardArray,
   CardFull,
+  searchInclude,
   Sort,
   Style,
   Upscale,
@@ -15,6 +21,7 @@ import {
 } from '@angular/core';
 import { BehaviorSubject } from 'rxjs';
 import { LocalStorageService } from './local-storage.service';
+import cardData from '@/data/card_data.json';
 
 @Injectable({
   providedIn: 'root',
@@ -38,11 +45,6 @@ export class SettingsService {
     cardsPerPage: 25,
   });
 
-  styleConfig = signal<Style>({
-    theme: 'light',
-    uiBackgroundOpacity: 0.3,
-  });
-
   toggleVisibilityConfig(key: keyof Visibility): void {
     this.visibilityConfig.update((current) => ({
       ...current,
@@ -50,6 +52,101 @@ export class SettingsService {
     }));
 
     this.saveToLocalStorage(key, this.visibilityConfig);
+    this.saveToLocalStorage(key, this.styleConfig);
+    this.saveToLocalStorage(key, this.albumConfig);
+  }
+
+  albumConfig = signal<Albums>({
+    complete: {
+      searchQuery: '',
+      searchInclude: SEARCH_INCLUDE_IDS,
+      cardListSort: 'idNumber',
+      cardListSortDirection: 'asc',
+      albumCards: [],
+      currentPage: 1,
+    },
+    your: {
+      searchQuery: '',
+      searchInclude: SEARCH_INCLUDE_IDS,
+      cardListSort: 'idNumber',
+      cardListSortDirection: 'asc',
+      albumCards: [],
+      currentPage: 1,
+    },
+  });
+
+  updateSearchInclude(albumKey: 'complete' | 'your', values: string[]) {
+    this.albumConfig.update((config) => ({
+      ...config,
+      [albumKey]: {
+        ...config[albumKey],
+        searchInclude: values,
+      },
+    }));
+
+    this.saveToLocalStorage('album', this.albumConfig);
+  }
+
+  updateCardListSort(albumKey: 'complete' | 'your', value: string) {
+    this.albumConfig.update((config) => ({
+      ...config,
+      [albumKey]: {
+        ...config[albumKey],
+        cardListSort: value,
+      },
+    }));
+
+    this.saveToLocalStorage('album', this.albumConfig);
+  }
+
+  updateSearchQuery(albumKey: 'complete' | 'your', value: string): void {
+    this.albumConfig.update((config) => ({
+      ...config,
+      [albumKey]: {
+        ...config[albumKey],
+        searchQuery: value,
+      },
+    }));
+  }
+
+  updateAlbumCards(album: keyof Albums, cards: string[]) {
+    this.albumConfig.update((cfg) => ({
+      ...cfg,
+      [album]: { ...cfg[album], albumCards: [...cards] },
+    }));
+  }
+
+  styleConfig = signal<Style>({
+    theme: 'light',
+    uiBackgroundOpacity: 0.3,
+  });
+
+  /**
+   * Read current search-query for an album.
+   */
+  getSearchQuery(albumKey: keyof Albums): string {
+    return this.albumConfig()[albumKey].searchQuery;
+  }
+
+  /**
+   * Read current include-filters for an album.
+   */
+  getSearchInclude(albumKey: keyof Albums): string[] {
+    return this.albumConfig()[albumKey].searchInclude;
+  }
+
+  /**
+   * Read current sort key for an album.
+   */
+  getCardListSort(albumKey: keyof Albums): string {
+    return this.albumConfig()[albumKey].cardListSort;
+  }
+
+  /**
+   * Read current list of card IDs for an album.
+   */
+  getAlbums(albumKey: keyof Albums): string[] {
+    return this.albumConfig()[albumKey].albumCards;
   }
 
   constructor() {
@@ -63,6 +160,12 @@ export class SettingsService {
 
       localStorage.setItem('style', JSON.stringify(this.styleConfig()));
     });
+
+    const allIds = Object.keys(cardData);
+    this.albumConfig.update((cfg) => ({
+      ...cfg,
+      complete: { ...cfg.complete, albumCards: allIds },
+    }));
   }
 
   //
@@ -224,6 +327,7 @@ export class SettingsService {
 
     loadItem('visibility', this.visibilityConfig);
     loadItem('style', this.styleConfig);
+    loadItem('album', this.albumConfig);
 
     // console.log(this.visibilityConfig());
 

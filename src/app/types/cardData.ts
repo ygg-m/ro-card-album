@@ -1,3 +1,11 @@
+export interface DropFromItem {
+  sourceId: string;
+  sourceName: string;
+  summonType: string;
+  internalType: string;
+  chance: number;
+}
+
 export interface CardDataItem {
   id: string;
   aegisName: string;
@@ -9,7 +17,7 @@ export interface CardDataItem {
   dropFrom?: string[];
   cardPrefix?: string;
   cardSuffix?: string;
-  dropsFromItem: dropFrom[];
+  dropsFromItem: DropFromItem[];
   type?: string;
   elementColor?: string;
   htmlDescription: string;
@@ -17,12 +25,4 @@ export interface CardDataItem {
   [key: string]: any;
 }
 
-type dropFrom = {
-  sourceId: number;
-  sourceName: string;
-  chance: number;
-};
-
-export type CardData = {
-  [id: string]: CardDataItem;
-};
+export type CardData = Record<string, CardDataItem>;

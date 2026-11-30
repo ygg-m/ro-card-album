@@ -1,111 +1,66 @@
+// complete.component.ts (refactored)
 import { CommonModule } from '@angular/common';
-import { Component, OnDestroy, OnInit } from '@angular/core';
-import { Router } from '@angular/router';
-import { BehaviorSubject, Observable, Subject } from 'rxjs';
-import { map, takeUntil } from 'rxjs/operators';
+import { Component, signal, computed, inject } from '@angular/core';
 
-import { CardListComponent } from '@/components/card-list/card-list.component';
-import { SearchParametersComponent } from '@/components/search-parameters/search-parameters.component';
-import { SearchComponent } from '@/components/search/search.component';
-import { SortComponent } from '@/components/sort/sort.component';
-import { TooltipDirective } from '@/directives/tooltip.directive';
-import { CardDescriptionParserPipe } from '@/pipes/card-description-parser.pipe';
-import { CardsService } from '@/services/cards.service';
-import { LocalStorageService } from '@/services/local-storage.service';
-import { NavigationService } from '@/services/navigation.service';
-import { SearchService } from '@/services/search.service';
+import { DropdownMenuComponent } from '@/shared/components/dropdown-menu/dropdown-menu.component';
+import { SearchComponent } from '@/shared/components/search/search.component';
+import { CardAlbumComponent } from '@/shared/components/card-album/card-album.component';
+
+import { SEARCH_INCLUDE_OPTIONS, SORT_OPTIONS } from '@/data/album-options';
+import { SettingsService } from '@/services/settings.service';
+import { searchInclude } from '@/types/settings';
 
 @Component({
   selector: 'app-complete',
   standalone: true,
   imports: [
     CommonModule,
-    CardListComponent,
+    DropdownMenuComponent,
     SearchComponent,
-    SortComponent,
-    SearchParametersComponent,
-    TooltipDirective,
-    CardDescriptionParserPipe,
+    CardAlbumComponent,
   ],
   templateUrl: './complete.component.html',
   styleUrls: ['./complete.component.scss'],
 })
-export class CompleteComponent implements OnInit, OnDestroy {
-  private destroy$ = new Subject<void>();
+export class CompleteComponent {
+  private settings = inject(SettingsService);
 
-  searchQuery$: BehaviorSubject<string>;
-  album$: Observable<string[]>;
-  showingCards$: Observable<string[]>;
-  show$: BehaviorSubject<{ [key: string]: boolean }>;
-  sort$: BehaviorSubject<string>;
+  // Dropdown option lists
+  includeOptions = SEARCH_INCLUDE_OPTIONS;
+  sortOptions = SORT_OPTIONS;
 
-  constructor(
-    private cardsService: CardsService,
-    private searchService: SearchService,
-    private storageService: LocalStorageService,
-    private navigationService: NavigationService,
-    private router: Router,
-  ) {
-    // Initialize BehaviorSubjects
-    this.searchQuery$ = new BehaviorSubject<string>(
-      this.storageService.getItem('search_complete') || '',
-    );
+  // Signals holding the current selection
+  selectedIncludes = signal<string[]>(
+    this.settings.getSearchInclude('complete'),
+  );
+  selectedSort = signal<string>(this.settings.getCardListSort('complete'));
 
-    this.show$ = new BehaviorSubject<{ [key: string]: boolean }>(
-      JSON.parse(
-        this.storageService.getItem('completeShow') ||
-          '{"tune":false,"sort":false}',
-      ),
-    );
+  // (Optional) Computed albums list if you need to reactively filter/sort
+  albums = computed(() => {
+    let list = this.settings.getAlbums('complete');
+    // if (this.selectedIncludes().length) {
+    //   list = list.filter((album) => this.selectedIncludes().includes(album.id));
+    // }
+    // apply sort if needed...
+    return list;
+  });
 
-    this.sort$ = new BehaviorSubject<string>(
-      this.storageService.getItem('completeSort') || 'default',
-    );
+  /**
+   * Fired when the user toggles include-filters.
+   * @param ids Array of include-IDs selected
+   */
+  onIncludeChange(ids: string[]) {
+    this.selectedIncludes.set(ids);
+    this.settings.updateSearchInclude('complete', ids);
   }
 
-  ngOnInit() {
-    this.navigationService.setLastPage(this.router.url);
-    this.initializeObservables();
-  }
-
-  ngOnDestroy() {
-    this.destroy$.next();
-    this.destroy$.complete();
-  }
-
-  private initializeObservables() {
-    // Use the album$ observable from CardsService
-    this.album$ = this.cardsService.album$.pipe(
-      takeUntil(this.destroy$),
-      map((album) => album.complete),
-    );
-
-    // Set up showingCards$ based on album$ and sort$
-    this.showingCards$ = this.album$.pipe(
-      takeUntil(this.destroy$),
-      map((cards) => {
-        const sortOption = this.sort$.value;
-        return sortOption === 'default'
-          ? cards
-          : this.cardsService.sortCards(cards, sortOption);
-      }),
-    );
-  }
-
-  toggle(option: string) {
-    const currentShow = this.show$.value;
-    const newShow = { ...currentShow, [option]: !currentShow[option] };
-    this.storageService.setItem('completeShow', JSON.stringify(newShow));
-    this.show$.next(newShow);
-  }
-
-  saveQuery(value: string) {
-    this.storageService.setItem('search_complete', value);
-    this.searchQuery$.next(value);
-  }
-
-  sortAlbum(option: string) {
-    this.storageService.setItem('completeSort', option);
-    this.sort$.next(option);
+  /**
+   * Fired when the user picks a sort option.
+   * @param selected Either a single string or an array of one string
+   */
+  onSortChange(selected: string[] | string) {
+    const sortKey = Array.isArray(selected) ? selected[0] : selected;
+    this.selectedSort.set(sortKey);
+    this.settings.updateCardListSort('complete', sortKey);
   }
 }

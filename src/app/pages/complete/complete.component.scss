@@ -1,5 +1,14 @@
-section {
+section.control {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
   padding: 1rem;
+
+  width: 100%;
+}
+
+section {
+  // padding: 1rem;
 
   display: flex;
   flex-direction: column;

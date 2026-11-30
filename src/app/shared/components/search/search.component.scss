@@ -1,0 +1,38 @@
+:host {
+  width: inherit;
+  height: inherit;
+}
+
+textarea,
+input {
+  outline: none;
+  padding: 0;
+}
+
+input {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background: none;
+  border: none;
+
+  color: var(--white);
+  border: 1px solid var(--white-25);
+
+  height: 30px;
+  padding: 0.25rem 0.5rem;
+  width: 10rem;
+
+  transition: 0.25s;
+
+  &:hover {
+    border-color: var(--white-50);
+    background-color: var(--white-5);
+  }
+
+  &:focus {
+    border-color: var(--white);
+    background-color: var(--white-15);
+    width: 15rem;
+  }
+}

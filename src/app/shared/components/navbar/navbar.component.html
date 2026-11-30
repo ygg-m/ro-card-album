@@ -36,12 +36,9 @@
 
   <div class="right">
     <button class="settings" (click)="toggleDrawer()">
-      <div
-        class="icon-wrapper"
-        [@iconSpin]="isDrawerOpen() ? 'open' : 'closed'"
-      >
+      <div class="icon-wrapper">
         <app-icon
-          [id]="isDrawerOpen() ? 'close' : 'settings'"
+          [id]="'settings'"
           class="icon"
           [size]="pageIsScrolled ? 1 : 1.5"
         />

@@ -1,36 +1,25 @@
-<section>
-  <div class="show-buttons">
-    <span
-      class="material-symbols-outlined"
-      (click)="toggle('tune')"
-      apptooltip="Search Controls"
-      [class.active]="(show$ | async)?.['tune']"
-    >
-      tune
-    </span>
-    <span
-      class="material-symbols-outlined"
-      (click)="toggle('sort')"
-      apptooltip="Sort Controls"
-      [class.active]="(show$ | async)?.['sort']"
-    >
-      sort
-    </span>
-  </div>
+<!-- complete.component.html (refactored) -->
+<section class="control">
+  <!-- Filter by include options -->
+  <app-dropdown-menu
+    iconId="tune"
+    [options]="includeOptions"
+    [multiple]="true"
+    [initialSelected]="selectedIncludes()"
+    (selectionChange)="onIncludeChange($event)"
+  />
+
+  <!-- Sort options -->
+  <app-dropdown-menu
+    iconId="sort"
+    [options]="sortOptions"
+    [multiple]="false"
+    [initialSelected]="[selectedSort()]"
+    (selectionChange)="onSortChange($event)"
+  />
+
+  <!-- Search input -->
+  <app-search [albumKey]="'complete'" />
 </section>
 
-<app-search
-  [initial]="searchQuery$ | async"
-  (queryChange)="saveQuery($event)"
-></app-search>
-<app-search-parameters
-  *ngIf="(show$ | async)?.['tune']"
-></app-search-parameters>
-
-<app-sort
-  *ngIf="(show$ | async)?.['sort']"
-  [current]="sort$ | async"
-  (sortChange)="sortAlbum($event)"
-></app-sort>
-
-<app-card-list [cardIds]="showingCards$ | async" />
+<app-card-album [album]="'complete'" />
