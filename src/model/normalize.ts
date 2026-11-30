@@ -99,6 +99,8 @@ const toInt = (value: unknown): number | undefined => {
 
 // ---- cards --------------------------------------------------------------
 
+const PLACEHOLDER_NAME = /^Item #\d+$/;
+
 export interface NormalizedCards {
   cards: Card[];
   names: Locale['cards'];
@@ -146,6 +148,11 @@ export function normalizeCards(
         id,
         reason: 'no data in card_data.json (re-run "2 - Process Cards.py")',
       });
+      continue;
+    }
+    // Divine Pride answers "Item #<id>" for ids it has no real item for (unreleased).
+    if (PLACEHOLDER_NAME.test(card.name)) {
+      out.excluded.push({ id, reason: 'Divine Pride has only a placeholder name ("Item #id")' });
       continue;
     }
 

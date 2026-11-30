@@ -111,6 +111,12 @@ describe('normalizeCards', () => {
     expect(excluded.map((e) => e.id)).toEqual([4611, 4612]);
   });
 
+  it('excludes placeholder "Item #id" names', () => {
+    const { cards, excluded } = normalizeCards({ '4611': raw({ id: '4611', name: 'Item #4611' }) });
+    expect(cards).toEqual([]);
+    expect(excluded.map((e) => e.id)).toEqual([4611]);
+  });
+
   it('keeps cards that have no aegisName', () => {
     const { cards } = normalizeCards({ '4001': raw({ aegisName: '' }) });
     expect(cards[0]?.aegisName).toBeUndefined();

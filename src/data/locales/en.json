@@ -5112,7 +5112,7 @@
    "name": "Creamy"
   },
   "1019": {
-   "name": "PecoPeco"
+   "name": "Peco Peco"
   },
   "1020": {
    "name": "Mandragora"
@@ -5121,7 +5121,7 @@
    "name": "Orc Warrior"
   },
   "1024": {
-   "name": "Worm Tail"
+   "name": "Wormtail"
   },
   "1025": {
    "name": "Boa"
@@ -5202,10 +5202,10 @@
    "name": "Rocker"
   },
   "1053": {
-   "name": "Thief Bug Female"
+   "name": "Female Thief Bug"
   },
   "1054": {
-   "name": "Thief Bug Male"
+   "name": "Male Thief Bug"
   },
   "1055": {
    "name": "Muka"
@@ -5250,7 +5250,7 @@
    "name": "Hydra"
   },
   "1069": {
-   "name": "Sword Fish"
+   "name": "Swordfish"
   },
   "1070": {
    "name": "Kukre"
@@ -5265,7 +5265,7 @@
    "name": "Crab"
   },
   "1074": {
-   "name": "Clam"
+   "name": "Shellfish"
   },
   "1076": {
    "name": "Skeleton"
@@ -5649,13 +5649,13 @@
    "name": "Abysmal Knight"
   },
   "1233": {
-   "name": "Pecopeco 2"
+   "name": "Peco Peco"
   },
   "1234": {
-   "name": "Yoyo 2"
+   "name": "Yoyo"
   },
   "1235": {
-   "name": "Ork Warrior 2"
+   "name": "Smoking Orc"
   },
   "1242": {
    "name": "Marin"
@@ -5688,7 +5688,7 @@
    "name": "Raggler"
   },
   "1255": {
-   "name": "Neraid"
+   "name": "Nereid"
   },
   "1256": {
    "name": "Pest"
@@ -5709,7 +5709,7 @@
    "name": "Wild Rose"
   },
   "1262": {
-   "name": "Mutant Dragon"
+   "name": "Mutant Dragonoid"
   },
   "1263": {
    "name": "Wind Ghost"
@@ -6177,7 +6177,7 @@
    "name": "Assassin Cross Eremes"
   },
   "1648": {
-   "name": "Whitesmith Howard"
+   "name": "MasterSmith Howard"
   },
   "1649": {
    "name": "High Priest Margaretha"
@@ -6474,7 +6474,7 @@
    "name": "Necromancer"
   },
   "1871": {
-   "name": "Falling Bishop"
+   "name": "Fallen Bishop"
   },
   "1874": {
    "name": "Beelzebub"
@@ -6498,7 +6498,7 @@
    "name": "Gopinich"
   },
   "1929": {
-   "name": "Baphomet"
+   "name": "Unsealed Baphomet"
   },
   "1956": {
    "name": "Naght Sieger"
@@ -6561,10 +6561,10 @@
    "name": "Draco"
   },
   "2014": {
-   "name": "Draco Egg"
+   "name": "Draco's Egg"
   },
   "2015": {
-   "name": "Pinguicula D"
+   "name": "Dark Pinguicula"
   },
   "2016": {
    "name": "Aqua Elemental"
@@ -6585,7 +6585,7 @@
    "name": "Phylla"
   },
   "2022": {
-   "name": "S Nydhog"
+   "name": "Nidhoggur's Shadow"
   },
   "2023": {
    "name": "Dark Shadow"
@@ -6594,7 +6594,7 @@
    "name": "Bradium Golem"
   },
   "2053": {
-   "name": "Nc Dimik"
+   "name": "Dimik"
   },
   "2068": {
    "name": "Boitata"
@@ -6684,22 +6684,22 @@
    "name": "Queen Scaraba"
   },
   "2187": {
-   "name": "Coelacanth N A"
+   "name": "Dark Coelacanth"
   },
   "2188": {
-   "name": "Coelacanth N M"
+   "name": "Grotesque Coelacanth"
   },
   "2189": {
-   "name": "Coelacanth H M"
+   "name": "Mutant Coelacanth"
   },
   "2190": {
-   "name": "Coelacanth H A"
+   "name": "Ferocious Coelacanth"
   },
   "2192": {
-   "name": "Md Octopus"
+   "name": "Small Octopus"
   },
   "2194": {
-   "name": "Md Giant Octopus"
+   "name": "Giant Octopus"
   },
   "2197": {
    "name": "Red Eruma"
@@ -6711,13 +6711,13 @@
    "name": "Siorava"
   },
   "2201": {
-   "name": "Sropho"
+   "name": "Squidgitte"
   },
   "2202": {
    "name": "Kraken"
   },
   "2203": {
-   "name": "Pot Dofle"
+   "name": "Octo Pot"
   },
   "2204": {
    "name": "Sedora"
@@ -6726,16 +6726,16 @@
    "name": "Wild Rider"
   },
   "2221": {
-   "name": "Randel"
+   "name": "Randel Lawrence"
   },
   "2222": {
-   "name": "Flamel"
+   "name": "Flamel Emure"
   },
   "2223": {
-   "name": "Celia"
+   "name": "Celia Alde"
   },
   "2224": {
-   "name": "Chen"
+   "name": "Chen Liu"
   },
   "2225": {
    "name": "Gertie"
@@ -6747,37 +6747,37 @@
    "name": "Trentini"
   },
   "2235": {
-   "name": "B Randel"
+   "name": "Paladin Randel"
   },
   "2236": {
-   "name": "B Flamel"
+   "name": "Creator Flamel"
   },
   "2237": {
-   "name": "B Celia"
+   "name": "Professor Celia"
   },
   "2238": {
-   "name": "B Chen"
+   "name": "Champion Chen"
   },
   "2239": {
-   "name": "B Gertie"
+   "name": "Stalker Gertie"
   },
   "2240": {
-   "name": "B Alphoccio"
+   "name": "Crown Alphoccio"
   },
   "2241": {
-   "name": "B Trentini"
+   "name": "Gypsy Trentini"
   },
   "2246": {
    "name": "Wootan Fighter"
   },
   "2247": {
-   "name": "Increase Soil"
+   "name": "Mi Gao"
   },
   "2249": {
-   "name": "Pyuriel"
+   "name": "Angry Student Pyuriel"
   },
   "2250": {
-   "name": "Lora"
+   "name": "Warrior Laura"
   },
   "2251": {
    "name": "Gioia"
@@ -6786,19 +6786,19 @@
    "name": "Elvira"
   },
   "2253": {
-   "name": "Daehyon"
+   "name": "General Daehyun"
   },
   "2254": {
-   "name": "Soheon"
+   "name": "Samurai Soheon"
   },
   "2255": {
-   "name": "Kades"
+   "name": "Dead Guardian Kades"
   },
   "2256": {
    "name": "Rudo"
   },
   "2309": {
-   "name": "Bunisngis"
+   "name": "Bungisngis"
   },
   "2310": {
    "name": "Engkanto"
@@ -6834,16 +6834,16 @@
    "name": "Bakonawa"
   },
   "2321": {
-   "name": "Moon Eater Bakonawa"
+   "name": "Bakonawa"
   },
   "2322": {
-   "name": "Enraged Bakonawa"
+   "name": "Bakonawa"
   },
   "2327": {
    "name": "Bangungot"
   },
   "2335": {
-   "name": "Bakonawa Treasure Box"
+   "name": "Bakonawa's Treasure"
   },
   "2353": {
    "name": "Minorous (Nightmare)"
@@ -6858,7 +6858,7 @@
    "name": "Mimic (Nightmare)"
   },
   "2358": {
-   "name": "Arclouse (Nightmare)"
+   "name": "Arclouze (Nightmare)"
   },
   "2360": {
    "name": "Ancient Mummy (Nightmare)"
@@ -6879,22 +6879,22 @@
    "name": "Antique Book"
   },
   "2367": {
-   "name": "Lichtern (B)"
+   "name": "Lichtern"
   },
   "2368": {
-   "name": "Lichtern (Y)"
+   "name": "Lichtern"
   },
   "2369": {
-   "name": "Lichtern (R)"
+   "name": "Lichtern"
   },
   "2370": {
-   "name": "Lichtern (G)"
+   "name": "Lichtern"
   },
   "2371": {
    "name": "Faithful Manager"
   },
   "2398": {
-   "name": "Little Poring"
+   "name": "Baby Poring"
   },
   "2473": {
    "name": "1st Commander of Destruction"
@@ -6924,28 +6924,28 @@
    "name": "Dark Faceworm"
   },
   "2532": {
-   "name": "Faceworm Queen"
+   "name": "Red Faceworm Queen"
   },
   "2533": {
-   "name": "Faceworm Queen"
+   "name": "Green Faceworm Queen"
   },
   "2534": {
-   "name": "Faceworm Queen"
+   "name": "Blue Faceworm Queen"
   },
   "2535": {
-   "name": "Faceworm Queen"
+   "name": "Yellow Faceworm Queen"
   },
   "2540": {
    "name": "Faceworm Egg"
   },
   "2541": {
-   "name": "Faceworm Larva"
+   "name": "Faceworm Larvae"
   },
   "2542": {
    "name": "Irene the Wise Elder"
   },
   "2543": {
-   "name": "Payon Town Guard"
+   "name": "Soldier"
   },
   "2544": {
    "name": "Soldier"
@@ -6987,13 +6987,13 @@
    "name": "Odoric"
   },
   "2561": {
-   "name": "ju"
+   "name": "Ju"
   },
   "2562": {
    "name": "Dwigh"
   },
   "2563": {
-   "name": "Fay Kanavian"
+   "name": "Fei Kanabian"
   },
   "2564": {
    "name": "Fenrir"
@@ -7899,10 +7899,10 @@
    "name": "Evil Believer"
   },
   "2987": {
-   "name": "Decorated Evil Tree"
+   "name": "Decorated Tree Matilda"
   },
   "2988": {
-   "name": "Antonio"
+   "name": "Wicked Vice Plant Manager"
   },
   "2989": {
    "name": "Vicious Cookie"
@@ -7929,31 +7929,31 @@
    "name": "Morocc Necromancer"
   },
   "3010": {
-   "name": "Corrupt Orc Baby"
+   "name": "Fallen Orc Baby"
   },
   "3011": {
-   "name": "Corrupt Baby Desert Wol"
+   "name": "Fallen Desert Wolf Baby"
   },
   "3012": {
-   "name": "Corrupt Familiar"
+   "name": "Fallen Familiar"
   },
   "3013": {
-   "name": "Corrupt Orc Warrior"
+   "name": "Fallen Orc Warrior"
   },
   "3014": {
-   "name": "Corrupt Desert Wolf"
+   "name": "Fallen Desert Wolf"
   },
   "3015": {
-   "name": "Corrupt Phen"
+   "name": "Fallen Phen"
   },
   "3016": {
-   "name": "Corrupt Orc Zombie"
+   "name": "Fallen Orc Zombie"
   },
   "3017": {
-   "name": "Corrupt Verit"
+   "name": "Fallen Verit"
   },
   "3018": {
-   "name": "Corrupt Megalodon"
+   "name": "Fallen Megalodon"
   },
   "3019": {
    "name": "Celine Kimi"
@@ -7971,28 +7971,28 @@
    "name": "Fire Golem"
   },
   "3027": {
-   "name": "Firebug"
+   "name": "Fire Bug"
   },
   "3029": {
-   "name": "Reaper Yanku"
+   "name": "Grim Reaper Ankou"
   },
   "3069": {
-   "name": "Ferre"
+   "name": "Pere"
   },
   "3070": {
-   "name": "Ferre"
+   "name": "Pere"
   },
   "3071": {
-   "name": "Ferre"
+   "name": "Pere"
   },
   "3072": {
-   "name": "Ferre"
+   "name": "Pere"
   },
   "3073": {
-   "name": "Awakened Ferre"
+   "name": "Grand Pere"
   },
   "3074": {
-   "name": "Time Holder"
+   "name": "Timeholder"
   },
   "3091": {
    "name": "Brinaranea"
@@ -8001,13 +8001,13 @@
    "name": "Muspellskoll"
   },
   "3097": {
-   "name": "Despair God Morroc"
+   "name": "Morocc the Desparate god"
   },
   "3105": {
-   "name": "Demon God's Apostle Aha"
+   "name": "Morocc Apostle"
   },
   "3106": {
-   "name": "Demon God's Apostle Shn"
+   "name": "Morocc Apostle"
   },
   "3108": {
    "name": "Jitterbug"
@@ -8019,22 +8019,22 @@
    "name": "Charleston 3"
   },
   "3125": {
-   "name": "Step"
+   "name": "Roboring"
   },
   "3126": {
-   "name": "Lockstep"
+   "name": "Mecha v1.6"
   },
   "3127": {
-   "name": "Hallway 1 Security Devi"
+   "name": "Transistor"
   },
   "3128": {
-   "name": "Security Robot"
+   "name": "Mecha v2.0"
   },
   "3148": {
-   "name": "Commander of Destructio"
+   "name": "1st Commander of Destruction"
   },
   "3149": {
-   "name": "2nd Commander of Destru"
+   "name": "2nd Commander of Destruction"
   },
   "3150": {
    "name": "Amdarais"
@@ -8064,10 +8064,10 @@
    "name": "Crazy Ferlock"
   },
   "3190": {
-   "name": "Sarah Irene"
+   "name": "Sarah Irine"
   },
   "3191": {
-   "name": "Gigantes"
+   "name": "Medium Ancient Gigantes"
   },
   "3192": {
    "name": "Gigantes"
@@ -8076,28 +8076,28 @@
    "name": "Ancient Medium Gigantes"
   },
   "3194": {
-   "name": "Large Gigantes"
+   "name": "Large Gigantes (Magic Immune)"
   },
   "3195": {
-   "name": "Large Gigantes"
+   "name": "Large Gigantes (Physical Immune)"
   },
   "3196": {
    "name": "Ancient Gigantes"
   },
   "3208": {
-   "name": "Eremes Guille"
+   "name": "Eremes Guile"
   },
   "3209": {
-   "name": "Magaleta Sorin"
+   "name": "Margaretha Sorin"
   },
   "3210": {
-   "name": "Catherine Cheiron"
+   "name": "Kathryne Keyron"
   },
   "3211": {
-   "name": "Shecil Damon"
+   "name": "Cecil Damon"
   },
   "3212": {
-   "name": "Harword Alt-Eisen"
+   "name": "Howard Alt-Eisen"
   },
   "3213": {
    "name": "Seyren Windsor"
@@ -8124,7 +8124,7 @@
    "name": "Randel Lawrence"
   },
   "3227": {
-   "name": "Flamel Emule"
+   "name": "Flamel Emure"
   },
   "3228": {
    "name": "Celia Alde"
@@ -8133,7 +8133,7 @@
    "name": "Chen Liu"
   },
   "3230": {
-   "name": "Gertie Wie"
+   "name": "Gertie We"
   },
   "3231": {
    "name": "Alphoccio Basil"
@@ -8328,34 +8328,34 @@
    "name": "Frozen Wolf"
   },
   "3443": {
-   "name": "Taffy"
+   "name": "Tappy"
   },
   "3444": {
    "name": "Watcher"
   },
   "3445": {
-   "name": "Enchanted Archer Skelet"
+   "name": "Powerful Archer Skeleton"
   },
   "3446": {
-   "name": "Enchanted Skeleton"
+   "name": "Powerful Skeleton"
   },
   "3447": {
-   "name": "Enchanted Soldier Skele"
+   "name": "Powerful Soldier Skeleton"
   },
   "3448": {
-   "name": "Renovated Amdarais"
+   "name": "Powerful Amdarais"
   },
   "3450": {
    "name": "Bijou"
   },
   "3451": {
-   "name": "Immotal Corps"
+   "name": "Immortal Corpse"
   },
   "3452": {
    "name": "Zombie Guard"
   },
   "3473": {
-   "name": "Stefan.J.E.Wolf"
+   "name": "Stephen Jack Ernest Wolf"
   },
   "3474": {
    "name": "Immortal Cursed Knight"
@@ -8391,31 +8391,31 @@
    "name": "Sweet Roda Frog"
   },
   "3500": {
-   "name": "Hunter Desert Wolf"
+   "name": "Hunter Wolf"
   },
   "3501": {
-   "name": "Trans Spore"
+   "name": "Trance Spore"
   },
   "3502": {
    "name": "Scout Basilisk"
   },
   "3503": {
-   "name": "Combat Basilisk"
+   "name": "Charge Basilisk"
   },
   "3504": {
-   "name": "Combat Basilisk"
+   "name": "Charge Basilisk"
   },
   "3505": {
-   "name": "Giant Eggring"
+   "name": "Big Eggring"
   },
   "3506": {
-   "name": "Jungle Madragora"
+   "name": "Jungle Mandragora"
   },
   "3507": {
-   "name": "Fruits Pom Spider"
+   "name": "Fruit Pom Spider"
   },
   "3621": {
-   "name": "Pet child"
+   "name": "Child's Pet"
   },
   "3626": {
    "name": "Upgraded Heart Hunter"
@@ -8490,7 +8490,7 @@
    "name": "Zombie#"
   },
   "3658": {
-   "name": "Death Lord#"
+   "name": "Lich Lord"
   },
   "3659": {
    "name": "Lich Lord"
@@ -8499,25 +8499,25 @@
    "name": "Nightmare"
   },
   "3661": {
-   "name": "Nightmare"
+   "name": "Nightmare 160"
   },
   "3662": {
    "name": "Jakk"
   },
   "3663": {
-   "name": "Jakk"
+   "name": "Jakk 160"
   },
   "3664": {
    "name": "Ghoul"
   },
   "3665": {
-   "name": "Ghoul"
+   "name": "Ghoul 160"
   },
   "3666": {
    "name": "Drainliar"
   },
   "3667": {
-   "name": "Drainliar"
+   "name": "Drainliar 160"
   },
   "3721": {
    "name": "Qe Poring"
@@ -8544,13 +8544,13 @@
    "name": "Qe Zombie"
   },
   "3736": {
-   "name": "Buffalo Bandit Sharpsho"
+   "name": "Buffalo Bandit"
   },
   "3737": {
-   "name": "Buffalo Bandit Duelist"
+   "name": "Buffalo Bandit"
   },
   "3738": {
-   "name": "Bowie Buffalo Bandit"
+   "name": "Buffalo Bandit"
   },
   "3739": {
    "name": "Coyote"
@@ -8571,19 +8571,19 @@
    "name": "Elite Buffalo Bandit"
   },
   "3750": {
-   "name": "MATT DRAINLIAR"
+   "name": "Illusion Drainliar"
   },
   "3751": {
-   "name": "UNDEAD ONE"
+   "name": "Restless Zombie"
   },
   "3752": {
-   "name": "UNDEAD ONE"
+   "name": "Illusion Zombie"
   },
   "3753": {
-   "name": "UNDEAD ONE"
+   "name": "Illusion Ghoul"
   },
   "3754": {
-   "name": "SWEET NIGHTMARE"
+   "name": "Illusion Nightmare"
   },
   "3756": {
    "name": "Bream"
@@ -8592,7 +8592,7 @@
    "name": "Illusion Dracula"
   },
   "3758": {
-   "name": "Angry Moonlight Flower"
+   "name": "Angry Moonlight"
   },
   "3759": {
    "name": "Angry Nine Tail"
@@ -8610,31 +8610,31 @@
    "name": "Resentful Soldier"
   },
   "3764": {
-   "name": "Wizard of the Truth"
+   "name": "Wizard of Truth"
   },
   "3765": {
    "name": "Deranged Adventurer"
   },
   "3766": {
-   "name": "Jp E Monster 53"
+   "name": "Monster #3766"
   },
   "3767": {
-   "name": "Jp E Monster 54"
+   "name": "Monster #3767"
   },
   "3768": {
-   "name": "Jp E Monster 55"
+   "name": "Monster #3768"
   },
   "3769": {
-   "name": "Jp E Monster 56"
+   "name": "Monster #3769"
   },
   "3770": {
-   "name": "Jp E Monster 57"
+   "name": "Monster #3770"
   },
   "3771": {
-   "name": "Jp E Monster 58"
+   "name": "Monster #3771"
   },
   "3772": {
-   "name": "Jp E Monster 59"
+   "name": "Monster #3772"
   },
   "3787": {
    "name": "Swamp Arclouze"
@@ -8652,10 +8652,10 @@
    "name": "Angry Ice Titan"
   },
   "3796": {
-   "name": "Awakened Ktullanux"
+   "name": "Awaken Ktullanux"
   },
   "3799": {
-   "name": "Ominous Assulter"
+   "name": "Ominous Assaulter"
   },
   "3800": {
    "name": "Ominous Permeter"
@@ -8673,16 +8673,16 @@
    "name": "Ominous Turtle General"
   },
   "3813": {
-   "name": "Enriched Drops#7"
+   "name": "Reinforced Drops"
   },
   "3814": {
-   "name": "Enriched Poporing#2"
+   "name": "Reinforced Poporing"
   },
   "3815": {
-   "name": "Enriched Poring#7"
+   "name": "Reinforced Poring"
   },
   "3816": {
-   "name": "Enriched Marin#2"
+   "name": "Fortified Marin"
   },
   "3900": {
    "name": "Md Orc Archer"
@@ -8703,31 +8703,31 @@
    "name": "Sieglouse"
   },
   "20255": {
-   "name": "Red Teddybear"
+   "name": "Red Teddy Bear"
   },
   "20256": {
-   "name": "Yellow Teddybear"
+   "name": "Yellow Teddy Bear"
   },
   "20257": {
-   "name": "Green Teddybear"
+   "name": "Green Teddy Bear"
   },
   "20258": {
-   "name": "White Teddybear"
+   "name": "White Teddy Bear"
   },
   "20259": {
-   "name": "Blue Teddybear"
+   "name": "Blue Teddy Bear"
   },
   "20260": {
    "name": "Shining Teddy Bear"
   },
   "20261": {
-   "name": "Pitman Labor Type"
+   "name": "Hardworking Pitman"
   },
   "20262": {
-   "name": "Piece of Spirit"
+   "name": "Soul Fragment"
   },
   "20263": {
-   "name": "Spirit Dwelling Obsidia"
+   "name": "Sinister Dwelling Obsidian"
   },
   "20270": {
    "name": "Ancient Tri Joint"
@@ -8754,37 +8754,37 @@
    "name": "Ancient Wootan Defender"
   },
   "20340": {
-   "name": "EL1_A17T#boss"
+   "name": "EL-A17T"
   },
   "20341": {
-   "name": "E-EA1L#cor2m"
+   "name": "E-EA1L"
   },
   "20342": {
-   "name": "E_EA2S#cor1m"
+   "name": "E-EA2S"
   },
   "20346": {
    "name": "Miguel"
   },
   "20348": {
-   "name": "Incomplete Caput#3"
+   "name": "Twin Caput"
   },
   "20349": {
-   "name": "Incomplete Dolor#1"
+   "name": "Dolor"
   },
   "20350": {
-   "name": "Incomplete Bellare#8"
+   "name": "Bellare"
   },
   "20355": {
-   "name": "Heart Hunter Bellare"
+   "name": "Heart Hunter Velare"
   },
   "20356": {
-   "name": "High Hunter Bellare"
+   "name": "Heart Hunter Velare"
   },
   "20357": {
    "name": "Heart Hunter Sanare"
   },
   "20358": {
-   "name": "High Hunter Sanare"
+   "name": "Heart Hunter Sanare"
   },
   "20359": {
    "name": "Plaga"
@@ -8796,7 +8796,7 @@
    "name": "Dolor"
   },
   "20362": {
-   "name": "Mutant  Dolor"
+   "name": "Dolor"
   },
   "20363": {
    "name": "Venenum"
@@ -8805,7 +8805,7 @@
    "name": "Venenum"
   },
   "20365": {
-   "name": "Twin Caputs"
+   "name": "Twin Caput"
   },
   "20366": {
    "name": "Twin Caput"
@@ -8814,37 +8814,37 @@
    "name": "Contaminated Raydric"
   },
   "20368": {
-   "name": "Contaminated Raydric Ar"
+   "name": "Contaminated Raydric Archer"
   },
   "20369": {
    "name": "Frozen Gargoyle"
   },
   "20370": {
-   "name": "Contaminated Sting"
+   "name": "Warped Sting"
   },
   "20371": {
    "name": "Prison Breaker"
   },
   "20372": {
-   "name": "Stiff Blazer"
+   "name": "Rigid Blazer"
   },
   "20373": {
-   "name": "Stiff Nightmare Terror"
+   "name": "Rigid Nightmare Terror"
   },
   "20374": {
-   "name": "Stiff Deleter(Sky)"
+   "name": "Rigid Sky Deleter"
   },
   "20375": {
-   "name": "Stiff Deleter(Ground)"
+   "name": "Rigid Earth Deleter"
   },
   "20376": {
    "name": "Rigid Explosion"
   },
   "20377": {
-   "name": "Stiff Kaho"
+   "name": "Rigid Kaho"
   },
   "20378": {
-   "name": "Stiff Lava Golem"
+   "name": "Rigid Lava Golem"
   },
   "20379": {
    "name": "Ice Ghost"
@@ -8865,13 +8865,13 @@
    "name": "Unreasonable Person"
   },
   "20389": {
-   "name": "Md Gh Khalitzburg H"
+   "name": "Khalitzburg Knight"
   },
   "20390": {
-   "name": "Md Gh Whiteknight"
+   "name": "White Knight"
   },
   "20391": {
-   "name": "Md Gh Whiteknight H"
+   "name": "White Knight"
   },
   "20419": {
    "name": "Rigid Muspellskoll"
@@ -8889,37 +8889,37 @@
    "name": "Chaos Baphomet"
   },
   "20521": {
-   "name": "Ill Andrea"
+   "name": "Andrea of Chaos"
   },
   "20522": {
-   "name": "Chaotic Anes"
+   "name": "Aness of Chaos"
   },
   "20523": {
-   "name": "Ill Silvano"
+   "name": "Silvano of Chaos"
   },
   "20524": {
-   "name": "Chaotic Cecilia"
+   "name": "Cecilia of Chaos"
   },
   "20525": {
-   "name": "Chaotic Baphomet Jr."
+   "name": "Chaos Baphomet Jr."
   },
   "20526": {
-   "name": "Chaotic Side Winder"
+   "name": "Chaos Side Winder"
   },
   "20527": {
-   "name": "Chaotic Hunter Fly"
+   "name": "Chaos Hunter Fly"
   },
   "20528": {
-   "name": "Chaotic Mantis"
+   "name": "Chaos Mantis"
   },
   "20529": {
-   "name": "Chaotic Ghostring"
+   "name": "Chaos Ghostring"
   },
   "20530": {
-   "name": "Chaotic Killer Mantis"
+   "name": "Chaos Killer Mantis"
   },
   "20531": {
-   "name": "Chaotic Poporing"
+   "name": "Chaos Poporing"
   },
   "20532": {
    "name": "Chaotic Stem Worm"
@@ -8937,10 +8937,10 @@
    "name": "Regenschirm Scientist"
   },
   "20544": {
-   "name": "Mineral R Mj"
+   "name": "Monster #20544"
   },
   "20545": {
-   "name": "Mineral P Mj"
+   "name": "Monster #20545"
   },
   "20546": {
    "name": "Mineral G Mj"
@@ -8949,10 +8949,10 @@
    "name": "Mineral W Mj"
   },
   "20572": {
-   "name": "Phantom Himmelmez"
+   "name": "Phantom of Himmelmez"
   },
   "20573": {
-   "name": "Phantom Amdarais"
+   "name": "Phantom of Amdarais"
   },
   "20574": {
    "name": "Mutating White Knight"
@@ -8994,10 +8994,10 @@
    "name": "Purple Mineral"
   },
   "20598": {
-   "name": "Jewelry Ant"
+   "name": "Jeweliant"
   },
   "20601": {
-   "name": "Jewel Ungoliant"
+   "name": "Jewgoliant"
   },
   "20602": {
    "name": "White Porcellio"
@@ -9021,7 +9021,7 @@
    "name": "Arch Plasma"
   },
   "20609": {
-   "name": "Plasma Spectrum"
+   "name": "Spectral Plasma"
   },
   "20610": {
    "name": "Valkyrie Reginleif"
@@ -9222,10 +9222,10 @@
    "name": "Spell Addicted Plaga"
   },
   "20692": {
-   "name": "Mana Addicted Sanare"
+   "name": "Spell Addicted Sanare"
   },
   "20693": {
-   "name": "Strong Plasma"
+   "name": "Powerful Spell"
   },
   "20694": {
    "name": "Sharp Spell"
@@ -9381,10 +9381,10 @@
    "name": "Unidentified Creature"
   },
   "20892": {
-   "name": "Fallen Sakray#rms"
+   "name": "Fallen Sakray"
   },
   "20893": {
-   "name": "Princess Tiara#rms"
+   "name": "Princess Tiara"
   },
   "20920": {
    "name": "Lavaeter"
@@ -9459,7 +9459,7 @@
    "name": "Death Witch"
   },
   "21295": {
-   "name": "Ash Toad#1"
+   "name": "Ash Toad"
   },
   "21296": {
    "name": "Rakehand"
@@ -9480,10 +9480,10 @@
    "name": "Burning Fang"
   },
   "21302": {
-   "name": "¾Ö½¬È£ÆÛ"
+   "name": "Ashhopper"
   },
   "21303": {
-   "name": "¾Ö½¬¸µ"
+   "name": "Ashring"
   },
   "21304": {
    "name": "Grey Wolf"
@@ -9510,7 +9510,7 @@
    "name": "Diligent Soldier Andre"
   },
   "21388": {
-   "name": "Diligend Andre Larva"
+   "name": "Diligent Andre Larva"
   },
   "21389": {
    "name": "Diligent Deniro"

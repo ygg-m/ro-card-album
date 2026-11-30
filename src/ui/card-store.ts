@@ -1,9 +1,26 @@
-import type { Card } from '../model/schema';
+import type { Card, Monster } from '../model/schema';
 import cardsJson from '../data/cards.json';
+import monstersJson from '../data/monsters.json';
 import en from '../data/locales/en.json';
 
 const cards = new Map((cardsJson as Card[]).map((c) => [c.id, c]));
 const text = en.cards as Record<string, { name: string; description: string }>;
+
+export function getAllCards(): readonly Card[] {
+  return [...cards.values()];
+}
+
+export function getMonsters(): readonly Monster[] {
+  return monstersJson as Monster[];
+}
+
+export function getCardTexts(): Readonly<Record<string, { name: string; description: string }>> {
+  return text;
+}
+
+export function getMonsterName(id: number): string | undefined {
+  return (en.monsters as Record<string, { name: string }>)[String(id)]?.name;
+}
 
 export function getCard(id: number): Card | undefined {
   return cards.get(id);
