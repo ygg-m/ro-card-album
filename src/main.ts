@@ -2,15 +2,22 @@ import './ui/album.css';
 import './ui/pages.css';
 import { parseRoute } from './model/route';
 import { mountAlbum } from './ui/album';
+import { initLocale, t } from './ui/locale';
 import { renderCardPage, renderMonsterPage } from './ui/pages';
+import { renderHeader } from './ui/shell';
+import { applyTheme, getTheme } from './ui/theme';
 
-const root = document.querySelector<HTMLDivElement>('#app');
+async function main(): Promise<void> {
+  const root = document.querySelector<HTMLDivElement>('#app');
+  if (!root) return;
 
-if (root) {
+  applyTheme(getTheme());
+  await initLocale();
+
   // The Album stays mounted while a detail page is open, so filters and scroll survive.
   const albumRoot = document.createElement('div');
-  const pageRoot = document.createElement('div');
-  root.append(albumRoot, pageRoot);
+  const pageRoot = document.createElement('main');
+  root.append(renderHeader(), albumRoot, pageRoot);
   mountAlbum(albumRoot);
 
   let albumScroll = 0;
@@ -23,7 +30,7 @@ if (root) {
       albumRoot.hidden = false;
       if (!showingAlbum) window.scrollTo(0, albumScroll);
       showingAlbum = true;
-      document.title = 'RO Card Album';
+      document.title = t('app.title');
       return;
     }
     if (showingAlbum) albumScroll = window.scrollY;
@@ -32,10 +39,13 @@ if (root) {
     pageRoot.replaceChildren(
       route.page === 'card' ? renderCardPage(route.id) : renderMonsterPage(route.id),
     );
-    document.title = `${pageRoot.querySelector('h1')?.textContent ?? 'Not found'} — RO Card Album`;
+    const heading = pageRoot.querySelector('h1')?.textContent;
+    document.title = heading ? `${heading} — ${t('app.title')}` : t('app.title');
     window.scrollTo(0, 0);
   };
 
   window.addEventListener('hashchange', show);
   show();
 }
+
+void main();

@@ -1,5 +1,4 @@
 import { cardSources, formatDropRate, formatDuration, groupSpawns } from '../model/detail';
-import { socketLabel } from '../model/card-view';
 import { divinePrideItemUrl, divinePrideMonsterUrl, routeHref } from '../model/route';
 import {
   getAlbumName,
@@ -15,12 +14,12 @@ import {
   getSpriteUrl,
 } from './card-store';
 import { effectNodes, h, loadImage } from './dom';
+import { t } from './locale';
+import { isNarrow } from './viewport';
 import './ro-card';
 
-const capitalize = (s: string) => (s === 'mvp' ? 'MVP' : s.charAt(0).toUpperCase() + s.slice(1));
-
 const back = () =>
-  h('a', { class: 'back', href: routeHref({ page: 'album' }), textContent: '← Back to the album' });
+  h('a', { class: 'back', href: routeHref({ page: 'album' }), textContent: t('page.back') });
 
 function externalLink(href: string, label: string): HTMLAnchorElement {
   return h('a', {
@@ -42,12 +41,12 @@ function property(label: string, value: string | Node): HTMLElement[] {
   return [h('dt', { textContent: label }), h('dd', {}, value)];
 }
 
-function notFound(what: string): HTMLElement {
+function notFound(messageKey: string): HTMLElement {
   return h(
     'section',
     { class: 'page' },
     back(),
-    h('p', { class: 'empty', textContent: `${what} not found.` }),
+    h('p', { class: 'empty', textContent: t(messageKey) }),
   );
 }
 
@@ -56,7 +55,7 @@ function cardLink(id: number, rate?: number): HTMLElement {
   const link = h('a', { class: 'mini', href: routeHref({ page: 'card', id }) });
   const card = document.createElement('ro-card');
   card.setAttribute('card-id', String(id));
-  card.setAttribute('size', 'sm');
+  card.setAttribute('size', isNarrow() ? 'xs' : 'sm');
   link.append(card);
   if (rate !== undefined)
     link.append(h('span', { class: 'rate', textContent: formatDropRate(rate) }));
@@ -66,28 +65,32 @@ function cardLink(id: number, rate?: number): HTMLElement {
 export function renderCardPage(id: number): HTMLElement {
   const card = getCard(id);
   const text = getCardText(id);
-  if (!card || !text) return notFound('Card');
+  if (!card || !text) return notFound('page.notFoundCard');
 
   const { droppedBy, foundIn } = cardSources(card, getMonstersById());
 
   const big = document.createElement('ro-card');
   big.setAttribute('card-id', String(id));
-  big.setAttribute('size', 'lg');
+  big.setAttribute('size', isNarrow() ? 'md' : 'lg');
 
   const properties = h('dl', { class: 'props' });
   properties.append(
-    ...property('Card Class', capitalize(card.class)),
-    ...property('Socket Position', socketLabel(card.socketPosition)),
-    ...(card.suffix ? property('Suffix', card.suffix) : []),
-    ...(card.dateAdded ? property('Added', card.dateAdded) : []),
-    ...property('Id', String(card.id)),
+    ...property(t('prop.class'), t(`class.${card.class}`)),
+    ...property(t('prop.socket'), t(`socket.${card.socketPosition}`)),
+    ...(card.suffix ? property(t('prop.suffix'), card.suffix) : []),
+    ...(card.dateAdded ? property(t('prop.added'), card.dateAdded) : []),
+    ...property(t('prop.id'), String(card.id)),
   );
 
   const effect = h('p', { class: 'effect-text' }, ...effectNodes(text.description));
 
-  const dropped = h('section', {}, h('h2', { textContent: `Dropped by (${droppedBy.length})` }));
+  const dropped = h(
+    'section',
+    {},
+    h('h2', { textContent: t('card.droppedBy', { count: droppedBy.length }) }),
+  );
   if (droppedBy.length === 0)
-    dropped.append(h('p', { class: 'muted', textContent: 'No known monsters.' }));
+    dropped.append(h('p', { class: 'muted', textContent: t('card.noMonsters') }));
   const droppedList = h('ul', { class: 'sources' });
   for (const { monster, dropRate } of droppedBy) {
     const maps = groupSpawns(monster).slice(0, 3);
@@ -104,14 +107,16 @@ export function renderCardPage(id: number): HTMLElement {
             textContent: getMonsterName(monster.id) ?? monster.dbname,
           }),
           h('span', { class: 'muted', textContent: ` #${monster.id}` }),
-          ...(monster.mvp ? [h('span', { class: 'tag', textContent: 'MVP' })] : []),
+          ...(monster.mvp ? [h('span', { class: 'tag', textContent: t('monster.mvp') })] : []),
           h('div', {
             class: 'muted',
             textContent: [
-              monster.element ? `${monster.element.name} ${monster.element.level}` : '',
+              monster.element
+                ? `${t(`element.${monster.element.name}`)} ${monster.element.level}`
+                : '',
               maps.length
                 ? maps.map((m) => `${getMapName(m.mapId) ?? m.mapId} ×${m.amount}`).join(', ')
-                : 'No known spawns',
+                : t('monster.noSpawns'),
             ]
               .filter(Boolean)
               .join(' · '),
@@ -126,9 +131,13 @@ export function renderCardPage(id: number): HTMLElement {
   }
   dropped.append(droppedList);
 
-  const found = h('section', {}, h('h2', { textContent: `Found in (${foundIn.length})` }));
+  const found = h(
+    'section',
+    {},
+    h('h2', { textContent: t('card.foundIn', { count: foundIn.length }) }),
+  );
   if (foundIn.length === 0)
-    found.append(h('p', { class: 'muted', textContent: 'No Card Albums.' }));
+    found.append(h('p', { class: 'muted', textContent: t('card.noAlbums') }));
   const foundList = h('ul', { class: 'sources' });
   for (const { albumId, chance } of foundIn) {
     const icon = h('img', { class: 'icon', alt: '' });
@@ -141,9 +150,12 @@ export function renderCardPage(id: number): HTMLElement {
         h(
           'div',
           { class: 'grow' },
-          externalLink(divinePrideItemUrl(albumId), getAlbumName(albumId) ?? `Item ${albumId}`),
+          externalLink(
+            divinePrideItemUrl(albumId),
+            getAlbumName(albumId) ?? t('card.item', { id: albumId }),
+          ),
         ),
-        h('span', { class: 'muted', textContent: `weight ${chance}` }),
+        h('span', { class: 'muted', textContent: t('card.weight', { count: chance }) }),
       ),
     );
   }
@@ -163,7 +175,7 @@ export function renderCardPage(id: number): HTMLElement {
         h('h1', { textContent: text.name }),
         properties,
         effect,
-        h('p', {}, externalLink(divinePrideItemUrl(id), 'Divine Pride')),
+        h('p', {}, externalLink(divinePrideItemUrl(id), t('link.divinePride'))),
         dropped,
         found,
       ),
@@ -173,16 +185,19 @@ export function renderCardPage(id: number): HTMLElement {
 
 export function renderMonsterPage(id: number): HTMLElement {
   const monster = getMonster(id);
-  if (!monster) return notFound('Monster');
+  if (!monster) return notFound('page.notFoundMonster');
 
   const name = getMonsterName(id) ?? monster.dbname;
   const properties = h('dl', { class: 'props' });
   properties.append(
-    ...(monster.level !== undefined ? property('Level', String(monster.level)) : []),
+    ...(monster.level !== undefined ? property(t('prop.level'), String(monster.level)) : []),
     ...(monster.element
-      ? property('Element', `${monster.element.name} ${monster.element.level}`)
+      ? property(
+          t('prop.element'),
+          `${t(`element.${monster.element.name}`)} ${monster.element.level}`,
+        )
       : []),
-    ...property('Id', String(id)),
+    ...property(t('prop.id'), String(id)),
   );
 
   const spawns = groupSpawns(monster);
@@ -200,7 +215,9 @@ export function renderMonsterPage(id: number): HTMLElement {
         h('span', {
           textContent:
             `×${spawn.amount}` +
-            (spawn.respawnMs === undefined ? '' : ` · respawn ${formatDuration(spawn.respawnMs)}`),
+            (spawn.respawnMs === undefined
+              ? ''
+              : ` · ${t('monster.respawn', { time: formatDuration(spawn.respawnMs) })}`),
         }),
       ),
     );
@@ -224,15 +241,15 @@ export function renderMonsterPage(id: number): HTMLElement {
         h(
           'h1',
           { textContent: name },
-          ...(monster.mvp ? [h('span', { class: 'tag', textContent: 'MVP' })] : []),
+          ...(monster.mvp ? [h('span', { class: 'tag', textContent: t('monster.mvp') })] : []),
         ),
         properties,
-        h('p', {}, externalLink(divinePrideMonsterUrl(id), 'Divine Pride')),
+        h('p', {}, externalLink(divinePrideMonsterUrl(id), t('link.divinePride'))),
       ),
     ),
-    h('h2', { textContent: `Drops (${drops.length})` }),
-    drops.length ? cards : h('p', { class: 'muted', textContent: 'No cards.' }),
-    h('h2', { textContent: `Spawns (${spawns.length} maps)` }),
-    spawns.length ? maps : h('p', { class: 'muted', textContent: 'No known spawns.' }),
+    h('h2', { textContent: t('monster.drops', { count: drops.length }) }),
+    drops.length ? cards : h('p', { class: 'muted', textContent: t('monster.noCards') }),
+    h('h2', { textContent: t('monster.spawns', { count: spawns.length }) }),
+    spawns.length ? maps : h('p', { class: 'muted', textContent: t('monster.noSpawns') }),
   );
 }

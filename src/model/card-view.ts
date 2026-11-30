@@ -1,4 +1,4 @@
-import type { CardClass, SocketPosition } from './schema';
+import type { CardClass } from './schema';
 
 /** Frames that have their own background raster. `book` and `old` borrow the normal frame. */
 export type Frame =
@@ -27,32 +27,16 @@ export function cardFrame(cardClass: CardClass): CardFrame {
   }
 }
 
-export const CARD_SIZES = ['sm', 'md', 'lg'] as const;
+export const CARD_SIZES = ['xs', 'sm', 'md', 'lg'] as const;
 export type CardSize = (typeof CARD_SIZES)[number];
 
 /** A Card is designed at 300x400 and scaled. */
 export const CARD_WIDTH = 300;
 export const CARD_HEIGHT = 400;
-export const CARD_SIZE_SCALE: Record<CardSize, number> = { sm: 0.6, md: 1, lg: 1.5 };
+export const CARD_SIZE_SCALE: Record<CardSize, number> = { xs: 0.5, sm: 0.6, md: 1, lg: 1.5 };
 
 export function isCardSize(value: string | null): value is CardSize {
   return CARD_SIZES.some((s) => s === value);
-}
-
-const SOCKET_LABELS: Record<SocketPosition, string> = {
-  weapon: 'Weapon',
-  armor: 'Armor',
-  shield: 'Shield',
-  headgear: 'Headgear',
-  garment: 'Garment',
-  footgear: 'Footgear',
-  accessory: 'Accessory',
-  all: 'Any equipment',
-  unknown: 'Unknown',
-};
-
-export function socketLabel(position: SocketPosition): string {
-  return SOCKET_LABELS[position];
 }
 
 export interface EffectSegment {

@@ -6,6 +6,32 @@
   --text: #f9fafb;
   --muted: #9ca3af;
   --accent: #38bdf8;
+  --on-accent: #082f49;
+}
+
+/* Light tokens: used for an explicit choice and, under "auto", when the system is light. */
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f3f4f6;
+  --panel: #ffffff;
+  --line: #d1d5db;
+  --text: #111827;
+  --muted: #4b5563;
+  --accent: #0369a1;
+  --on-accent: #ffffff;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    color-scheme: light;
+    --bg: #f3f4f6;
+    --panel: #ffffff;
+    --line: #d1d5db;
+    --text: #111827;
+    --muted: #4b5563;
+    --accent: #0369a1;
+    --on-accent: #ffffff;
+  }
 }
 
 body {
@@ -95,7 +121,7 @@ input[type='search'][aria-label='Search cards'] {
 .chip[aria-pressed='true'] {
   background: var(--accent);
   border-color: var(--accent);
-  color: #082f49;
+  color: var(--on-accent);
   font-weight: 600;
 }
 
@@ -134,4 +160,107 @@ input[type='search'][aria-label='Search cards'] {
   text-align: center;
   color: var(--muted);
   padding: 48px 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.app-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.brand {
+  color: var(--text);
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.settings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.setting {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.skip {
+  position: absolute;
+  left: 8px;
+  top: -48px;
+  padding: 8px 12px;
+  background: var(--accent);
+  color: var(--on-accent);
+  border-radius: 6px;
+  z-index: 100;
+}
+
+.skip:focus {
+  top: 8px;
+}
+
+.filters {
+  display: grid;
+  gap: 8px;
+}
+
+.filters > summary {
+  cursor: pointer;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.filters[open] > summary {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 480px) {
+  #app {
+    padding: 12px;
+  }
+
+  .toolbar {
+    position: static;
+    max-height: none;
+  }
+
+  .chips-title {
+    min-width: 100%;
+  }
+
+  .grid {
+    grid-template-columns: repeat(auto-fill, 150px);
+    gap: 8px;
+  }
+
+  .cell {
+    width: 150px;
+    height: 200px;
+    contain-intrinsic-size: 150px 200px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
 }

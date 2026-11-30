@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { cardFrame, isCardSize, parseEffect, socketLabel } from './card-view';
-import { CARD_CLASSES, SOCKET_POSITIONS } from './schema';
+import { cardFrame, isCardSize, parseEffect } from './card-view';
+import { CARD_CLASSES } from './schema';
 
 describe('cardFrame', () => {
   it('gives every Card Class a frame', () => {
@@ -21,15 +21,10 @@ describe('cardFrame', () => {
   });
 });
 
-describe('socketLabel', () => {
-  it('labels every Socket Position', () => {
-    for (const p of SOCKET_POSITIONS) expect(socketLabel(p)).toBeTruthy();
-  });
-});
-
 describe('isCardSize', () => {
   it('accepts only known sizes', () => {
     expect(isCardSize('lg')).toBe(true);
+    expect(isCardSize('xs')).toBe(true);
     expect(isCardSize('xl')).toBe(false);
     expect(isCardSize(null)).toBe(false);
   });

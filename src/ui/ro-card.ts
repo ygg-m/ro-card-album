@@ -1,12 +1,7 @@
-import {
-  CARD_SIZE_SCALE,
-  cardFrame,
-  isCardSize,
-  parseEffect,
-  socketLabel,
-} from '../model/card-view';
+import { CARD_SIZE_SCALE, cardFrame, isCardSize, parseEffect } from '../model/card-view';
 import type { CardSize } from '../model/card-view';
 import { getArtUrl, getCard, getCardText } from './card-store';
+import { t } from './locale';
 import styles from './ro-card.css?inline';
 
 function el<K extends keyof HTMLElementTagNameMap>(tag: K, className: string, text?: string) {
@@ -50,7 +45,7 @@ export class RoCard extends HTMLElement {
     const frame = el('div', 'card');
 
     if (!card || !text) {
-      frame.append(el('div', 'missing', 'Unknown card'));
+      frame.append(el('div', 'missing', t('card.unknown')));
       this.#root.replaceChildren(style, frame);
       return;
     }
@@ -63,8 +58,8 @@ export class RoCard extends HTMLElement {
     title.append(el('span', 'name', text.name), el('span', 'id', `#${card.id}`));
 
     const badges = el('div', 'badges');
-    badges.append(el('span', 'badge', socketLabel(card.socketPosition)));
-    if (design.badge) badges.append(el('span', 'badge', design.badge));
+    badges.append(el('span', 'badge', t(`socket.${card.socketPosition}`)));
+    if (design.badge) badges.append(el('span', 'badge', t(`card.badge.${design.badge}`)));
 
     const art = el('img', 'art');
     art.alt = '';

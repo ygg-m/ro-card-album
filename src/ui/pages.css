@@ -156,6 +156,17 @@ h2 {
   height: 240px;
 }
 
+@media (max-width: 480px) {
+  .mini {
+    width: 150px;
+    height: 200px;
+  }
+
+  .props {
+    grid-template-columns: 1fr;
+  }
+}
+
 .mini .rate {
   position: absolute;
   right: 4px;

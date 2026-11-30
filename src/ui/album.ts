@@ -1,49 +1,49 @@
 import { EMPTY_QUERY, KEYWORDS, SORT_KEYS, buildIndex, queryAlbum } from '../model/album';
 import type { AlbumQuery, SortKey } from '../model/album';
 import { parseQuery, serializeQuery } from '../model/album-url';
-import { socketLabel } from '../model/card-view';
 import { CARD_CLASSES, SOCKET_POSITIONS } from '../model/schema';
 import type { Card } from '../model/schema';
-import { getAllCards, getCardTexts, getMonsterName, getMonsters } from './card-store';
+import {
+  getAllCards,
+  getBaseCardTexts,
+  getCardTexts,
+  getMonsterName,
+  getMonsters,
+} from './card-store';
 import { h } from './dom';
+import { t } from './locale';
+import { isNarrow, onNarrowChange } from './viewport';
 import './ro-card';
 
-const SORT_LABELS: Record<SortKey, string> = {
-  id: 'Id',
-  name: 'Name',
-  date: 'Newest first',
-  class: 'Card Class',
-};
-const SOURCE_OPTIONS = [
-  { value: 'monster', label: 'Dropped by a monster' },
-  { value: 'item', label: 'Found in a Card Album' },
-] as const;
-
-const capitalize = (s: string) => (s === 'mvp' ? 'MVP' : s.charAt(0).toUpperCase() + s.slice(1));
+const SOURCE_KINDS = ['monster', 'item'] as const;
 
 type ChipKey = 'classes' | 'positions' | 'elements' | 'sourceKinds' | 'keywords';
 
 export function mountAlbum(root: HTMLElement): void {
-  const index = buildIndex(getAllCards(), getCardTexts(), getMonsters());
+  const index = buildIndex(getAllCards(), getCardTexts(), getMonsters(), getBaseCardTexts());
   let query = parseQuery(new URLSearchParams(location.search));
   let results: Card[] = [];
 
   // --- controls -------------------------------------------------------------
   const search = h('input', {
     type: 'search',
-    placeholder: 'Search name or effect  (press / to focus)',
-    ariaLabel: 'Search cards',
+    placeholder: t('search.placeholder'),
+    ariaLabel: t('search.label'),
   });
   const sort = h(
     'select',
-    { ariaLabel: 'Sort by' },
-    ...SORT_KEYS.map((k) => h('option', { value: k, textContent: SORT_LABELS[k] })),
+    { ariaLabel: t('sort.label') },
+    ...SORT_KEYS.map((k) => h('option', { value: k, textContent: t(`sort.${k}`) })),
   );
-  const suffix = h('input', { type: 'search', placeholder: 'Suffix', ariaLabel: 'Suffix' });
+  const suffix = h('input', {
+    type: 'search',
+    placeholder: t('suffix.label'),
+    ariaLabel: t('suffix.label'),
+  });
 
   // Monster picker: datalist values are "Name (#id)" so duplicate names stay distinct.
   const monsterList = h('datalist', { id: 'monster-list' });
-  const monsterLabel = (id: number) => `${getMonsterName(id) ?? 'Monster'} (#${id})`;
+  const monsterLabel = (id: number) => `${getMonsterName(id) ?? t('monster.fallback')} (#${id})`;
   const sourceMonsterIds = new Set(index.entries.flatMap((e) => [...e.monsterIds]));
   const monsterByLabel = new Map<string, number>();
   for (const id of sourceMonsterIds) {
@@ -53,8 +53,8 @@ export function mountAlbum(root: HTMLElement): void {
   }
   const monster = h('input', {
     type: 'search',
-    placeholder: 'Source Monster',
-    ariaLabel: 'Source Monster',
+    placeholder: t('monster.picker'),
+    ariaLabel: t('monster.picker'),
   });
   monster.setAttribute('list', 'monster-list');
 
@@ -85,38 +85,48 @@ export function mountAlbum(root: HTMLElement): void {
     ...new Set(getMonsters().flatMap((m) => (m.element ? [m.element.name] : []))),
   ].sort();
   const count = h('p', { class: 'count', ariaLive: 'polite' });
-  const clear = h('button', { type: 'button', class: 'clear', textContent: 'Clear filters' });
+  const clear = h('button', { type: 'button', class: 'clear', textContent: t('album.clear') });
+  const filters = h('details', { class: 'filters' });
   const toolbar = h(
     'div',
     { class: 'toolbar' },
     h('div', { class: 'row' }, search, sort, suffix, monster, monsterList),
-    chipGroup(
-      'Card Class',
-      'classes',
-      CARD_CLASSES.map((c) => ({ value: c, label: capitalize(c) })),
-    ),
-    chipGroup(
-      'Socket Position',
-      'positions',
-      SOCKET_POSITIONS.map((p) => ({ value: p, label: socketLabel(p) })),
-    ),
-    chipGroup(
-      'Monster element',
-      'elements',
-      elements.map((e) => ({ value: e, label: e })),
-    ),
-    chipGroup('Source', 'sourceKinds', SOURCE_OPTIONS),
-    chipGroup(
-      'Effect',
-      'keywords',
-      KEYWORDS.map((k) => ({ value: k.id, label: k.label })),
-    ),
+    filters,
     h('div', { class: 'row' }, count, clear),
+  );
+  filters.open = !isNarrow();
+  filters.append(
+    h('summary', { textContent: t('filters.toggle') }),
+    chipGroup(
+      t('group.class'),
+      'classes',
+      CARD_CLASSES.map((c) => ({ value: c, label: t(`class.${c}`) })),
+    ),
+    chipGroup(
+      t('group.socket'),
+      'positions',
+      SOCKET_POSITIONS.map((p) => ({ value: p, label: t(`socket.${p}`) })),
+    ),
+    chipGroup(
+      t('group.element'),
+      'elements',
+      elements.map((e) => ({ value: e, label: t(`element.${e}`) })),
+    ),
+    chipGroup(
+      t('group.source'),
+      'sourceKinds',
+      SOURCE_KINDS.map((k) => ({ value: k, label: t(`source.${k}`) })),
+    ),
+    chipGroup(
+      t('group.effect'),
+      'keywords',
+      KEYWORDS.map((k) => ({ value: k.id, label: t(`keyword.${k.id}`) })),
+    ),
   );
 
   // --- grid -----------------------------------------------------------------
   const grid = h('div', { class: 'grid', role: 'list' });
-  const empty = h('p', { class: 'empty', textContent: 'No cards match these filters.' });
+  const empty = h('p', { class: 'empty', textContent: t('album.empty') });
 
   // Cards are mounted when their cell nears the viewport, so 1,200+ cells stay cheap.
   const observer = new IntersectionObserver(
@@ -127,12 +137,19 @@ export function mountAlbum(root: HTMLElement): void {
         observer.unobserve(cell);
         const card = document.createElement('ro-card');
         card.setAttribute('card-id', cell.dataset.id ?? '');
-        card.setAttribute('size', 'sm');
+        card.setAttribute('size', isNarrow() ? 'xs' : 'sm');
         cell.append(card);
       }
     },
     { rootMargin: '600px 0px' },
   );
+
+  // Phones get smaller cards; resize the ones already mounted.
+  onNarrowChange((narrow) => {
+    for (const card of grid.querySelectorAll('ro-card')) {
+      card.setAttribute('size', narrow ? 'xs' : 'sm');
+    }
+  });
 
   function renderGrid(): void {
     observer.disconnect();
@@ -140,7 +157,8 @@ export function mountAlbum(root: HTMLElement): void {
       const cell = h('a', { class: 'cell', href: `#/card/${card.id}`, tabIndex: i === 0 ? 0 : -1 });
       cell.dataset.id = String(card.id);
       cell.setAttribute('role', 'listitem');
-      cell.ariaLabel = `Card ${card.id}`;
+      const name = getCardTexts()[String(card.id)]?.name;
+      cell.ariaLabel = name ? `${name} (#${card.id})` : t('album.cellLabel', { id: card.id });
       observer.observe(cell);
       return cell;
     });
@@ -197,13 +215,19 @@ export function mountAlbum(root: HTMLElement): void {
 
   function apply(): void {
     results = queryAlbum(index, query);
-    count.textContent = `${results.length} of ${index.entries.length} cards`;
+    count.textContent = t('album.count', {
+      shown: results.length,
+      total: index.entries.length,
+    });
     renderGrid();
   }
 
   function update(next: AlbumQuery, { syncInputs = true } = {}): void {
     query = next;
-    const params = serializeQuery(query).toString();
+    const urlParams = serializeQuery(query);
+    const lang = new URLSearchParams(location.search).get('lang');
+    if (lang) urlParams.set('lang', lang);
+    const params = urlParams.toString();
     // Keep the hash (a card route) when only the query string changes.
     history.replaceState(
       null,
@@ -212,7 +236,7 @@ export function mountAlbum(root: HTMLElement): void {
     );
     if (syncInputs) sync();
     else {
-      clear.hidden = params === '';
+      clear.hidden = serializeQuery(query).size === 0;
     }
     apply();
   }
@@ -250,7 +274,7 @@ export function mountAlbum(root: HTMLElement): void {
   });
 
   root.replaceChildren(
-    h('header', {}, h('h1', { textContent: 'RO Card Album' })),
+    h('h1', { class: 'sr-only', textContent: t('app.title') }),
     toolbar,
     grid,
     empty,

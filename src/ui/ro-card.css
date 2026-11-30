@@ -15,7 +15,7 @@
   border-radius: 6px;
   outline: 1px solid var(--border);
   background-color: #f9fafb;
-  background-image: var(--bg-image), var(--bg-color);
+  background-image: var(--bg-active, var(--bg-image)), var(--bg-color);
   background-repeat: no-repeat;
   background-size:
     100% auto,
@@ -30,6 +30,7 @@
 :host([size='lg']) .card,
 :host(:not([size])) .card {
   --mask: url(../assets/icons/card_mask_large.png);
+  --bg-active: var(--bg-image-large, var(--bg-image));
 }
 
 .art {
@@ -140,6 +141,7 @@
   scrollbar-width: thin;
 }
 
+:host([size='xs']) .effect,
 :host([size='sm']) .effect {
   display: none;
 }
@@ -156,6 +158,7 @@
 .f-normal {
   --border: #d1d5db;
   --bg-image: url(../assets/icons/bg_normal.png);
+  --bg-image-large: url(../assets/icons/bg_normal_large.png);
   --bg-color: linear-gradient(#f9fafb 0%, #e5e7eb 100%);
   --chip: rgb(249 250 251 / 65%);
   --title: #030712;
@@ -166,6 +169,7 @@
 .f-mvp {
   --border: #eca418;
   --bg-image: url(../assets/icons/bg_mvp.png);
+  --bg-image-large: url(../assets/icons/bg_mvp_large.png);
   --bg-color: linear-gradient(150.64deg, #ffe155 0%, #eca418 24.04%, #ffe155 100%);
   --chip: rgb(255 233 136 / 65%);
   --title: #7a4001;
@@ -176,6 +180,7 @@
 .f-boss {
   --border: #6b0c0c;
   --bg-image: url(../assets/icons/bg_boss.png);
+  --bg-image-large: url(../assets/icons/bg_boss_large.png);
   --bg-color: linear-gradient(180deg, #c21414 0%, #6b0c0c 100%);
   --chip: rgb(255 203 203 / 65%);
   --title: #eeb3b3;
@@ -186,6 +191,7 @@
 .f-event {
   --border: #086708;
   --bg-image: url(../assets/icons/bg_event.png);
+  --bg-image-large: url(../assets/icons/bg_event_large.png);
   --bg-color: linear-gradient(180deg, #289728 0%, #086708 100%);
   --chip: rgb(133 230 133 / 65%);
   --title: #f9fafb;
@@ -211,15 +217,18 @@
 
 .f-sealed {
   --bg-image: url(../assets/icons/bg_sealed.png);
+  --bg-image-large: url(../assets/icons/bg_sealed_large.png);
 }
 
 .f-enhanced {
   --bg-image: url(../assets/icons/bg_enhanced.png);
+  --bg-image-large: url(../assets/icons/bg_enhanced_large.png);
 }
 
 .f-collab {
   --border: #000e54;
   --bg-image: url(../assets/icons/bg_collab.png);
+  --bg-image-large: url(../assets/icons/bg_collab_large.png);
   --bg-color: linear-gradient(#0d42c4 0%, #0c1d77 100%);
   --chip: rgb(163 188 250 / 65%);
   --title: #f9fafb;
