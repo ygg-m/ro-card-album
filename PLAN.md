@@ -25,7 +25,7 @@ Rebuild of the existing Angular 18 card viewer as a static vanilla TypeScript ap
 | Data pipeline                | `Python Scripts/`                                        | Divine Pride API + page scrape + kRO GRF extraction. Becomes an offline "refresh data" tool, not ported to TS |
 | Card data                    | `Python Scripts/card_data.json`                          | 1,292 cards: name, description, class, socket position, suffix, element, sources                              |
 | Monster / map / element data | `monster_data.json`, `map_data.json`, `element_map.json` |                                                                                                               |
-| Art                          | `src/assets/card/{original,jpg,upscale}`                 | ~6,500 files                                                                                                  |
+| Art                          | `src/assets/card/{original,webp,webp-2x}`                | BMP originals, derived WebP, and 2x upscaled WebP                                                             |
 | Card design                  | `src/assets/icons/card_mask*.png`, `bg_*.png`            | Backgrounds for 9 classes                                                                                     |
 | Hosting                      | `firebase.json`, `.firebaserc`, `.github/`               | Site `rocardalbum`                                                                                            |
 | Angular app                  | `src/app/`                                               | Reference for design and CSS until the new app reaches parity                                                 |
@@ -138,7 +138,7 @@ type Source =
 
 ## 10. Assets (settled)
 
-- **Card Art:** `src/assets/card/original/*.bmp` is the source of truth (1,308 files, 198 MB). `card/jpg` and `card/upscale` are not used and are gitignored (`card/upscale` is 2.5 GB of Real-ESRGAN tooling).
+- **Card Art:** `src/assets/card/original/*.bmp` is the source of truth (1,308 files, 198 MB). `card/webp` (derived) and `card/webp-2x` (Real-ESRGAN 2x upscales, shown when the "upscaled Art" settings are on) are committed. `card/jpg` and `card/upscale` (2.5 GB of Real-ESRGAN tooling) are gitignored; `npm run art` builds `webp-2x` from the latter when present.
 - **Sprites** (`sprites/monster`) and **items** (`items`) are used by the old app and kept for Source Monsters and Card Albums.
 - **Maps** (72 MB): kept. Card detail shows where a Source Monster spawns, using the map images.
 - **Risk:** the grid loading BMPs at about 150 KB each is heavy. Lazy-load them. If the grid is slow, derive small WebP thumbnails at build time and keep the BMPs as the source (not committed).

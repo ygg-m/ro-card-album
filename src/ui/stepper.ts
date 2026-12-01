@@ -1,3 +1,4 @@
+import { stepAvailability, stepIndex } from '../model/stepper';
 import { h } from './dom';
 import { t } from './locale';
 
@@ -20,8 +21,8 @@ export function withStepper(control: HTMLInputElement | HTMLSelectElement): {
     });
     b.addEventListener('click', () => {
       if (isSelect) {
-        const next = control.selectedIndex + delta;
-        if (next < 0 || next >= control.options.length) return;
+        const next = stepIndex(control.selectedIndex, delta, control.options.length);
+        if (next === null) return;
         control.selectedIndex = next;
         control.dispatchEvent(new Event('change', { bubbles: true }));
       } else {
@@ -38,8 +39,9 @@ export function withStepper(control: HTMLInputElement | HTMLSelectElement): {
 
   const refresh = (): void => {
     if (isSelect) {
-      minus.disabled = control.disabled || control.selectedIndex <= 0;
-      plus.disabled = control.disabled || control.selectedIndex >= control.options.length - 1;
+      const { prev, next } = stepAvailability(control.selectedIndex, control.options.length);
+      minus.disabled = control.disabled || !prev;
+      plus.disabled = control.disabled || !next;
     } else {
       minus.disabled = control.disabled || Number(control.value) <= Number(control.min);
       plus.disabled = control.disabled || Number(control.value) >= Number(control.max);

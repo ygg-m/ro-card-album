@@ -1,6 +1,6 @@
 # RO Card Album
 
-A browsable album of every Ragnarök Online card: search and filter the Album, then open a card to see its effect, Socket Position, and where to get it (Source Monsters with spawn maps, Card Albums). Available in English and Brazilian Portuguese, with a light and a dark theme.
+A browsable album of every Ragnarök Online card: search and filter the Album, then open a card to see its effect, Socket Position, and where to get it (Source Monsters with spawn maps, Card Albums). Available in English and Brazilian Portuguese, with a light and a dark theme. A settings panel in the sidebar controls Card sizes, which Card layers show, upscaled Art, and the 3D tilt or glow on the detail Card. Settings are stored on the device only.
 
 Fan-made and non-commercial. See [Credits and legal](#credits-and-legal).
 
@@ -26,7 +26,7 @@ The app is plain TypeScript (`strict`) with Vite and no framework. Read [PLAN.md
 - `src/model/`: pure logic (filtering, sorting, URL state, formatting, translations), unit-tested with Vitest.
 - `src/ui/`: the DOM, including the `<ro-card>` custom element.
 - `src/data/`: generated app data. Never edit by hand; run `npm run data`.
-- `src/assets/`: game assets. `card/original/*.bmp` is the Art source of truth; the app shows the WebP files derived from it.
+- `src/assets/`: game assets. `card/original/*.bmp` is the Art source of truth; the app shows the WebP files derived from it (`card/webp`, plus `card/webp-2x` for upscaled Art).
 - `Python Scripts/`: the offline data refresh tool (Divine Pride and the kRO client files). It is not part of the build.
 
 ## Refreshing the data
