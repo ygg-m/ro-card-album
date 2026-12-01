@@ -28,8 +28,46 @@ export class RoCard extends HTMLElement {
   }
 
   connectedCallback(): void {
+    this.addEventListener('pointermove', this.#onMove);
+    this.addEventListener('pointerleave', this.#onLeave);
     this.#render();
   }
+
+  disconnectedCallback(): void {
+    this.removeEventListener('pointermove', this.#onMove);
+    this.removeEventListener('pointerleave', this.#onLeave);
+  }
+
+  #tiltFrame = 0;
+
+  /** Lean toward the pointer (max 14deg); glare is placed on the opposite side. */
+  readonly #onMove = (event: PointerEvent): void => {
+    if (!this.hasAttribute('tilt') || event.pointerType === 'touch') return;
+    const rect = this.getBoundingClientRect();
+    if (rect.width === 0 || rect.height === 0) return;
+    const x = Math.min(1, Math.max(0, (event.clientX - rect.left) / rect.width));
+    const y = Math.min(1, Math.max(0, (event.clientY - rect.top) / rect.height));
+    cancelAnimationFrame(this.#tiltFrame);
+    this.#tiltFrame = requestAnimationFrame(() => {
+      const max = 14;
+      this.setAttribute('tilting', '');
+      this.style.setProperty('--ry', `${((x - 0.5) * 2 * max).toFixed(2)}deg`);
+      this.style.setProperty('--rx', `${(-(y - 0.5) * 2 * max).toFixed(2)}deg`);
+      this.style.setProperty('--ang', `${(x * 360).toFixed(1)}deg`);
+      this.style.setProperty('--mx', `${(x * 100).toFixed(1)}%`);
+      this.style.setProperty('--my', `${(y * 100).toFixed(1)}%`);
+      this.style.setProperty('--gx', `${((1 - x) * 100).toFixed(1)}%`);
+      this.style.setProperty('--gy', `${((1 - y) * 100).toFixed(1)}%`);
+      this.style.setProperty('--glare', '1');
+    });
+  };
+
+  readonly #onLeave = (): void => {
+    cancelAnimationFrame(this.#tiltFrame);
+    this.removeAttribute('tilting');
+    for (const name of ['--rx', '--ry', '--ang', '--mx', '--my', '--gx', '--gy', '--glare'])
+      this.style.removeProperty(name);
+  };
 
   attributeChangedCallback(): void {
     if (this.isConnected) this.#render();
@@ -76,6 +114,7 @@ export class RoCard extends HTMLElement {
       }
       frame.append(effect);
     }
+    frame.append(el('div', 'foil'), el('div', 'glare'));
     this.#root.replaceChildren(style, frame);
 
     this.#art = art;

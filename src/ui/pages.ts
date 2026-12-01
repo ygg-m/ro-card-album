@@ -98,6 +98,7 @@ export function renderCardPage(id: number): HTMLElement {
 
   const big = document.createElement('ro-card');
   big.setAttribute('card-id', String(id));
+  big.setAttribute('tilt', '');
   big.setAttribute('size', resolveDetailCardSize(getConfig().detailCardSize, isNarrow()));
 
   const properties = h('dl', { class: 'props' });
