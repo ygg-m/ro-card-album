@@ -22,7 +22,7 @@ const ptBr = LocaleSchema.parse(load('locales/pt-BR.json'));
 
 describe('cards.json', () => {
   it('has the expected number of cards', () => {
-    // 1,292 in the source minus 26 with no data at all (see report.json).
+    // 1,292 in the source minus 15 with no usable data (see report.json).
     expect(cards.length).toBeGreaterThan(1250);
     expect(new Set(cards.map((c) => c.id)).size).toBe(cards.length);
   });
@@ -90,5 +90,25 @@ describe('pt-BR Locale', () => {
   it('only has entries for cards that exist', () => {
     const ids = new Set(cards.map((c) => String(c.id)));
     for (const id of Object.keys(ptBr.cards)) expect(ids.has(id), `card ${id}`).toBe(true);
+  });
+});
+
+describe('report.json', () => {
+  // A data refresh may fix gaps but must not add new ones. When a refresh improves a number,
+  // lower the limit here so the gain is kept.
+  const report = load('report.json') as {
+    excludedCards: unknown[];
+    unknownSocketPosition: unknown[];
+    cardNamesNotLatin: unknown[];
+    monstersNamedFromDbname: unknown[];
+    ptBrCoverage: { have: number; total: number };
+  };
+
+  it('does not get worse than the known gaps', () => {
+    expect(report.excludedCards.length).toBeLessThanOrEqual(15);
+    expect(report.unknownSocketPosition.length).toBeLessThanOrEqual(46);
+    expect(report.cardNamesNotLatin.length).toBeLessThanOrEqual(57);
+    expect(report.monstersNamedFromDbname.length).toBeLessThanOrEqual(32);
+    expect(report.ptBrCoverage.total - report.ptBrCoverage.have).toBeLessThanOrEqual(3);
   });
 });

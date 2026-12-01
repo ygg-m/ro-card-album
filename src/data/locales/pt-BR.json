@@ -3084,6 +3084,14 @@
    "name": "Carta Fofinho",
    "description": "HP máx. +10%.\n--------------------------\nA cada 2 refinos:\nAGI +1.\nVelocidade de ataque +1%."
   },
+  "27153": {
+   "name": "Golden Thief Bug Card",
+   "description": "MDEF +250.\nPhysical Defense -90%."
+  },
+  "27154": {
+   "name": "Maya Card",
+   "description": "Ghost-Property/Wind-Property Resistance +20%.\nFire-Property/Shadow-Property Resistance -15%.\nPhysical Damage Taken from Human/Brute Enemies -30%."
+  },
   "27157": {
    "name": "Carta Leshij",
    "description": "Dano físico contra oponentes da propriedade Terra e Água +5%.\nResistência a oponentes da propriedade Terra e Água -5%.\nRefino +9 ou mais:\nDano físico contra oponentes da propriedade Terra e Água +5% adicional."
@@ -3228,6 +3236,18 @@
    "name": "Carta Autógrafo de Spica",
    "description": "“Esse grande dia, um dia chegará.”\n- Spica Nerius"
   },
+  "27206": {
+   "name": "Doppelganger Card",
+   "description": "ASPD increases (After Attack Delay -15%)."
+  },
+  "27207": {
+   "name": "Moonlight Flower Card",
+   "description": "Grants unlimited Movement Speed Increase."
+  },
+  "27208": {
+   "name": "Osiris Card",
+   "description": "Restores all HP and SP upon revival.\nReceived Heal Amount +20%."
+  },
   "27209": {
    "name": "Carta Rainha Scaraba Selada",
    "description": "Dano físico contra Scarabas +15%.\n-------------------------\nRefino +15 ou mais:\nDano físico contra Scarabas +10% adicional.\n-------------------------\nScarabas afetados:\nScaraba Chifre, Chifres Duplos, Scaraba Galhado, Scaraba Ancinho, Ovo de Scaraba Chifre, Ovo de Chifres Duplos, Ovo de Scaraba Galhado, Ovo de Scaraba Ancinho, Rainha Scaraba e todas as versões douradas, Scaraba Ancinho Feroz, Scaraba Chifre Ágil e Scaraba Galhado Fugaz."
@@ -3359,6 +3379,38 @@
   "27265": {
    "name": "Carta Fanático das Trevas",
    "description": "Dano físico e mágico contra oponentes de propriedade Maldito e Sombrio +30%.\nDano físico e mágico contra oponentes de propriedade Fogo e Sagrado -30%.\n-------------------------\nConjunto\n[Carta Sombras das Trevas]\nResistência a oponentes de propriedade Maldito e Sombrio +15%.\nDano físico e mágico contra oponentes de propriedade Maldito e Sombrio +15% adicional."
+  },
+  "27266": {
+   "name": "Hunter Fly Card",
+   "description": "Physical attacks have a 5% chance to restore 100 HP every second for 5 seconds."
+  },
+  "27267": {
+   "name": "Phreeoni Card",
+   "description": "HIT +100."
+  },
+  "27268": {
+   "name": "Dracula Card",
+   "description": "Physical/Magical attacks have a 10% chance to restore 20 SP every second for 7 seconds."
+  },
+  "27270": {
+   "name": "Extra Joker Card",
+   "description": "Each refine on Shield grants MDEF +10.\nWhen equipped with Joker Card, physical/magical attacks have a chance to transform you into Joker for 7 seconds.\nDuring transformation: ATK +70, MATK +70, loses 77 HP and 7 SP per second."
+  },
+  "27271": {
+   "name": "Erzsebet Card",
+   "description": "Raises MATK by 4 per shield refine.\nWhen equipped together with Bathory Card, increases INT by 1 per armor refine."
+  },
+  "27272": {
+   "name": "Jeniffer Card",
+   "description": "Reduces Ranged Physical Damage Taken by 5%, and by an additional 1% per armor refine.\nWhen equipped together with Penomena Card, increases ASPD by 1 per 2 shield refines."
+  },
+  "27273": {
+   "name": "Orc General Card",
+   "description": "While using a blunt weapon, increases CRIT by 1 per weapon refine, and at +10 increases Critical Damage by 10%.\nWhile using a knuckle, reduces After Attack Delay by 1% per refine, and at +10 increases ASPD by 2.\nWhen equipped together with High Orc Card, grants ASPD +2 and ATK +25."
+  },
+  "27274": {
+   "name": "Sieglouse Card",
+   "description": "ASPD +2.\nWhen equipped together with Arclouse Card, increases FLEE by 2 per shield refine."
   },
   "27286": {
    "name": "Carta Ursinhos Coloridos",
@@ -5043,14 +5095,6 @@
   "300533": {
    "name": "Encroached Tan Card",
    "description": "Increases physical damage against normal and boss type enemies by 30%, MaxHP - 15%.\nEvery refine rate, Atk + 1%, P.Atk + 1."
-  },
-  "1001592": {
-   "name": "Condensed Magical Rune Stone",
-   "description": "A stone slab that extracts faint magical power\nand concentrates it in one place using runic characters.\nIt seems difficult to restore it to its original state.\nWeight: 0"
-  },
-  "1001595": {
-   "name": "Sealed Rune Stone",
-   "description": "A stone slab with magical power infused into an unstable rune using a rune seal.\nIt seems difficult to return it to its original state.\nWeight: 0"
   }
  },
  "monsters": {},

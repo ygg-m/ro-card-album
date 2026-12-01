@@ -17,6 +17,7 @@ export interface RawCard {
   description?: string | null;
   type?: string;
   compositionPos?: string | null;
+  originalDescription?: string | null;
   cardSuffix?: string | null;
   cardPrefix?: string | null;
   dateAdded?: string | null;
@@ -80,6 +81,12 @@ export function normalizeSocketPosition(raw: string | null | undefined): SocketP
   const key = raw.trim().toLowerCase();
   if (key.startsWith('accessory') || key.startsWith('accessary')) return 'accessory';
   return SOCKET_POSITION_ALIASES[key] ?? 'unknown';
+}
+
+/** "Equip : ^777777weapon^000000" or "Equipped on : Shield" in an effect text -> a Socket Position. */
+export function socketPositionFromText(text: string | null | undefined): SocketPosition {
+  const match = /Equip(?:ped on|ment)?\s*:\s*(?:\^[0-9a-f]{6})?\s*([A-Za-z]+)/i.exec(text ?? '');
+  return match?.[1] ? normalizeSocketPosition(match[1]) : 'unknown';
 }
 
 /** "QE_PORING" -> "Qe Poring". Used only when no English monster name exists. */
@@ -193,7 +200,11 @@ export function normalizeCards(
       chance,
     }));
 
-    const socketPosition = normalizeSocketPosition(card.compositionPos);
+    let socketPosition = normalizeSocketPosition(card.compositionPos);
+    if (socketPosition === 'unknown') {
+      socketPosition = socketPositionFromText(`${card.description ?? ''}
+${card.originalDescription ?? ''}`);
+    }
     if (socketPosition === 'unknown') out.unknownSocketPosition.push(id);
     if (!isLatinText(card.name)) out.cardNamesNotLatin.push(id);
 

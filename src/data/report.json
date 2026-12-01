@@ -2,111 +2,66 @@
  "excludedCards": [
   {
    "id": 4611,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+   "reason": "Divine Pride has only a placeholder name (\"Item #id\")"
   },
   {
    "id": 4612,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+   "reason": "Divine Pride has only a placeholder name (\"Item #id\")"
   },
   {
    "id": 4613,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+   "reason": "Divine Pride has only a placeholder name (\"Item #id\")"
   },
   {
    "id": 4614,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+   "reason": "Divine Pride has only a placeholder name (\"Item #id\")"
   },
   {
    "id": 4615,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+   "reason": "Divine Pride has only a placeholder name (\"Item #id\")"
   },
   {
    "id": 4616,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+   "reason": "Divine Pride has only a placeholder name (\"Item #id\")"
   },
   {
    "id": 4617,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+   "reason": "Divine Pride has only a placeholder name (\"Item #id\")"
   },
   {
    "id": 4618,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+   "reason": "Divine Pride has only a placeholder name (\"Item #id\")"
   },
   {
    "id": 4619,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+   "reason": "Divine Pride has only a placeholder name (\"Item #id\")"
   },
   {
    "id": 4620,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+   "reason": "Divine Pride has only a placeholder name (\"Item #id\")"
   },
   {
    "id": 4621,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+   "reason": "Divine Pride has only a placeholder name (\"Item #id\")"
   },
   {
    "id": 4622,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
-  },
-  {
-   "id": 27153,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
-  },
-  {
-   "id": 27154,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
-  },
-  {
-   "id": 27206,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
-  },
-  {
-   "id": 27207,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
-  },
-  {
-   "id": 27208,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
-  },
-  {
-   "id": 27266,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
-  },
-  {
-   "id": 27267,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
-  },
-  {
-   "id": 27268,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+   "reason": "Divine Pride has only a placeholder name (\"Item #id\")"
   },
   {
    "id": 27269,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+   "reason": "Divine Pride has only a placeholder name (\"Item #id\")"
   },
   {
-   "id": 27270,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+   "id": 1001592,
+   "reason": "unknown Card Class \"rune\""
   },
   {
-   "id": 27271,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
-  },
-  {
-   "id": 27272,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
-  },
-  {
-   "id": 27273,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
-  },
-  {
-   "id": 27274,
-   "reason": "no data in card_data.json (re-run \"2 - Process Cards.py\")"
+   "id": 1001595,
+   "reason": "unknown Card Class \"rune\""
   }
  ],
  "unknownSocketPosition": [
-  4536,
   27163,
   27165,
   27166,
@@ -152,9 +107,7 @@
   101837,
   300006,
   300019,
-  300020,
-  1001592,
-  1001595
+  300020
  ],
  "cardNamesNotLatin": [
   4478,
@@ -249,10 +202,10 @@
   21978,
   22359
  ],
- "monstersWithoutDropRate": 6,
+ "monstersWithoutDropRate": 11,
  "duplicateAlbumEntriesMerged": 405,
  "ptBrCoverage": {
-  "have": 1263,
-  "total": 1266
+  "have": 1274,
+  "total": 1277
  }
 }

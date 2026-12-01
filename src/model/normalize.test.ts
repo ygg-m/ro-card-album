@@ -4,6 +4,7 @@ import {
   normalizeCards,
   normalizeMonsters,
   normalizeSocketPosition,
+  socketPositionFromText,
   prettifyDbName,
   type RawCard,
 } from './normalize';
@@ -166,5 +167,20 @@ describe('normalizeMonsters', () => {
     expect(names['2']?.name).toBe('Old Name');
     expect(names['3']?.name).toBe('Qe C');
     expect(namedFromDbname).toEqual([3]);
+  });
+});
+
+describe('socketPositionFromText', () => {
+  it('reads the position from the effect text', () => {
+    expect(socketPositionFromText('ATK + 15.\nEquip : ^777777weapon^000000')).toBe('weapon');
+    expect(socketPositionFromText('Type : Card\nEquipped on : ^777777Shield^000000')).toBe(
+      'shield',
+    );
+    expect(socketPositionFromText('Equipped on : Accessory')).toBe('accessory');
+  });
+
+  it('is unknown when the text has no position', () => {
+    expect(socketPositionFromText('equipment is refined to +15 or above')).toBe('unknown');
+    expect(socketPositionFromText(null)).toBe('unknown');
   });
 });

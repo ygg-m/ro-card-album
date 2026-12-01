@@ -3096,6 +3096,14 @@
    "name": "Cutie Card",
    "description": "Agi + 1 per 2 upgrade levels of the compounded item.\nMax HP + 10%\nAspd + 1% per 2 upgrade levels of the compounded item."
   },
+  "27153": {
+   "name": "Golden Thief Bug Card",
+   "description": ""
+  },
+  "27154": {
+   "name": "Maya Card",
+   "description": ""
+  },
   "27157": {
    "name": "Wood Goblin Card",
    "description": "Increases physical damage inflicted on Water and Earth elemental monsters by 5%.\nRefine Level +9, Increases physical damage inflicted on Water and Earth elemental monsters by an additional 5%.\nCard : ^777777Card^000000"
@@ -3240,6 +3248,18 @@
    "name": "Spica Card",
    "description": ""
   },
+  "27206": {
+   "name": "Doppelganger Card",
+   "description": ""
+  },
+  "27207": {
+   "name": "Moonlight Flower Card",
+   "description": ""
+  },
+  "27208": {
+   "name": "Osiris Card",
+   "description": ""
+  },
   "27209": {
    "name": "Sealed Q Scaraba Card",
    "description": "Increases physical damage on Scaraba monsters by 15%.\nAdds a chance of gaining Scaraba Scroll when a monster is killed.\nIf compounded equipment is refined to +15 or above, increases physical damage on Scaraba monsters by 25% instead."
@@ -3371,6 +3391,38 @@
   "27265": {
    "name": "Evil Fanatics Card",
    "description": "Increases physical damage on Undead property targets by 30%.\nIncreases physical damage on Shadow property targets by 30%.\nIncreases magic damage on Undead property targets by 30%.\nIncreases magic damage on Shadow property targets by 30%.\nReduces physical damage on Holy property targets by 30%.\nReduces physical damage on Fire property targets by 30%.\nReduces magic damage on Holy property targets by 30%.\nReduces magic damage on Fire property targets by 30%.\n^800080Set Bonus^000000\n^008080Evil Shadow Card^000000\n^008080Evil Fanatics Card^000000\nReduces damage taken from Undead property attacks by 15%.\nReduces damage taken from Shadow property attacks by 15%.\nIncreases physical damage on Undead property targets by 15%.\nIncreases physical damage on Shadow property targets by 15%.\nIncreases magic damage on Undead property targets by 15%.\nIncreases magic damage on Shadow property targets by 15%."
+  },
+  "27266": {
+   "name": "Hunter Fly Card",
+   "description": ""
+  },
+  "27267": {
+   "name": "Phreeoni Card",
+   "description": ""
+  },
+  "27268": {
+   "name": "Dracula Card",
+   "description": ""
+  },
+  "27270": {
+   "name": "Extra Joker Card",
+   "description": ""
+  },
+  "27271": {
+   "name": "Erzsebet Card",
+   "description": ""
+  },
+  "27272": {
+   "name": "Jeniffer Card",
+   "description": ""
+  },
+  "27273": {
+   "name": "Orc General Card",
+   "description": ""
+  },
+  "27274": {
+   "name": "Sieglouse Card",
+   "description": ""
   },
   "27286": {
    "name": "Colorful Teddy Bear Card",
@@ -5055,14 +5107,6 @@
   "300533": {
    "name": "Devouring Tan Card",
    "description": "Increases physical damage against normal and boss type enemies by 30%, MaxHP - 15%.\nEvery refine rate, Atk + 1%, P.Atk + 1."
-  },
-  "1001592": {
-   "name": "Condensed Magical Rune Stone",
-   "description": "희미한 마력을 추출하여\n룬 문자를 이용해 한곳에 응축시킨 석판.\n원래 상태로 돌이키기는 힘들어 보인다."
-  },
-  "1001595": {
-   "name": "Sealed Rune Stone",
-   "description": "불안정한 룬에 룬 인장으로 마력을 주입시킨 석판.\n원래 상태로 돌아가기는 힘들어 보인다."
   }
  },
  "monsters": {

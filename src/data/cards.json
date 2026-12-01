@@ -20683,7 +20683,7 @@
   "id": 4536,
   "aegisName": "Sealed_Atroce_Card",
   "class": "sealed",
-  "socketPosition": "unknown",
+  "socketPosition": "weapon",
   "suffix": "Half_Beast",
   "sources": [
    {
@@ -26530,6 +26530,22 @@
   "art": "card/original/27152.bmp"
  },
  {
+  "id": 27153,
+  "aegisName": "Golden_Bug_Card_Z",
+  "class": "mvp",
+  "socketPosition": "shield",
+  "sources": [],
+  "art": "card/original/27153.bmp"
+ },
+ {
+  "id": 27154,
+  "aegisName": "Maya_Card_Z",
+  "class": "mvp",
+  "socketPosition": "shield",
+  "sources": [],
+  "art": "card/original/27154.bmp"
+ },
+ {
   "id": 27157,
   "aegisName": "Wood_Goblin_Card",
   "class": "normal",
@@ -27581,6 +27597,30 @@
   "art": "card/original/27203.bmp"
  },
  {
+  "id": 27206,
+  "aegisName": "Doppelganger_Card_Z",
+  "class": "mvp",
+  "socketPosition": "accessory",
+  "sources": [],
+  "art": "card/original/27206.bmp"
+ },
+ {
+  "id": 27207,
+  "aegisName": "Moonlight_Card_Z",
+  "class": "mvp",
+  "socketPosition": "accessory",
+  "sources": [],
+  "art": "card/original/27207.bmp"
+ },
+ {
+  "id": 27208,
+  "aegisName": "Osiris_Card_Z",
+  "class": "mvp",
+  "socketPosition": "accessory",
+  "sources": [],
+  "art": "card/original/27208.bmp"
+ },
+ {
   "id": 27209,
   "aegisName": "SLD_Q_Scaraba_Card",
   "class": "sealed",
@@ -28556,6 +28596,95 @@
   ],
   "dateAdded": "2019-02-01",
   "art": "card/original/27265.bmp"
+ },
+ {
+  "id": 27266,
+  "aegisName": "Hunter_Fly_Card_Z",
+  "class": "normal",
+  "socketPosition": "weapon",
+  "sources": [],
+  "art": "card/original/27266.bmp"
+ },
+ {
+  "id": 27267,
+  "aegisName": "Phreeoni_Card_Z",
+  "class": "mvp",
+  "socketPosition": "accessory",
+  "sources": [],
+  "art": "card/original/27267.bmp"
+ },
+ {
+  "id": 27268,
+  "aegisName": "Dracula_Card_Z",
+  "class": "mvp",
+  "socketPosition": "weapon",
+  "sources": [],
+  "art": "card/original/27268.bmp"
+ },
+ {
+  "id": 27270,
+  "aegisName": "Extra_Joker_Card_Z",
+  "class": "normal",
+  "socketPosition": "shield",
+  "sources": [
+   {
+    "kind": "monster",
+    "monsterId": 20175
+   }
+  ],
+  "art": "card/original/27270.bmp"
+ },
+ {
+  "id": 27271,
+  "aegisName": "Erzsebet_Card_Z",
+  "class": "normal",
+  "socketPosition": "shield",
+  "sources": [
+   {
+    "kind": "monster",
+    "monsterId": 20176
+   }
+  ],
+  "art": "card/original/27271.bmp"
+ },
+ {
+  "id": 27272,
+  "aegisName": "Jeniffer_Card_Z",
+  "class": "normal",
+  "socketPosition": "armor",
+  "sources": [
+   {
+    "kind": "monster",
+    "monsterId": 20177
+   }
+  ],
+  "art": "card/original/27272.bmp"
+ },
+ {
+  "id": 27273,
+  "aegisName": "General_Orc_Card_Z",
+  "class": "normal",
+  "socketPosition": "weapon",
+  "sources": [
+   {
+    "kind": "monster",
+    "monsterId": 20178
+   }
+  ],
+  "art": "card/original/27273.bmp"
+ },
+ {
+  "id": 27274,
+  "aegisName": "SiegLouse_Card_Z",
+  "class": "normal",
+  "socketPosition": "footgear",
+  "sources": [
+   {
+    "kind": "monster",
+    "monsterId": 20179
+   }
+  ],
+  "art": "card/original/27274.bmp"
  },
  {
   "id": 27286,
@@ -39088,23 +39217,5 @@
   ],
   "dateAdded": "2024-04-03",
   "art": "card/original/300533.bmp"
- },
- {
-  "id": 1001592,
-  "aegisName": "R_Core_Rune",
-  "class": "normal",
-  "socketPosition": "unknown",
-  "sources": [],
-  "dateAdded": "2024-02-07",
-  "art": "card/original/1001592.bmp"
- },
- {
-  "id": 1001595,
-  "aegisName": "R_Sealed_Rune",
-  "class": "sealed",
-  "socketPosition": "unknown",
-  "sources": [],
-  "dateAdded": "2024-02-07",
-  "art": "card/original/1001595.bmp"
  }
 ]
