@@ -1,7 +1,7 @@
 import { EMPTY_QUERY, KEYWORDS, SORT_KEYS, buildIndex, queryAlbum } from '../model/album';
 import type { AlbumQuery, SortKey } from '../model/album';
 import { parseQuery, serializeQuery } from '../model/album-url';
-import { CARD_HEIGHT, CARD_SIZE_SCALE, CARD_WIDTH } from '../model/card-view';
+import { CARD_HEIGHT, CARD_SIZES, CARD_SIZE_SCALE, CARD_WIDTH } from '../model/card-view';
 import { resolveAlbumCardSize, resolveFiltersOpen } from '../model/config';
 import { CARD_CLASSES, SOCKET_POSITIONS } from '../model/schema';
 import type { Card } from '../model/schema';
@@ -13,7 +13,7 @@ import {
   getMonsters,
 } from './card-store';
 import { setActiveCardList } from './card-list';
-import { getConfig, onConfigChange } from './config';
+import { getConfig, onConfigChange, setConfig } from './config';
 import { h } from './dom';
 import { t } from './locale';
 import { isNarrow, onNarrowChange } from './viewport';
@@ -23,8 +23,11 @@ const SOURCE_KINDS = ['monster', 'item'] as const;
 
 type ChipKey = 'classes' | 'positions' | 'elements' | 'sourceKinds' | 'keywords';
 
-/** Mount the Album. `refresh` re-checks which cards to load after the Album is un-hidden. */
-export function mountAlbum(root: HTMLElement): { refresh: () => void } {
+/**
+ * Mount the Album grid into `root`. The controls (search, filters, card size) come back as
+ * `toolbar` for the sidebar. `refresh` re-checks which cards to load after the Album is un-hidden.
+ */
+export function mountAlbum(root: HTMLElement): { refresh: () => void; toolbar: HTMLElement } {
   const index = buildIndex(getAllCards(), getCardTexts(), getMonsters(), getBaseCardTexts());
   let query = parseQuery(new URLSearchParams(location.search));
   let results: Card[] = [];
@@ -92,16 +95,39 @@ export function mountAlbum(root: HTMLElement): { refresh: () => void } {
   const count = h('p', { class: 'count', ariaLive: 'polite' });
   const clear = h('button', { type: 'button', class: 'clear', textContent: t('album.clear') });
   const filters = h('details', { class: 'filters' });
+  const sizeSlider = h('input', {
+    type: 'range',
+    min: '0',
+    max: String(CARD_SIZES.length - 1),
+    step: '1',
+    ariaLabel: t('slider.cardSize'),
+  });
+  const sizeName = h('span', { class: 'size-name' });
+  const sizeReset = h('button', {
+    type: 'button',
+    class: 'cfg-reset',
+    textContent: '↺',
+    title: t('settings.reset'),
+    ariaLabel: t('settings.reset'),
+  });
+  const sizeControl = h(
+    'label',
+    { class: 'size-control' },
+    h('span', { class: 'size-title' }, t('slider.cardSize'), ': ', sizeName),
+    h('span', { class: 'size-row' }, sizeSlider, sizeReset),
+  );
   const toolbar = h(
     'div',
     { class: 'toolbar' },
+    sizeControl,
     h('div', { class: 'row' }, search, sort, suffix, monster, monsterList),
     filters,
-    h('div', { class: 'row' }, count, clear),
+    h('div', { class: 'row result-row' }, count, clear),
   );
   filters.open = resolveFiltersOpen(getConfig().filters, isNarrow());
+  const filterBadge = h('span', { class: 'filter-badge', hidden: true });
   filters.append(
-    h('summary', { textContent: t('filters.toggle') }),
+    h('summary', {}, t('filters.toggle'), filterBadge),
     chipGroup(
       t('group.class'),
       'classes',
@@ -135,7 +161,8 @@ export function mountAlbum(root: HTMLElement): { refresh: () => void } {
 
   // Cells are placeholders until they are near the viewport and the page is not being flung.
   const cardSize = () => resolveAlbumCardSize(getConfig().albumCardSize, isNarrow());
-  const loader = createCellLoader({ cardSize });
+  const upscaled = () => getConfig().albumUpscaled === 'on';
+  const loader = createCellLoader({ cardSize, upscaled });
 
   // Phones get smaller cards, and the Config can pick a size; resize the ones already mounted.
   const resizeCards = (): void => {
@@ -144,8 +171,20 @@ export function mountAlbum(root: HTMLElement): { refresh: () => void } {
     grid.style.setProperty('--cell-w', `${CARD_WIDTH * scale}px`);
     grid.style.setProperty('--cell-h', `${CARD_HEIGHT * scale}px`);
     grid.style.setProperty('--cell-gap', scale < 0.55 ? '8px' : '12px');
-    for (const card of grid.querySelectorAll('ro-card')) card.setAttribute('size', cardSize());
+    for (const card of grid.querySelectorAll('ro-card')) {
+      card.setAttribute('size', cardSize());
+      card.toggleAttribute('upscaled', upscaled());
+      card.refresh();
+    }
+    sizeSlider.value = String(CARD_SIZES.indexOf(cardSize()));
+    sizeName.textContent = t(`option.${cardSize()}`);
+    sizeReset.style.visibility = getConfig().albumCardSize === 'auto' ? 'hidden' : 'visible';
   };
+  sizeSlider.addEventListener('input', () => {
+    const size = CARD_SIZES[Number(sizeSlider.value)];
+    if (size) setConfig({ albumCardSize: size });
+  });
+  sizeReset.addEventListener('click', () => setConfig({ albumCardSize: 'auto' }));
   onNarrowChange(resizeCards);
   onConfigChange((config) => {
     resizeCards();
@@ -214,6 +253,9 @@ export function mountAlbum(root: HTMLElement): { refresh: () => void } {
       button.ariaPressed = String((query[group] as string[]).includes(value));
     }
     clear.hidden = serializeQuery(query).size === 0;
+    const active = [...chipButtons.values()].filter((b) => b.ariaPressed === 'true').length;
+    filterBadge.textContent = String(active);
+    filterBadge.hidden = active === 0;
   }
 
   function apply(): void {
@@ -240,9 +282,7 @@ export function mountAlbum(root: HTMLElement): { refresh: () => void } {
     );
     appliedSearch = location.search;
     if (syncInputs) sync();
-    else {
-      clear.hidden = serializeQuery(query).size === 0;
-    }
+    else clear.hidden = serializeQuery(query).size === 0;
     apply();
   }
 
@@ -282,13 +322,8 @@ export function mountAlbum(root: HTMLElement): { refresh: () => void } {
     apply();
   });
 
-  root.replaceChildren(
-    h('h1', { class: 'sr-only', textContent: t('app.title') }),
-    toolbar,
-    grid,
-    empty,
-  );
+  root.replaceChildren(h('h1', { class: 'sr-only', textContent: t('app.title') }), grid, empty);
   sync();
   apply();
-  return { refresh: () => loader.refresh() };
+  return { refresh: () => loader.refresh(), toolbar };
 }

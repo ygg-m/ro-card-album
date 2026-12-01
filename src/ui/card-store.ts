@@ -1,6 +1,6 @@
 import { buildReverseIndex } from '../model/detail';
 import type { ReverseIndex } from '../model/detail';
-import { webArtPath } from '../model/card-view';
+import { upscaledArtPath, webArtPath } from '../model/card-view';
 import type { Card, Monster } from '../model/schema';
 import cardsJson from '../data/cards.json';
 import monstersJson from '../data/monsters.json';
@@ -74,9 +74,19 @@ const artUrls = import.meta.glob<string>('../assets/card/webp/*.webp', {
   eager: true,
 });
 
+// Upscaled Art is optional: with no such folder the glob is empty and the normal Art is used.
+const upscaledUrls = import.meta.glob<string>('../assets/card/webp-2x/*.webp', {
+  query: '?url',
+  import: 'default',
+  eager: true,
+});
+
 /** The Art URL, or undefined when the file is not part of the build. */
-export function getArtUrl(card: Card): string | undefined {
-  return artUrls[`../assets/${webArtPath(card.art)}`];
+export function getArtUrl(card: Card, upscaled = false): string | undefined {
+  return (
+    (upscaled ? upscaledUrls[`../assets/${upscaledArtPath(card.art)}`] : undefined) ??
+    artUrls[`../assets/${webArtPath(card.art)}`]
+  );
 }
 
 // Eager URL lookups: a lazy glob would emit one tiny JS chunk per file.

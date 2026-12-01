@@ -21,6 +21,13 @@ describe('parseConfig', () => {
       albumCardSize: 'md',
       detailCardSize: 'auto',
       filters: 'open',
+      cardFrame: 'on',
+      cardSocket: 'on',
+      cardEffect: 'on',
+      detailUpscaled: 'on',
+      albumUpscaled: 'off',
+      detailTilt: 'on',
+      detailGlow: 'on',
     });
   });
 

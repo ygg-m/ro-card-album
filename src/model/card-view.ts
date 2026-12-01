@@ -35,6 +35,11 @@ export function webArtPath(art: string): string {
   return art.replace(/^card\/original\/(.+)\.bmp$/i, 'card/webp/$1.webp');
 }
 
+/** The 2x upscaled Art (`npm run art`): "card/original/4001.bmp" -> "card/webp-2x/4001.webp". */
+export function upscaledArtPath(art: string): string {
+  return art.replace(/^card\/original\/(.+)\.bmp$/i, 'card/webp-2x/$1.webp');
+}
+
 export const CARD_SIZES = ['xs', 'sm', 'md', 'lg'] as const;
 export type CardSize = (typeof CARD_SIZES)[number];
 

@@ -48,6 +48,24 @@
   mask: none;
 }
 
+/* Config layers: each can be switched off on its own. */
+.no-frame {
+  outline: none;
+  background: none;
+  box-shadow: none;
+}
+
+.no-frame .art {
+  -webkit-mask: none;
+  mask: none;
+}
+
+.no-frame .title,
+.no-socket .badges,
+.no-effect .effect {
+  display: none;
+}
+
 .title {
   position: absolute;
   inset: 0 0 auto 0;
@@ -147,8 +165,10 @@
   display: none;
 }
 
-/* Interactive tilt (`tilt` attribute): the card leans toward the pointer, glare sits opposite. */
-:host([tilt]) {
+/* Interactive tilt (`tilt` attribute): the card leans toward the pointer, glare sits opposite.
+   The `glow` attribute is the same lighting without the lean: it trails the pointer. */
+:host([tilt]),
+:host([glow]) {
   --rx: 0deg;
   --ry: 0deg;
   --ang: 0deg;
@@ -181,7 +201,10 @@
 
 :host([tilt]) .f-mvp > .foil,
 :host([tilt]) .f-boss > .foil,
-:host([tilt]) .f-essence > .foil {
+:host([tilt]) .f-essence > .foil,
+:host([glow]) .f-mvp > .foil,
+:host([glow]) .f-boss > .foil,
+:host([glow]) .f-essence > .foil {
   display: block;
   position: absolute;
   inset: 0;
@@ -257,7 +280,8 @@
   display: none;
 }
 
-:host([tilt]) .glare {
+:host([tilt]) .glare,
+:host([glow]) .glare {
   display: block;
   position: absolute;
   inset: 0;
@@ -281,7 +305,9 @@
   }
 
   :host([tilt]) .glare,
-  :host([tilt]) .foil {
+  :host([tilt]) .foil,
+  :host([glow]) .glare,
+  :host([glow]) .foil {
     display: none !important;
   }
 }

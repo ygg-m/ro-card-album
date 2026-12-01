@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { cardFrame, isCardSize, parseEffect, webArtPath } from './card-view';
+import { cardFrame, isCardSize, parseEffect, upscaledArtPath, webArtPath } from './card-view';
 import { CARD_CLASSES } from './schema';
 
 describe('cardFrame', () => {
@@ -25,6 +25,10 @@ describe('webArtPath', () => {
   it('points at the WebP made from the BMP', () => {
     expect(webArtPath('card/original/4001.bmp')).toBe('card/webp/4001.webp');
     expect(webArtPath('card/original/101522.BMP')).toBe('card/webp/101522.webp');
+  });
+
+  it('points at the upscaled WebP', () => {
+    expect(upscaledArtPath('card/original/4001.bmp')).toBe('card/webp-2x/4001.webp');
   });
 });
 

@@ -1,12 +1,8 @@
-/** Hash routes: `#/` (Album), `#/card/4001`, `#/monster/1002`, `#/settings`. */
+/** Hash routes: `#/` (Album), `#/card/4001`, `#/monster/1002`. */
 export type Route =
-  | { page: 'album' }
-  | { page: 'settings' }
-  | { page: 'card'; id: number }
-  | { page: 'monster'; id: number };
+  { page: 'album' } | { page: 'card'; id: number } | { page: 'monster'; id: number };
 
 export function parseRoute(hash: string): Route {
-  if (/^#?\/settings\/?$/.test(hash)) return { page: 'settings' };
   const match = /^#?\/(card|monster)\/(\d+)\/?$/.exec(hash);
   if (match) {
     const id = Number(match[2]);
@@ -17,7 +13,6 @@ export function parseRoute(hash: string): Route {
 
 export function routeHref(route: Route): string {
   if (route.page === 'album') return '#/';
-  if (route.page === 'settings') return '#/settings';
   return `#/${route.page}/${route.id}`;
 }
 

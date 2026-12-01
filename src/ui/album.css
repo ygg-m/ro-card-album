@@ -53,10 +53,46 @@ body {
   font-family: system-ui, sans-serif;
 }
 
+/* Sidebar on the left when there is room; it stacks on top of the content otherwise. */
 #app {
-  max-width: 1400px;
-  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  align-items: start;
+  gap: 16px;
   padding: 16px;
+}
+
+.sidebar {
+  position: sticky;
+  top: 0;
+  display: grid;
+  gap: 12px;
+  align-content: start;
+  box-sizing: border-box;
+  max-height: 100vh;
+  margin: -16px 0 -16px -16px;
+  padding: 16px;
+  overflow-y: auto;
+  background: var(--panel);
+  border-right: 1px solid var(--line);
+}
+
+.content {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  #app {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sidebar {
+    position: static;
+    max-height: none;
+    margin: 0;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+  }
 }
 
 h1 {
@@ -65,25 +101,40 @@ h1 {
 }
 
 .toolbar {
-  position: sticky;
-  top: 0;
-  z-index: 10;
   display: grid;
-  gap: 8px;
-  padding: 12px;
-  margin-bottom: 16px;
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  max-height: 40vh;
-  overflow-y: auto;
+  gap: 12px;
+}
+
+.toolbar[hidden] {
+  display: none;
 }
 
 .row {
+  display: grid;
+  gap: 8px;
+}
+
+.row > * {
+  min-width: 0;
+}
+
+.size-control {
+  display: grid;
+  gap: 4px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.size-row {
   display: flex;
-  flex-wrap: wrap;
   gap: 8px;
   align-items: center;
+}
+
+.size-row input {
+  flex: 1;
+  padding: 0;
+  accent-color: var(--accent);
 }
 
 input,
@@ -95,14 +146,26 @@ button {
   border: 1px solid var(--line);
   border-radius: 6px;
   padding: 6px 10px;
+  transition:
+    border-color 0.15s,
+    background-color 0.15s,
+    color 0.15s;
+}
+
+input:hover,
+select:hover,
+button:hover {
+  border-color: var(--muted);
+}
+
+input:focus-visible,
+select:focus-visible {
+  border-color: var(--accent);
+  outline-offset: 0;
 }
 
 input[type='search'] {
-  min-width: 12rem;
-}
-
-input[type='search'][aria-label='Search cards'] {
-  flex: 1 1 18rem;
+  appearance: none;
 }
 
 :focus-visible {
@@ -118,9 +181,12 @@ input[type='search'][aria-label='Search cards'] {
 }
 
 .chips-title {
-  min-width: 8.5rem;
+  min-width: 100%;
   color: var(--muted);
-  font-size: 0.85rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
 .chip {
@@ -130,6 +196,11 @@ input[type='search'][aria-label='Search cards'] {
   cursor: pointer;
 }
 
+.chip:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
 .chip[aria-pressed='true'] {
   background: var(--accent);
   border-color: var(--accent);
@@ -137,13 +208,27 @@ input[type='search'][aria-label='Search cards'] {
   font-weight: 600;
 }
 
+.chip[aria-pressed='true']:hover {
+  color: var(--on-accent);
+  filter: brightness(1.1);
+}
+
 .count {
   margin: 0;
   color: var(--muted);
+  font-size: 0.9rem;
 }
 
 .clear {
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.85rem;
   cursor: pointer;
+}
+
+.clear:hover {
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .grid {
@@ -187,32 +272,21 @@ input[type='search'][aria-label='Search cards'] {
 
 .app-header {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px 16px;
   align-items: center;
-  justify-content: space-between;
-  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
 }
 
 .brand {
   color: var(--text);
   font-size: 1.4rem;
   font-weight: 700;
+  letter-spacing: 0.01em;
   text-decoration: none;
-}
-
-.settings {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 16px;
-}
-
-.setting {
-  display: flex;
-  gap: 6px;
-  align-items: center;
-  color: var(--muted);
-  font-size: 0.85rem;
+  background: linear-gradient(90deg, var(--text), var(--accent));
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .skip {
@@ -235,28 +309,86 @@ input[type='search'][aria-label='Search cards'] {
   gap: 8px;
 }
 
-.filters > summary {
+.filters > summary,
+.settings-panel > summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   cursor: pointer;
-  color: var(--muted);
-  font-size: 0.85rem;
+  color: var(--text);
+  font-size: 0.9rem;
+  font-weight: 600;
+  list-style: none;
+  user-select: none;
+}
+
+.filters > summary::-webkit-details-marker,
+.settings-panel > summary::-webkit-details-marker {
+  display: none;
+}
+
+.filters > summary::before,
+.settings-panel > summary::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-right: 2px solid var(--muted);
+  border-bottom: 2px solid var(--muted);
+  transform: rotate(-45deg);
+  transition: transform 0.15s ease-out;
+}
+
+.filters[open] > summary::before,
+.settings-panel[open] > summary::before {
+  transform: rotate(45deg);
+}
+
+.filters > summary:hover,
+.settings-panel > summary:hover {
+  color: var(--accent);
 }
 
 .filters[open] > summary {
-  margin-bottom: 8px;
+  margin-bottom: 4px;
+}
+
+.filter-badge {
+  min-width: 1.4em;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: 0.75rem;
+  line-height: 1.4rem;
+  text-align: center;
+}
+
+.filter-badge[hidden] {
+  display: none;
+}
+
+.chips + .chips {
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+}
+
+.result-row {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+}
+
+.sidebar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 4px;
 }
 
 @media (max-width: 480px) {
   #app {
     padding: 12px;
-  }
-
-  .toolbar {
-    position: static;
-    max-height: none;
-  }
-
-  .chips-title {
-    min-width: 100%;
   }
 }
 

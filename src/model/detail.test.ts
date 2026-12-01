@@ -28,7 +28,6 @@ describe('routes', () => {
   it('parses card and monster routes', () => {
     expect(parseRoute('#/card/4001')).toEqual({ page: 'card', id: 4001 });
     expect(parseRoute('#/monster/1002/')).toEqual({ page: 'monster', id: 1002 });
-    expect(parseRoute('#/settings')).toEqual({ page: 'settings' });
   });
 
   it('falls back to the Album for anything else', () => {
@@ -40,7 +39,6 @@ describe('routes', () => {
   it('builds hrefs that parse back', () => {
     for (const route of [
       { page: 'album' },
-      { page: 'settings' },
       { page: 'card', id: 4001 },
       { page: 'monster', id: 1002 },
     ] as const) {

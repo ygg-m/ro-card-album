@@ -15,6 +15,8 @@ const SPEED_WINDOW_MS = 150;
 interface Options {
   /** Size attribute for new cards (it changes between phone and desktop widths). */
   cardSize: () => string;
+  /** Whether new cards use the upscaled Art. */
+  upscaled: () => boolean;
 }
 
 /**
@@ -23,7 +25,7 @@ interface Options {
  * flung; it fades in over the placeholder once its Art has decoded. A cell that leaves before
  * its Art arrived is cancelled, and cells far from the viewport are unloaded again.
  */
-export function createCellLoader({ cardSize }: Options) {
+export function createCellLoader({ cardSize, upscaled }: Options) {
   /** Cells near the viewport that have no card yet. */
   const pending = new Set<HTMLElement>();
   /** Every observed cell, so `refresh` can look at them without waiting for an observer. */
@@ -39,6 +41,7 @@ export function createCellLoader({ cardSize }: Options) {
     const card = document.createElement('ro-card');
     card.setAttribute('card-id', cell.dataset.id);
     card.setAttribute('size', cardSize());
+    card.toggleAttribute('upscaled', upscaled());
     card.addEventListener('art-ready', () => cell.classList.add('ready'), { once: true });
     cell.append(card);
   }

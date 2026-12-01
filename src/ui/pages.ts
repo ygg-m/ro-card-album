@@ -98,8 +98,11 @@ export function renderCardPage(id: number): HTMLElement {
 
   const big = document.createElement('ro-card');
   big.setAttribute('card-id', String(id));
-  big.setAttribute('tilt', '');
-  big.setAttribute('size', resolveDetailCardSize(getConfig().detailCardSize, isNarrow()));
+  const config = getConfig();
+  if (config.detailTilt === 'on') big.setAttribute('tilt', '');
+  else if (config.detailGlow === 'on') big.setAttribute('glow', '');
+  if (config.detailUpscaled === 'on') big.setAttribute('upscaled', '');
+  big.setAttribute('size', resolveDetailCardSize(config.detailCardSize, isNarrow()));
 
   const properties = h('dl', { class: 'props' });
   properties.append(
