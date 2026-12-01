@@ -16,7 +16,8 @@ import {
   getSpriteUrl,
 } from './card-store';
 import { getActiveCardList } from './card-list';
-import { getConfig } from './config';
+import { getConfig, onConfigChange } from './config';
+import type { Config } from '../model/config';
 import { effectNodes, h, loadImage } from './dom';
 import { t } from './locale';
 import { isNarrow } from './viewport';
@@ -98,11 +99,23 @@ export function renderCardPage(id: number): HTMLElement {
 
   const big = document.createElement('ro-card');
   big.setAttribute('card-id', String(id));
-  const config = getConfig();
-  if (config.detailTilt === 'on') big.setAttribute('tilt', '');
-  else if (config.detailGlow === 'on') big.setAttribute('glow', '');
-  if (config.detailUpscaled === 'on') big.setAttribute('upscaled', '');
-  big.setAttribute('size', resolveDetailCardSize(config.detailCardSize, isNarrow()));
+  // The Config can change while this page is open; keep the card in step with it.
+  const applyConfig = (config: Config): void => {
+    big.toggleAttribute('tilt', config.detailTilt === 'on');
+    big.toggleAttribute('glow', config.detailTilt !== 'on' && config.detailGlow === 'on');
+    big.toggleAttribute('upscaled', config.detailUpscaled === 'on');
+    big.setAttribute('size', resolveDetailCardSize(config.detailCardSize, isNarrow()));
+  };
+  applyConfig(getConfig());
+  const stopListening = onConfigChange((config) => {
+    if (!big.isConnected) {
+      stopListening();
+      return;
+    }
+    applyConfig(config);
+    // Frame, socket and effect layers are read when the card draws; draw again.
+    big.refresh();
+  });
 
   const properties = h('dl', { class: 'props' });
   properties.append(

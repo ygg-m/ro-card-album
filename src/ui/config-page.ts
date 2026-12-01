@@ -5,6 +5,9 @@ import type { LocaleId } from '../model/i18n';
 import { getConfig, setConfig } from './config';
 import { h } from './dom';
 import { getLocale, setLocale, t } from './locale';
+import { icon } from './icons';
+import type { IconName } from './icons';
+import { withStepper } from './stepper';
 import { THEMES, getTheme, setTheme } from './theme';
 import type { Theme } from './theme';
 
@@ -97,33 +100,54 @@ function settings(): Setting[] {
   ];
 }
 
+const groupIcons = new Map<string, IconName>([
+  [t('settings.group.appearance'), 'palette'],
+  [t('settings.group.album'), 'album'],
+  [t('settings.group.detail'), 'card'],
+  [t('settings.group.card'), 'layers'],
+]);
+
 /** The settings, as a collapsible panel for the sidebar. */
 export function renderSettingsPanel(): HTMLElement {
   const panel = h(
     'details',
-    { class: 'settings-panel' },
-    h('summary', { textContent: t('settings.title') }),
+    { class: 'settings-panel side-section' },
+    h('summary', {}, icon('settings'), t('settings.title')),
   );
   let group = '';
   const syncs: (() => void)[] = [];
   for (const setting of settings()) {
     if (setting.group !== group) {
       group = setting.group;
-      panel.append(h('h2', { class: 'cfg-group', textContent: group }));
+      panel.append(
+        h('h2', { class: 'cfg-group' }, icon(groupIcons.get(group) ?? 'settings'), group),
+      );
     }
+    // On/off is a switch; any other set of choices is a dropdown with previous/next buttons.
+    const [first, second] = setting.options;
+    const isToggle =
+      setting.options.length === 2 && first?.value === 'on' && second?.value === 'off';
     const select = h(
       'select',
       { id: `cfg-${setting.id}`, title: setting.hint },
       ...setting.options.map((o) => h('option', { value: o.value, textContent: o.label })),
     );
+    const switchInput = h('input', {
+      type: 'checkbox',
+      id: `cfg-${setting.id}`,
+      class: 'cfg-switch',
+      title: setting.hint,
+    });
+    switchInput.setAttribute('role', 'switch');
+    const stepper = withStepper(select);
     select.value = setting.get();
     const reset = h('button', {
       type: 'button',
       class: 'cfg-reset',
-      textContent: '↺',
       title: t('settings.reset'),
       ariaLabel: t('settings.reset'),
     });
+    reset.append(icon('reset'));
     const syncReset = (): void => {
       reset.style.visibility =
         setting.defaultValue !== undefined && setting.get() !== setting.defaultValue
@@ -132,14 +156,23 @@ export function renderSettingsPanel(): HTMLElement {
     };
     const sync = (): void => {
       syncReset();
+      const disabled = setting.enabled ? !setting.enabled() : false;
       select.value = setting.get();
-      select.disabled = setting.enabled ? !setting.enabled() : false;
+      select.disabled = disabled;
+      stepper.refresh();
+      switchInput.checked = setting.get() === first?.value;
+      switchInput.disabled = disabled;
     };
     syncs.push(sync);
     sync();
     // One setting can enable another (tilt and glow), so every control re-reads its state.
     select.addEventListener('change', () => {
       setting.set(select.value);
+      for (const s of syncs) s();
+    });
+    switchInput.addEventListener('change', () => {
+      if (!first || !second) return;
+      setting.set(switchInput.checked ? first.value : second.value);
       for (const s of syncs) s();
     });
     reset.addEventListener('click', () => {
@@ -149,10 +182,15 @@ export function renderSettingsPanel(): HTMLElement {
     });
     const row = h(
       'div',
-      { class: 'cfg-row' },
-      h('label', { class: 'cfg-label', htmlFor: select.id, textContent: setting.label }),
-      h('div', { class: 'cfg-control' }, select, reset),
+      { class: 'cfg-row', title: setting.hint },
+      h('label', {
+        class: 'cfg-label',
+        htmlFor: `cfg-${setting.id}`,
+        textContent: setting.label,
+      }),
+      h('div', { class: 'cfg-control' }, isToggle ? switchInput : stepper.element, reset),
     );
+    if (isToggle) row.classList.add('cfg-toggle');
     if (setting.warning)
       row.append(
         h('p', { class: 'cfg-warning', role: 'note', textContent: `⚠ ${setting.warning}` }),

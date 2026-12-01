@@ -44,6 +44,8 @@ const en = {
   'theme.dark': 'Dark',
   'skip.toCards': 'Skip to the cards',
   'filters.toggle': 'Filters',
+  'section.view': 'View',
+  'section.search': 'Search',
 
   'search.placeholder': 'Search name or effect  (press / to focus)',
   'search.label': 'Search cards',
@@ -120,6 +122,8 @@ const en = {
   'slider.cardSize': 'Card size',
   'settings.title': 'Settings',
   'settings.reset': 'Reset to default',
+  'stepper.decrease': 'Previous',
+  'stepper.increase': 'Next',
   'settings.group.appearance': 'Appearance',
   'settings.group.album': 'Album',
   'settings.group.detail': 'Card detail',
@@ -138,9 +142,10 @@ const en = {
   'setting.detailCardSize.hint': 'Auto uses large cards, and medium on phones.',
   'setting.detailUpscaled.label': 'Upscaled Art on the detail page',
   'setting.detailUpscaled.hint':
-    'Sharper Art on the detail page. Falls back to the normal Art when a card has no upscaled version.',
+    'Sharper Art on the detail page. Falls back to the normal Art when a card has no upscaled version. Only makes a difference at medium card size or larger.',
   'setting.albumUpscaled.label': 'Upscaled Art in the Album',
-  'setting.albumUpscaled.hint': 'Use the sharper, larger Art for every card in the grid.',
+  'setting.albumUpscaled.hint':
+    'Use the sharper, larger Art for every card in the grid. Only makes a difference at medium card size or larger.',
   'setting.albumUpscaled.warning':
     'Upscaled images are several times larger. With the whole Album on screen this uses a lot more data and memory, and scrolling can get slow, especially on phones.',
   'setting.detailTilt.label': '3D tilt on the detail page',
@@ -219,6 +224,8 @@ const ptBR: Record<UiKey, string> = {
   'theme.dark': 'Escuro',
   'skip.toCards': 'Pular para as cartas',
   'filters.toggle': 'Filtros',
+  'section.view': 'Visualização',
+  'section.search': 'Busca',
 
   'search.placeholder': 'Buscar nome ou efeito  (pressione / para focar)',
   'search.label': 'Buscar cartas',
@@ -295,6 +302,8 @@ const ptBR: Record<UiKey, string> = {
   'slider.cardSize': 'Tamanho das cartas',
   'settings.title': 'Configurações',
   'settings.reset': 'Restaurar o padrão',
+  'stepper.decrease': 'Anterior',
+  'stepper.increase': 'Próximo',
   'settings.group.appearance': 'Aparência',
   'settings.group.album': 'Álbum',
   'settings.group.detail': 'Detalhe da carta',
@@ -313,9 +322,10 @@ const ptBR: Record<UiKey, string> = {
   'setting.detailCardSize.hint': 'Automático usa cartas grandes, e médias no celular.',
   'setting.detailUpscaled.label': 'Arte ampliada na página de detalhe',
   'setting.detailUpscaled.hint':
-    'Arte mais nítida na página de detalhe. Usa a arte normal quando a carta não tem versão ampliada.',
+    'Arte mais nítida na página de detalhe. Usa a arte normal quando a carta não tem versão ampliada. Só faz diferença em cartas de tamanho médio ou maior.',
   'setting.albumUpscaled.label': 'Arte ampliada no Álbum',
-  'setting.albumUpscaled.hint': 'Usa a arte maior e mais nítida em todas as cartas da grade.',
+  'setting.albumUpscaled.hint':
+    'Usa a arte maior e mais nítida em todas as cartas da grade. Só faz diferença em cartas de tamanho médio ou maior.',
   'setting.albumUpscaled.warning':
     'As imagens ampliadas são várias vezes maiores. Com o Álbum inteiro na tela isso gasta bem mais dados e memória, e a rolagem pode ficar lenta, principalmente no celular.',
   'setting.detailTilt.label': 'Inclinação 3D na página de detalhe',

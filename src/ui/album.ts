@@ -18,6 +18,9 @@ import { h } from './dom';
 import { t } from './locale';
 import { isNarrow, onNarrowChange } from './viewport';
 import { createCellLoader } from './cell-loader';
+import { icon } from './icons';
+import type { IconName } from './icons';
+import { withStepper } from './stepper';
 
 const SOURCE_KINDS = ['monster', 'item'] as const;
 
@@ -69,11 +72,12 @@ export function mountAlbum(root: HTMLElement): { refresh: () => void; toolbar: H
   const chipButtons = new Map<string, HTMLButtonElement>();
   function chipGroup(
     title: string,
+    iconName: IconName,
     key: ChipKey,
     options: readonly { value: string; label: string }[],
   ): HTMLElement {
     const group = h('div', { class: 'chips', role: 'group', ariaLabel: title });
-    group.append(h('span', { class: 'chips-title', textContent: title }));
+    group.append(h('span', { class: 'chips-title' }, icon(iconName), title));
     for (const { value, label } of options) {
       const button = h('button', { type: 'button', class: 'chip', textContent: label });
       button.addEventListener('click', () => {
@@ -93,8 +97,8 @@ export function mountAlbum(root: HTMLElement): { refresh: () => void; toolbar: H
     ...new Set(getMonsters().flatMap((m) => (m.element ? [m.element.name] : []))),
   ].sort();
   const count = h('p', { class: 'count', ariaLive: 'polite' });
-  const clear = h('button', { type: 'button', class: 'clear', textContent: t('album.clear') });
-  const filters = h('details', { class: 'filters' });
+  const clear = h('button', { type: 'button', class: 'clear' }, icon('clear'), t('album.clear'));
+  const filters = h('details', { class: 'filters side-section' });
   const sizeSlider = h('input', {
     type: 'range',
     min: '0',
@@ -106,50 +110,86 @@ export function mountAlbum(root: HTMLElement): { refresh: () => void; toolbar: H
   const sizeReset = h('button', {
     type: 'button',
     class: 'cfg-reset',
-    textContent: '↺',
     title: t('settings.reset'),
     ariaLabel: t('settings.reset'),
   });
+  sizeReset.append(icon('reset'));
+  const sizeStepper = withStepper(sizeSlider);
+  const sortStepper = withStepper(sort);
   const sizeControl = h(
-    'label',
+    'div',
     { class: 'size-control' },
     h('span', { class: 'size-title' }, t('slider.cardSize'), ': ', sizeName),
-    h('span', { class: 'size-row' }, sizeSlider, sizeReset),
+    h('span', { class: 'size-row' }, sizeStepper.element, sizeReset),
   );
+  // A text input with a small icon inside its left edge.
+  const field = (iconName: IconName, input: HTMLInputElement): HTMLElement =>
+    h('div', { class: 'field' }, icon(iconName), input);
+  const section = (
+    iconName: IconName,
+    title: string,
+    ...children: HTMLElement[]
+  ): HTMLDetailsElement => {
+    const details = h(
+      'details',
+      { class: 'side-section' },
+      h('summary', {}, icon(iconName), title),
+    );
+    details.open = true;
+    details.append(...children);
+    return details;
+  };
   const toolbar = h(
     'div',
     { class: 'toolbar' },
-    sizeControl,
-    h('div', { class: 'row' }, search, sort, suffix, monster, monsterList),
-    filters,
     h('div', { class: 'row result-row' }, count, clear),
+    section('view', t('section.view'), sizeControl),
+    section(
+      'search',
+      t('section.search'),
+      h(
+        'div',
+        { class: 'row' },
+        field('search', search),
+        sortStepper.element,
+        field('tag', suffix),
+        field('source', monster),
+        monsterList,
+      ),
+    ),
+    filters,
   );
   filters.open = resolveFiltersOpen(getConfig().filters, isNarrow());
   const filterBadge = h('span', { class: 'filter-badge', hidden: true });
   filters.append(
-    h('summary', {}, t('filters.toggle'), filterBadge),
+    h('summary', {}, icon('filter'), t('filters.toggle'), filterBadge),
     chipGroup(
       t('group.class'),
+      'card',
       'classes',
       CARD_CLASSES.map((c) => ({ value: c, label: t(`class.${c}`) })),
     ),
     chipGroup(
       t('group.socket'),
+      'socket',
       'positions',
       SOCKET_POSITIONS.map((p) => ({ value: p, label: t(`socket.${p}`) })),
     ),
     chipGroup(
       t('group.element'),
+      'element',
       'elements',
       elements.map((e) => ({ value: e, label: t(`element.${e}`) })),
     ),
     chipGroup(
       t('group.source'),
+      'source',
       'sourceKinds',
       SOURCE_KINDS.map((k) => ({ value: k, label: t(`source.${k}`) })),
     ),
     chipGroup(
       t('group.effect'),
+      'effect',
       'keywords',
       KEYWORDS.map((k) => ({ value: k.id, label: t(`keyword.${k.id}`) })),
     ),
@@ -177,6 +217,7 @@ export function mountAlbum(root: HTMLElement): { refresh: () => void; toolbar: H
       card.refresh();
     }
     sizeSlider.value = String(CARD_SIZES.indexOf(cardSize()));
+    sizeStepper.refresh();
     sizeName.textContent = t(`option.${cardSize()}`);
     sizeReset.style.visibility = getConfig().albumCardSize === 'auto' ? 'hidden' : 'visible';
   };
@@ -246,6 +287,7 @@ export function mountAlbum(root: HTMLElement): { refresh: () => void; toolbar: H
   function sync(): void {
     search.value = query.text;
     sort.value = query.sort;
+    sortStepper.refresh();
     suffix.value = query.suffix;
     monster.value = query.monsterId === undefined ? '' : monsterLabel(query.monsterId);
     for (const [key, button] of chipButtons) {

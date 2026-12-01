@@ -24,6 +24,8 @@ export function setConfig(patch: Partial<Config>): void {
   for (const listener of listeners) listener(current);
 }
 
-export function onConfigChange(listener: (config: Config) => void): void {
+/** Returns a function that stops listening. */
+export function onConfigChange(listener: (config: Config) => void): () => void {
   listeners.add(listener);
+  return () => listeners.delete(listener);
 }
